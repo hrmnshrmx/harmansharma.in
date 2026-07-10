@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 45" width="160" height="45">
+	<title>harman-logo-svg</title>
+	<defs>
+		<image  width="161" height="27" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKEAAAAbBAMAAADmLvKWAAAAAXNSR0IB2cksfwAAABtQTFRFhlD2AAAA////////////////////////////OBr9/AAAAAl0Uk5T/wAAGzgyMTMpCznUJAAAASNJREFUeJztldsRgyAQRZcKhFSQdJASUoIlWEJKSKlWIOmAEJbXwtVkRidf4UNBDgfcRVH0LkpbvtHu4tTfGIzu6S+mYoY5tnyPr6mFSluQvn159kZL8QkPCD0617zApqlbcggTdEabJjQVp8uIeC1TZzJRjZH7GCx1XZ5SWhgmPdsYLSEOGTGZjYjj91sxksFkZ+Qu5T4bNSaJrshohvlLo6myHMvtcOPYxDHcYqD1ZhwxSTS1xiptrTEGzUVjR54WZKwymI1p70ljiIwgOf0TiqM05oULo+7JnUZRgDF9M3E/DuU7Jf87WTcKEhpdz72zutso33rL+PmtjzeizPzKuLp7xsONd/gP575No6lOAjrPZdQDnTN8OonzEJSKvFQLdi9hO+iMn10zggAAAABJRU5ErkJggg=="/>
+	</defs>
+	<style>
+	</style>
+	<use id="img1" href="#img1" x="0" y="9"/>
+</svg>
