@@ -111,14 +111,7 @@
 			lastScrollTop = scroll;
 		});
 
-		// Meanmenu Js
-		$("#headerMenu").meanmenu({
-			meanMenuContainer: ".mobile-menu",
-			meanScreenWidth: "991",
-			meanExpand: [
-				"<i class='fa-light fa-plus'></i> <i class='fa-light fa-minus'></i>",
-			],
-		});
+		
 
 		// Hamburger Menu Js
 		$(document).on("click", ".menu-bar", function () {

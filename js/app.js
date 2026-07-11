@@ -1,6 +1,16 @@
 document.addEventListener("DOMContentLoaded", async () => {
     await loadHeader();
-    await loadFooter();
+    
+	// Meanmenu Js
+	$("#headerMenu").meanmenu({
+		meanMenuContainer: ".mobile-menu",
+		meanScreenWidth: "991",
+		meanExpand: [
+			"<i class='fa-light fa-plus'></i> <i class='fa-light fa-minus'></i>",
+		],
+	});
+	
+	await loadFooter();
 
     // Initialize everything after components are loaded
     initTheme();
