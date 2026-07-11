@@ -460,7 +460,7 @@
                     // start ajax request
                     $.ajax({
                         type: "POST",
-                        url: "assets/mail/contact-form.php",
+                        url: "/api/contact",
                         data: $("#contact-form").serialize(),
                         cache: false,
                         success: function (data) {
