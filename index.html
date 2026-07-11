@@ -59,49 +59,84 @@
    <link rel="stylesheet" href="css/responsive.css?v=1.2.0">
    <link rel="stylesheet" href="css/responsive-2.css">
     <link rel="stylesheet" href="css/responsive-3.css">
-	
 	<script type="application/ld+json">
-	{
-	  "@context":"https://schema.org",
-	  "@graph":[
-		{
-		  "@type":"Person",
-		  "@id":"https://harmansharma.in/#person",
-		  "name":"Harman Sharma",
-		  "url":"https://harmansharma.in/",
-		  "image":"https://harmansharma.in/images/harman.jpg",
-		  "jobTitle":"Full Stack Web Developer",
-		  "description":"PHP, WordPress, Laravel, CodeIgniter and OpenCart Developer.",
-		  "email":"mailto:harmansharma2110@gmail.com",
-		  "knowsAbout":[
-			"PHP",
-			"WordPress",
-			"Laravel",
-			"CodeIgniter",
-			"OpenCart",
-			"JavaScript",
-			"HTML",
-			"CSS",
-			"Bootstrap",
-			"MySQL"
-		  ],
-		  "sameAs":[
-			"https://github.com/hrmnshrmx",
-			"https://www.linkedin.com/in/harman-sharma-334304222/"
-		  ]
-		},
-		{
-		  "@type":"WebSite",
-		  "@id":"https://harmansharma.in/#website",
-		  "url":"https://harmansharma.in/",
-		  "name":"Harman Sharma",
-		  "description":"Professional PHP, WordPress, Laravel, CodeIgniter and OpenCart Developer.",
-		  "publisher":{
-			"@id":"https://harmansharma.in/#person"
-		  }
-		}
-	  ]
-	}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://harmansharma.in/#person",
+      "name": "Harman Sharma",
+      "givenName": "Harman",
+      "familyName": "Sharma",
+      "url": "https://harmansharma.in/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://harmansharma.in/"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://harmansharma.in/images/harman.jpg"
+      },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://harmansharma.in/images/harman-dark-logo.svg"
+      },
+      "jobTitle": "Full Stack Web Developer",
+      "description": "Professional Full Stack Web Developer from India specializing in PHP, WordPress, Laravel, CodeIgniter, OpenCart, JavaScript, HTML, CSS and MySQL.",
+      "email": "mailto:harmansharma2110@gmail.com",
+      "nationality": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "knowsAbout": [
+        "PHP",
+        "WordPress",
+        "Laravel",
+        "CodeIgniter",
+        "OpenCart",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Bootstrap",
+        "MySQL",
+        "Responsive Web Design",
+        "WooCommerce"
+      ],
+      "sameAs": [
+        "https://github.com/hrmnshrmx",
+        "https://www.linkedin.com/in/harman-sharma-334304222/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://harmansharma.in/#website",
+      "url": "https://harmansharma.in/",
+      "name": "Harman Sharma",
+      "description": "Official portfolio of Harman Sharma, Full Stack Web Developer from India.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://harmansharma.in/#person"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://harmansharma.in/",
+      "url": "https://harmansharma.in/",
+      "name": "Harman Sharma | Full Stack Web Developer",
+      "isPartOf": {
+        "@id": "https://harmansharma.in/#website"
+      },
+      "about": {
+        "@id": "https://harmansharma.in/#person"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://harmansharma.in/images/harman.jpg"
+      }
+    }
+  ]
+}
 </script>
 </head>
 <script src="js/app.js"></script>
