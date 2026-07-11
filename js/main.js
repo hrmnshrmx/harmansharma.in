@@ -1,13 +1,3 @@
-/*-----------------------------------------------------------------------------------
-
-Theme Name: Gerold - Personal Portfolio HTML5 Template
-Theme URI: https://themejunction.net/html/gerold/demo/
-Author: Theme-Junction
-Author URI: https://themeforest.net/user/theme-junction
-Description: Gerold - Personal Portfolio HTML5 Template
-
------------------------------------------------------------------------------------
-
 /***************************************************
 ==================== JS INDEX ======================
 ****************************************************
@@ -359,59 +349,6 @@ Description: Gerold - Personal Portfolio HTML5 Template
 			}
 		}
 		
-		$('.mode-btn').on('click', function() {
-            changetheme();
-        });
-    
-        function changetheme(){
-            var body = $('body');
-            
-            if (body.hasClass('light-mode')) {
-                body.removeClass('light-mode').addClass('dark-mode');
-                updateImageSources('dark');
-            } else if (body.hasClass('dark-mode')) {
-                body.removeClass('dark-mode').addClass('light-mode');
-                updateImageSources('light');
-            }
-        
-            $('.mode-btn i').each(function() {
-                var icon = $(this);
-                if (icon.hasClass('fa-moon')) {
-                    icon.removeClass('fa-moon').addClass('fa-sun');
-                } else {
-                    icon.removeClass('fa-sun').addClass('fa-moon');
-                }
-            });
-        }
-    
-        function updateImageSources(mode) {
-            $('.home-logo').not('.not_chng').each(function() {
-                var img = $(this);
-                if (mode === 'dark') {
-                    img.attr('src', img.data('light-src'));
-                } else {
-                    img.attr('src', img.data('dark-src'));
-                }
-            });
-            
-            saveinsession(mode);
-        }
-        
-        function saveinsession(mode) {
-            $.ajax({
-                type: "POST",
-                url: "https://harmansharma.in/assets/session/theme-mode.php",
-                data: { theme: mode },
-                cache: false,
-                success: function (response) {
-                    //console.log('success);
-                },
-                error: function (xhr, status, error) {
-                    //
-                }
-            });
-        }
-
 		// Services Hover Js
 		function service_animation() {
 			var active_bg = $(".services-widget .active-bg");
@@ -544,42 +481,6 @@ Description: Gerold - Personal Portfolio HTML5 Template
                         },
                     });
                 },
-            });
-        }
-        
-      
-        if (!sessionStorage.getItem('visited')) {
-           $.ajax({
-                type: "GET",
-                url: "assets/data/check_visit.php",
-                dataType: "json",
-                cache: false,
-                success: function(response) {
-                    if (!response.visited) {
-                        $.getJSON('https://ipinfo.io?token=adf6899a8bf974', function(data) {
-                            let currentTime = new Date().toLocaleString();
-                            data.currentTime = currentTime;
-                            $.ajax({
-                                type: "POST",
-                                url: "assets/data/user_data.php",
-                                data: JSON.stringify(data),
-                                contentType: "application/json",
-                                cache: false,
-                                success: function(response) {
-                                },
-                                error: function(xhr, status, error) {
-                                }
-                            });
-                            
-                            sessionStorage.setItem('visited', 'true');
-                        });
-                    } else {
-                        sessionStorage.setItem('visited', 'true');
-                    }
-                },
-                error: function(xhr, status, error) {
-                    console.error('Error checking visit status');
-                }
             });
         }
 	});
