@@ -1,12 +1,3 @@
-/*-----------------------------------------------------------------------------------
-
-Theme Name: Gerold - Personal Portfolio HTML5 Template
-Theme URI: https://themejunction.net/html/gerold/demo/
-Author: Theme-Junction
-Author URI: https://themeforest.net/user/theme-junction
-Description: Gerold - Personal Portfolio HTML5 Template
-
------------------------------------------------------------------------------------
 /************ TABLE OF CONTENTS ***************
 
   Theme Default CSS
@@ -3874,5 +3865,8 @@ body.absolute_header .breadcrumb_area {
 }
 .dark-mode .appwrapper small.text-muted {
     color: #b1b1b1 !important;
+}
+label.error {
+    color: red;
 }
 /* END: Modal CSS */
