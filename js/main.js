@@ -121,19 +121,21 @@
 		});
 
 		// Hamburger Menu Js
-		$(".menu-bar").on("click", function () {
+		$(document).on("click", ".menu-bar", function () {
 			$(".menu-bar").toggleClass("menu-bar-toggeled");
 			$(".mobile-menu").toggleClass("opened");
 			$("body").toggleClass("overflow-hidden");
 		});
 
-		$(".mobile-menu ul li a")
-			.not(".mean-expand")
-			.on("click", function () {
+		$(document).on(
+			"click",
+			".mobile-menu ul li a:not(.mean-expand)",
+			function () {
 				$(".menu-bar").removeClass("menu-bar-toggeled");
 				$(".mobile-menu").removeClass("opened");
 				$("body").removeClass("overflow-hidden");
-			});
+			}
+		);
 
 		// Portfolio Filter Js
 		$(".portfolio-box").imagesLoaded(function () {
