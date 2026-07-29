@@ -26,6 +26,11 @@ async function loadHeader() {
         if (!response.ok) throw new Error("Unable to load header.");
 
         const html = await response.text();
+		
+		const seoHeader = document.getElementById("seo-nav");
+        if (seoHeader) {
+            seoHeader.remove();
+        }
 
         const progressWrap = document.getElementById("scrollUp");
 
