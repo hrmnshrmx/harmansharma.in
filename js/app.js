@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
 async function loadHeader() {
     try {
-        const response = await fetch("../includes/header.html");
+        const response = await fetch("/includes/header.html");
 
         if (!response.ok) throw new Error("Unable to load header.");
 
@@ -45,7 +45,7 @@ async function loadHeader() {
 
 async function loadFooter() {
     try {
-        const response = await fetch("../includes/footer.html");
+        const response = await fetch("/includes/footer.html");
 
         if (!response.ok) throw new Error("Unable to load footer.");
 
