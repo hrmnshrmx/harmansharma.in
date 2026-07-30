@@ -48,7 +48,7 @@
    <link rel="stylesheet" href="/css/swiper.min.css">
    <link rel="stylesheet" href="/css/odometer-theme-default.css">
    <link rel="stylesheet" href="/css/magnific-popup.css">
-   <link rel="stylesheet" href="/css/main.css?ver=1.0.0">
+   <link rel="stylesheet" href="/css/main.css?ver=1.0.1">
    <link rel="stylesheet" href="/css/main-2.css">
    <link rel="stylesheet" href="/css/main-3.css">
    <link rel="stylesheet" href="/css/light-mode.css">
@@ -216,7 +216,31 @@
       <!-- BLOG SECTION END -->
 
    </main>
+<!-- 🎵 Floating Music Player Widget -->
+<div id="music-widget" class="music-widget">
+  <button id="music-toggle" class="play-btn" aria-label="Play music">
+    <svg id="icon-play" class="icon-play" viewBox="0 0 24 24" width="22" height="22">
+      <path d="M8 5v14l11-7z" fill="currentColor"/>
+    </svg>
+    <svg id="icon-pause" class="icon-pause" viewBox="0 0 24 24" width="22" height="22" style="display:none;">
+      <rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor"/>
+      <rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor"/>
+    </svg>
+  </button>
 
+  <div class="track-info">
+    <span class="track-title">🎵 My Vibe</span>
+    <span class="track-artist">Akhar — Amrinder Gill</span>
+  </div>
+
+  <div id="eq-bars" class="eq-bars">
+    <span></span><span></span><span></span><span></span>
+  </div>
+</div>
+
+<audio id="bg-music" loop preload="none">
+  <source src="/assets/music/akhar-ag.mp3" type="audio/mpeg">
+</audio>
    <!-- JSS here -->
    <script src="/js/jquery.min.js"></script>
    <script src="/js/bootstrap.bundle.min.js"></script>
@@ -236,7 +260,7 @@
    <script src="/js/magnific-popup.js"></script>
    <script src="/js/validate.min.js"></script>
    <script src="/js/meanmenu.js"></script>
-   <script src="/js/main.js?version=1.222"></script>
+   <script src="/js/main.js?version=1.456"></script>
 	<script src="https://www.google.com/recaptcha/api.js" async defer></script>
 	<!-- Loads the Botpress WebChat -->
 	<script src="https://cdn.botpress.cloud/webchat/v3.2/inject.js" defer></script>

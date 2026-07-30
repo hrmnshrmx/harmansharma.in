@@ -480,3 +480,32 @@
         }
 	});
 })(jQuery);
+(function(){
+  const musicBtn = document.getElementById('music-toggle');
+  const audio = document.getElementById('bg-music');
+  if (!musicBtn || !audio) return;
+  const iconPlay = document.getElementById('icon-play');
+  const iconPause = document.getElementById('icon-pause');
+  const eqBars = document.getElementById('eq-bars');
+  audio.src = 'assets/music/akhar-ag.mp3';
+  audio.load();
+  let isPlaying = false;
+  musicBtn.addEventListener('click', () => {
+    if (!isPlaying) {
+      audio.play().catch(() => {});
+      musicBtn.classList.add('playing');
+      if (eqBars) eqBars.classList.add('active');
+      if (iconPlay) iconPlay.style.display = 'none';
+      if (iconPause) iconPause.style.display = 'block';
+      musicBtn.setAttribute('aria-label', 'Pause music');
+    } else {
+      audio.pause();
+      musicBtn.classList.remove('playing');
+      if (eqBars) eqBars.classList.remove('active');
+      if (iconPlay) iconPlay.style.display = 'block';
+      if (iconPause) iconPause.style.display = 'none';
+      musicBtn.setAttribute('aria-label', 'Play music');
+    }
+    isPlaying = !isPlaying;
+  });
+})();
