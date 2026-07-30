@@ -138,6 +138,19 @@
   ]
 }
 </script>
+<style>
+  .typing-text::after {
+    content: '|';
+    animation: blink-cursor 0.8s step-end infinite;
+    color: #8750f7;
+    font-weight: 400;
+  }
+
+  @keyframes blink-cursor {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+  }
+</style>
 </head>
 <script src="js/app.js?v=123"></script>
 <body class="dark-mode" data-page="home">
@@ -194,7 +207,7 @@
                <div class="col-md-6">
                   <div class="hero-content-box">
                      <span class="hero-sub-title">I am Harman</span>
-                     <h1 class="hero-title">Web Developer + <br>Code Expert</h1>
+                     <h1 class="hero-title">Web Developer + <br><span id="typing-text" class="typing-text"></span></h1>
 
                      <div class="hero-image-box d-md-none text-center">
                         <img src="/images/harman.png"
@@ -1357,5 +1370,65 @@ function scrollToContact() {
 		contactSection.scrollIntoView({ behavior: 'smooth' });
 	}
 }
+</script>
+<script>
+(function(){
+  const el = document.getElementById('typing-text');
+  if (!el) return;
+
+  const words = [
+	  'PHP Developer',
+	  'Code Expert',
+	  'WordPress Dev',
+	  'Laravel Dev',
+	  'Shopify Dev',
+	  'React Dev',
+	  'Core PHP',
+	  'JavaScript Dev',
+	  'CodeIgniter Dev',
+	  'OpenCart Dev',
+	  'GitHub Geek',
+	  'Cloudflare Dev',
+	  'UI/UX Designer',
+	  'Frontend Dev',
+	  'Backend Dev',
+	  'Full Stack Dev'
+	];
+  let wordIndex = 0;
+  let charIndex = 0;
+  let isDeleting = false;
+
+  const TYPE_SPEED = 90;
+  const DELETE_SPEED = 50;
+  const PAUSE_AFTER_TYPE = 1500;
+  const PAUSE_AFTER_DELETE = 400;
+
+  function tick() {
+    const currentWord = words[wordIndex];
+
+    if (!isDeleting) {
+      el.textContent = currentWord.substring(0, charIndex + 1);
+      charIndex++;
+      if (charIndex === currentWord.length) {
+        isDeleting = true;
+        setTimeout(tick, PAUSE_AFTER_TYPE);
+        return;
+      }
+      setTimeout(tick, TYPE_SPEED);
+    } else {
+      el.textContent = currentWord.substring(0, charIndex - 1);
+      charIndex--;
+      if (charIndex === 0) {
+        isDeleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+        setTimeout(tick, PAUSE_AFTER_DELETE);
+        return;
+      }
+      setTimeout(tick, DELETE_SPEED);
+    }
+  }
+
+  tick();
+})();
 </script>
 </body></html>
