@@ -1,0 +1,281 @@
+/* =========================================================
+   ENHANCEMENTS
+   - Premium custom cursor (dot + trailing ring)
+   - Time-based greeting toast
+   Brand accent: var(--tj-theme-primary) #8750f7
+========================================================= */
+
+/* ---------------------------------------------------------
+   1. CUSTOM CURSOR
+   Desktop / fine-pointer devices only. Hidden on touch.
+--------------------------------------------------------- */
+.hs-cursor-dot,
+.hs-cursor-ring {
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 99999;
+	pointer-events: none;
+	border-radius: 50%;
+	opacity: 0;
+	will-change: transform;
+	transform: translate3d(-50%, -50%, 0);
+	mix-blend-mode: difference;
+}
+
+.hs-cursor-dot {
+	width: 8px;
+	height: 8px;
+	background: #ffffff;
+	transition: opacity .3s ease, width .25s ease, height .25s ease;
+}
+
+.hs-cursor-ring {
+	width: 40px;
+	height: 40px;
+	border: 1.5px solid #ffffff;
+	transition: opacity .3s ease, width .3s cubic-bezier(.16,1,.3,1),
+		height .3s cubic-bezier(.16,1,.3,1), background-color .3s ease,
+		border-color .3s ease;
+}
+
+/* Only take over the cursor on real pointer devices */
+@media (hover: hover) and (pointer: fine) {
+	html.hs-cursor-on,
+	html.hs-cursor-on * {
+		cursor: none !important;
+	}
+
+	.hs-cursor-dot,
+	.hs-cursor-ring {
+		display: block;
+	}
+}
+
+/* Hide entirely where a custom cursor would hurt (touch / coarse) */
+@media (hover: none), (pointer: coarse) {
+	.hs-cursor-dot,
+	.hs-cursor-ring {
+		display: none !important;
+	}
+}
+
+/* Cursor is "active" (visible) once the mouse has moved */
+.hs-cursor-dot.is-active,
+.hs-cursor-ring.is-active {
+	opacity: 1;
+}
+
+/* Hover state over links / buttons: ring grows, dot shrinks */
+.hs-cursor-ring.is-hover {
+	width: 60px;
+	height: 60px;
+	background: rgba(135, 80, 247, .18);
+	border-color: rgba(155, 141, 255, .9);
+}
+
+.hs-cursor-dot.is-hover {
+	width: 5px;
+	height: 5px;
+}
+
+/* Press / click feedback */
+.hs-cursor-ring.is-down {
+	width: 30px;
+	height: 30px;
+}
+
+/* Reduced-motion / accessibility: fall back to native cursor */
+@media (prefers-reduced-motion: reduce) {
+	html.hs-cursor-on,
+	html.hs-cursor-on * {
+		cursor: auto !important;
+	}
+	.hs-cursor-dot,
+	.hs-cursor-ring {
+		display: none !important;
+	}
+}
+
+/* ---------------------------------------------------------
+   2. GREETING TOAST
+--------------------------------------------------------- */
+.hs-toast {
+	position: fixed;
+	top: 24px;
+	right: 24px;
+	z-index: 100000;
+	max-width: 340px;
+	display: flex;
+	align-items: flex-start;
+	gap: 14px;
+	padding: 16px 18px;
+	border-radius: 16px;
+	background: rgba(20, 12, 34, .72);
+	border: 1px solid rgba(135, 80, 247, .35);
+	box-shadow: 0 18px 50px rgba(0, 0, 0, .45),
+		0 0 0 1px rgba(255, 255, 255, .03) inset;
+	-webkit-backdrop-filter: blur(14px) saturate(160%);
+	backdrop-filter: blur(14px) saturate(160%);
+	color: #f4f1fb;
+	font-family: var(--tj-ff-body, "Sora", sans-serif);
+	transform: translateX(120%);
+	opacity: 0;
+	transition: transform .55s cubic-bezier(.16, 1, .3, 1), opacity .45s ease;
+	pointer-events: auto;
+}
+
+.hs-toast.is-visible {
+	transform: translateX(0);
+	opacity: 1;
+}
+
+.hs-toast.is-leaving {
+	transform: translateX(120%);
+	opacity: 0;
+}
+
+/* Accent bar on the left edge */
+.hs-toast::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 14px;
+	bottom: 14px;
+	width: 3px;
+	border-radius: 3px;
+	background: linear-gradient(180deg, #9b8dff 0%, #8750f7 100%);
+}
+
+.hs-toast__emoji {
+	font-size: 26px;
+	line-height: 1.1;
+	flex: 0 0 auto;
+	filter: drop-shadow(0 2px 6px rgba(135, 80, 247, .4));
+}
+
+.hs-toast__body {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.hs-toast__title {
+	margin: 0 0 3px;
+	font-size: 15px;
+	font-weight: 600;
+	letter-spacing: .2px;
+	line-height: 1.35;
+	color: #ffffff;
+}
+
+.hs-toast__msg {
+	margin: 0;
+	font-size: 13px;
+	line-height: 1.5;
+	color: rgba(244, 241, 251, .78);
+}
+
+.hs-toast__close {
+	position: absolute;
+	top: 8px;
+	right: 10px;
+	width: 20px;
+	height: 20px;
+	display: grid;
+	place-items: center;
+	border: 0;
+	background: transparent;
+	color: rgba(244, 241, 251, .5);
+	font-size: 15px;
+	line-height: 1;
+	cursor: pointer;
+	border-radius: 50%;
+	transition: color .2s ease, background .2s ease;
+}
+
+.hs-toast__close:hover {
+	color: #fff;
+	background: rgba(255, 255, 255, .08);
+}
+
+/* Auto-dismiss progress bar */
+.hs-toast__bar {
+	position: absolute;
+	left: 14px;
+	right: 14px;
+	bottom: 8px;
+	height: 2px;
+	border-radius: 2px;
+	background: rgba(255, 255, 255, .1);
+	overflow: hidden;
+}
+
+.hs-toast__bar span {
+	display: block;
+	height: 100%;
+	width: 100%;
+	transform-origin: left center;
+	background: linear-gradient(90deg, #9b8dff, #8750f7);
+}
+
+.hs-toast.is-visible .hs-toast__bar span {
+	animation: hs-toast-bar var(--hs-toast-life, 6000ms) linear forwards;
+}
+
+@keyframes hs-toast-bar {
+	from { transform: scaleX(1); }
+	to   { transform: scaleX(0); }
+}
+
+/* Light-mode adjustments */
+body.light-mode .hs-toast {
+	background: rgba(255, 255, 255, .82);
+	border-color: rgba(135, 80, 247, .28);
+	box-shadow: 0 18px 50px rgba(87, 50, 150, .18);
+	color: #1c1230;
+}
+
+body.light-mode .hs-toast__title {
+	color: #14082a;
+}
+
+body.light-mode .hs-toast__msg {
+	color: rgba(28, 18, 48, .7);
+}
+
+body.light-mode .hs-toast__close {
+	color: rgba(28, 18, 48, .45);
+}
+
+body.light-mode .hs-toast__close:hover {
+	color: #14082a;
+	background: rgba(87, 50, 150, .1);
+}
+
+/* Mobile: full-width bottom toast */
+@media (max-width: 575px) {
+	.hs-toast {
+		top: auto;
+		bottom: 16px;
+		left: 16px;
+		right: 16px;
+		max-width: none;
+		transform: translateY(140%);
+	}
+	.hs-toast.is-visible {
+		transform: translateY(0);
+	}
+	.hs-toast.is-leaving {
+		transform: translateY(140%);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.hs-toast {
+		transition: opacity .3s ease;
+		transform: none;
+	}
+	.hs-toast.is-visible { transform: none; }
+	.hs-toast.is-leaving { transform: none; }
+	.hs-toast.is-visible .hs-toast__bar span { animation: none; }
+}
