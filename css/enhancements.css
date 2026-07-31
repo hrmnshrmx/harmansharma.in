@@ -199,9 +199,7 @@ body.light-mode .hs-toast__close:hover {
 /* Mobile: centered near the bottom, comfortable width */
 @media (max-width: 575px) {
 	.hs-toast {
-		bottom: 16px;
-		width: calc(100% - 32px);
-		max-width: 340px;
+		bottom: 30%;
 		justify-content: center;
 	}
 }
