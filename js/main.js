@@ -487,7 +487,7 @@
   const iconPlay = document.getElementById('icon-play');
   const iconPause = document.getElementById('icon-pause');
   const eqBars = document.getElementById('eq-bars');
-  audio.src = 'assets/music/akhar-ag.mp3';
+  audio.src = '/assets/music/akhar-ag.mp3';
   audio.load();
   let isPlaying = false;
   musicBtn.addEventListener('click', () => {
