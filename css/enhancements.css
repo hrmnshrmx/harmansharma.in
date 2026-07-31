@@ -200,8 +200,6 @@ body.light-mode .hs-toast__close:hover {
 @media (max-width: 575px) {
 	.hs-toast {
 		bottom: 30%;
-		width: calc(100% - 32px);
-		max-width: 340px;
 		justify-content: center;
 	}
 }
