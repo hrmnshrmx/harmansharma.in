@@ -832,11 +832,19 @@
 		padding-top: 60px;
 		padding-bottom: 60px;
 	}
+	.skills-widget {
+		gap: 16px;
+		row-gap: 16px;
+	}
 	.skills-widget .skill-item {
-		max-width: 165px;
+		max-width: none;
+		-webkit-box-flex: 0;
+		-ms-flex: 0 0 calc(50% - 8px);
+		flex: 0 0 calc(50% - 8px);
 	}
 	.skills-widget .skill-inner {
 		padding: 25px 15px 25px;
+		margin-bottom: 10px;
 	}
 	.skills-widget .skill-item .icon-box {
 		margin: 0 auto 20px;
