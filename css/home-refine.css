@@ -1,0 +1,73 @@
+/* =========================================================
+   HOMEPAGE REFINEMENTS
+   Scoped to the homepage via body[data-page="home"].
+   Loaded last so it wins over the responsive stylesheets.
+   Goal: equal vertical rhythm between every section.
+========================================================= */
+
+/* -----------------------------------------------------
+   Equal section spacing
+   Base (desktop) rhythm = 120px top / 120px bottom.
+   The portfolio and blog sections shipped with smaller
+   bottoms (80/90), which broke the rhythm — normalize them
+   at every breakpoint to match the other sections.
+----------------------------------------------------- */
+body[data-page="home"] .portfolio-section,
+body[data-page="home"] .blog-section {
+	padding-top: 120px;
+	padding-bottom: 120px;
+}
+
+/* Small desktop / large tablet */
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+	body[data-page="home"] .portfolio-section,
+	body[data-page="home"] .blog-section {
+		padding-top: 100px;
+		padding-bottom: 100px;
+	}
+}
+
+/* Tablet */
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+	body[data-page="home"] .portfolio-section,
+	body[data-page="home"] .blog-section {
+		padding-top: 80px;
+		padding-bottom: 80px;
+	}
+}
+
+/* Mobile */
+@media only screen and (max-width: 767px) {
+	body[data-page="home"] .portfolio-section,
+	body[data-page="home"] .blog-section {
+		padding-top: 60px;
+		padding-bottom: 60px;
+	}
+}
+
+/* -----------------------------------------------------
+   Blog "Coming Soon" placeholder — give it breathing room
+   so the section isn't a thin awkward strip.
+----------------------------------------------------- */
+body[data-page="home"] .blog-section .col-lg-12 h3 {
+	margin-top: 10px;
+	padding: 20px 0 10px;
+	opacity: .85;
+}
+
+/* -----------------------------------------------------
+   Speciality popup — comfortable padding for the new
+   single-column layout and a little space above the CTA.
+----------------------------------------------------- */
+.popup_content_area .service_info .btn {
+	margin-top: 26px;
+}
+
+@media only screen and (max-width: 575px) {
+	.popup_content_area .service_details_content {
+		padding: 0;
+	}
+	.popup_content_area .service_info .title {
+		font-size: 26px;
+	}
+}
