@@ -131,7 +131,7 @@ function initGreetingToast() {
         ? nightLines[Math.floor(Math.random() * nightLines.length)]
         : dayGreetings[period];
 
-    const LIFE = 5000; // ms visible before auto-dismiss
+    const LIFE = 10000; // ms visible before auto-dismiss
 
     const toast = document.createElement("div");
     toast.className = "hs-toast";
