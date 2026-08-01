@@ -71,3 +71,34 @@ body[data-page="home"] .blog-section .col-lg-12 h3 {
 		font-size: 26px;
 	}
 }
+
+/* -----------------------------------------------------
+   Skill icons that use a Font Awesome glyph instead of an
+   SVG (Shopify, AI, HTML5) — match the SVG icons' size and
+   colour so the grid stays visually consistent.
+----------------------------------------------------- */
+body[data-page="home"] .skills-widget .skill-item .icon-box {
+	height: 62px;
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
+	align-items: center;
+	-webkit-box-pack: center;
+	-ms-flex-pack: center;
+	justify-content: center;
+}
+
+body[data-page="home"] .skills-widget .skill-item .icon-box i {
+	font-size: 46px;
+	line-height: 1;
+	color: var(--tj-theme-primary);
+	-webkit-transition: 0.6s;
+	-o-transition: 0.6s;
+	transition: 0.6s;
+}
+
+body[data-page="home"] .skills-widget .skill-item:hover .icon-box i {
+	color: #ffffff;
+}
