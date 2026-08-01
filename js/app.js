@@ -102,36 +102,67 @@ function initGreetingToast() {
     else if (hour >= 17 && hour < 21) period = "evening";
     else                              period = "night";
 
-    // Short, random night lines — playful "night owl" energy
-    const nightLines = [
-        { emoji: "🦉", title: "Night owl mode activated" },
-        { emoji: "🌙", title: "Burning the midnight oil?" },
-        { emoji: "👋", title: "Late-night visitor — welcome" },
-        { emoji: "✨", title: "The stars are out, and so are you" },
-        { emoji: "🌙", title: "Up late? Same here" },
-        { emoji: "🌙", title: "Midnight guest, respected" },
-        { emoji: "☕", title: "Coffee's cold, ideas are hot" },
-        { emoji: "🌠", title: "Nocturnal greetings, traveler" },
-        { emoji: "🌙", title: "3 AM hits different" },
-        { emoji: "🦉", title: "Insomnia squad, welcome" },
-        { emoji: "🌃", title: "While the city sleeps…" },
-        { emoji: "💡", title: "Big dreams, late hours" },
-        { emoji: "🌕", title: "Moonlit visit appreciated" },
-        { emoji: "🚀", title: "Off-hours explorer spotted" },
-        { emoji: "🌌", title: "Under the same night sky" }
-    ];
-
-    const dayGreetings = {
-        morning:   { emoji: "☀️", title: "Good morning — I'm Harman" },
-        afternoon: { emoji: "👋", title: "Good afternoon — I'm Harman" },
-        evening:   { emoji: "🌆", title: "Good evening — I'm Harman" }
+    // Multiple random options for every time of day
+    const greetings = {
+        morning: [
+            { emoji: "☀️", title: "Good morning — I'm Harman" },
+            { emoji: "🌅", title: "Rise and shine — welcome" },
+            { emoji: "☕", title: "Morning! Coffee then code?" },
+            { emoji: "👋", title: "Good morning, glad you're here" },
+            { emoji: "🌞", title: "Top of the morning to you!" },
+            { emoji: "🐦", title: "Early bird? Me too — welcome" },
+            { emoji: "✨", title: "A fresh morning, a fresh visit" },
+            { emoji: "🌻", title: "Good morning, thanks for stopping by" },
+            { emoji: "🌤️", title: "Bright morning — welcome in" },
+            { emoji: "💪", title: "Morning fuel: your visit. Thanks!" }
+        ],
+        afternoon: [
+            { emoji: "☀️", title: "Good afternoon — I'm Harman" },
+            { emoji: "👋", title: "Good afternoon, thanks for visiting" },
+            { emoji: "🍵", title: "Afternoon! Chai break well spent" },
+            { emoji: "🌤️", title: "Hope your afternoon's going great" },
+            { emoji: "😎", title: "Good afternoon, glad you dropped by" },
+            { emoji: "⚡", title: "Afternoon energy — welcome!" },
+            { emoji: "🙌", title: "Midday visit? Much appreciated" },
+            { emoji: "🌇", title: "Good afternoon, make yourself at home" },
+            { emoji: "✨", title: "Afternoon delight — thanks for coming" },
+            { emoji: "💼", title: "Productive afternoon? Same — welcome" }
+        ],
+        evening: [
+            { emoji: "🌆", title: "Good evening — I'm Harman" },
+            { emoji: "👋", title: "Good evening, thanks for visiting" },
+            { emoji: "🌇", title: "Evening! Winding down? Welcome" },
+            { emoji: "✨", title: "Good evening, glad you're here" },
+            { emoji: "🌙", title: "Lovely evening for a visit" },
+            { emoji: "🍷", title: "Evening vibes — thanks for stopping by" },
+            { emoji: "😌", title: "Good evening, relax and explore" },
+            { emoji: "🌃", title: "Evening visitor — much appreciated" },
+            { emoji: "⭐", title: "Good evening, hope your day was great" },
+            { emoji: "🔥", title: "Evening scroll? Enjoy the visit" }
+        ],
+        night: [
+            { emoji: "🦉", title: "Night owl mode activated" },
+            { emoji: "🌙", title: "Burning the midnight oil?" },
+            { emoji: "👋", title: "Late-night visitor — welcome" },
+            { emoji: "✨", title: "The stars are out, and so are you" },
+            { emoji: "🌙", title: "Up late? Same here" },
+            { emoji: "🌙", title: "Midnight guest, respected" },
+            { emoji: "☕", title: "Coffee's cold, ideas are hot" },
+            { emoji: "🌠", title: "Nocturnal greetings, traveler" },
+            { emoji: "🌙", title: "3 AM hits different" },
+            { emoji: "🦉", title: "Insomnia squad, welcome" },
+            { emoji: "🌃", title: "While the city sleeps…" },
+            { emoji: "💡", title: "Big dreams, late hours" },
+            { emoji: "🌕", title: "Moonlit visit appreciated" },
+            { emoji: "🚀", title: "Off-hours explorer spotted" },
+            { emoji: "🌌", title: "Under the same night sky" }
+        ]
     };
 
-    const data = period === "night"
-        ? nightLines[Math.floor(Math.random() * nightLines.length)]
-        : dayGreetings[period];
+    const options = greetings[period];
+    const data = options[Math.floor(Math.random() * options.length)];
 
-    const LIFE = 10000; // ms visible before auto-dismiss
+    const LIFE = 6000; // ms visible before auto-dismiss
 
     const toast = document.createElement("div");
     toast.className = "hs-toast";
@@ -150,6 +181,7 @@ function initGreetingToast() {
     document.body.appendChild(toast);
 
     let hideTimer;
+    let shown = false;
 
     function dismiss() {
         clearTimeout(hideTimer);
@@ -158,10 +190,30 @@ function initGreetingToast() {
         setTimeout(() => toast.remove(), 600);
     }
 
-    // Reveal shortly after load
-    setTimeout(() => toast.classList.add("is-visible"), 700);
+    function reveal() {
+        if (shown) return;
+        shown = true;
+        toast.classList.add("is-visible");
+        hideTimer = setTimeout(dismiss, LIFE); // visible for exactly LIFE ms
+    }
 
-    hideTimer = setTimeout(dismiss, 700 + LIFE);
+    // Wait until the loading overlay (preloader) has gone, then show.
+    const startedAt = Date.now();
+    (function waitForPreloader() {
+        const pre = document.querySelector(".preloader");
+        const gone = !pre ||
+            window.getComputedStyle(pre).display === "none" ||
+            pre.offsetParent === null;
+
+        if (gone) {
+            // Small beat after the overlay clears, then reveal
+            setTimeout(reveal, 300);
+        } else if (Date.now() - startedAt > 8000) {
+            reveal(); // safety fallback if the preloader never hides
+        } else {
+            setTimeout(waitForPreloader, 150);
+        }
+    })();
 
     toast.querySelector(".hs-toast__close").addEventListener("click", dismiss);
 
