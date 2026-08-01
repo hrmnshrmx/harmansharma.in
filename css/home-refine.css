@@ -360,7 +360,7 @@ body[data-page="home"] .skills-widget .skill-item:hover .icon-box i {
    Facade thumbnail; the player loads only on click.
 ========================================================= */
 .vlog-card {
-	max-width: 860px;
+	max-width: 1000px;
 	margin: 0 auto;
 }
 .vlog-embed {
