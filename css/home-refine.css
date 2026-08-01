@@ -462,3 +462,8 @@ body[data-page="home"] .skills-widget .skill-item:hover .icon-box i {
 	.vlog-play { width: 60px; height: 60px; font-size: 20px; }
 	.vlog-title { font-size: 19px; }
 }
+
+/* Hide GitHub icon in the hero socials on mobile (prevents overflow) */
+@media only screen and (max-width: 767px) {
+	.social-icons .hs-hide-mobile { display: none !important; }
+}
