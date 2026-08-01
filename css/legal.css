@@ -2,6 +2,13 @@
    LEGAL PAGES (Privacy Policy, Terms & Conditions)
    Theme-aware (dark default + .light-mode overrides).
 ========================================================= */
+/* Center the breadcrumb title even when it wraps to two lines
+   (e.g. "Terms & Conditions" on mobile). The flex container centers
+   the heading block, but wrapped lines need text-align to stay centered. */
+.breadcrumb_content .title {
+	text-align: center;
+}
+
 .legal-section {
 	padding-top: 80px;
 	padding-bottom: 100px;
