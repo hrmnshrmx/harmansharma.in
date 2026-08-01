@@ -354,3 +354,111 @@ body[data-page="home"] .skills-widget .skill-item:hover .icon-box i {
 	.hs-process-icon { width: 56px; height: 56px; font-size: 22px; }
 	.hs-process-title { font-size: 17px; }
 }
+
+/* =========================================================
+   LATEST VLOG — lite YouTube embed (homepage Blog section)
+   Facade thumbnail; the player loads only on click.
+========================================================= */
+.vlog-card {
+	max-width: 860px;
+	margin: 0 auto;
+}
+.vlog-embed {
+	position: relative;
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	border-radius: 18px;
+	overflow: hidden;
+	cursor: pointer;
+	border: 1px solid rgba(135, 80, 247, .3);
+	-webkit-box-shadow: 0 16px 44px rgba(135, 80, 247, .22);
+	box-shadow: 0 16px 44px rgba(135, 80, 247, .22);
+}
+.vlog-embed .vlog-thumb {
+	width: 100%;
+	height: 100%;
+	-o-object-fit: cover;
+	object-fit: cover;
+	display: block;
+	-webkit-transition: -webkit-transform .5s cubic-bezier(.16, 1, .3, 1);
+	transition: transform .5s cubic-bezier(.16, 1, .3, 1);
+}
+.vlog-embed:hover .vlog-thumb {
+	-webkit-transform: scale(1.05);
+	-ms-transform: scale(1.05);
+	transform: scale(1.05);
+}
+.vlog-embed::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: -o-linear-gradient(bottom, rgba(9, 5, 16, .5) 0%, rgba(9, 5, 16, .05) 60%, transparent 100%);
+	background: linear-gradient(to top, rgba(9, 5, 16, .5) 0%, rgba(9, 5, 16, .05) 60%, transparent 100%);
+	pointer-events: none;
+	-webkit-transition: opacity .3s ease;
+	-o-transition: opacity .3s ease;
+	transition: opacity .3s ease;
+}
+.vlog-play {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	-webkit-transform: translate(-50%, -50%);
+	-ms-transform: translate(-50%, -50%);
+	transform: translate(-50%, -50%);
+	z-index: 2;
+	width: 76px;
+	height: 76px;
+	border-radius: 50%;
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
+	align-items: center;
+	-webkit-box-pack: center;
+	-ms-flex-pack: center;
+	justify-content: center;
+	background: var(--tj-theme-primary);
+	color: #ffffff;
+	font-size: 26px;
+	-webkit-box-shadow: 0 10px 34px rgba(135, 80, 247, .6);
+	box-shadow: 0 10px 34px rgba(135, 80, 247, .6);
+	-webkit-transition: -webkit-transform .3s ease;
+	transition: transform .3s ease, background .3s ease;
+}
+.vlog-play i { margin-left: 4px; }
+.vlog-embed:hover .vlog-play {
+	-webkit-transform: translate(-50%, -50%) scale(1.1);
+	-ms-transform: translate(-50%, -50%) scale(1.1);
+	transform: translate(-50%, -50%) scale(1.1);
+}
+.vlog-embed iframe {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	border: 0;
+}
+.vlog-meta {
+	text-align: center;
+	margin-top: 22px;
+}
+.vlog-title {
+	margin: 0 0 8px;
+	font-size: 22px;
+	color: #ffffff;
+}
+.vlog-desc {
+	margin: 0;
+	font-size: 15px;
+	line-height: 1.6;
+	color: var(--tj-body);
+}
+.light-mode .vlog-title { color: #14082a; }
+.light-mode .vlog-desc { color: #5c6266; }
+
+@media only screen and (max-width: 575px) {
+	.vlog-play { width: 60px; height: 60px; font-size: 20px; }
+	.vlog-title { font-size: 19px; }
+}
