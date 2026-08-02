@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-1SM7X2Y58N"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'G-1SM7X2Y58N');
+	</script>
+
+	<meta charset="utf-8">
+	<meta http-equiv="x-ua-compatible" content="ie=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<title>Why I Built HarmanSharma.in | Behind My Developer Portfolio</title>
+
+	<meta name="description" content="Learn why I created HarmanSharma.in, the technologies behind it, and the journey of building a fast, modern developer portfolio.">
+
+	<link rel="canonical" href="https://harmansharma.in/blog/why-i-built-harmansharma-in">
+
+	<meta name="author" content="Harman Sharma">
+	<meta name="theme-color" content="#8750f7">
+	<meta name="robots" content="index, follow">
+
+	<!-- Favicons -->
+	<link rel="apple-touch-icon" href="https://harmansharma.in/images/apple-touch-icon.png">
+	<link rel="shortcut icon" type="image/x-icon" href="https://harmansharma.in/images/favicon.ico">
+	<link rel="icon" type="image/x-icon" href="https://harmansharma.in/images/favicon.ico">
+
+	<meta name="keywords" content="Harman Sharma portfolio, web developer portfolio, PHP developer, Laravel developer, WordPress developer, static website, portfolio case study, Cloudflare Pages, SEO portfolio">
+
+	<!-- Open Graph -->
+	<meta property="og:title" content="Why I Built HarmanSharma.in | Behind My Developer Portfolio">
+	<meta property="og:description" content="Learn why I created HarmanSharma.in, the technologies behind it, and the journey of building a fast, modern developer portfolio.">
+	<meta property="og:image" content="https://harmansharma.in/images/harmansharma-in.webp">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="Why I Built HarmanSharma.in">
+	<meta property="og:url" content="https://harmansharma.in/blog/why-i-built-harmansharma-in">
+	<meta property="og:type" content="article">
+	<meta property="og:site_name" content="Harman Sharma">
+	<meta property="og:locale" content="en_US">
+
+	<!-- Twitter -->
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Why I Built HarmanSharma.in">
+	<meta name="twitter:description" content="Learn why I created HarmanSharma.in, the technologies behind it, and the journey of building a fast, modern developer portfolio.">
+	<meta name="twitter:image" content="https://harmansharma.in/images/harmansharma-in.webp">
+
+	<!-- CSS -->
+	<link rel="stylesheet" href="/css/animate.min.css">
+	<link rel="stylesheet" href="/css/bootstrap.min.css">
+	<link rel="stylesheet" href="/css/font-awesome-pro.min.css">
+	<link rel="stylesheet" href="/css/flaticon_gerold.css">
+	<link rel="stylesheet" href="/css/nice-select.css">
+	<link rel="stylesheet" href="/css/backToTop.css">
+	<link rel="stylesheet" href="/css/owl.carousel.min.css">
+	<link rel="stylesheet" href="/css/swiper.min.css">
+	<link rel="stylesheet" href="/css/odometer-theme-default.css">
+	<link rel="stylesheet" href="/css/magnific-popup.css">
+	<link rel="stylesheet" href="/css/main.css?ver=1.0.1">
+	<link rel="stylesheet" href="/css/main-2.css">
+	<link rel="stylesheet" href="/css/main-3.css">
+	<link rel="stylesheet" href="/css/light-mode.css">
+	<link rel="stylesheet" href="/css/enhancements.css?ver=1.0.2">
+	<link rel="stylesheet" href="/css/meanmenu.css">
+	<link rel="stylesheet" href="/css/responsive.css?v=1.2.1">
+	<link rel="stylesheet" href="/css/responsive-2.css">
+	<link rel="stylesheet" href="/css/responsive-3.css">
+	<link rel="stylesheet" href="/css/spacing.css?ver=1.0.0">
+
+	<!-- BlogPosting Schema -->
+	<script type="application/ld+json">
+	{
+	  "@context":"https://schema.org",
+	  "@type":"BlogPosting",
+	  "@id":"https://harmansharma.in/blog/why-i-built-harmansharma-in/#article",
+	  "mainEntityOfPage":"https://harmansharma.in/blog/why-i-built-harmansharma-in",
+	  "headline":"Why I Built HarmanSharma.in",
+	  "description":"Learn why I created HarmanSharma.in, the technologies behind it, and the journey of building a fast, modern developer portfolio.",
+	  "image":"https://harmansharma.in/images/harmansharma-in.webp",
+	  "datePublished":"2026-08-02",
+	  "dateModified":"2026-08-02",
+	  "author":{
+		"@type":"Person",
+		"@id":"https://harmansharma.in/#person",
+		"name":"Harman Sharma",
+		"url":"https://harmansharma.in"
+	  },
+	  "publisher":{
+		"@type":"Person",
+		"name":"Harman Sharma",
+		"url":"https://harmansharma.in"
+	  },
+	  "inLanguage":"en",
+	  "keywords":"Portfolio, PHP, Laravel, WordPress, Cloudflare, Static Website",
+	  "wordCount":"1200"
+	}
+	</script>
+
+	<style>
+	.post-author {
+		max-width: 100%;
+		margin: 30px 0 0;
+		background: var(--tj-theme-accent-2);
+		border-radius: 16px;
+		padding: 28px;
+		display: flex;
+		align-items: center;
+		gap: 22px;
+	}
+	.light-mode .post-author {
+		background: rgba(135,80,247,0.05);
+	}
+	.post-author img {
+		width:72px;
+		height:72px;
+		border-radius:50%;
+		object-fit:cover;
+		flex-shrink:0;
+	}
+	.post-author__name {
+		font-size:17px;
+		margin:0 0 6px;
+	}
+	.post-author__bio {
+		font-size:14px;
+		color:rgba(255,255,255,0.6);
+		margin:0;
+		line-height:1.6;
+	}
+	.light-mode .post-author__bio {
+		color:rgba(16,32,57,0.6);
+	}
+	</style>
+
+</head>
+
+<body class="dark-mode" data-page="blog-single">
+   <!-- Preloader Area Start -->
+   <div class="preloader">
+      <svg viewBox="0 0 1000 1000" preserveAspectRatio="none">
+         <path id="preloaderSvg" d="M0,1005S175,995,500,995s500,5,500,5V0H0Z"></path>
+      </svg>
+
+      <div class="preloader-heading">
+         <div class="load-text">
+            <span>L</span>
+            <span>o</span>
+            <span>a</span>
+            <span>d</span>
+            <span>i</span>
+            <span>n</span>
+            <span>g</span>
+         </div>
+      </div>
+   </div>
+   <!-- Preloader Area End -->
+
+   <!-- start: Back To Top -->
+   <div class="progress-wrap" id="scrollUp">
+      <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+         <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"></path>
+      </svg>
+   </div>
+   <!--header willbe added here -->
+   
+   <header id="seo-nav">
+		<nav aria-label="Primary Navigation">
+			<ul id="mainMenu">
+				<li><a href="/">Home</a></li>
+				<li><a href="/about">About</a></li>
+				<li><a href="/creations">Creations</a></li>
+				<li><a href="/blog">Blog</a></li>
+				<li><a href="/contact">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
+ 
+   <main class="site-content" id="content">
+      <!-- START: Breadcrumb Area -->
+        <section class="breadcrumb_area" data-bg-image="/images/breadcrumb-bg.webp" data-bg-color="#140C1C">
+            <div class="container">
+                <div class="row">
+                    <div class="col">
+                        <div class="breadcrumb_content d-flex flex-column align-items-center">
+                            <h2 class="title wow fadeInUp" data-wow-delay=".3s">Why I Built HarmanSharma.in</h2>
+                            <div class="breadcrumb_navigation wow fadeInUp" data-wow-delay=".5s">
+                                <span><a href="/">Home</a></span>
+                                    <i class="far fa-long-arrow-right"></i>
+                                <span class="current-item">Why I Built HarmanSharma.in</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+      <!-- END: Breadcrumb Area -->
+
+      <!-- START: Blog Details Section -->
+      <section class="full-width tj-post-details__area">
+         <div class="container">
+            <div class="row justify-content-center">
+               <div class="col-lg-9">
+                  <div class="tj-post-details__container">
+                     <article class="tj-single__post">
+                        <div class="tj-post__thumb">
+                           <img src="/images/harmansharma-in.webp" alt="Why I Built HarmanSharma.in - Portfolio Website Case Study">
+                           <a href="#" class="category">Case Study</a>
+                        </div>
+
+                        <div class="tj-post__content">
+                           <div class="tj-post__meta entry-meta">
+                              <span><i class="fa-light fa-user"></i> <a href="#">By Harman Sharma</a></span>
+                              <span><i class="fa-light fa-calendar-days"></i> Aug 02, 2026</span>
+                              <span><i class="fa-light fa-clock"></i> 5 min read</span>
+                           </div>
+                           <h3 class="tj-post__title entry-title">Why I Built HarmanSharma.in</h3>
+
+                           <div class="tj-post__content">
+                              <p>If you've ever opened PageSpeed Insights and immediately regretted it, you're not alone. Most WordPress sites ship slow by default &mdash; not because WordPress itself is slow, but because of everything piled on top of it. Here are the fixes that have actually moved the needle on real client sites, not just theory from a blog post.</p>
+
+                              <h4>1. Get serious about caching</h4>
+                              <p>A page cache plugin is non-negotiable. It turns a PHP-rendered page into static HTML, which is the single biggest performance lever you have. Pair it with a persistent object cache if your host supports Redis or Memcached.</p>
+
+                              <h4>2. Compress and lazy-load every image</h4>
+                              <p>Uncompressed PNG screenshots are the most common bloat I see. Convert to WebP, resize to the actual display dimensions, and lazy-load anything below the fold.</p>
+
+                              <blockquote class="wp-block-quote">
+                                 <p>"The fastest request is the one you never make." A good chunk of performance work is really just about requesting less.</p>
+                              </blockquote>
+
+                              <h4>3. Audit your plugins ruthlessly</h4>
+                              <p>Every plugin adds its own CSS, JS, and sometimes database queries on every page load &mdash; even on pages that don't use it. Deactivate anything you're not actively using, and check if a heavy plugin can be replaced with a few lines of custom code.</p>
+
+                              <h6>Key Points</h6>
+                              <ul>
+                                 <li>Query Monitor to find the worst-offending plugins</li>
+                                 <li>A real CDN for static asset delivery</li>
+                                 <li>Careful minify/combine, tested after every change</li>
+                                 <li>Long Cache-Control headers on versioned assets</li>
+                              </ul>
+
+                              <h4>Conclusion</h4>
+                              <p>None of these are exotic. The trick is doing all of them consistently, then actually measuring before and after with real data instead of guessing.</p>
+                           </div>
+                        </div>
+                     </article>
+
+                     <!-- post tags & social share -->
+                     <div class="single-post_tag_share">
+                        <div class="tj_tag">
+                           <h4 class="tag__title">Tags:</h4>
+                           <div class="tagcloud">
+                              <a href="#" rel="tag">WordPress</a>
+                              <a href="#" rel="tag">Performance</a>
+                              <a href="#" rel="tag">Caching</a>
+                           </div>
+                        </div>
+                        <div class="share_link">
+                           <a href="#" target="_blank" class="facebook" title="Share this on Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                           <a href="#" class="twitter" title="Share this on Twitter" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+                           <a href="#" class="linkedin" title="Share this on Linkedin" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                     </div>
+
+                     <!-- START: Author Box (kept as-is per request) -->
+                     <div class="post-author">
+                        <img src="/images/harman.png" alt="Harman Sharma">
+                        <div>
+                           <h5 class="post-author__name">Harman Sharma</h5>
+                           <p class="post-author__bio">Web developer working across WordPress, WooCommerce, and Cloudflare's ecosystem. Writes about performance, hosting, and the practical side of freelance dev work.</p>
+                        </div>
+                     </div>
+                     <!-- END: Author Box -->
+
+                     <!-- post navigation -->
+                     <div class="single-post__navigation">
+                        <div class="tj-navigation_post previous">
+                           <div class="tj-navigation-post_inner prev_post">
+                              <div class="navigation-post_img">
+                                 <a href="/blog/post-slug-2"><img src="/images/2_2.jpg" alt="Previous post"></a>
+                              </div>
+                              <div class="tj-content">
+                                 <div class="post_pagination_nav"><i class="fa-regular fa-angle-double-left"></i> Previous</div>
+                                 <div class="post_pagination_title">
+                                    <h5 class="title"><a href="/blog/post-slug-2">Cloudflare Pages vs Traditional Hosting</a></h5>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+
+                        <div class="tj-navigation_post next">
+                           <div class="tj-navigation-post_inner next_post">
+                              <div class="tj-content">
+                                 <div class="post_pagination_nav">Next <i class="fa-regular fa-angle-double-right"></i></div>
+                                 <div class="post_pagination_title">
+                                    <h5 class="title"><a href="/blog/post-slug-3">Building a Freelance Client Pipeline</a></h5>
+                                 </div>
+                              </div>
+                              <div class="navigation-post_img">
+                                 <a href="/blog/post-slug-3"><img src="/images/3_1.jpg" alt="Next post"></a>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="col-lg-3">
+                  <div class="tj_main_sidebar">
+                     <div class="sidebar_widget widget_search wow fadeInUp" data-wow-delay=".3s">
+                        <div class="tj-widget__search form_group">
+                           <form class="search-form" action="#" method="get">
+                              <input type="search" id="search" name="search" placeholder="Search...">
+                              <button class="search-btn" type="submit"><i class="fa-light fa-magnifying-glass"></i></button>
+                           </form>
+                        </div>
+                     </div>
+
+                     <div class="sidebar_widget widget_categories wow fadeInUp" data-wow-delay=".3s">
+                        <div class="widget_title">
+                           <h3 class="title">Categories</h3>
+                        </div>
+                        <ul>
+                           <li><a href="#">Tutorial</a> (1)</li>
+                           <li><a href="#">Hosting</a> (1)</li>
+                           <li><a href="#">Freelancing</a> (1)</li>
+                        </ul>
+                     </div>
+
+                     <div class="sidebar_widget tj_recent_posts wow fadeInUp" data-wow-delay=".3s">
+                        <div class="widget_title">
+                           <h3 class="title">Recent post</h3>
+                        </div>
+                        <ul>
+                           <li>
+                              <div class="recent-post_thumb">
+                                 <a href="/blog/post-slug-2"><img src="/images/2_2.jpg" alt="Cloudflare Pages vs Traditional Hosting"></a>
+                              </div>
+                              <div class="recent-post_content">
+                                 <div class="tj-post__meta entry-meta">
+                                    <span><i class="fa-light fa-calendar-days"></i> Jul 2026</span>
+                                 </div>
+                                 <h4 class="recent-post_title">
+                                    <a href="/blog/post-slug-2">Cloudflare Pages vs Traditional Hosting</a>
+                                 </h4>
+                              </div>
+                           </li>
+                           <li>
+                              <div class="recent-post_thumb">
+                                 <a href="/blog/post-slug-3"><img src="/images/3_1.jpg" alt="Building a Freelance Client Pipeline"></a>
+                              </div>
+                              <div class="recent-post_content">
+                                 <div class="tj-post__meta entry-meta">
+                                    <span><i class="fa-light fa-calendar-days"></i> Jul 2026</span>
+                                 </div>
+                                 <h4 class="recent-post_title">
+                                    <a href="/blog/post-slug-3">Building a Freelance Client Pipeline</a>
+                                 </h4>
+                              </div>
+                           </li>
+                        </ul>
+                     </div>
+
+                     <div class="sidebar_widget widget_tag_cloud wow fadeInUp" data-wow-delay=".3s">
+                        <div class="widget_title">
+                           <h3 class="title">Popular tag</h3>
+                        </div>
+                        <div class="tagcloud">
+                           <a href="#">WordPress</a>
+                           <a href="#">Performance</a>
+                           <a href="#">Hosting</a>
+                           <a href="#">Freelancing</a>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- END: Blog Details Section -->
+
+   </main>
+<!-- 🎵 Floating Music Player Widget -->
+<div id="music-widget" class="music-widget">
+  <button id="music-toggle" class="play-btn" aria-label="Play music">
+    <svg id="icon-play" class="icon-play" viewBox="0 0 24 24" width="22" height="22">
+      <path d="M8 5v14l11-7z" fill="currentColor"/>
+    </svg>
+    <svg id="icon-pause" class="icon-pause" viewBox="0 0 24 24" width="22" height="22" style="display:none;">
+      <rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor"/>
+      <rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor"/>
+    </svg>
+  </button>
+
+  <div class="track-info">
+    <span class="track-title">🎵 My Vibe</span>
+    <span class="track-artist">Akhar — Amrinder Gill</span>
+  </div>
+
+  <div id="eq-bars" class="eq-bars">
+    <span></span><span></span><span></span><span></span>
+  </div>
+</div>
+
+<audio id="bg-music" loop preload="none">
+  <source src="/assets/music/akhar-ag.mp3" type="audio/mpeg">
+</audio>
+   <!-- JSS here -->
+   <script src="/js/jquery.min.js"></script>
+   <script src="/js/bootstrap.bundle.min.js"></script>
+   <script src="/js/nice-select.min.js"></script>
+   <script src="/js/backToTop.js"></script>
+   <script src="/js/appear.min.js"></script>
+   <script src="/js/wow.min.js"></script>
+   <script src="/js/gsap.min.js"></script>
+   <script src="/js/ScrollTrigger.min.js"></script>
+   <script src="/js/lenis.min.js"></script>
+   <script src="/js/lightcase.js"></script>
+   <script src="/js/owl.carousel.min.js"></script>
+   <script src="/js/swiper.min.js"></script>
+   <script src="/js/imagesloaded-pkgd.js"></script>
+   <script src="/js/isotope.pkgd.min.js"></script>
+   <script src="/js/odometer.min.js"></script>
+   <script src="/js/magnific-popup.js"></script>
+   <script src="/js/validate.min.js"></script>
+   <script src="/js/meanmenu.js"></script>
+   <script src="/js/main.js?version=1.458"></script>
+   <script src="/js/app.js?v=127"></script>
+	<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+	<!-- Loads the Botpress WebChat -->
+	<script src="https://cdn.botpress.cloud/webchat/v3.2/inject.js" defer></script>
+
+	<!-- Loads your specific bot's configuration -->
+	<script src="https://files.bpcontent.cloud/2025/07/20/05/20250720050724-P92ZU1WF.js" defer></script>
+	<script src="https://www.google.com/recaptcha/api.js?render=6LfbiBEtAAAAAFX8my3SC3gP4gkTuKctxy099vyy" async defer></script>
+
+<script>
+function scrollToContact() {
+	const contactSection = document.getElementById('contact-section');
+	if (contactSection) {
+		contactSection.scrollIntoView({ behavior: 'smooth' });
+	}
+}
+</script>
+	
+
+</body></html>
