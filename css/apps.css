@@ -8,7 +8,9 @@
 .apps-grid > [class*="col-"] {
 	margin-top: 30px;
 }
-
+header#seo-nav {
+    position: absolute;
+}
 .app-card {
 	position: relative;
 	height: 100%;
