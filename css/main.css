@@ -160,7 +160,9 @@ html.lenis body {
 	-ms-scroll-chaining: none;
 	overscroll-behavior: contain;
 }
-
+header#seo-nav {
+    position: absolute;
+}
 .lenis.lenis-stopped {
 	overflow: hidden;
 }
