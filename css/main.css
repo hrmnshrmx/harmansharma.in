@@ -3998,3 +3998,63 @@ code{
     transform: translate(-28%, 19px);
   }
 }
+/* ===== Animated rotating gradient border around hero image ===== */
+/* ===== Animated rotating gradient border around hero image ===== */
+.hero-image-box {
+	display: inline-block;
+}
+.hero-image-box .hero-img-frame {
+	position: relative;
+	display: inline-block;
+	border-radius: 38px;
+	transform: rotate(4.29deg);
+	transition: 0.3s;
+	padding: 4px;
+}
+.hero-image-box:hover .hero-img-frame {
+	transform: rotate(0);
+}
+.hero-image-box .hero-img-frame::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	border-radius: 40px;
+	padding: 3px;
+	background: conic-gradient(
+		from var(--border-angle, 0deg),
+		var(--tj-theme-primary),
+		var(--tj-theme-secondary),
+		var(--tj-theme-primary) 50%,
+		var(--tj-theme-secondary) 75%,
+		var(--tj-theme-primary)
+	);
+	-webkit-mask:
+		linear-gradient(#000 0 0) content-box,
+		linear-gradient(#000 0 0);
+	-webkit-mask-composite: xor;
+	mask:
+		linear-gradient(#000 0 0) content-box,
+		linear-gradient(#000 0 0);
+	mask-composite: exclude;
+	animation: hero-border-spin 5s linear infinite;
+	pointer-events: none;
+}
+.hero-image-box .hero-img-frame img {
+	transform: none !important;
+	border: none !important;
+	border-radius: 34px !important;
+	display: block;
+}
+@property --border-angle {
+	syntax: '<angle>';
+	inherits: false;
+	initial-value: 0deg;
+}
+@keyframes hero-border-spin {
+	to { --border-angle: 360deg; }
+}
+@media (prefers-reduced-motion: reduce) {
+	.hero-image-box .hero-img-frame::before {
+		animation: none;
+	}
+}
