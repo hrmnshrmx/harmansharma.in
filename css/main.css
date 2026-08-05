@@ -1888,8 +1888,8 @@ body.light-mode .mode-btn i.fa-sun{
 }
 .popup_modal_img img {
 	height: 100%;
-	-o-object-fit: cover;
-	object-fit: cover;
+	-o-object-fit: contain;
+	object-fit: contain;
 }
 .popup_modal_content {
 	background-color: var(--tj-white);
