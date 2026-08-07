@@ -696,6 +696,12 @@
 		max-height: 281px;
         height: auto;
 	}
+	.popup_modal_img img {
+	    height: auto;
+	    max-height: 261px;
+	    width: auto;
+	    max-width: 100%;
+	}
 	.popup_content_area .mfp-close {
 		width: 30px;
 		height: 30px;
