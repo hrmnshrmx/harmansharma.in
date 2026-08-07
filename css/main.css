@@ -3870,12 +3870,12 @@ body.absolute_header .breadcrumb_area {
 label.error {
     color: red;
 }
-body{
+/* body{
     -webkit-user-select:none;
     -moz-user-select:none;
     -ms-user-select:none;
     user-select:none;
-}
+} */
 input,
 textarea,
 code{
