@@ -412,6 +412,28 @@
 			active_bg.css({ left: leftOff - menuLeft + "px", width: width + "px" });
 		}
 
+		// Dynamic experience counter (years.months since a start date)
+		// Reads data-since="YYYY-MM" and sets data-count to "years.months",
+		// where the month digit is capped at 9 and resets on each full year.
+		$(".odometer[data-since]").each(function () {
+			var since = ($(this).attr("data-since") || "").split("-");
+			var startYear = parseInt(since[0], 10);
+			var startMonth = parseInt(since[1], 10); // 1-12
+			if (!startYear || !startMonth) {
+				return;
+			}
+			var now = new Date();
+			var totalMonths =
+				(now.getFullYear() - startYear) * 12 +
+				(now.getMonth() + 1 - startMonth);
+			if (totalMonths < 0) {
+				totalMonths = 0;
+			}
+			var years = Math.floor(totalMonths / 12);
+			var months = Math.min(totalMonths % 12, 9);
+			$(this).attr("data-count", months > 0 ? years + "." + months : years);
+		});
+
 		// Fun Fact Js
 		if ($(".odometer").length > 0) {
 			$(".odometer").appear(function () {
