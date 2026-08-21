@@ -21,7 +21,21 @@
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-	
+
+    <url>
+        <loc>https://harmansharma.in/apps/</loc>
+        <lastmod>2026-08-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://harmansharma.in/labs/</loc>
+        <lastmod>2026-08-21</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
 	<url>
 		<loc>https://harmansharma.in/blog/why-i-built-harmansharma-in</loc>
 		<lastmod>2026-08-02</lastmod>
