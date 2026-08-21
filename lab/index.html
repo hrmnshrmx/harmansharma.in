@@ -15,7 +15,7 @@
    <meta name="viewport" content="width=device-width, initial-scale=1">
    <title>Lab | Harman Sharma - Web Experiments &amp; Side Projects</title>
       <!-- Meta Description -->
-   <meta name="description" content="Live web experiments and side projects built by Harman Sharma — including a movies &amp; series app and a real-time weather app. Preview each project live.">
+   <meta name="description" content="Live web experiments and side projects built by Harman Sharma — including a movies &amp; series app, an AI chat app and a real-time weather app. Preview each project live.">
 
    <!-- Place favicon.ico in the root directory -->
    <link rel="apple-touch-icon" href="https://harmansharma.in/images/apple-touch-icon.png">
@@ -75,7 +75,7 @@
 	  "@type":"CollectionPage",
 	  "url":"https://harmansharma.in/lab/",
 	  "name":"Lab",
-	  "description":"Live web experiments and side projects by Harman Sharma, including a movies & series app and a real-time weather app.",
+	  "description":"Live web experiments and side projects by Harman Sharma, including a movies & series app, an AI chat app and a real-time weather app.",
 	  "isPartOf":{
 		"@type":"WebSite",
 		"@id":"https://harmansharma.in/#website"
@@ -199,9 +199,41 @@
 		  </div>
 	   </div>
 
-	   <!-- Weather -->
+	   <!-- Harman AI -->
 	   <div class="col-lg-6">
 		  <div class="lab-card wow fadeInUp" data-wow-delay=".45s">
+			 <a class="lab-browser" href="https://ai.harmansharma.in" target="_blank" rel="noopener" aria-label="Open Harman AI live site in a new tab">
+				<div class="lab-browser__bar">
+				   <div class="lab-browser__dots"><span></span><span></span><span></span></div>
+				   <div class="lab-browser__url"><i class="fas fa-lock" aria-hidden="true"></i> ai.harmansharma.in</div>
+				</div>
+				<div class="lab-viewport">
+				   <div class="lab-viewport__poster">
+					  <div class="lab-spinner" aria-hidden="true"></div>
+					  <span>Loading live preview…</span>
+				   </div>
+				   <iframe data-src="https://ai.harmansharma.in" title="Live preview of Harman AI" loading="lazy" tabindex="-1" aria-hidden="true" scrolling="no"></iframe>
+				</div>
+				<div class="lab-browser__hint">Open live site <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></div>
+			 </a>
+			 <div class="lab-card__body">
+				<h3 class="lab-card__title">Harman AI</h3>
+				<div class="lab-card__tags">
+				   <span class="lab-tag"><i class="fas fa-robot" aria-hidden="true"></i> AI Chat</span>
+				   <span class="lab-tag">Web App</span>
+				   <span class="lab-tag">Vercel</span>
+				</div>
+				<p class="lab-card__desc">A modern AI chat interface for fast, conversational answers in a clean, responsive UI.</p>
+				<a href="https://ai.harmansharma.in" target="_blank" rel="noopener" class="lab-card__btn">
+				   <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Visit Live
+				</a>
+			 </div>
+		  </div>
+	   </div>
+
+	   <!-- Weather -->
+	   <div class="col-lg-6">
+		  <div class="lab-card wow fadeInUp" data-wow-delay=".6s">
 			 <a class="lab-browser" href="https://weather.harmansharma.in" target="_blank" rel="noopener" aria-label="Open Weather Now live site in a new tab">
 				<div class="lab-browser__bar">
 				   <div class="lab-browser__dots"><span></span><span></span><span></span></div>
