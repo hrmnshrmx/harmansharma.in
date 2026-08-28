@@ -71,22 +71,35 @@
    <link rel="stylesheet" href="/css/spacing.css?ver=1.0.1">
 
    <script type="application/ld+json">
-	{
-	  "@context":"https://schema.org",
-	  "@type":"CollectionPage",
-	  "url":"https://harmansharma.in/lab/",
-	  "name":"Lab",
-	  "description":"Live web experiments and side projects by Harman Sharma, including a movies & series app, an AI chat app, a real-time weather app and a live world-statistics dashboard.",
-	  "isPartOf":{
-		"@type":"WebSite",
-		"@id":"https://harmansharma.in/#website"
-	  },
-	  "about":{
-		"@type":"Person",
-		"@id":"https://harmansharma.in/#person"
-	  }
-	}
-	</script>
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"CollectionPage",
+      "@id":"https://harmansharma.in/lab/#page",
+      "url":"https://harmansharma.in/lab/",
+      "name":"Lab | Harman Sharma",
+      "description":"Live web experiments and side projects by Harman Sharma, including React apps, AI projects, a movie discovery app, weather tools, world statistics and Lifeline.",
+      "isPartOf":{"@type":"WebSite","@id":"https://harmansharma.in/#website"},
+      "about":{"@type":"Person","@id":"https://harmansharma.in/#person"},
+      "mainEntity":{"@id":"https://harmansharma.in/lab/#projects"}
+    },
+    {
+      "@type":"ItemList",
+      "@id":"https://harmansharma.in/lab/#projects",
+      "name":"Harman Sharma Lab Projects",
+      "numberOfItems":5,
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"HarmanFlix","url":"https://movies.harmansharma.in/"},
+        {"@type":"ListItem","position":2,"name":"Harman AI","url":"https://ai.harmansharma.in/"},
+        {"@type":"ListItem","position":3,"name":"Weather Now","url":"https://weather.harmansharma.in/"},
+        {"@type":"ListItem","position":4,"name":"Global Pulse","url":"https://global.harmansharma.in/"},
+        {"@type":"ListItem","position":5,"name":"Lifeline","url":"https://lifeline.harmansharma.in/"}
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <script src="/js/app.js?v=127"></script>
 <body class="dark-mode" data-page="labs">
