@@ -114,7 +114,12 @@ function initGreetingToast() {
             { emoji: "✨", title: "A fresh morning, a fresh visit" },
             { emoji: "🌻", title: "Good morning, thanks for stopping by" },
             { emoji: "🌤️", title: "Bright morning — welcome in" },
-            { emoji: "💪", title: "Morning fuel: your visit. Thanks!" }
+            { emoji: "💪", title: "Morning fuel: your visit. Thanks!" },
+            { emoji: "🥐", title: "Fresh morning, fresh start — welcome!" },
+            { emoji: "🧘", title: "Morning vibes are immaculate today" },
+            { emoji: "🎵", title: "Good morning, here's a virtual high-five" },
+            { emoji: "🌈", title: "Sun's up, you're up — nice!" },
+            { emoji: "📱", title: "First visit of the day? Lucky me!" }
         ],
         afternoon: [
             { emoji: "☀️", title: "Good afternoon — I'm Harman" },
@@ -126,7 +131,12 @@ function initGreetingToast() {
             { emoji: "🙌", title: "Midday visit? Much appreciated" },
             { emoji: "🌇", title: "Good afternoon, make yourself at home" },
             { emoji: "✨", title: "Afternoon delight — thanks for coming" },
-            { emoji: "💼", title: "Productive afternoon? Same — welcome" }
+            { emoji: "💼", title: "Productive afternoon? Same — welcome" },
+            { emoji: "🥤", title: "Afternoon slump? I've got you covered" },
+            { emoji: "🎯", title: "Mid-afternoon and still crushing it" },
+            { emoji: "📝", title: "Afternoon plans? Make me one of them" },
+            { emoji: "🤝", title: "Great timing — I was just coding" },
+            { emoji: "🌟", title: "Afternoon legend detected!" }
         ],
         evening: [
             { emoji: "🌆", title: "Good evening — I'm Harman" },
@@ -138,7 +148,12 @@ function initGreetingToast() {
             { emoji: "😌", title: "Good evening, relax and explore" },
             { emoji: "🌃", title: "Evening visitor — much appreciated" },
             { emoji: "⭐", title: "Good evening, hope your day was great" },
-            { emoji: "🔥", title: "Evening scroll? Enjoy the visit" }
+            { emoji: "🔥", title: "Evening scroll? Enjoy the visit" },
+            { emoji: "🛋️", title: "Comfy evening vibes — stay a while" },
+            { emoji: "🎧", title: "Evening playlist: this website" },
+            { emoji: "🍕", title: "Dinner then browsing? Smart move" },
+            { emoji: "📖", title: "Good evening, story time?" },
+            { emoji: "🌕", title: "Evening stroll through my corner of the web" }
         ],
         night: [
             { emoji: "🦉", title: "Night owl mode activated" },
@@ -162,7 +177,7 @@ function initGreetingToast() {
     const options = greetings[period];
     const data = options[Math.floor(Math.random() * options.length)];
 
-    const LIFE = 6000; // ms visible before auto-dismiss
+    const LIFE = 4000; // ms visible before auto-dismiss
 
     const toast = document.createElement("div");
     toast.className = "hs-toast";
