@@ -1,0 +1,52 @@
+name: Add AdSense loader to all HTML pages
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  add-adsense:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Add AdSense loader to every HTML head
+        shell: python
+        run: |
+          from pathlib import Path
+
+          snippet = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1195833080032220" crossorigin="anonymous"></script>'
+
+          for path in Path('.').rglob('*.html'):
+              if '.git' in path.parts:
+                  continue
+              text = path.read_text(encoding='utf-8')
+              if 'adsbygoogle.js?client=ca-pub-1195833080032220' in text:
+                  continue
+              lower = text.lower()
+              head_pos = lower.find('<head')
+              if head_pos == -1:
+                  continue
+              head_end = text.find('>', head_pos)
+              if head_end == -1:
+                  continue
+              text = text[:head_end + 1] + '\n' + snippet + text[head_end + 1:]
+              path.write_text(text, encoding='utf-8')
+
+      - name: Commit changes and remove one-time workflow
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- '*.html'
+          git rm .github/workflows/add-adsense-to-all-pages.yml
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Add AdSense loader to all HTML pages"
+          git push origin main
