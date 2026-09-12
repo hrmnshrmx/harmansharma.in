@@ -739,11 +739,25 @@
 		padding-bottom: 30px;
 	}
 	.portfolio-filter .button-group {
-		padding: 0 8px;
+		padding: 8px;
+		display: inline-flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		align-items: center;
+		gap: 6px;
+		max-width: 100%;
+		vertical-align: top;
 	}
 	.portfolio-filter .button-group button {
 		font-size: 14px;
-		padding: 10px 10px;
+		padding: 10px 12px;
+	}
+	.portfolio-filter .button-group .active-bg {
+		display: none;
+	}
+	.portfolio-filter .button-group button.active {
+		color: #fff;
+		background: linear-gradient(260deg, var(--tj-theme-secondary) 0%, var(--tj-theme-primary) 100%);
 	}
 	.portfolio-box {
 		padding-top: 40px;
