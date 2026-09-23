@@ -8,13 +8,13 @@
  * and streams it to the visitor.
  *
  * Environment variable required:
- *   GITHUB_TOKEN
+ *   GH_PAT
  */
 
 export async function onRequest(context) {
   const { env } = context;
 
-  const token = env.GITHUB_TOKEN;
+  const token = env.GH_PAT;
   const repo = "hrmnshrmx/MovieWatch";
   const assetName = "MovieWatch.apk";
 

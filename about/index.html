@@ -390,7 +390,7 @@
 					</div>
 					<div class="col-6 col-lg-3">
 					   <div class="funfact-item d-flex flex-column flex-sm-row flex-wrap align-items-center wow fadeInUp" data-wow-delay=".5s">
-						  <div class="number"><span class="odometer" data-count="900">0</span>+</div>
+						  <div class="number"><span class="odometer" id="commits-odometer" data-count="900">0</span>+</div>
 						  <div class="text">Code <br>Commits</div>
 					   </div>
 					</div>
@@ -488,6 +488,19 @@ function scrollToContact() {
 		contactSection.scrollIntoView({ behavior: 'smooth' });
 	}
 }
+
+fetch("/api/commits")
+	.then(function (response) { return response.json(); })
+	.then(function (data) {
+		if (data && data.count) {
+			var el = document.getElementById("commits-odometer");
+			if (el) {
+				el.setAttribute("data-count", data.count);
+				el.textContent = data.count;
+			}
+		}
+	})
+	.catch(function () {});
 </script>
 	
 
