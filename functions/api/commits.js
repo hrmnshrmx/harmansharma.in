@@ -49,7 +49,7 @@ async function getAllRepos(token) {
 
   for (let page = 1; ; page++) {
     const res = await fetch(
-      `https://api.github.com/user/repos?affiliation=owner&type=all&per_page=100&page=${page}`,
+      `https://api.github.com/user/repos?affiliation=owner&per_page=100&page=${page}`,
       { headers: ghHeaders(token) }
     );
 
