@@ -54,7 +54,16 @@ async function getAllRepos(token) {
     );
 
     if (!res.ok) {
-      throw new Error(`GitHub repos list error (${res.status})`);
+      let detail = "";
+      try {
+        const body = await res.json();
+        detail = body.message || JSON.stringify(body);
+      } catch (e) {
+        // ignore body parse errors
+      }
+      const err = new Error(`repo list ${res.status}${detail ? `: ${detail}` : ""}`);
+      err.status = res.status;
+      throw err;
     }
 
     const batch = await res.json();
@@ -157,6 +166,9 @@ export async function onRequest(context) {
     return json({ repo: USERNAME, count: total, repositoryCount: repos.length, cached: false });
   } catch (error) {
     console.error("commit count error:", error);
-    return json({ error: "commit count unavailable" }, 500);
+    return json(
+      { error: "commit count unavailable", detail: error.message },
+      error.status && error.status >= 400 ? error.status : 500
+    );
   }
 }
