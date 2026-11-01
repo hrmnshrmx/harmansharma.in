@@ -80,10 +80,9 @@
    <noscript><link rel="stylesheet" href="/css/backToTop.css"></noscript>
    <link rel="preload" href="/css/owl.carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
    <noscript><link rel="stylesheet" href="/css/owl.carousel.min.css"></noscript>
-   <link rel="preload" href="/css/odometer-theme-default.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-   <noscript><link rel="stylesheet" href="/css/odometer-theme-default.css"></noscript>
    <link rel="preload" href="/css/magnific-popup.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
    <noscript><link rel="stylesheet" href="/css/magnific-popup.css"></noscript>
+   <link rel="stylesheet" href="/css/odometer-theme-default.css">
    <link rel="stylesheet" href="/css/main.css?ver=1.0.2">
    <link rel="preload" href="/css/light-mode.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
    <noscript><link rel="stylesheet" href="/css/light-mode.css"></noscript>
@@ -592,25 +591,83 @@
 				 <div class="row">
 					<div class="col-6 col-lg-3">
 					   <div class="funfact-item d-flex flex-column flex-sm-row flex-wrap align-items-center wow fadeInUp" data-wow-delay=".3s">
-						  <div class="number"><span class="odometer" data-count="3.5" data-since="2022-04">0</span>+</div>
+						  <div class="number"><span class="odometer odometer-auto-theme hs-count" data-count="4.7" data-since="2022-04">4.7</span>+</div>
 						  <div class="text">Years of <br>Experience</div>
 					   </div>
 					</div>
 					<div class="col-6 col-lg-3">
 					   <div class="funfact-item d-flex flex-column flex-sm-row flex-wrap align-items-center wow fadeInUp" data-wow-delay=".4s">
-						  <div class="number"><span class="odometer" data-count="80">0</span>+</div>
+						  <div class="number"><span class="odometer odometer-auto-theme hs-count" data-count="80">80</span>+</div>
 						  <div class="text">Projects <br>Completed</div>
 					   </div>
 					</div>
 					<div class="col-6 col-lg-3">
 					   <div class="funfact-item d-flex flex-column flex-sm-row flex-wrap align-items-center wow fadeInUp" data-wow-delay=".5s">
-						  <div class="number"><span class="odometer" id="commits-odometer" data-count="900">0</span>+</div>
+						  <div class="number"><span class="odometer odometer-auto-theme hs-count" id="commits-odometer" data-count="654">654</span>+</div>
 						  <div class="text">Code <br>Commits</div>
 					   </div>
 					</div>
 					<div class="col-6 col-lg-3">
 					   <div class="funfact-item d-flex flex-column flex-sm-row flex-wrap align-items-center wow fadeInUp" data-wow-delay=".6s">
-						  <div class="number"><span class="odometer" data-count="11">0</span>+</div>
+						  <div class="number"><span class="odometer odometer-auto-theme hs-count" data-count="11">11</span>+</div>
+<script>
+/* Stat counters: real numbers are in the HTML (no "0" while scripts load).
+   Each counter counts up quickly once, when it scrolls into view. */
+(function () {
+	var els = [].slice.call(document.querySelectorAll('.hs-count'));
+	if (!els.length) return;
+	// "Years of experience" from data-since (YYYY-MM), shown as e.g. 4.7
+	els.forEach(function (el) {
+		var s = (el.getAttribute('data-since') || '').split('-'), y = +s[0], m = +s[1];
+		if (!y || !m) return;
+		var now = new Date(), months = Math.max(0, (now.getFullYear() - y) * 12 + now.getMonth() + 1 - m);
+		var yrs = Math.floor(months / 12), mo = Math.min(months % 12, 9), v = mo ? yrs + '.' + mo : '' + yrs;
+		el.setAttribute('data-count', v); render(el, v);
+	});
+	els.forEach(function (el) { if (!el.getAttribute('aria-label')) render(el, el.getAttribute('data-count')); });
+	var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+	function render(el, str) {
+		str = String(str); el.setAttribute('aria-label', str);
+		var h = '';
+		for (var i = 0; i < str.length; i++) {
+			var c = str.charAt(i);
+			h += /\d/.test(c)
+				? '<span class="odometer-digit"><span class="odometer-digit-spacer">8</span><span class="odometer-digit-inner"><span class="odometer-ribbon"><span class="odometer-ribbon-inner"><span class="odometer-value">' + c + '</span></span></span></span></span>'
+				: '<span class="odometer-formatting-mark' + (c === '.' ? ' odometer-radix-mark' : '') + '">' + c + '</span>';
+		}
+		el.innerHTML = '<div class="odometer-inside" aria-hidden="true">' + h + '</div>';
+	}
+	function show(el, n) { render(el, el.getAttribute('data-count').indexOf('.') > -1 ? n.toFixed(1) : Math.round(n)); }
+	function animate(el, from) {
+		var to = parseFloat(el.getAttribute('data-count')), t0 = null, dur = 1000;
+		if (reduce || isNaN(to)) { render(el, el.getAttribute('data-count')); return; }
+		(function step(t) {
+			if (t0 === null) t0 = t;
+			var p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+			show(el, from + (to - from) * e);
+			if (p < 1) requestAnimationFrame(step); else render(el, el.getAttribute('data-count'));
+		})(performance.now());
+	}
+	function start(el) {
+		if (el._hsDone) return; el._hsDone = true;
+		var w = el.closest('[data-wow-delay]'), d = w ? parseFloat(w.getAttribute('data-wow-delay')) * 1000 || 0 : 0;
+		setTimeout(function () { animate(el, 0); }, d);
+	}
+	// Update a counter later (e.g. live commit count); animates if already shown
+	window.hsCountTo = function (el, value) {
+		if (!el) return;
+		var from = parseFloat(el.getAttribute('aria-label') || el.textContent) || 0;
+		el.setAttribute('data-count', value);
+		if (el._hsDone) animate(el, from); else render(el, value);
+	};
+	if (!('IntersectionObserver' in window)) return; // real numbers already shown
+	var io = new IntersectionObserver(function (entries) {
+		entries.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); start(e.target); } });
+	}, { threshold: 0.5 });
+	els.forEach(function (el) { io.observe(el); });
+})();
+</script>
+
 						  <div class="text">Technologies <br>Explored</div>
 					   </div>
 					</div>
@@ -704,12 +761,10 @@
    <!-- JSS here -->
    <script src="/js/jquery.min.js" defer></script>
    <script src="/js/backToTop.js" defer></script>
-   <script src="/js/appear.min.js" defer></script>
    <script src="/js/wow.min.js" defer></script>
    <script src="/js/gsap.min.js" defer></script>
    <script src="/js/ScrollTrigger.min.js" defer></script>
    <script src="/js/lenis.min.js" defer></script>
-   <script src="/js/odometer.min.js" defer></script>
    <script src="/js/meanmenu.js" defer></script>
    <script src="/js/main.js?version=1.461" defer></script>
    <script src="/js/app.js?v=129" defer></script>
@@ -728,8 +783,7 @@ fetch("/api/commits")
 		if (data && data.count) {
 			var el = document.getElementById("commits-odometer");
 			if (el) {
-				el.setAttribute("data-count", data.count);
-				el.textContent = data.count;
+				if (window.hsCountTo) window.hsCountTo(el, data.count);
 			}
 		}
 	})
