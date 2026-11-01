@@ -53,6 +53,7 @@
     <meta name="twitter:image" content="https://harmansharma.in/images/harman.jpg">
 
    <!-- CSS here -->
+	<link rel="preload" as="image" href="/images/harman-hero-474.webp" imagesrcset="/images/harman-hero-474.webp 474w, /images/harman-hero-948.webp 948w" imagesizes="(max-width: 500px) 95vw, 474px" fetchpriority="high">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;700&family=Russo+One&display=swap">
@@ -61,7 +62,7 @@
 <link rel="preload" href="css/animate.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
    <noscript><link rel="stylesheet" href="css/animate.min.css"></noscript>
    <link rel="stylesheet" href="css/bootstrap.min.css">
-   <link rel="preload" href="css/font-awesome-pro.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+   <link rel="stylesheet" href="css/font-awesome-pro.min.css" media="print" onload="this.onload=null;this.media='all'">
    <noscript><link rel="stylesheet" href="css/font-awesome-pro.min.css"></noscript>
    <link rel="preload" href="css/flaticon_gerold.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
    <noscript><link rel="stylesheet" href="css/flaticon_gerold.css"></noscript>
@@ -247,7 +248,9 @@
                      <h1 class="hero-title">Web Developer + <br><span id="typing-text" class="typing-text">Full Stack Web Developer</span></h1>
 
                      <div class="hero-image-box d-md-none text-center">
-                        <img src="/images/harman.png"
+                        <img src="/images/harman-hero-474.webp"
+  srcset="/images/harman-hero-474.webp 474w, /images/harman-hero-948.webp 948w"
+  sizes="(max-width: 500px) 95vw, 474px"
   alt="Harman Sharma - Full Stack Web Developer specializing in PHP, Laravel and WordPress"
   title="Harman Sharma - Full Stack Web Developer"
   loading="eager"
@@ -289,7 +292,9 @@
                <div class="col-md-6 d-none d-md-block">
                   <div class="hero-image-box text-center">
 				   <div class="hero-img-frame">
-                     <img src="/images/harman.png"
+                     <img src="/images/harman-hero-474.webp"
+  srcset="/images/harman-hero-474.webp 474w, /images/harman-hero-948.webp 948w"
+  sizes="(max-width: 500px) 95vw, 474px"
   alt="Harman Sharma - Full Stack Web Developer specializing in PHP, Laravel and WordPress"
   title="Harman Sharma - Full Stack Web Developer"
   loading="eager"
@@ -1887,7 +1892,7 @@ Supabase was used to handle the custom backend logic behind the health quiz, Che
    <script src="js/magnific-popup.js" defer></script>
    <script src="js/validate.min.js" defer></script>
    <script src="js/meanmenu.js" defer></script>
-   <script src="js/main.js?version=1.459" defer></script>
+   <script src="js/main.js?version=1.460" defer></script>
    <script src="js/app.js?v=127" defer></script>
 
 <script>

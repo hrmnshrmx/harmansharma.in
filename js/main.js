@@ -293,7 +293,13 @@
 		});
 	});
 
-	$(window).on("load", function () {
+	// Intro (WOW + preloader) starts as soon as the DOM is ready instead of
+	// waiting for window "load" (every image, font and third-party script),
+	// which kept the loading screen up for several seconds.
+	var introStarted = false;
+	function startIntro() {
+		if (introStarted) return;
+		introStarted = true;
 		// WoW Js
 		var wow = new WOW({
 			boxClass: "wow", // default
@@ -347,6 +353,11 @@
 				svgText.classList.add("animate-stroke");
 			}
 		}
+	}
+	$(startIntro);
+
+	$(window).on("load", function () {
+		startIntro();
 		
 		// Services Hover Js
 		function service_animation() {
