@@ -456,7 +456,7 @@
                         <div class="number"><span class="odometer odometer-auto-theme hs-count" data-count="11">11</span>+</div>
 <script>
 /* Stat counters: real numbers are in the HTML (no "0" while scripts load).
-   Each counter counts up quickly once, when it scrolls into view. */
+   Each counter counts up once (2s), when it scrolls into view. */
 (function () {
 	var els = [].slice.call(document.querySelectorAll('.hs-count'));
 	if (!els.length) return;
@@ -483,7 +483,7 @@
 	}
 	function show(el, n) { render(el, el.getAttribute('data-count').indexOf('.') > -1 ? n.toFixed(1) : Math.round(n)); }
 	function animate(el, from) {
-		var to = parseFloat(el.getAttribute('data-count')), t0 = null, dur = 1000;
+		var to = parseFloat(el.getAttribute('data-count')), t0 = null, dur = 2000;
 		if (reduce || isNaN(to)) { render(el, el.getAttribute('data-count')); return; }
 		(function step(t) {
 			if (t0 === null) t0 = t;
@@ -502,9 +502,14 @@
 		if (!el) return;
 		var from = parseFloat(el.getAttribute('aria-label') || el.textContent) || 0;
 		el.setAttribute('data-count', value);
-		if (el._hsDone) animate(el, from); else render(el, value);
+		if (el._hsDone) animate(el, from);            // already counted: glide to the new value
+		else if (el._hsZero) el.setAttribute('aria-label', String(value)); // will count up to it when seen
+		else render(el, value);
 	};
 	if (!('IntersectionObserver' in window)) return; // real numbers already shown
+	// Start from 0 before the counters are seen, so the count-up never flashes the final number first.
+	// (The real numbers stay in the HTML for search engines; screen readers get them via aria-label.)
+	if (!reduce) els.forEach(function (el) { var v = el.getAttribute('data-count'); show(el, 0); el.setAttribute('aria-label', v); el._hsZero = true; });
 	var io = new IntersectionObserver(function (entries) {
 		entries.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); start(e.target); } });
 	}, { threshold: 0.5 });
