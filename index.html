@@ -442,6 +442,18 @@
                   <div class="col-6 col-lg-3">
                      <div class="funfact-item d-flex flex-column flex-sm-row flex-wrap align-items-center">
                         <div class="number"><span class="odometer odometer-auto-theme hs-count" data-count="80">80</span>+</div>
+                        <div class="text">Projects <br>Completed</div>
+                     </div>
+                  </div>
+                  <div class="col-6 col-lg-3">
+                     <div class="funfact-item d-flex flex-column flex-sm-row flex-wrap align-items-center">
+                        <div class="number"><span class="odometer odometer-auto-theme hs-count" id="commits-odometer" data-count="654">654</span>+</div>
+                        <div class="text">Code <br>Commits</div>
+                     </div>
+                  </div>
+                  <div class="col-6 col-lg-3">
+                     <div class="funfact-item d-flex flex-column flex-sm-row flex-wrap align-items-center">
+                        <div class="number"><span class="odometer odometer-auto-theme hs-count" data-count="11">11</span>+</div>
 <script>
 /* Stat counters: real numbers are in the HTML (no "0" while scripts load).
    Each counter counts up quickly once, when it scrolls into view. */
@@ -499,8 +511,14 @@
 	els.forEach(function (el) { io.observe(el); });
 })();
 </script>
-
-                        <div class="text">Projects <br>Completed</div>
+<script>
+/* Live GitHub commit count (counter already shows the last known value) */
+fetch("/api/commits")
+	.then(function (r) { return r.json(); })
+	.then(function (d) { if (d && d.count && window.hsCountTo) window.hsCountTo(document.getElementById("commits-odometer"), d.count); })
+	.catch(function () {});
+</script>
+                        <div class="text">Technologies <br>Explored</div>
                      </div>
                   </div>
                </div>
