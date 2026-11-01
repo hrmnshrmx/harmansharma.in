@@ -1,6 +1,6 @@
-document.addEventListener("DOMContentLoaded", async () => {
-    await loadHeader();
-    
+// Header and footer are written into each page (see tools/build-includes.py),
+// so there is nothing to download here any more.
+document.addEventListener("DOMContentLoaded", () => {
 	// Meanmenu Js
 	$("#headerMenu").meanmenu({
 		meanMenuContainer: ".mobile-menu",
@@ -9,8 +9,6 @@ document.addEventListener("DOMContentLoaded", async () => {
 			"<i class='fa-light fa-plus'></i> <i class='fa-light fa-minus'></i>",
 		],
 	});
-	
-	await loadFooter();
 
     // Initialize everything after components are loaded
     initTheme();
@@ -237,49 +235,6 @@ function initGreetingToast() {
     toast.addEventListener("mouseleave", () => {
         hideTimer = setTimeout(dismiss, 2500);
     });
-}
-
-async function loadHeader() {
-    try {
-        const response = await fetch("/includes/header.html");
-
-        if (!response.ok) throw new Error("Unable to load header.");
-
-        const html = await response.text();
-		
-		const seoHeader = document.getElementById("seo-nav");
-        if (seoHeader) {
-            seoHeader.remove();
-        }
-
-        const progressWrap = document.getElementById("scrollUp");
-
-        if (progressWrap) {
-            progressWrap.insertAdjacentHTML("afterend", html);
-        }
-
-    } catch (error) {
-        console.error(error);
-    }
-}
-
-async function loadFooter() {
-    try {
-        const response = await fetch("/includes/footer.html");
-
-        if (!response.ok) throw new Error("Unable to load footer.");
-
-        const html = await response.text();
-
-        const content = document.getElementById("content");
-
-        if (content) {
-            content.insertAdjacentHTML("afterend", html);
-        }
-
-    } catch (error) {
-        console.error(error);
-    }
 }
 
 /* ===============================

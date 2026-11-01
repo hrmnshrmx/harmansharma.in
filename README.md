@@ -12,7 +12,7 @@ A modern, fast, and SEO-friendly personal portfolio website showcasing my work, 
 - Clean and modern UI
 - SEO optimized
 - Fast loading static website
-- Dynamic reusable header & footer
+- Reusable header & footer (built into every page by `tools/build-includes.py`)
 - Blog section
 - Project showcase
 - Contact page
@@ -77,6 +77,18 @@ Then visit:
 ```
 http://localhost:8000
 ```
+
+### Editing the header or footer
+
+The header and footer are written directly into every page (so they show up
+instantly instead of being downloaded by JavaScript). To change them, edit
+`includes/header.html` or `includes/footer.html`, then run:
+
+```bash
+python3 tools/build-includes.py
+```
+
+This refreshes the header/footer in every page. Commit the updated pages.
 
 ---
 

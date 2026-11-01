@@ -131,7 +131,7 @@
 		);
 
 		// Portfolio Filter Js
-		$(".portfolio-box").imagesLoaded(function () {
+		if ($.fn.imagesLoaded && $.fn.isotope && $(".portfolio-box").length) $(".portfolio-box").imagesLoaded(function () {
 			var $grid = $(".portfolio-box").isotope({
 				// options
 				masonry: {
@@ -153,7 +153,7 @@
 		});
 
 		// Portfolio Carousel Js
-		$(".portfolio_gallery.owl-carousel").owlCarousel({
+		if ($.fn.owlCarousel && $(".portfolio_gallery.owl-carousel").length) $(".portfolio_gallery.owl-carousel").owlCarousel({
 			items: 2,
 			loop: true,
 			lazyLoad: true,
@@ -185,7 +185,7 @@
 		});
 
 		// Testimonial Carousel Js
-		$(".testimonial-carousel.owl-carousel").owlCarousel({
+		if ($.fn.owlCarousel && $(".testimonial-carousel.owl-carousel").length) $(".testimonial-carousel.owl-carousel").owlCarousel({
 			loop: true,
 			margin: 30,
 			nav: false,
@@ -208,7 +208,7 @@
 		});
 
 		// Post Carousel Js
-		$(".tj-post__gallery.owl-carousel").owlCarousel({
+		if ($.fn.owlCarousel && $(".tj-post__gallery.owl-carousel").length) $(".tj-post__gallery.owl-carousel").owlCarousel({
 			items: 1,
 			loop: true,
 			margin: 30,
@@ -236,7 +236,7 @@
 		}
 
 		// Brand Slider Js
-		if ($(".brand-slider").length > 0) {
+		if ($(".brand-slider").length > 0 && window.Swiper) {
 			var brand = new Swiper(".brand-slider", {
 				slidesPerView: 6,
 				spaceBetween: 30,
@@ -265,10 +265,10 @@
 		}
 
 		// Nice Select Js
-		$("select").niceSelect();
+		if ($.fn.niceSelect && $("select").length) $("select").niceSelect();
 
 		// All Popup Js
-		if ($(".popup_video").length > 0) {
+		if ($(".popup_video").length > 0 && $.fn.lightcase) {
 			$(`.popup_video`).lightcase({
 				transition: "elastic",
 				showSequenceInfo: false,
@@ -280,7 +280,7 @@
 			});
 		}
 
-		$(".modal-popup").magnificPopup({
+		if ($.fn.magnificPopup && $(".modal-popup").length) $(".modal-popup").magnificPopup({
 			type: "inline",
 			fixedContentPos: false,
 			fixedBgPos: true,
@@ -301,14 +301,13 @@
 		if (introStarted) return;
 		introStarted = true;
 		// WoW Js
-		var wow = new WOW({
+		if (window.WOW) new WOW({
 			boxClass: "wow", // default
 			animateClass: "animated", // default
 			offset: 100, // default
 			mobile: true, // default
 			live: true, // default
-		});
-		wow.init();
+		}).init();
 
 		// Preloader Js
 		const svg = document.getElementById("preloaderSvg");
@@ -322,22 +321,21 @@
 		const flat = "M0 2S175 1 500 1s500 1 500 1V0H0Z";
 
 		tl.to(".preloader-heading .load-text , .preloader-heading .cont", {
-			delay: 0.2,
-			duration: 0.3,
+			duration: 0.1,
 			y: -100,
 			opacity: 0,
 		});
 		tl.to(svg, {
-			duration: 0.4,
+			duration: 0.12,
 			attr: { d: curve },
 			ease: "power2.easeIn",
 		}).to(svg, {
-			duration: 0.4,
+			duration: 0.12,
 			attr: { d: flat },
 			ease: "power2.easeOut",
 		});
 		tl.to(".preloader", {
-			duration: 0.45,
+			duration: 0.16,
 			y: -1500,
 			ease: "power2.easeIn",
 		});
@@ -446,7 +444,7 @@
 		});
 
 		// Fun Fact Js
-		if ($(".odometer").length > 0) {
+		if ($(".odometer").length > 0 && $.fn.appear) {
 			$(".odometer").appear(function () {
 				var odo = $(".odometer");
 				odo.each(function () {
@@ -476,7 +474,7 @@
 		splitTextToSpans(target);
 
 		// Contact Form Js
-		if ($("#contact-form").length > 0) {
+		if ($("#contact-form").length > 0 && $.fn.validate) {
             $("#contact-form").validate({
                 rules: {
                     conName: "required",
