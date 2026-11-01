@@ -624,10 +624,10 @@
 		var yrs = Math.floor(months / 12), mo = Math.min(months % 12, 9), v = mo ? yrs + '.' + mo : '' + yrs;
 		el.setAttribute('data-count', v); render(el, v);
 	});
-	els.forEach(function (el) { if (!el.getAttribute('aria-label')) render(el, el.getAttribute('data-count')); });
+	els.forEach(function (el) { if (!el.querySelector('.odometer-inside')) render(el, el.getAttribute('data-count')); });
 	var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 	function render(el, str) {
-		str = String(str); el.setAttribute('aria-label', str);
+		str = String(str); var label = el.getAttribute('data-hs-final') || str;
 		var h = '';
 		for (var i = 0; i < str.length; i++) {
 			var c = str.charAt(i);
@@ -635,9 +635,9 @@
 				? '<span class="odometer-digit"><span class="odometer-digit-spacer">8</span><span class="odometer-digit-inner"><span class="odometer-ribbon"><span class="odometer-ribbon-inner"><span class="odometer-value">' + c + '</span></span></span></span></span>'
 				: '<span class="odometer-formatting-mark' + (c === '.' ? ' odometer-radix-mark' : '') + '">' + c + '</span>';
 		}
-		el.innerHTML = '<div class="odometer-inside" aria-hidden="true">' + h + '</div>';
+		el.innerHTML = '<span class="sr-only">' + label + '</span><div class="odometer-inside" aria-hidden="true">' + h + '</div>';
 	}
-	function show(el, n) { render(el, el.getAttribute('data-count').indexOf('.') > -1 ? n.toFixed(1) : Math.round(n)); }
+	function show(el, n) { el.setAttribute('data-hs-now', n); render(el, el.getAttribute('data-count').indexOf('.') > -1 ? n.toFixed(1) : Math.round(n)); }
 	function animate(el, from) {
 		var to = parseFloat(el.getAttribute('data-count')), t0 = null, dur = 2000;
 		if (reduce || isNaN(to)) { render(el, el.getAttribute('data-count')); return; }
@@ -656,16 +656,16 @@
 	// Update a counter later (e.g. live commit count); animates if already shown
 	window.hsCountTo = function (el, value) {
 		if (!el) return;
-		var from = parseFloat(el.getAttribute('aria-label') || el.textContent) || 0;
-		el.setAttribute('data-count', value);
+		var from = parseFloat(el.getAttribute('data-hs-now')) || 0;
+		el.setAttribute('data-count', value); el.setAttribute('data-hs-final', String(value));
 		if (el._hsDone) animate(el, from);            // already counted: glide to the new value
-		else if (el._hsZero) el.setAttribute('aria-label', String(value)); // will count up to it when seen
+		else if (el._hsZero) el.setAttribute('data-hs-final', String(value)); // will count up to it when seen
 		else render(el, value);
 	};
 	if (!('IntersectionObserver' in window)) return; // real numbers already shown
 	// Start from 0 before the counters are seen, so the count-up never flashes the final number first.
-	// (The real numbers stay in the HTML for search engines; screen readers get them via aria-label.)
-	if (!reduce) els.forEach(function (el) { var v = el.getAttribute('data-count'); show(el, 0); el.setAttribute('aria-label', v); el._hsZero = true; });
+	// (The real numbers stay in the HTML for search engines; screen readers get them from hidden text.)
+	if (!reduce) els.forEach(function (el) { el.setAttribute('data-hs-final', el.getAttribute('data-count')); show(el, 0); el._hsZero = true; });
 	var io = new IntersectionObserver(function (entries) {
 		entries.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); start(e.target); } });
 	}, { threshold: 0.5 });
@@ -723,6 +723,7 @@
 					<li><a href="/lab/">Lab</a></li>
 					<li><a href="/blog/">Blog</a></li>
 					<li><a href="/contact/">Contact</a></li>
+					<li><a href="/faq/">FAQ</a></li>
 						<li><a href="/privacy-policy/">Privacy Policy</a></li>
 						<li><a href="/terms-conditions/">Terms &amp; Conditions</a></li>
 				 </ul>

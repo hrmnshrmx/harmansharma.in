@@ -23,7 +23,16 @@ This is the official website of Harman Sharma (harmansharma.in). The links below
 - Fixing, improving and extending existing PHP, WordPress, Laravel and Shopify sites
 - Maintenance and support after launch
 
-Typical website timeline: 2-4 weeks; larger applications take longer. Pricing is project-based or hourly, with free quotes.
+Pricing (starting prices; free, no-obligation quotes):
+- Business / portfolio website: from ₹10,000 (about $150)
+- E-commerce store (WooCommerce / Shopify): from ₹25,000 (about $350)
+- Custom web application: from ₹50,000 (about $700)
+
+Working terms: 30% advance to start; the remaining 70% at completion or split into milestones. Typical website timeline 2-4 weeks. 3 revision rounds included. Help with hosting and domain setup. 30 days of free support after launch, then optional maintenance packages. Usually replies within a few hours.
+
+## FAQ
+
+- [Frequently Asked Questions](https://harmansharma.in/faq/): Services, pricing, payments, process, revisions, hosting and support.
 
 ## Hire or contact
 
