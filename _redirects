@@ -1,0 +1,9 @@
+# Old icon / logo addresses -> current files (so old caches, Google and any
+# external links get the new icon instead of a 404)
+/images/favicon.ico            /favicon.ico                   301
+/images/apple-touch-icon.png   /apple-touch-icon.png          301
+/images/favicon.png            /favicon-96x96.png             301
+/images/logo-old.png           /web-app-manifest-192x192.png  301
+/images/logo-dark.png          /web-app-manifest-192x192.png  301
+/images/harman-dark-logo-old.svg  /images/harman-dark-logo.svg  301
+/images/harman_logo.svg        /images/harman-logo.svg        301
