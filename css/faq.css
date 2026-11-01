@@ -114,6 +114,12 @@
 .hs-faq-facts svg { width: 16px; height: 16px; stroke: #a98bff; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 
 /* ---------- Layout: category nav + questions ---------- */
+/* The site wraps content in overflow:hidden (to stop sideways scrolling), which disables
+   position:sticky. "clip" still prevents sideways scrolling but lets the category menu stick.
+   Browsers without "clip" keep the old behaviour (menu simply scrolls with the page). */
+body[data-page="faq"] { overflow-x: clip; }
+body[data-page="faq"] .site-content { overflow: clip; }
+
 .hs-faq-layout {
 	display: grid;
 	grid-template-columns: 270px minmax(0, 1fr);
@@ -268,7 +274,7 @@
 	background: var(--tj-theme-accent-2);
 	border: 1px solid rgba(135, 80, 247, .14);
 	scroll-margin-top: 130px;
-	transition: border-color .35s, box-shadow .35s, background .35s, transform .35s;
+	transition: border-color .25s, box-shadow .25s, background .25s, transform .25s;
 }
 .hs-qa:hover { border-color: rgba(135, 80, 247, .4); }
 .hs-qa.is-open {
@@ -316,7 +322,7 @@
 	border-radius: 50%;
 	background: rgba(135, 80, 247, .14);
 	border: 1px solid rgba(135, 80, 247, .25);
-	transition: background .35s, transform .45s cubic-bezier(.2, .8, .2, 1), box-shadow .35s;
+	transition: background .25s, transform .3s cubic-bezier(.2, .8, .2, 1), box-shadow .25s;
 }
 .hs-qa__icon::before, .hs-qa__icon::after {
 	content: "";
@@ -326,7 +332,7 @@
 	margin: -1px 0 0 -7px;
 	border-radius: 2px;
 	background: #cdb8ff;
-	transition: transform .45s cubic-bezier(.2, .8, .2, 1), background .35s;
+	transition: transform .3s cubic-bezier(.2, .8, .2, 1), background .25s;
 }
 .hs-qa__icon::after { transform: rotate(90deg); }
 .hs-qa:hover .hs-qa__icon { border-color: rgba(135, 80, 247, .6); }
@@ -342,7 +348,7 @@
 .hs-qa__a {
 	display: grid;
 	grid-template-rows: 1fr;
-	transition: grid-template-rows .45s cubic-bezier(.2, .8, .2, 1);
+	transition: grid-template-rows .3s cubic-bezier(.2, .8, .2, 1);
 }
 .hs-faq-js .hs-qa__a { grid-template-rows: 0fr; }
 .hs-faq-js .hs-qa.is-open .hs-qa__a { grid-template-rows: 1fr; }
@@ -354,7 +360,7 @@
 	font-size: 16px;
 	line-height: 1.75;
 	opacity: 1;
-	transition: opacity .35s .05s, transform .45s;
+	transition: opacity .22s .03s, transform .3s;
 }
 .hs-faq-js .hs-qa:not(.is-open) .hs-qa__inner { opacity: 0; transform: translateY(-6px); }
 .hs-qa__inner > :last-child { margin-bottom: 24px; }
