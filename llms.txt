@@ -1,0 +1,70 @@
+# Harman Sharma
+
+> Harman Sharma is a Full Stack Web Developer based in Mohali, Punjab, India. He builds websites, e-commerce stores, web applications and Android apps with PHP, WordPress, Laravel, Shopify, React and AI. He has 4+ years of professional experience and 80+ completed projects, and works remotely with clients worldwide.
+
+This is the official website of Harman Sharma (harmansharma.in). The links below are the most useful pages for understanding who he is, what he builds and how to hire him.
+
+## About
+
+- [About Harman Sharma](https://harmansharma.in/about/): Education, work experience and skills.
+- Current role: Web Developer at Perfect Web Services (2026 - present).
+- Previous roles: Web Developer at Softerector's (2023 - 2026), Web Designer & Developer at Triade Solution's (2022 - 2023), PHP intern at Excellence Technology (2022).
+- Education: BCA degree (2018 - 2021); programming course in Mohali (2021 - 2022).
+- Core skills: PHP, WordPress, Laravel, CodeIgniter, OpenCart, Shopify (including custom Shopify apps), React, JavaScript, HTML/CSS, MySQL, WooCommerce, AI integration, Adobe XD.
+
+## Services
+
+- Custom websites and web applications (PHP, Laravel, CodeIgniter)
+- WordPress and WooCommerce development
+- Shopify stores and custom Shopify app development
+- React front ends
+- AI-driven features and API integrations
+- Web design (UI/UX)
+- Fixing, improving and extending existing PHP, WordPress, Laravel and Shopify sites
+- Maintenance and support after launch
+
+Typical website timeline: 2-4 weeks; larger applications take longer. Pricing is project-based or hourly, with free quotes.
+
+## Hire or contact
+
+- [Contact page](https://harmansharma.in/contact/): Project enquiry form.
+- Email: contact@harmansharma.in
+
+## Portfolio
+
+- [Creations](https://harmansharma.in/creations/): Client and personal web projects, including:
+  - Lovecraftbyse.com: WordPress/WooCommerce store for customizable photo frames with live preview, Shiprocket shipping and WhatsApp API automation.
+  - Ansh Himachali: Historical blog website.
+  - Experts Outcome Tutoring: Online courses platform.
+  - TippedYou: Video sharing and earning platform.
+  - KhelCinema: Live cricket scores and cricket news.
+  - HarNavCrafts: E-commerce store for handmade crochet flowers, bouquets and gifts.
+  - Personally: Personalized supplement formulas, rebuilt monthly.
+
+## Apps
+
+- [Android apps](https://harmansharma.in/apps/): NoteMate (notes), Bright Light Pro and Bright Light Overlay (screen brightness and eye comfort), ClipVault (clipboard history with cloud sync), Harman Expense (expense tracker), MovieWatch and HarmanFlix (movies and series), Musik (offline Punjabi music).
+
+## Lab (live side projects)
+
+- [Lab, page 1](https://harmansharma.in/lab/): HarmanFlix (movies.harmansharma.in), Harman AI (ai.harmansharma.in), Weather Now (weather.harmansharma.in), Global Pulse (global.harmansharma.in), Lifeline (lifeline.harmansharma.in), Cookbook (cookbook.harmansharma.in).
+- [Lab, page 2](https://harmansharma.in/lab/2/): HarNavCrafts (harnavcrafts.com), Musik (musik.harmansharma.in), Harman Play browser mini-games (play.harmansharma.in).
+
+## Blog
+
+- [Blog](https://harmansharma.in/blog/)
+- [Why I Built HarmanSharma.in](https://harmansharma.in/blog/why-i-built-harmansharma-in/): The story and technology behind this portfolio.
+- [How I Built My Contact Form Without a Backend](https://harmansharma.in/blog/how-i-built-my-contact-form-without-a-backend/): A serverless contact form with Cloudflare Workers and D1.
+
+## Profiles
+
+- GitHub: https://github.com/hrmnshrmx
+- LinkedIn: https://www.linkedin.com/in/harman-sharma-334304222/
+- YouTube: https://youtube.com/@harmansharma2110
+- X (Twitter): https://x.com/hrmnshrmx
+- Instagram: https://www.instagram.com/hrmn.shrmx
+
+## Optional
+
+- [Privacy Policy](https://harmansharma.in/privacy-policy/)
+- [Terms & Conditions](https://harmansharma.in/terms-conditions/)

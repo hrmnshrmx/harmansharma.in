@@ -277,6 +277,15 @@ function initTheme() {
         changeTheme();
     });
 
+    // Keyboard support (the toggle is focusable for accessibility)
+    $(document).off("keydown", ".mode-btn");
+    $(document).on("keydown", ".mode-btn", function (e) {
+        if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            changeTheme();
+        }
+    });
+
 }
 
 function changeTheme() {
@@ -358,7 +367,9 @@ function initNavigation() {
     }
 
     // Highlight active menu
-    $(`#mainMenu a[href="${href}"], #stickyMenu a[href="${href}"]`)
+    const sel = [href, href === "/" ? null : href + "/"].filter(Boolean)
+        .map(h => `#mainMenu a[href="${h}"], #stickyMenu a[href="${h}"]`).join(", ");
+    $(sel)
         .addClass("current-menu-item")
         .parent()
         .addClass("current-menu-ancestor");
@@ -413,7 +424,7 @@ function initHireButton() {
                 scrollToContact();
             });
         } else {
-            btn.attr("href", "/contact");
+            btn.attr("href", "/contact/");
         }
     });
 }
