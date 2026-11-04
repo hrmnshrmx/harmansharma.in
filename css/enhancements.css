@@ -307,3 +307,109 @@ html:not(.hs-sticky-ready) .hs-header-area.header-2.sticky-out {
 		animation-duration: 0.01ms;
 	}
 }
+
+/* ---------------------------------------------------------
+   HOW I WORK: progress track (desktop) + lit steps
+--------------------------------------------------------- */
+.hs-process-row { position: relative; }
+.hs-process-track { display: none; }
+@media (min-width: 992px) {
+	.hs-process-row { padding-top: 34px; }
+	.hs-process-row > .hs-process-track {
+		/* undo Bootstrap's ".row > *" width/padding/margin so left/right define the track */
+		width: auto;
+		max-width: none;
+		padding: 0;
+		margin: 0;
+		flex-shrink: 1;
+	}
+	.hs-process-track {
+		display: block;
+		position: absolute;
+		top: 16px;
+		left: 12.5%;
+		right: 12.5%;
+		height: 2px;
+		border-radius: 2px;
+		background: repeating-linear-gradient(90deg, rgba(135, 80, 247, .35) 0 6px, transparent 6px 12px);
+	}
+	.hs-process-track__fill {
+		position: absolute;
+		inset: 0;
+		border-radius: inherit;
+		transform-origin: 0 50%;
+		transform: scaleX(var(--hs-process, 0));
+		background: linear-gradient(90deg, #4654f9, var(--hs-theme-primary, #8750f7));
+		box-shadow: 0 0 12px rgba(135, 80, 247, .7);
+	}
+	/* dots sit on the track at each card's centre */
+	.hs-process-track i {
+		position: absolute;
+		top: 50%;
+		width: 14px;
+		height: 14px;
+		margin: -7px 0 0 -7px;
+		border-radius: 50%;
+		background: var(--hs-theme-accent-2, #140c1c);
+		border: 2px solid rgba(135, 80, 247, .45);
+		transition: background-color .4s, border-color .4s, box-shadow .4s, transform .4s;
+	}
+	.hs-process-track i:nth-of-type(1) { left: 0; }
+	.hs-process-track i:nth-of-type(2) { left: 33.333%; }
+	.hs-process-track i:nth-of-type(3) { left: 66.666%; }
+	.hs-process-track i:nth-of-type(4) { left: 100%; }
+	.hs-process-track i.is-on {
+		background: var(--hs-theme-primary, #8750f7);
+		border-color: #c9b2ff;
+		box-shadow: 0 0 0 5px rgba(135, 80, 247, .18), 0 0 16px rgba(135, 80, 247, .8);
+		transform: scale(1.1);
+	}
+}
+.hs-process-card.is-active { border-color: rgba(135, 80, 247, .55); }
+.hs-process-card.is-active .hs-process-icon {
+	background: var(--hs-theme-primary, #8750f7);
+	color: #fff;
+	box-shadow: 0 0 0 6px rgba(135, 80, 247, .15), 0 10px 26px -8px rgba(135, 80, 247, .9);
+}
+.hs-process-card.is-active .hs-process-num { color: rgba(135, 80, 247, .22); }
+.hs-process-icon { transition: background-color .45s, color .45s, box-shadow .45s; }
+.light-mode .hs-process-track i { background: #fff; }
+
+/* ---------------------------------------------------------
+   SKILLS: level label instead of a percentage
+--------------------------------------------------------- */
+.skills-widget .skill-item .number.skill-level {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 9px;
+	font-size: 14px;
+	font-weight: 700;
+	letter-spacing: .02em;
+	line-height: 1.2;
+}
+.skill-dots { display: inline-flex; gap: 5px; }
+.skill-dots i {
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background: rgba(135, 80, 247, .22);
+	transition: background-color .3s, box-shadow .3s;
+}
+.skill-dots i.on { background: var(--hs-theme-primary, #8750f7); }
+.skills-widget .skill-item:hover .skill-dots i.on { box-shadow: 0 0 8px rgba(135, 80, 247, .9); }
+
+/* ---------------------------------------------------------
+   SMOOTH IMAGE LOADING (lazy photos/screenshots only)
+   One-off fade from a soft blur; fill-mode "backwards" leaves
+   no styles behind, so existing hover effects keep working.
+--------------------------------------------------------- */
+img.hs-img-pending { opacity: 0; }
+img.hs-img-in { animation: hs-img-in .8s cubic-bezier(.22, 1, .36, 1) backwards; }
+@keyframes hs-img-in {
+	from { opacity: 0; filter: blur(14px); }
+	to { opacity: 1; filter: blur(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+	img.hs-img-in { animation: none; }
+}

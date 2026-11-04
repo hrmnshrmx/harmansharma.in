@@ -456,3 +456,69 @@ function initHireButton() {
 	window.addEventListener("scroll", kick, { passive: true });
 	window.addEventListener("resize", kick);
 })();
+
+// How I Work: track fills with scroll (desktop) and steps light up as they are reached.
+(function () {
+	var row = document.querySelector(".hs-process-row");
+	if (!row) return;
+	var cards = Array.prototype.slice.call(row.querySelectorAll(".hs-process-card"));
+	var dots = Array.prototype.slice.call(row.querySelectorAll(".hs-process-track i"));
+	var ticking = false;
+	function update() {
+		ticking = false;
+		var vh = window.innerHeight;
+		var r = row.getBoundingClientRect();
+		if (window.innerWidth >= 992) {
+			var p = Math.min(Math.max((vh * 0.75 - r.top) / (r.height + vh * 0.25), 0), 1);
+			row.style.setProperty("--hs-process", p.toFixed(3));
+			cards.forEach(function (card, i) {
+				var on = p >= Math.max(i / (cards.length - 1) - 0.05, 0.02);
+				card.classList.toggle("is-active", on);
+				if (dots[i]) dots[i].classList.toggle("is-on", on);
+			});
+		} else {
+			var mark = vh * 0.65;
+			cards.forEach(function (card) {
+				var ic = card.querySelector(".hs-process-icon") || card;
+				var b = ic.getBoundingClientRect();
+				card.classList.toggle("is-active", b.top + b.height / 2 <= mark);
+			});
+		}
+	}
+	function kick() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
+	update();
+	window.addEventListener("scroll", kick, { passive: true });
+	window.addEventListener("resize", kick);
+})();
+
+// Smooth image loading: lazy photos/screenshots fade in from a soft blur.
+// Images already loaded (e.g. from cache) are left untouched. One capturing listener on the
+// document reveals every pending image, including copies made later by carousels.
+(function () {
+	if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+	function reveal(img) {
+		if (!img.classList.contains("hs-img-pending")) return;
+		img.classList.remove("hs-img-pending");
+		img.classList.add("hs-img-in");
+		setTimeout(function () { img.classList.remove("hs-img-in"); }, 900);
+	}
+	function onLoad(e) {
+		var t = e.target;
+		if (t && t.tagName === "IMG") reveal(t);
+	}
+	document.addEventListener("load", onLoad, true);
+	document.addEventListener("error", onLoad, true);
+	Array.prototype.forEach.call(document.querySelectorAll('img[loading="lazy"]'), function (img) {
+		var src = img.getAttribute("src") || "";
+		if (/\.svg(\?|$)/i.test(src) || (img.complete && img.naturalWidth)) return;
+		img.classList.add("hs-img-pending");
+	});
+	// Safety net: never leave a loaded image hidden.
+	function sweep() {
+		Array.prototype.forEach.call(document.querySelectorAll("img.hs-img-pending"), function (img) {
+			if (img.complete) reveal(img);
+		});
+	}
+	window.addEventListener("load", function () { setTimeout(sweep, 1500); });
+	window.addEventListener("scroll", function () { setTimeout(sweep, 1200); }, { passive: true, once: true });
+})();
