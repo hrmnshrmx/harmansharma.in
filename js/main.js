@@ -28,7 +28,8 @@
 	
 
 	// Lenis Scroll Js
-	const lenis = new Lenis();
+	// Slightly softer interpolation than the default (0.1) for a calmer glide; touch keeps native scrolling.
+	const lenis = new Lenis({ lerp: 0.085, smoothWheel: true, wheelMultiplier: 1 });
 
 	lenis.on("scroll", ScrollTrigger.update);
 	gsap.ticker.add(time => {
@@ -92,24 +93,34 @@
 
 	$(document).ready(function ($) {
 		// Sticky Header Js
+		// Same rules as before, but checked once per animation frame and the DOM is only
+		// touched when the state actually changes (no layout work on every scroll event).
 		var lastScrollTop = 0;
-		$(window).scroll(function () {
-			var scroll = $(window).scrollTop();
-
+		var stickyHeader = document.querySelector(".hs-header-area.header-sticky");
+		var headerState = stickyHeader ? (stickyHeader.classList.contains("sticky") ? "sticky" : (stickyHeader.classList.contains("sticky-out") ? "out" : "none")) : "none";
+		var headerTicking = false;
+		function setHeaderState(state) {
+			if (!stickyHeader || state === headerState) return;
+			headerState = state;
+			if (state === "sticky") document.documentElement.classList.add("hs-sticky-ready");
+			stickyHeader.classList.toggle("sticky", state === "sticky");
+			stickyHeader.classList.toggle("sticky-out", state === "out");
+		}
+		function updateStickyHeader() {
+			headerTicking = false;
+			var scroll = window.pageYOffset || document.documentElement.scrollTop;
 			if (scroll > 300) {
-				$(".hs-header-area.header-sticky").addClass("sticky");
-				$(".hs-header-area.header-sticky").removeClass("sticky-out");
+				setHeaderState("sticky");
 			} else if (scroll < lastScrollTop) {
-				if (scroll < 500) {
-					$(".hs-header-area.header-sticky").addClass("sticky-out");
-					$(".hs-header-area.header-sticky").removeClass("sticky");
-				}
-			} else {
-				$(".hs-header-area.header-sticky").removeClass("sticky");
+				if (scroll < 500) setHeaderState("out");
+			} else if (headerState === "sticky") {
+				setHeaderState("none");
 			}
-
 			lastScrollTop = scroll;
-		});
+		}
+		window.addEventListener("scroll", function () {
+			if (!headerTicking) { headerTicking = true; requestAnimationFrame(updateStickyHeader); }
+		}, { passive: true });
 
 		
 

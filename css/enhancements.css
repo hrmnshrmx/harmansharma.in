@@ -251,3 +251,59 @@ body.light-mode .hs-toast__close:hover {
 	from { transform: scaleX(0); }
 	to { transform: scaleX(1); }
 }
+
+/* ---------------------------------------------------------
+   CALMER MOTION
+   1. Scroll reveals (WOW + animate.css): rise 32px instead of
+      100% of the element's height, with a soft ease-out.
+   2. Sticky header: smooth slide in/out instead of the 1s
+      bounce (and no exit animation on first page load).
+--------------------------------------------------------- */
+@keyframes fadeInUp {
+	from { opacity: 0; transform: translate3d(0, 32px, 0); }
+	to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes fadeInLeft {
+	from { opacity: 0; transform: translate3d(-32px, 0, 0); }
+	to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes fadeInRight {
+	from { opacity: 0; transform: translate3d(32px, 0, 0); }
+	to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+.animated.fadeInUp,
+.animated.fadeInLeft,
+.animated.fadeInRight {
+	animation-duration: 0.8s;
+	animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes hs-header-in {
+	from { opacity: 0; transform: translate3d(0, -110%, 0); }
+	to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes hs-header-out {
+	from { opacity: 1; transform: translate3d(0, 0, 0); }
+	to { opacity: 0; transform: translate3d(0, -110%, 0); }
+}
+.hs-header-area.header-2.sticky {
+	animation: hs-header-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.hs-header-area.header-2.sticky-out {
+	animation: hs-header-out 0.35s ease-in forwards;
+}
+html:not(.hs-sticky-ready) .hs-header-area.header-2.sticky-out {
+	animation: none;
+	opacity: 0;
+	transform: translate3d(0, -110%, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.animated.fadeInUp,
+	.animated.fadeInLeft,
+	.animated.fadeInRight,
+	.hs-header-area.header-2.sticky,
+	.hs-header-area.header-2.sticky-out {
+		animation-duration: 0.01ms;
+	}
+}
