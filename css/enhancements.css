@@ -433,3 +433,6 @@ img.hs-img-in { animation: hs-img-in .8s cubic-bezier(.22, 1, .36, 1) backwards;
 .skills-widget .skill-item:hover .icon-box i {
 	color: #ffffff;
 }
+/* half dot = 2.5 level */
+.skill-dots i.half { background: linear-gradient(90deg, var(--hs-theme-primary, #8750f7) 50%, rgba(135, 80, 247, .22) 50%); }
+.skills-widget .skill-item:hover .skill-dots i.half { box-shadow: 0 0 8px rgba(135, 80, 247, .6); }
