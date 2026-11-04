@@ -2234,10 +2234,35 @@ function scrollToContact() {
   tick();
 })();
 </script>
-<!-- Botpress chat + reCAPTCHA load lazily (after page idle / first interaction) for a faster, lighter page -->
+<!-- reCAPTCHA (contact form checkbox) loads only when the form is about to come into view or is used -->
 	<script>
 	(function () {
-		var urls = ['https://www.google.com/recaptcha/api.js', 'https://cdn.botpress.cloud/webchat/v3.2/inject.js', 'https://files.bpcontent.cloud/2025/07/20/05/20250720050724-P92ZU1WF.js', 'https://www.google.com/recaptcha/api.js?render=6LfbiBEtAAAAAFX8my3SC3gP4gkTuKctxy099vyy'];
+		var form = document.getElementById('contact-form');
+		if (!form) return;
+		var done = false;
+		function load() {
+			if (done) return;
+			done = true;
+			var s = document.createElement('script');
+			s.src = 'https://www.google.com/recaptcha/api.js';
+			s.async = true;
+			s.defer = true;
+			document.body.appendChild(s);
+		}
+		form.addEventListener('focusin', load, { once: true });
+		form.addEventListener('pointerenter', load, { once: true });
+		if ('IntersectionObserver' in window) {
+			var io = new IntersectionObserver(function (entries) {
+				if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); load(); }
+			}, { rootMargin: '800px 0px' });
+			io.observe(form);
+		} else { load(); }
+	})();
+	</script>
+	<!-- Botpress chat loads lazily (first interaction, or after 8s) for a faster, lighter page -->
+	<script>
+	(function () {
+		var urls = ['https://cdn.botpress.cloud/webchat/v3.2/inject.js', 'https://files.bpcontent.cloud/2025/07/20/05/20250720050724-P92ZU1WF.js'];
 		var started = false;
 		function boot() {
 			if (started) return;
@@ -2256,7 +2281,7 @@ function scrollToContact() {
 		['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function (e) {
 			window.addEventListener(e, boot, { once: true, passive: true });
 		});
-		if ('requestIdleCallback' in window) { requestIdleCallback(boot, { timeout: 4000 }); } else { setTimeout(boot, 2500); }
+		setTimeout(boot, 8000); // no interaction yet: load anyway after 8s
 	})();
 	</script>
 </body></html>

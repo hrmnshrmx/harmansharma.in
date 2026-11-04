@@ -1288,29 +1288,5 @@ function scrollToContact() {
 </script>
 	
 
-<!-- Botpress chat + reCAPTCHA load lazily (after page idle / first interaction) for a faster, lighter page -->
-	<script>
-	(function () {
-		var urls = ['https://www.google.com/recaptcha/api.js?render=6LfbiBEtAAAAAFX8my3SC3gP4gkTuKctxy099vyy'];
-		var started = false;
-		function boot() {
-			if (started) return;
-			started = true;
-			var i = 0;
-			(function next() {
-				if (i >= urls.length) return;
-				var s = document.createElement('script');
-				s.src = urls[i++];
-				s.async = true;
-				s.onload = next;
-				s.onerror = next;
-				document.body.appendChild(s);
-			})();
-		}
-		['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function (e) {
-			window.addEventListener(e, boot, { once: true, passive: true });
-		});
-		if ('requestIdleCallback' in window) { requestIdleCallback(boot, { timeout: 4000 }); } else { setTimeout(boot, 2500); }
-	})();
-	</script>
+
 </body></html>
