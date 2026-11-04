@@ -436,3 +436,16 @@ img.hs-img-in { animation: hs-img-in .8s cubic-bezier(.22, 1, .36, 1) backwards;
 /* half dot = 2.5 level */
 .skill-dots i.half { background: linear-gradient(90deg, var(--hs-theme-primary, #8750f7) 50%, rgba(135, 80, 247, .22) 50%); }
 .skills-widget .skill-item:hover .skill-dots i.half { box-shadow: 0 0 8px rgba(135, 80, 247, .6); }
+
+/* Hidden sticky header must never catch clicks/taps. It is only moved ~110% up
+   (not 3000px like the old bounce), so its copy of the mobile menu would sit
+   invisibly over the real one and steal taps (e.g. "Creations" opening "Apps"). */
+.hs-header-area.header-2:not(.sticky) {
+	pointer-events: none;
+}
+.hs-header-area.header-2:not(.sticky) * {
+	pointer-events: none !important;
+}
+html:not(.hs-sticky-ready) .hs-header-area.header-2.sticky-out {
+	visibility: hidden;
+}
