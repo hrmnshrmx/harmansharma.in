@@ -582,9 +582,14 @@ function scrollToContact() {
 				document.body.appendChild(s);
 			})();
 		}
-		['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function (e) {
+		['scroll', 'wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(function (e) {
 			window.addEventListener(e, boot, { once: true, passive: true });
 		});
+		window.addEventListener('mousemove', function onMove(e) {
+			if (!e.movementX && !e.movementY) return; // ignore the browser's synthetic zero-distance moves
+			window.removeEventListener('mousemove', onMove);
+			boot();
+		}, { passive: true });
 		setTimeout(boot, 8000); // no interaction yet: load anyway after 8s
 	})();
 	</script>
