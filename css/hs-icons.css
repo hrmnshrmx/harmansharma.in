@@ -10,17 +10,16 @@
 */
 
 @font-face {
-   font-family: "flaticon_gerold";
-   src: url("../fonts/flaticon_gerold.woff2") format("woff2"),
-      url("../fonts/flaticon_gerold.woff") format("woff"),
-      url("../fonts/flaticon_gerold.eot#iefix") format("embedded-opentype"),
-      url("../fonts/flaticon_gerold.ttf") format("truetype"),
-      url("../images/flaticon_gerold.svg#flaticon_gerold") format("svg");
+   font-family: "hs-icons";
+   src: url("../fonts/hs-icons.woff2") format("woff2"),
+      url("../fonts/hs-icons.woff") format("woff"),
+      url("../fonts/hs-icons.ttf") format("truetype"),
+      url("../images/hs-icons.svg#hs-icons") format("svg");
 }
 
 i[class^="flaticon-"]:before,
 i[class*=" flaticon-"]:before {
-   font-family: flaticon_gerold !important;
+   font-family: hs-icons !important;
    font-style: normal;
    font-weight: normal !important;
    font-variant: normal;

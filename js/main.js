@@ -97,15 +97,15 @@
 			var scroll = $(window).scrollTop();
 
 			if (scroll > 300) {
-				$(".tj-header-area.header-sticky").addClass("sticky");
-				$(".tj-header-area.header-sticky").removeClass("sticky-out");
+				$(".hs-header-area.header-sticky").addClass("sticky");
+				$(".hs-header-area.header-sticky").removeClass("sticky-out");
 			} else if (scroll < lastScrollTop) {
 				if (scroll < 500) {
-					$(".tj-header-area.header-sticky").addClass("sticky-out");
-					$(".tj-header-area.header-sticky").removeClass("sticky");
+					$(".hs-header-area.header-sticky").addClass("sticky-out");
+					$(".hs-header-area.header-sticky").removeClass("sticky");
 				}
 			} else {
-				$(".tj-header-area.header-sticky").removeClass("sticky");
+				$(".hs-header-area.header-sticky").removeClass("sticky");
 			}
 
 			lastScrollTop = scroll;
@@ -208,7 +208,7 @@
 		});
 
 		// Post Carousel Js
-		if ($.fn.owlCarousel && $(".tj-post__gallery.owl-carousel").length) $(".tj-post__gallery.owl-carousel").owlCarousel({
+		if ($.fn.owlCarousel && $(".hs-post__gallery.owl-carousel").length) $(".hs-post__gallery.owl-carousel").owlCarousel({
 			items: 1,
 			loop: true,
 			margin: 30,

@@ -15,7 +15,7 @@
 	flex-direction: column;
 	padding: 18px;
 	border-radius: 22px;
-	background: var(--tj-theme-accent-2);
+	background: var(--hs-theme-accent-2);
 	border: 1px solid rgba(135, 80, 247, .16);
 	transition: transform .4s cubic-bezier(.16, 1, .3, 1), border-color .4s ease, box-shadow .4s ease;
 }
@@ -182,7 +182,7 @@
 	border-radius: 999px;
 	font-size: 12px;
 	font-weight: 500;
-	color: var(--tj-theme-primary-2, #9b8dff);
+	color: var(--hs-theme-primary-2, #9b8dff);
 	background: rgba(135, 80, 247, .12);
 	border: 1px solid rgba(135, 80, 247, .22);
 }
@@ -190,7 +190,7 @@
 	margin: 0 0 20px;
 	font-size: 15px;
 	line-height: 1.6;
-	color: var(--tj-body);
+	color: var(--hs-body);
 }
 .lab-card__btn {
 	margin-top: auto;
@@ -203,8 +203,8 @@
 	font-size: 14px;
 	font-weight: 600;
 	color: #ffffff;
-	background: var(--tj-theme-primary);
-	border: 1px solid var(--tj-theme-primary);
+	background: var(--hs-theme-primary);
+	border: 1px solid var(--hs-theme-primary);
 	transition: transform .3s ease, box-shadow .3s ease, opacity .3s ease;
 }
 .lab-card__btn:hover {
@@ -217,7 +217,7 @@
 
 /* ---- Light mode ---- */
 .light-mode .lab-card {
-	background: var(--tj-white);
+	background: var(--hs-white);
 	border-color: rgba(135, 80, 247, .18);
 }
 .light-mode .lab-card:hover {
@@ -241,7 +241,7 @@
 	gap: 10px;
 	padding: 10px;
 	border-radius: 999px;
-	background: var(--tj-theme-accent-2);
+	background: var(--hs-theme-accent-2);
 	border: 1px solid rgba(135, 80, 247, .18);
 }
 .lab-pagination__item {
@@ -254,7 +254,7 @@
 	border-radius: 999px;
 	font-size: 15px;
 	font-weight: 600;
-	color: var(--tj-body);
+	color: var(--hs-body);
 	text-decoration: none;
 	transition: color .3s ease, background .3s ease, border-color .3s ease, transform .3s ease;
 }
@@ -266,8 +266,8 @@
 }
 .lab-pagination__item.is-active {
 	color: #ffffff;
-	background: var(--tj-theme-primary);
-	border: 1px solid var(--tj-theme-primary);
+	background: var(--hs-theme-primary);
+	border: 1px solid var(--hs-theme-primary);
 	cursor: default;
 }
 .lab-pagination__item.is-prev,
@@ -281,7 +281,7 @@
 	cursor: default;
 }
 .light-mode .lab-pagination {
-	background: var(--tj-white);
+	background: var(--hs-white);
 	border-color: rgba(135, 80, 247, .2);
 }
 .light-mode .lab-pagination__item:hover { color: #14082a; }

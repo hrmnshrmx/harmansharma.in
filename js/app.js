@@ -390,9 +390,9 @@ function initFooter() {
 	const page = $("body").data("page") || "home";
 
     if (page === "creations" || page === "contact") {
-        $(".tj-footer-area").addClass("style-2");
+        $(".hs-footer-area").addClass("style-2");
     } else {
-        $(".tj-footer-area").removeClass("style-2");
+        $(".hs-footer-area").removeClass("style-2");
     }
 }
 

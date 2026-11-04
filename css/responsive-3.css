@@ -129,7 +129,7 @@
 		max-width: 100%;
 	}
 	/* roll section */
-	.tj-roll-section {
+	.hs-roll-section {
 		padding: 30px 0;
 	}
 	.roll-item {
@@ -276,7 +276,7 @@
 	.text-section .section-header .chat-mail .link::before {
 		bottom: -10px;
 	}
-	.tj-footer-area.style-3 .header-media {
+	.hs-footer-area.style-3 .header-media {
 		margin-bottom: 40px;
 	}
 }

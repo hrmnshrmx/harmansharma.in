@@ -12,7 +12,7 @@
 	border-radius: 16px;
 	overflow: hidden;
 	position: relative;
-	background: var(--tj-theme-accent-2);
+	background: var(--hs-theme-accent-2);
 	border: 1px solid rgba(135, 80, 247, .35);
 	-webkit-box-shadow: 0 10px 30px rgba(135, 80, 247, .12);
 	box-shadow: 0 10px 30px rgba(135, 80, 247, .12);
@@ -20,7 +20,7 @@
 	transition: border-color .4s ease, box-shadow .4s ease, transform .4s ease;
 }
 .portfolio-box .portfolio-item:hover {
-	border-color: var(--tj-theme-primary);
+	border-color: var(--hs-theme-primary);
 	-webkit-box-shadow: 0 22px 50px rgba(135, 80, 247, .38);
 	box-shadow: 0 22px 50px rgba(135, 80, 247, .38);
 }
@@ -124,7 +124,7 @@
 	box-shadow: 0 4px 14px rgba(135, 80, 247, .5);
 }
 .portfolio-box .portfolio-item:hover .content-box i {
-	background: var(--tj-theme-primary);
+	background: var(--hs-theme-primary);
 	-webkit-transform: rotate(360deg);
 	-ms-transform: rotate(360deg);
 	transform: rotate(360deg);
@@ -157,13 +157,13 @@
 
 /* Light mode */
 .light-mode .portfolio-box .portfolio-item {
-	background: var(--tj-white);
+	background: var(--hs-white);
 	border-color: rgba(135, 80, 247, .3);
 	-webkit-box-shadow: 0 10px 30px rgba(135, 80, 247, .12);
 	box-shadow: 0 10px 30px rgba(135, 80, 247, .12);
 }
 .light-mode .portfolio-box .portfolio-item:hover {
-	border-color: var(--tj-theme-primary);
+	border-color: var(--hs-theme-primary);
 	-webkit-box-shadow: 0 22px 46px rgba(135, 80, 247, .28);
 	box-shadow: 0 22px 46px rgba(135, 80, 247, .28);
 }

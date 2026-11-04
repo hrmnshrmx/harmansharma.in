@@ -2,7 +2,7 @@
    ENHANCEMENTS
    - Premium cursor accent (native cursor kept, soft trailing ring)
    - Compact time-based greeting toast (bottom-right)
-   Brand accent: var(--tj-theme-primary) #8750f7
+   Brand accent: var(--hs-theme-primary) #8750f7
 ========================================================= */
 
 /* ---------------------------------------------------------
@@ -86,7 +86,7 @@ body.light-mode .hs-cursor-ring {
 	-webkit-backdrop-filter: blur(14px) saturate(160%);
 	backdrop-filter: blur(14px) saturate(160%);
 	color: #f4f1fb;
-	font-family: var(--tj-ff-body, "Sora", sans-serif);
+	font-family: var(--hs-ff-body, "Sora", sans-serif);
 	transform: translateX(-50%) translateY(18px);
 	opacity: 0;
 	transition: transform .5s cubic-bezier(.16, 1, .3, 1), opacity .4s ease;
