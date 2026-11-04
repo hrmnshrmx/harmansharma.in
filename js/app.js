@@ -428,3 +428,31 @@ function initHireButton() {
         }
     });
 }
+
+// Scroll progress line (see .hs-scroll-progress in enhancements.css).
+// Browsers with CSS scroll-driven animations animate it natively; others get
+// this fallback, which eases toward the target every frame so it never jumps.
+(function () {
+	var bar = document.getElementById("hsScrollProgress");
+	if (!bar || (window.CSS && CSS.supports && CSS.supports("animation-timeline: scroll()"))) return;
+	var target = 0, current = 0, running = false;
+	function read() {
+		var max = document.documentElement.scrollHeight - window.innerHeight;
+		target = max > 0 ? Math.min(Math.max(window.scrollY / max, 0), 1) : 0;
+	}
+	function step() {
+		var diff = target - current;
+		current = Math.abs(diff) < 0.0005 ? target : current + diff * 0.22;
+		bar.style.transform = "scaleX(" + current + ")";
+		if (current !== target) requestAnimationFrame(step); else running = false;
+	}
+	function kick() {
+		read();
+		if (!running) { running = true; requestAnimationFrame(step); }
+	}
+	read();
+	current = target;
+	bar.style.transform = "scaleX(" + current + ")";
+	window.addEventListener("scroll", kick, { passive: true });
+	window.addEventListener("resize", kick);
+})();
