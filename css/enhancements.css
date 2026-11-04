@@ -413,3 +413,23 @@ img.hs-img-in { animation: hs-img-in .8s cubic-bezier(.22, 1, .36, 1) backwards;
 @media (prefers-reduced-motion: reduce) {
 	img.hs-img-in { animation: none; }
 }
+
+/* ---------------------------------------------------------
+   SKILL ICONS on every page (the homepage rules in
+   home-refine.css only apply to body[data-page="home"])
+--------------------------------------------------------- */
+.skills-widget .skill-item .icon-box {
+	height: 62px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.skills-widget .skill-item .icon-box i {
+	font-size: 46px;
+	line-height: 1;
+	color: var(--hs-theme-primary);
+	transition: 0.6s;
+}
+.skills-widget .skill-item:hover .icon-box i {
+	color: #ffffff;
+}
