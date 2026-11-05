@@ -3740,6 +3740,7 @@ body.absolute_header .breadcrumb_area {
 .breadcrumb_content .title {
 	font-size: 50px;
 	line-height: 1.2;
+	text-align: center;
 	color: var(--hs-white);
 	margin-bottom: 0;
 }
