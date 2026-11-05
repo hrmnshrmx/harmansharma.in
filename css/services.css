@@ -240,3 +240,14 @@
 @media (prefers-reduced-motion: reduce) {
 	.hs-plan, .hs-svc, .hs-svc__cta { transition: none; }
 }
+
+/* ---------- Polish ---------- */
+.hs-sv .btn { text-transform: none; letter-spacing: .01em; }
+.hs-svc__price strong { display: inline; }
+.hs-svc__from { display: block; margin-bottom: 2px; }
+.hs-svc__price small { font-size: 13px; color: var(--sv-soft); margin-left: 2px; }
+.hs-sv-more { text-align: center; margin-top: 24px; }
+.hs-sv-more a { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: #b794ff; text-decoration: none; transition: gap .3s, color .3s; }
+.hs-sv-more a:hover { gap: 10px; color: #fff; }
+.light-mode .hs-sv-more a { color: #6d28d9; }
+.light-mode .hs-sv-more a:hover { color: #14082a; }

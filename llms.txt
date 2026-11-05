@@ -23,18 +23,18 @@ This is the official website of Harman Sharma (harmansharma.in). The links below
 - Fixing, improving and extending existing PHP, WordPress, Laravel and Shopify sites
 - Maintenance and support after launch
 
-Pricing (starting prices; free, no-obligation quotes; full list at https://harmansharma.in/services/):
-- Portfolio website: Basic from ₹5,000 (about $59), Pro from ₹9,999 (about $119), Premium from ₹14,999 (about $169)
-- Starter website: from ₹12,000 (about $139)
-- Business website: from ₹25,000 (about $289)
-- E-commerce store (WooCommerce / Shopify): from ₹40,000 (about $459)
-- Custom Shopify development: from ₹30,000 (about $339)
-- Laravel web application: from ₹60,000 (about $689)
-- React front end: from ₹20,000 (about $229)
-- AI chatbot / AI features: from ₹15,000 (about $169)
-- Website redesign: from ₹18,000 (about $209); speed & SEO fix-up: from ₹8,000 (about $89)
-- Bug fixes and small changes: ₹800/hour (about $10/hour)
-- Maintenance: Care plan ₹2,500/month (about $29), Growth plan ₹6,000/month (about $69)
+Pricing for clients in India (starting prices; free, no-obligation quotes; international USD pricing and the full list at https://harmansharma.in/services/):
+- Portfolio website: Basic from ₹5,000, Pro from ₹9,999, Premium from ₹14,999
+- Starter website: from ₹12,000
+- Business website: from ₹25,000
+- E-commerce store (WooCommerce / Shopify): from ₹40,000
+- Custom Shopify development: from ₹30,000
+- Laravel web application: from ₹60,000
+- React front end: from ₹20,000
+- AI chatbot / AI features: from ₹15,000
+- Website redesign: from ₹18,000; speed & SEO fix-up: from ₹8,000
+- Bug fixes and small changes: ₹800/hour
+- Maintenance: Care plan ₹2,500/month, Growth plan ₹6,000/month
 
 Working terms: 30% advance to start; the remaining 70% at completion or split into milestones. Typical website timeline 2-4 weeks. 3 revision rounds included. Help with hosting and domain setup. 30 days of free support after launch, then optional maintenance packages. Usually replies within a few hours.
 
