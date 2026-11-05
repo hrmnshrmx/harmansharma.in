@@ -522,6 +522,25 @@ a h6:hover {
 	border: 1px solid rgba(255, 255, 255, 0.1);
 	color: var(--hs-grey-1);
 }
+.hs-nice-select .current {
+	display: block;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+.hs-nice-select {
+	padding-right: 40px;
+}
+.hs-nice-select .list {
+	right: 0;
+	max-width: 100%;
+}
+.hs-nice-select .option {
+	white-space: normal;
+	line-height: 1.4;
+	padding-top: 10px;
+	padding-bottom: 10px;
+}
 .hs-nice-select:hover {
 	border-color: rgba(255, 255, 255, 0.1);
 }
