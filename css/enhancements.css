@@ -376,30 +376,6 @@ html:not(.hs-sticky-ready) .hs-header-area.header-2.sticky-out {
 .light-mode .hs-process-track i { background: #fff; }
 
 /* ---------------------------------------------------------
-   SKILLS: level label instead of a percentage
---------------------------------------------------------- */
-.skills-widget .skill-item .number.skill-level {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	gap: 9px;
-	font-size: 14px;
-	font-weight: 700;
-	letter-spacing: .02em;
-	line-height: 1.2;
-}
-.skill-dots { display: inline-flex; gap: 5px; }
-.skill-dots i {
-	width: 7px;
-	height: 7px;
-	border-radius: 50%;
-	background: rgba(135, 80, 247, .22);
-	transition: background-color .3s, box-shadow .3s;
-}
-.skill-dots i.on { background: var(--hs-theme-primary, #8750f7); }
-.skills-widget .skill-item:hover .skill-dots i.on { box-shadow: 0 0 8px rgba(135, 80, 247, .9); }
-
-/* ---------------------------------------------------------
    SMOOTH IMAGE LOADING (lazy photos/screenshots only)
    One-off fade from a soft blur; fill-mode "backwards" leaves
    no styles behind, so existing hover effects keep working.
@@ -433,9 +409,6 @@ img.hs-img-in { animation: hs-img-in .8s cubic-bezier(.22, 1, .36, 1) backwards;
 .skills-widget .skill-item:hover .icon-box i {
 	color: #ffffff;
 }
-/* half dot = 2.5 level */
-.skill-dots i.half { background: linear-gradient(90deg, var(--hs-theme-primary, #8750f7) 50%, rgba(135, 80, 247, .22) 50%); }
-.skills-widget .skill-item:hover .skill-dots i.half { box-shadow: 0 0 8px rgba(135, 80, 247, .6); }
 
 /* Hidden sticky header must never catch clicks/taps. It is only moved ~110% up
    (not 3000px like the old bounce), so its copy of the mobile menu would sit
@@ -448,4 +421,97 @@ img.hs-img-in { animation: hs-img-in .8s cubic-bezier(.22, 1, .36, 1) backwards;
 }
 html:not(.hs-sticky-ready) .hs-header-area.header-2.sticky-out {
 	visibility: hidden;
+}
+
+/* ---------------------------------------------------------
+   SKILLS: level badge + glowing meter (fills on reveal)
+--------------------------------------------------------- */
+.skills-widget .skill-item .number.skill-level {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 14px;
+	line-height: 1;
+}
+.skill-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	padding: 6px 12px;
+	border-radius: 999px;
+	font-size: 11.5px;
+	font-weight: 700;
+	letter-spacing: .08em;
+	text-transform: uppercase;
+	transition: box-shadow .4s, transform .4s, background-color .4s, color .4s;
+}
+.skill-badge svg { width: 10px; height: 10px; }
+.skill-level--expert .skill-badge {
+	color: #fff;
+	background: linear-gradient(135deg, #a78bfa, var(--hs-theme-primary, #8750f7) 55%, #5b21b6);
+	box-shadow: 0 6px 18px -6px rgba(135, 80, 247, .85), inset 0 1px 0 rgba(255, 255, 255, .25);
+}
+.skill-level--advanced .skill-badge {
+	color: #c9b2ff;
+	background: rgba(135, 80, 247, .1);
+	box-shadow: inset 0 0 0 1px rgba(135, 80, 247, .55);
+}
+.skill-meter {
+	position: relative;
+	display: block;
+	width: 72px;
+	height: 4px;
+	border-radius: 4px;
+	background: rgba(135, 80, 247, .16);
+	overflow: hidden;
+}
+.skill-meter i {
+	position: absolute;
+	inset: 0 auto 0 0;
+	width: var(--skill-fill, 100%);
+	border-radius: inherit;
+	background: linear-gradient(90deg, #4654f9, var(--hs-theme-primary, #8750f7), #c9b2ff);
+	box-shadow: 0 0 10px rgba(135, 80, 247, .9);
+	transform-origin: 0 50%;
+	transform: scaleX(0);
+	transition: transform 1.1s cubic-bezier(.22, 1, .36, 1) .15s;
+}
+.skill-level--advanced .skill-meter i { --skill-fill: 80%; }
+.skill-item.is-in .skill-meter i { transform: scaleX(1); }
+.skills-widget .skill-item:hover .skill-badge { transform: translateY(-2px); }
+.skills-widget .skill-item:hover .skill-level--expert .skill-badge { box-shadow: 0 10px 24px -6px rgba(135, 80, 247, 1), inset 0 1px 0 rgba(255, 255, 255, .3); }
+.skills-widget .skill-item:hover .skill-level--advanced .skill-badge { background: rgba(135, 80, 247, .2); color: #fff; }
+.light-mode .skill-level--advanced .skill-badge { color: #6d28d9; }
+@media (prefers-reduced-motion: reduce) {
+	.skill-meter i { transition: none; transform: scaleX(1); }
+}
+
+/* ---------------------------------------------------------
+   RESUME TIMELINE: lines fill as you scroll, dots light up
+   (--fill on each item is set by app.js, in px from the dot)
+--------------------------------------------------------- */
+.works-inner .works-item::after {
+	background:
+		linear-gradient(180deg, var(--hs-theme-primary, #8750f7), #c9b2ff) 0 0 / 100% var(--fill, 0px) no-repeat,
+		rgba(255, 255, 255, 0.2);
+}
+.works-inner .works-item::before {
+	transition: background-color .4s, box-shadow .4s, transform .4s;
+}
+.works-inner .works-item.is-lit::before {
+	background: var(--hs-theme-primary, #8750f7);
+	box-shadow: 0 0 0 4px rgba(135, 80, 247, .2), 0 0 12px rgba(135, 80, 247, .9);
+	transform: scale(1.15);
+}
+.works-inner .works-item .works-icon {
+	transition: background-color .45s, box-shadow .45s;
+}
+.works-inner .works-item.is-lit .works-icon {
+	background: var(--hs-theme-primary, #8750f7);
+	box-shadow: 0 10px 24px -8px rgba(135, 80, 247, .9);
+}
+.light-mode .works-inner .works-item::after {
+	background:
+		linear-gradient(180deg, var(--hs-theme-primary, #8750f7), #b794ff) 0 0 / 100% var(--fill, 0px) no-repeat,
+		rgba(20, 8, 42, 0.15);
 }

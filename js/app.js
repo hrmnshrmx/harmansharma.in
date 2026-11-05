@@ -522,3 +522,43 @@ function initHireButton() {
 	window.addEventListener("load", function () { setTimeout(sweep, 1500); });
 	window.addEventListener("scroll", function () { setTimeout(sweep, 1200); }, { passive: true, once: true });
 })();
+
+// Skills: meters fill when a tile scrolls into view.
+(function () {
+	var tiles = document.querySelectorAll(".skills-widget .skill-item");
+	if (!tiles.length) return;
+	if (!("IntersectionObserver" in window)) { Array.prototype.forEach.call(tiles, function (t) { t.classList.add("is-in"); }); return; }
+	var io = new IntersectionObserver(function (entries) {
+		entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } });
+	}, { threshold: 0.4 });
+	Array.prototype.forEach.call(tiles, function (t) { io.observe(t); });
+})();
+
+// Resume timeline: each line segment fills as it passes 60% of the screen height,
+// and each dot/icon lights up once reached.
+(function () {
+	var lists = document.querySelectorAll(".works-inner");
+	if (!lists.length) return;
+	var ticking = false;
+	function dotY(item) { var r = item.getBoundingClientRect(); return r.top + 31; } // matches the ::before dot (top 25px + half of 13px)
+	function update() {
+		ticking = false;
+		var mark = window.innerHeight * 0.6;
+		Array.prototype.forEach.call(lists, function (list) {
+			var items = list.querySelectorAll(".works-item");
+			Array.prototype.forEach.call(items, function (item, i) {
+				var y = dotY(item);
+				item.classList.toggle("is-lit", y <= mark);
+				var next = items[i + 1];
+				if (!next) return;
+				var len = dotY(next) - y; // distance to the next dot
+				var px = Math.min(Math.max(mark - y, 0), len);
+				item.style.setProperty("--fill", Math.round(px) + "px");
+			});
+		});
+	}
+	function kick() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
+	update();
+	window.addEventListener("scroll", kick, { passive: true });
+	window.addEventListener("resize", kick);
+})();
