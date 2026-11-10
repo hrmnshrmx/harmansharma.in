@@ -96,7 +96,10 @@
 	   (or after 2.5s at most), so nothing in it moves after it's drawn. It's under
 	   the loading screen until then anyway. */
 	(function () {
-		var d = document.documentElement, left = 2, show = function () { d.classList.add('hs-intro'); };
+		var d = document.documentElement, left = 2, show = function () {
+			if (window.hsReserveTyping) window.hsReserveTyping();
+			d.classList.add('hs-intro');
+		};
 		window.hsHeroReady = function () { if (--left <= 0) show(); };
 		setTimeout(show, 2500);
 		if (document.fonts && document.fonts.load) {
@@ -419,7 +422,31 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
                <div class="col-md-6">
                   <div class="hero-content-box">
                      <span class="hero-sub-title">I am Harman</span>
-                     <h1 class="hero-title">Web Developer + <br><span id="typing-text" class="typing-text">Full Stack Web Developer</span></h1>
+                     <h1 class="hero-title">Web Developer + <br><span id="typing-text" class="typing-text" data-words="PHP Developer|Code Expert|WordPress Dev|Laravel Dev|Shopify Dev|React Dev|Core PHP|JavaScript Dev|CodeIgniter Dev|OpenCart Dev|GitHub Geek|Cloudflare Dev|UI/UX Designer|Frontend Dev|Backend Dev|Full Stack Dev">Full Stack Web Developer</span></h1>
+<script>
+/* Give the typing line the height of its tallest word at this screen width (usually
+   one line), using the CSS already in the page, so the photo below never jumps and
+   no extra space is left. Runs here, before the full stylesheet, so the hero can be
+   shown as soon as its fonts are in. */
+(function () {
+	var el = document.getElementById('typing-text');
+	var words = el.getAttribute('data-words').split('|');
+	function reserve() {
+		var keep = el.textContent, max = 0;
+		el.style.minHeight = '';
+		words.forEach(function (w) { el.textContent = w; max = Math.max(max, el.offsetHeight); });
+		el.textContent = keep;
+		el.style.minHeight = max + 'px';
+	}
+	el.textContent = '';
+	reserve();
+	var t;
+	window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(reserve, 150); });
+	window.addEventListener('load', reserve); // full stylesheet + fonts are in by now
+	window.hsReserveTyping = reserve; // re-measured with the real fonts just before the hero is shown
+	if (window.hsHeroReady) window.hsHeroReady();
+})();
+</script>
 
                      <div class="hero-image-box d-md-none text-center">
                         <img src="/images/harman-hero-474.webp"
@@ -2236,24 +2263,7 @@ function scrollToContact() {
   const el = document.getElementById('typing-text');
   if (!el) return;
 
-  const words = [
-	  'PHP Developer',
-	  'Code Expert',
-	  'WordPress Dev',
-	  'Laravel Dev',
-	  'Shopify Dev',
-	  'React Dev',
-	  'Core PHP',
-	  'JavaScript Dev',
-	  'CodeIgniter Dev',
-	  'OpenCart Dev',
-	  'GitHub Geek',
-	  'Cloudflare Dev',
-	  'UI/UX Designer',
-	  'Frontend Dev',
-	  'Backend Dev',
-	  'Full Stack Dev'
-	];
+  const words = el.getAttribute('data-words').split('|');
   let wordIndex = 0;
   let charIndex = 0;
   let isDeleting = false;
@@ -2287,23 +2297,6 @@ function scrollToContact() {
       setTimeout(tick, DELETE_SPEED);
     }
   }
-
-  // Reserve the height of the tallest word at this screen width (usually one
-  // line), so the content below doesn't jump as words change.
-  function reserve() {
-    const keep = el.textContent;
-    el.style.minHeight = '';
-    let max = 0;
-    words.forEach(function (w) { el.textContent = w; max = Math.max(max, el.offsetHeight); });
-    el.textContent = keep;
-    el.style.minHeight = max + 'px';
-  }
-  el.textContent = '';
-  reserve();
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(reserve);
-  let resizeTimer;
-  window.addEventListener('resize', function () { clearTimeout(resizeTimer); resizeTimer = setTimeout(reserve, 150); });
-  if (window.hsHeroReady) window.hsHeroReady();
 
   tick();
 })();
