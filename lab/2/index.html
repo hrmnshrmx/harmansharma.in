@@ -23,14 +23,22 @@
 	      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-1SM7X2Y58N';
 	      document.head.appendChild(s);
 	    }
-	    ['scroll', 'pointerdown', 'keydown', 'touchstart'].forEach(function (e) {
+	    // Never while the visitor is scrolling (it costs the phone ~250ms): load on a click
+	    // or key press, or once the page has loaded and scrolling has paused for 1.5s.
+	    var lastMove = 0;
+	    ['scroll', 'touchmove', 'wheel'].forEach(function (e) {
+	      window.addEventListener(e, function () { lastMove = Date.now(); }, { passive: true });
+	    });
+	    ['click', 'keydown'].forEach(function (e) {
 	      window.addEventListener(e, loadGtag, { once: true, passive: true });
 	    });
-	    window.addEventListener('load', function () {
-	      if ('requestIdleCallback' in window) requestIdleCallback(loadGtag, { timeout: 3000 });
-	      else setTimeout(loadGtag, 1500);
-	    });
-	    document.addEventListener('DOMContentLoaded', function () { setTimeout(loadGtag, 5000); });
+	    function whenQuiet() {
+	      var wait = lastMove + 1500 - Date.now();
+	      if (wait > 0) return setTimeout(whenQuiet, wait);
+	      if ('requestIdleCallback' in window) requestIdleCallback(loadGtag, { timeout: 2000 });
+	      else loadGtag();
+	    }
+	    window.addEventListener('load', function () { setTimeout(whenQuiet, 1000); });
 	  })();
 	</script>
 

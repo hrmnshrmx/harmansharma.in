@@ -23,14 +23,22 @@
 	      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-1SM7X2Y58N';
 	      document.head.appendChild(s);
 	    }
-	    ['scroll', 'pointerdown', 'keydown', 'touchstart'].forEach(function (e) {
+	    // Never while the visitor is scrolling (it costs the phone ~250ms): load on a click
+	    // or key press, or once the page has loaded and scrolling has paused for 1.5s.
+	    var lastMove = 0;
+	    ['scroll', 'touchmove', 'wheel'].forEach(function (e) {
+	      window.addEventListener(e, function () { lastMove = Date.now(); }, { passive: true });
+	    });
+	    ['click', 'keydown'].forEach(function (e) {
 	      window.addEventListener(e, loadGtag, { once: true, passive: true });
 	    });
-	    window.addEventListener('load', function () {
-	      if ('requestIdleCallback' in window) requestIdleCallback(loadGtag, { timeout: 3000 });
-	      else setTimeout(loadGtag, 1500);
-	    });
-	    document.addEventListener('DOMContentLoaded', function () { setTimeout(loadGtag, 5000); });
+	    function whenQuiet() {
+	      var wait = lastMove + 1500 - Date.now();
+	      if (wait > 0) return setTimeout(whenQuiet, wait);
+	      if ('requestIdleCallback' in window) requestIdleCallback(loadGtag, { timeout: 2000 });
+	      else loadGtag();
+	    }
+	    window.addEventListener('load', function () { setTimeout(whenQuiet, 1000); });
 	  })();
 	</script>
    <meta charset="utf-8">
@@ -850,7 +858,7 @@ fetch("/api/commits")
 </script>
 	
 
-<!-- Botpress chat loads lazily (first interaction, or after 8s) for a faster, lighter page -->
+<!-- Botpress chat loads lazily (on a click, or once scrolling pauses) for a faster, smoother page -->
 	<script>
 	(function () {
 		var urls = ['https://cdn.botpress.cloud/webchat/v3.2/inject.js', 'https://files.bpcontent.cloud/2025/07/20/05/20250720050724-P92ZU1WF.js'];
@@ -869,15 +877,23 @@ fetch("/api/commits")
 				document.body.appendChild(s);
 			})();
 		}
-		['scroll', 'wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(function (e) {
+		// The chat widget is heavy (~10 files, several 250-330ms tasks on a phone), so it is
+		// never started while the visitor is scrolling: it loads on a click or key press, or
+		// once the page has loaded and scrolling has paused for 2s.
+		var lastMove = 0;
+		['scroll', 'touchmove', 'wheel'].forEach(function (e) {
+			window.addEventListener(e, function () { lastMove = Date.now(); }, { passive: true });
+		});
+		['click', 'keydown'].forEach(function (e) {
 			window.addEventListener(e, boot, { once: true, passive: true });
 		});
-		window.addEventListener('mousemove', function onMove(e) {
-			if (!e.movementX && !e.movementY) return; // ignore the browser's synthetic zero-distance moves
-			window.removeEventListener('mousemove', onMove);
-			boot();
-		}, { passive: true });
-		setTimeout(boot, 8000); // no interaction yet: load anyway after 8s
+		function whenQuiet() {
+			var wait = lastMove + 2000 - Date.now();
+			if (wait > 0) return setTimeout(whenQuiet, wait);
+			if ('requestIdleCallback' in window) requestIdleCallback(boot, { timeout: 2000 });
+			else boot();
+		}
+		window.addEventListener('load', function () { setTimeout(whenQuiet, 3000); });
 	})();
 	</script>
 </body></html>
