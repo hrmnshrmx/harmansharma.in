@@ -29,13 +29,17 @@
 
 	// Lenis Scroll Js
 	// Slightly softer interpolation than the default (0.1) for a calmer glide; touch keeps native scrolling.
-	const lenis = new Lenis({ lerp: 0.085, smoothWheel: true, wheelMultiplier: 1 });
+	// Only for mouse/trackpad users: phones and tablets already scroll natively and
+	// smoothly, and running Lenis there costs work on every animation frame.
+	if (window.Lenis && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+		const lenis = new Lenis({ lerp: 0.085, smoothWheel: true, wheelMultiplier: 1 });
 
-	lenis.on("scroll", ScrollTrigger.update);
-	gsap.ticker.add(time => {
-		lenis.raf(time * 1000);
-	});
-	gsap.ticker.lagSmoothing(0);
+		if (window.ScrollTrigger) lenis.on("scroll", ScrollTrigger.update);
+		gsap.ticker.add(time => {
+			lenis.raf(time * 1000);
+		});
+		gsap.ticker.lagSmoothing(0);
+	}
 
 	var windowSize = $(window).width();
 
@@ -46,7 +50,8 @@
 			const stickySpace = document.querySelector(".stack-offset");
 			const animation = gsap.timeline();
 			let cardHeight;
-			if (document.querySelector(".stack-item")) {
+			// (needs ScrollTrigger.min.js, which pages only include if they use stacking cards)
+			if (window.ScrollTrigger && document.querySelector(".stack-item")) {
 				function initCards() {
 					animation.clear();
 					cardHeight = cards[0].offsetHeight;
@@ -141,98 +146,153 @@
 			}
 		);
 
-		// Portfolio Filter Js
-		if ($.fn.imagesLoaded && $.fn.isotope && $(".portfolio-box").length) $(".portfolio-box").imagesLoaded(function () {
-			var $grid = $(".portfolio-box").isotope({
-				// options
-				masonry: {
-					columnWidth: ".portfolio-box .portfolio-sizer",
-					gutter: ".portfolio-box .gutter-sizer",
-				},
-				itemSelector: ".portfolio-box .portfolio-item",
-				percentPosition: true,
+		// Gallery plugins (Isotope grid, Owl carousels, Magnific popups).
+		// On the home page their scripts are not in the HTML: they are downloaded once the
+		// page has finished loading (or straight away if a popup link is clicked first),
+		// so they don't slow down the first load.
+		var popupOptions = {
+			type: "inline",
+			fixedContentPos: false,
+			fixedBgPos: true,
+			overflowY: "auto",
+			closeBtnInside: true,
+			preloader: false,
+			midClick: true,
+			removalDelay: 300,
+			mainClass: "popup-mfp",
+		};
+		function initGalleryPlugins() {
+			// Portfolio Filter Js
+			if ($.fn.imagesLoaded && $.fn.isotope && $(".portfolio-box").length) $(".portfolio-box").imagesLoaded(function () {
+				var $grid = $(".portfolio-box").isotope({
+					// options
+					masonry: {
+						columnWidth: ".portfolio-box .portfolio-sizer",
+						gutter: ".portfolio-box .gutter-sizer",
+					},
+					itemSelector: ".portfolio-box .portfolio-item",
+					percentPosition: true,
+				});
+
+				// filter items on button click
+				$(".filter-button-group").on("click", "button", function () {
+					$(".filter-button-group button").removeClass("active");
+					$(this).addClass("active");
+
+					var filterValue = $(this).attr("data-filter");
+					$grid.isotope({ filter: filterValue });
+				});
 			});
 
-			// filter items on button click
-			$(".filter-button-group").on("click", "button", function () {
-				$(".filter-button-group button").removeClass("active");
-				$(this).addClass("active");
-
-				var filterValue = $(this).attr("data-filter");
-				$grid.isotope({ filter: filterValue });
+			// Portfolio Carousel Js
+			if ($.fn.owlCarousel && $(".portfolio_gallery.owl-carousel").length) $(".portfolio_gallery.owl-carousel").owlCarousel({
+				items: 2,
+				loop: true,
+				lazyLoad: true,
+				center: true,
+				// autoWidth: true,
+				autoplayHoverPause: true,
+				autoplay: false,
+				autoplayTimeout: 5000,
+				smartSpeed: 800,
+				margin: 30,
+				nav: false,
+				dots: true,
+				responsive: {
+					// breakpoint from 0 up
+					0: {
+						items: 1,
+						margin: 0,
+					},
+					// breakpoint from 768 up
+					768: {
+						items: 2,
+						margin: 20,
+					},
+					992: {
+						items: 2,
+						margin: 30,
+					},
+				},
 			});
-		});
 
-		// Portfolio Carousel Js
-		if ($.fn.owlCarousel && $(".portfolio_gallery.owl-carousel").length) $(".portfolio_gallery.owl-carousel").owlCarousel({
-			items: 2,
-			loop: true,
-			lazyLoad: true,
-			center: true,
-			// autoWidth: true,
-			autoplayHoverPause: true,
-			autoplay: false,
-			autoplayTimeout: 5000,
-			smartSpeed: 800,
-			margin: 30,
-			nav: false,
-			dots: true,
-			responsive: {
-				// breakpoint from 0 up
-				0: {
-					items: 1,
-					margin: 0,
+			// Testimonial Carousel Js
+			if ($.fn.owlCarousel && $(".testimonial-carousel.owl-carousel").length) $(".testimonial-carousel.owl-carousel").owlCarousel({
+				loop: true,
+				margin: 30,
+				nav: false,
+				dots: true,
+				autoplay: false,
+				active: true,
+				smartSpeed: 1000,
+				autoplayTimeout: 7000,
+				responsive: {
+					0: {
+						items: 1,
+					},
+					600: {
+						items: 2,
+					},
+					1000: {
+						items: 2,
+					},
 				},
-				// breakpoint from 768 up
-				768: {
-					items: 2,
-					margin: 20,
-				},
-				992: {
-					items: 2,
-					margin: 30,
-				},
-			},
-		});
+			});
 
-		// Testimonial Carousel Js
-		if ($.fn.owlCarousel && $(".testimonial-carousel.owl-carousel").length) $(".testimonial-carousel.owl-carousel").owlCarousel({
-			loop: true,
-			margin: 30,
-			nav: false,
-			dots: true,
-			autoplay: false,
-			active: true,
-			smartSpeed: 1000,
-			autoplayTimeout: 7000,
-			responsive: {
-				0: {
-					items: 1,
-				},
-				600: {
-					items: 2,
-				},
-				1000: {
-					items: 2,
-				},
-			},
-		});
+			// Post Carousel Js
+			if ($.fn.owlCarousel && $(".hs-post__gallery.owl-carousel").length) $(".hs-post__gallery.owl-carousel").owlCarousel({
+				items: 1,
+				loop: true,
+				margin: 30,
+				dots: false,
+				nav: true,
+				navText: [
+					'<i class="fal fa-arrow-left"></i>',
+					'<i class="fal fa-arrow-right"></i>',
+				],
+				autoplay: false,
+				smartSpeed: 1000,
+				autoplayTimeout: 3000,
+			});
 
-		// Post Carousel Js
-		if ($.fn.owlCarousel && $(".hs-post__gallery.owl-carousel").length) $(".hs-post__gallery.owl-carousel").owlCarousel({
-			items: 1,
-			loop: true,
-			margin: 30,
-			dots: false,
-			nav: true,
-			navText: [
-				'<i class="fal fa-arrow-left"></i>',
-				'<i class="fal fa-arrow-right"></i>',
-			],
-			autoplay: false,
-			smartSpeed: 1000,
-			autoplayTimeout: 3000,
-		});
+			if ($.fn.magnificPopup && $(".modal-popup").length) $(".modal-popup").magnificPopup(popupOptions);
+		}
+
+		var GALLERY_SCRIPTS = ["/js/owl.carousel.min.js", "/js/imagesloaded-pkgd.js", "/js/isotope.pkgd.min.js", "/js/magnific-popup.js"];
+		var galleryState = 0, pendingPopup = null; // 0 = not requested, 1 = loading, 2 = ready
+		function loadGalleryPlugins() {
+			if (galleryState) return;
+			galleryState = 1;
+			var left = GALLERY_SCRIPTS.length;
+			GALLERY_SCRIPTS.forEach(function (src) {
+				var s = document.createElement("script");
+				s.src = src;
+				s.async = false; // run in this order
+				s.onload = s.onerror = function () {
+					if (--left) return;
+					galleryState = 2;
+					initGalleryPlugins();
+					if (pendingPopup && $.magnificPopup) $.magnificPopup.open($.extend({ items: { src: pendingPopup } }, popupOptions));
+				};
+				document.body.appendChild(s);
+			});
+		}
+		if (document.body.getAttribute("data-page") === "home" && !$.fn.magnificPopup) {
+			$(document).on("click", ".modal-popup", function (e) {
+				if (galleryState === 2) return;
+				e.preventDefault();
+				pendingPopup = $(this).attr("data-mfp-src") || $(this).attr("href");
+				loadGalleryPlugins();
+			});
+			var startGallery = function () {
+				if ("requestIdleCallback" in window) requestIdleCallback(loadGalleryPlugins, { timeout: 2000 });
+				else setTimeout(loadGalleryPlugins, 200);
+			};
+			if (document.readyState === "complete") startGallery();
+			else $(window).on("load", startGallery);
+		} else {
+			initGalleryPlugins();
+		}
 
 		// Accordion Js
 		if ($(".accordion-item").length > 0) {
@@ -291,17 +351,6 @@
 			});
 		}
 
-		if ($.fn.magnificPopup && $(".modal-popup").length) $(".modal-popup").magnificPopup({
-			type: "inline",
-			fixedContentPos: false,
-			fixedBgPos: true,
-			overflowY: "auto",
-			closeBtnInside: true,
-			preloader: false,
-			midClick: true,
-			removalDelay: 300,
-			mainClass: "popup-mfp",
-		});
 	});
 
 	// Intro (WOW + preloader) starts as soon as the DOM is ready instead of
@@ -311,6 +360,8 @@
 	function startIntro() {
 		if (introStarted) return;
 		introStarted = true;
+		// Reveal the hero (kept hidden under the loading screen until now; see home-refine.css)
+		document.documentElement.classList.add("hs-intro");
 		// WoW Js
 		if (window.WOW) new WOW({
 			boxClass: "wow", // default
@@ -360,6 +411,7 @@
 			if (svgText) {
 				// Add a class or directly apply styles to trigger the stroke animation
 				svgText.classList.add("animate-stroke");
+				if (svgText.ownerSVGElement) svgText.ownerSVGElement.classList.add("is-on");
 			}
 		}
 	}
