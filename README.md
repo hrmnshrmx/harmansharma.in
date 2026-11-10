@@ -90,6 +90,18 @@ python3 tools/build-includes.py
 
 This refreshes the header/footer in every page. Commit the updated pages.
 
+### Editing the main stylesheets
+
+Pages load slimmed-down copies of `css/main.css`, `css/responsive.css` and
+`css/animate.min.css` (unused rules removed, minified). After editing one of
+those files, or adding new classes to pages, rebuild the copies:
+
+```bash
+npm i --no-save purgecss@6 csso@5 && node tools/purge-css.mjs
+```
+
+Then update the `?v=` value on the links in the pages (the script prints it).
+
 ---
 
 ## 📈 SEO

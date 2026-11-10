@@ -503,6 +503,15 @@
                     "g-recaptcha-response": "Please verify that you are not a robot."
                 },
                 submitHandler: function (form) {
+                    // Bootstrap's JS (80 KB) is only needed for the success/error popup,
+                    // so it is downloaded the first time the form is sent, not on page load.
+                    function showModal(sel) {
+                        if ($.fn.modal) return $(sel).modal("show");
+                        var s = document.createElement("script");
+                        s.src = "/js/bootstrap.bundle.min.js";
+                        s.onload = function () { $(sel).modal("show"); };
+                        document.body.appendChild(s);
+                    }
                     // start ajax request
                     $.ajax({
                         type: "POST",
@@ -511,13 +520,13 @@
                         cache: false,
                         success: function (data) {
                             if (data == "Y") {
-                                $("#message_sent").modal("show");
+                                showModal("#message_sent");
                                 $("#contact-form").trigger("reset");
                             } else if(data == "nc") {
                                 $("#message_fail .modal-body").html("<p>Please Confirm Captcha !!</p>");
-                                $("#message_fail").modal("show");
+                                showModal("#message_fail");
                             } else {
-                                $("#message_fail").modal("show");
+                                showModal("#message_fail");
                             }
                         },
                     });
@@ -533,10 +542,10 @@
   const iconPlay = document.getElementById('icon-play');
   const iconPause = document.getElementById('icon-pause');
   const eqBars = document.getElementById('eq-bars');
-  audio.src = '/assets/music/akhar-ag.mp3';
-  audio.load();
+  // The 5 MB track is only requested when the visitor presses play.
   let isPlaying = false;
   musicBtn.addEventListener('click', () => {
+    if (!audio.getAttribute('src')) audio.src = '/assets/music/akhar-ag.mp3';
     if (!isPlaying) {
       audio.play().catch(() => {});
       musicBtn.classList.add('playing');
