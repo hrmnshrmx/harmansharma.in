@@ -90,17 +90,28 @@ python3 tools/build-includes.py
 
 This refreshes the header/footer in every page. Commit the updated pages.
 
-### Editing the main stylesheets
+### Editing CSS (or the top part of any page)
 
-Pages load slimmed-down copies of `css/main.css`, `css/responsive.css` and
-`css/animate.min.css` (unused rules removed, minified). After editing one of
-those files, or adding new classes to pages, rebuild the copies:
+Pages don't load the files in `css/` directly. Two build steps produce what they use:
+
+1. `tools/purge-css.mjs` makes slimmed-down copies of `css/main.css`,
+   `css/responsive.css` and `css/animate.min.css` (unused rules removed, minified).
+2. `tools/critical-css.mjs` combines each page's stylesheets into one file in
+   `css/bundles/` (so they apply in one go), and puts the CSS needed for the first
+   screen straight into each page (`<style id="critical-css">`), so pages can show
+   up before the full stylesheet has downloaded. The original file list of each
+   page is kept in the bundle link's `data-sources` attribute.
+
+After editing any CSS file, or the top part of a page, run both (needs Node and
+Playwright with Chromium):
 
 ```bash
-npm i --no-save purgecss@6 csso@5 && node tools/purge-css.mjs
+npm i --no-save purgecss@6 csso@5
+node tools/purge-css.mjs        # only if main/responsive/animate changed; update the ?v= it prints
+node tools/critical-css.mjs
 ```
 
-Then update the `?v=` value on the links in the pages (the script prints it).
+Commit the updated pages and `css/bundles/`.
 
 ---
 

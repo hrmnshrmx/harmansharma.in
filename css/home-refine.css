@@ -467,3 +467,21 @@ body[data-page="home"] .skills-widget .skill-item:hover .icon-box i {
 @media only screen and (max-width: 767px) {
 	.social-icons .hs-hide-mobile { display: none !important; }
 }
+
+/* The big "HI" outline is invisible until its stroke animation starts (main.js adds
+   .is-on then). Keep the whole box hidden (not just transparent) until that moment:
+   it stretches over the hero, so every font/CSS reflow of the hero would otherwise
+   count as a big layout shift. */
+.hero-section .intro_text svg { visibility: hidden; }
+.hero-section .intro_text svg.is-on { visibility: visible; }
+
+/* The hero sits under the full-screen loading overlay at first. It is kept hidden
+   until its fonts have loaded (a small script in index.html adds .hs-intro to <html>;
+   main.js also adds it when the intro starts). That looks identical, but stops the
+   text reflowing underneath from counting as layout shifts. */
+html:not(.hs-intro) .preloader ~ main #intro { visibility: hidden; }
+
+/* Reserve two lines for the typing words (the starting text, "Full Stack Web
+   Developer", takes two), so the photo and text below don't jump up and down
+   as shorter words are typed. */
+.hero-title .typing-text { display: inline-block; min-height: 2.5em; min-height: 2lh; vertical-align: top; }
