@@ -7,3 +7,6 @@
 /images/logo-dark.png          /web-app-manifest-192x192.png  301
 /images/harman-dark-logo-old.svg  /images/harman-dark-logo.svg  301
 /images/harman_logo.svg        /images/harman-logo.svg        301
+
+# Harman Expenses APK now comes from the latest GitHub release via the API
+/assets/apps/harman-expense/HarmanExpenses.apk  /api/expenses/download  302
