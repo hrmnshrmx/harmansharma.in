@@ -15,17 +15,17 @@
 	var AVATAR = '/images/chat-avatar.webp?v=a551debc';
 	var NAME = "Harman's Assistant";
 	var GREETING = "Hello! I am Harman Sharma's personal assistant. How can I help you today?";
-	// Suggested questions: a short label on the chip, the full question is sent.
-	// Four random ones are shown each time a new chat starts.
+	// Suggested questions (short, complete questions). Three random ones are shown
+	// each time a new chat starts; short ones share a line.
 	var SUGGESTIONS = [
-		['💼 Services', 'What services does Harman offer?'],
-		['💰 Website cost', 'How much does a website cost?'],
-		['🗂️ Recent projects', 'Show me his recent projects'],
-		['🤝 Hire Harman', 'How can I hire Harman?'],
-		['🛍️ Shopify stores', 'Does Harman build Shopify stores?'],
-		['⭐ Experience', 'How much experience does Harman have?'],
-		['⏱️ Timelines', 'How long does it take to build a website?'],
-		['🛠️ Maintenance', 'Does Harman offer maintenance and support after launch?']
+		'What services does he offer?',
+		'How much does a website cost?',
+		'Can I see his projects?',
+		'How can I hire Harman?',
+		'Does he build Shopify stores?',
+		'How experienced is Harman?',
+		'How long does a website take?',
+		'Does he offer support after launch?'
 	];
 	function pickSuggestions(n) {
 		var pool = SUGGESTIONS.slice();
@@ -169,7 +169,7 @@
 			var a = e.target.closest('a[data-internal]');
 			if (a) { state.open = true; save(); } // keep the chat open on the next page
 			var chip = e.target.closest('.hs-chat__chip');
-			if (chip && !busy) send(chip.getAttribute('data-q') || chip.textContent);
+			if (chip && !busy) send(chip.textContent);
 		});
 		render();
 	}
@@ -212,13 +212,10 @@
 		});
 		if (!state.messages.length) {
 			var chips = el('div', 'hs-chat__chips');
-			pickSuggestions(4).forEach(function (q) {
+			pickSuggestions(3).forEach(function (q) {
 				var c = el('button', 'hs-chat__chip');
 				c.type = 'button';
-				c.textContent = q[0];
-				c.setAttribute('data-q', q[1]);
-				c.setAttribute('aria-label', q[1]);
-				c.title = q[1];
+				c.textContent = q;
 				chips.appendChild(c);
 			});
 			body.appendChild(chips);
