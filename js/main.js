@@ -160,6 +160,16 @@
 			midClick: true,
 			removalDelay: 300,
 			mainClass: "popup-mfp",
+			callbacks: {
+				// Put the close button first in the card so it can stay pinned at the top
+				// while the popup scrolls (css/popup.css), and give it a proper label.
+				open: function () {
+					var $c = this.content;
+					if (!$c) return;
+					var $x = $c.find(".mfp-close").first();
+					if ($x.length) $c.prepend($x.attr("aria-label", "Close"));
+				},
+			},
 		};
 		function initGalleryPlugins() {
 			// Portfolio Filter Js
@@ -560,32 +570,36 @@
                     "g-recaptcha-response": "Please verify that you are not a robot."
                 },
                 submitHandler: function (form) {
-                    // Bootstrap's JS (80 KB) is only needed for the success/error popup,
-                    // so it is downloaded the first time the form is sent, not on page load.
-                    function showModal(sel) {
-                        if ($.fn.modal) return $(sel).modal("show");
-                        var s = document.createElement("script");
-                        s.src = "/js/bootstrap.bundle.min.js";
-                        s.onload = function () { $(sel).modal("show"); };
-                        document.body.appendChild(s);
+                    var $form = $(form);
+                    var $btn = $form.find('[type="submit"]').first();
+                    var label = $btn.html();
+                    var name = ($.trim($("#conName").val()) || "").split(/\s+/)[0];
+                    var email = $.trim($("#conEmail").val());
+                    $btn.prop("disabled", true).attr("aria-busy", "true").html("Sending…");
+                    function done() {
+                        $btn.prop("disabled", false).removeAttr("aria-busy").html(label);
+                        // A used reCAPTCHA token can't be sent again: give a fresh box.
+                        try { if (window.grecaptcha) window.grecaptcha.reset(); } catch (e) { /* ignore */ }
                     }
-                    // start ajax request
                     $.ajax({
                         type: "POST",
                         url: "/api/contact",
-                        data: $("#contact-form").serialize(),
+                        data: $form.serialize(),
                         cache: false,
+                        timeout: 20000,
                         success: function (data) {
+                            done();
                             if (data == "Y") {
-                                showModal("#message_sent");
-                                $("#contact-form").trigger("reset");
-                            } else if(data == "nc") {
-                                $("#message_fail .modal-body").html("<p>Please Confirm Captcha !!</p>");
-                                showModal("#message_fail");
+                                hsFormPopup("ok", { name: name, email: email });
+                                $form.trigger("reset");
+                                $form.find("select").niceSelect && $form.find("select").niceSelect("update");
+                            } else if (data == "nc") {
+                                hsFormPopup("captcha");
                             } else {
-                                showModal("#message_fail");
+                                hsFormPopup("fail");
                             }
                         },
+                        error: function () { done(); hsFormPopup("fail"); },
                     });
                 },
             });
@@ -621,3 +635,106 @@
     isPlaying = !isPlaying;
   });
 })();
+/* ------------------------------------------------------------------
+   Contact form popup (sent / not sent). Self-contained: builds its own
+   markup and styles the first time it is used, so nothing loads up front.
+------------------------------------------------------------------- */
+function hsFormPopup(kind, info) {
+  info = info || {};
+  var WA = 'https://wa.me/918629061873';
+  var esc = function (t) { return String(t || '').replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  if (!document.getElementById('hs-pop-css')) {
+    var st = document.createElement('style');
+    st.id = 'hs-pop-css';
+    st.textContent = [
+      '.hs-pop{position:fixed;inset:0;z-index:2147483100;display:grid;place-items:center;padding:20px;background:rgba(8,4,14,.72);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);animation:hsPopFade .25s ease both}',
+      '.hs-pop.is-out{animation:hsPopFade .2s ease reverse both}',
+      '.hs-pop__card{position:relative;width:100%;max-width:420px;padding:38px 30px 28px;border-radius:24px;text-align:center;color:#ddd;font-family:var(--hs-ff-body,Sora,sans-serif);background:radial-gradient(120% 80% at 50% 0%,rgba(135,80,247,.28),transparent 60%),#140c1c;border:1px solid rgba(135,80,247,.35);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.04) inset,0 0 60px rgba(135,80,247,.18);animation:hsPopIn .45s cubic-bezier(.2,.9,.3,1.2) both;overflow:hidden}',
+      '.hs-pop.is-out .hs-pop__card{animation:hsPopIn .2s ease reverse both}',
+      '.hs-pop__x{position:absolute;top:14px;right:14px;width:36px;height:36px;border:0;border-radius:50%;background:rgba(255,255,255,.06);color:#c4b5fd;cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s}',
+      '.hs-pop__x:hover{background:rgba(135,80,247,.25);color:#fff}',
+      '.hs-pop__icon{width:84px;height:84px;margin:0 auto 20px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#8750f7,#2a1454);box-shadow:0 0 0 8px rgba(135,80,247,.12),0 12px 30px rgba(135,80,247,.45);animation:hsPopPulse 2.4s ease-in-out .6s infinite}',
+      '.hs-pop--bad .hs-pop__icon{background:linear-gradient(135deg,#ff5d7a,#5a1430);box-shadow:0 0 0 8px rgba(255,93,122,.12),0 12px 30px rgba(255,93,122,.35);animation:none}',
+      '.hs-pop__icon svg{width:42px;height:42px;fill:none;stroke:#fff;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}',
+      '.hs-pop__icon path{stroke-dasharray:60;stroke-dashoffset:60;animation:hsPopDraw .5s ease-out .35s forwards}',
+      '.hs-pop__title{margin:0 0 10px;font-size:26px;line-height:1.2;font-weight:700;background:linear-gradient(to right,#8750f7,#fff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}',
+      '.hs-pop--bad .hs-pop__title{background:linear-gradient(to right,#ff7a93,#fff);-webkit-background-clip:text;background-clip:text}',
+      '.hs-pop__text{margin:0 auto 24px;max-width:320px;font-size:15.5px;line-height:1.6;color:#cfc8dc}',
+      '.hs-pop__text strong{color:#fff;font-weight:600}',
+      '.hs-pop__actions{display:flex;flex-direction:column;gap:10px}',
+      '.hs-pop__btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border-radius:50px;font-size:15px;font-weight:700;text-decoration:none;cursor:pointer;border:0;transition:transform .2s,box-shadow .2s,background-position .4s}',
+      '.hs-pop__btn--main{color:#fff;background-size:200%;background-image:linear-gradient(to right,#8750f7 0%,#2a1454 51%,#8750f7 100%);box-shadow:0 8px 22px rgba(135,80,247,.35)}',
+      '.hs-pop__btn--main:hover{background-position:-100%;color:#fff;transform:translateY(-1px)}',
+      '.hs-pop__btn--wa{color:#d9fdd3;background:rgba(37,211,102,.1);border:1px solid rgba(37,211,102,.35)}',
+      '.hs-pop__btn--wa:hover{background:rgba(37,211,102,.18);color:#fff}',
+      '.hs-pop__btn svg{width:18px;height:18px;fill:currentColor}',
+      '.hs-pop__btn:focus-visible,.hs-pop__x:focus-visible{outline:3px solid #c7bfff;outline-offset:3px}',
+      '.hs-pop__spark{position:absolute;width:7px;height:7px;border-radius:2px;top:96px;left:50%;opacity:0;pointer-events:none;animation:hsSpark .9s ease-out .35s forwards}',
+      '@keyframes hsPopFade{from{opacity:0}}',
+      '@keyframes hsPopIn{from{opacity:0;transform:translateY(24px) scale(.92)}}',
+      '@keyframes hsPopDraw{to{stroke-dashoffset:0}}',
+      '@keyframes hsPopPulse{0%,100%{box-shadow:0 0 0 8px rgba(135,80,247,.12),0 12px 30px rgba(135,80,247,.45)}50%{box-shadow:0 0 0 14px rgba(135,80,247,.06),0 12px 34px rgba(135,80,247,.6)}}',
+      '@keyframes hsSpark{0%{opacity:1;transform:translate(-50%,-50%) rotate(0)}100%{opacity:0;transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) rotate(220deg)}}',
+      '@media (max-width:480px){.hs-pop__card{padding:34px 22px 22px;border-radius:20px}.hs-pop__title{font-size:23px}}',
+      '@media (prefers-reduced-motion:reduce){.hs-pop,.hs-pop__card,.hs-pop__icon,.hs-pop__spark{animation:none!important}.hs-pop__spark{display:none}.hs-pop__icon path{animation:none;stroke-dashoffset:0}}',
+      'html.light .hs-pop__card,body.light .hs-pop__card{color:#333}'
+    ].join('');
+    document.head.appendChild(st);
+  }
+  var ok = kind === 'ok';
+  var waIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>';
+  var title, text, actions;
+  if (ok) {
+    title = (info.name ? 'Thanks, ' + esc(info.name) + '!' : 'Message sent!');
+    text = 'Your message is with Harman. You\'ll get a reply within 24 hours' + (info.email ? ' at <strong>' + esc(info.email) + '</strong>' : '') + '.';
+    actions = '<button type="button" class="hs-pop__btn hs-pop__btn--main" data-close>Done</button>' +
+      '<a class="hs-pop__btn hs-pop__btn--wa" href="' + WA + '" target="_blank" rel="noopener">' + waIcon + 'Need it sooner? WhatsApp</a>';
+  } else {
+    title = kind === 'captcha' ? 'Almost there' : 'Message not sent';
+    text = kind === 'captcha'
+      ? 'Please tick <strong>"I\'m not a robot"</strong> and press Send again.'
+      : 'Something went wrong on our side. Please try again, or message Harman directly on WhatsApp.';
+    actions = '<button type="button" class="hs-pop__btn hs-pop__btn--main" data-close>' + (kind === 'captcha' ? 'OK' : 'Try again') + '</button>' +
+      (kind === 'captcha' ? '' : '<a class="hs-pop__btn hs-pop__btn--wa" href="' + WA + '" target="_blank" rel="noopener">' + waIcon + 'WhatsApp Harman</a>');
+  }
+  var icon = ok
+    ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
+    : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v6M12 17h.01"/></svg>';
+  var sparks = '';
+  if (ok) {
+    var colors = ['#8750f7', '#c9b2ff', '#4654f9', '#ffffff', '#a855f7'];
+    for (var i = 0; i < 14; i++) {
+      var a = (i / 14) * Math.PI * 2, d = 70 + (i % 3) * 22;
+      sparks += '<i class="hs-pop__spark" style="background:' + colors[i % 5] + ';--x:' + Math.round(Math.cos(a) * d * 1.6) + 'px;--y:' + Math.round(Math.sin(a) * d) + 'px"></i>';
+    }
+  }
+  var prev = document.activeElement;
+  var el = document.createElement('div');
+  el.className = 'hs-pop' + (ok ? '' : ' hs-pop--bad');
+  el.innerHTML = '<div class="hs-pop__card" role="dialog" aria-modal="true" aria-labelledby="hs-pop-t" aria-describedby="hs-pop-d">' + sparks +
+    '<button type="button" class="hs-pop__x" data-close aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
+    '<div class="hs-pop__icon">' + icon + '</div>' +
+    '<h2 class="hs-pop__title" id="hs-pop-t">' + title + '</h2>' +
+    '<p class="hs-pop__text" id="hs-pop-d">' + text + '</p>' +
+    '<div class="hs-pop__actions">' + actions + '</div></div>';
+  function close() {
+    document.removeEventListener('keydown', onKey);
+    el.classList.add('is-out');
+    setTimeout(function () { el.remove(); }, 200);
+    if (prev && prev.focus) try { prev.focus({ preventScroll: true }); } catch (e) { /* ignore */ }
+  }
+  function onKey(e) {
+    if (e.key === 'Escape') close();
+    if (e.key === 'Tab') {
+      var f = el.querySelectorAll('button,a');
+      if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
+      else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+    }
+  }
+  el.addEventListener('click', function (e) { if (e.target === el || e.target.closest('[data-close]')) close(); });
+  document.addEventListener('keydown', onKey);
+  document.body.appendChild(el);
+  var main = el.querySelector('.hs-pop__btn--main');
+  if (main) main.focus({ preventScroll: true });
+  if (navigator.vibrate) try { navigator.vibrate(ok ? [12, 60, 18] : 30); } catch (e) { /* ignore */ }
+}
