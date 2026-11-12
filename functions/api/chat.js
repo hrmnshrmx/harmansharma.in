@@ -162,7 +162,9 @@ const SCHEMA = [
      device TEXT,
      message_count INTEGER NOT NULL DEFAULT 0,
      first_message TEXT,
-     mode TEXT NOT NULL DEFAULT 'ai'
+     mode TEXT NOT NULL DEFAULT 'ai',
+     lead_email TEXT,
+     lead_phone TEXT
    )`,
   `CREATE TABLE IF NOT EXISTS chat_messages (
      id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -187,6 +189,9 @@ function ensureSchema(db) {
       // ('ai' = the assistant replies, 'human' = Harman replies from the admin).
       // If it already exists this fails harmlessly.
       .then(() => db.prepare("ALTER TABLE chat_conversations ADD COLUMN mode TEXT NOT NULL DEFAULT 'ai'").run().catch(() => {}))
+      // ...and the lead columns (email / phone a visitor typed in the chat).
+      .then(() => db.prepare('ALTER TABLE chat_conversations ADD COLUMN lead_email TEXT').run().catch(() => {}))
+      .then(() => db.prepare('ALTER TABLE chat_conversations ADD COLUMN lead_phone TEXT').run().catch(() => {}))
       .catch((err) => {
         schemaReady = null; // retry next time
         throw err;
@@ -215,6 +220,34 @@ async function userMessagesToday(db) {
     .bind(start.getTime())
     .first();
   return row ? row.n : 0;
+}
+
+// Contact details a visitor types into the chat (for leads).
+function findContact(text) {
+  const email = (text.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,24}/i) || [])[0] || '';
+  let phone = '';
+  for (const m of text.match(/\+?\d[\d\s().-]{8,18}\d/g) || []) {
+    const digits = m.replace(/[^\d+]/g, '');
+    const n = digits.replace(/\D/g, '').length;
+    if (n >= 10 && n <= 15) { phone = digits; break; }
+  }
+  return { email: email.slice(0, 120), phone: phone.slice(0, 20) };
+}
+
+// Saves contact details the first time a visitor shares them; returns true if new.
+async function saveLead(db, id, text) {
+  const c = findContact(text);
+  if (!c.email && !c.phone) return null;
+  const r = await db
+    .prepare(
+      `UPDATE chat_conversations
+          SET lead_email = COALESCE(lead_email, NULLIF(?2, '')),
+              lead_phone = COALESCE(lead_phone, NULLIF(?3, ''))
+        WHERE id = ?1 AND ((lead_email IS NULL AND ?2 <> '') OR (lead_phone IS NULL AND ?3 <> ''))`,
+    )
+    .bind(id, c.email, c.phone)
+    .run();
+  return r.meta && r.meta.changes ? c : null;
 }
 
 // Returns true when this message started a new conversation.
@@ -252,14 +285,17 @@ async function notifyHarman(env, c, kind) {
   if (!env.RESEND_API_KEY || !env.NOTIFY_EMAIL) return;
   const link = 'https://admin.harmansharma.in/#/chats/' + c.id;
   const where = [c.page === '/' ? 'Home page' : c.page, c.country, c.device].filter(Boolean).join(' · ');
-  const title = kind === 'reply' ? 'New message in a chat you are handling' : 'New chat on harmansharma.in';
+  const title =
+    kind === 'lead' ? 'New lead: a visitor left contact details' + (c.contact ? ' (' + c.contact + ')' : '')
+    : kind === 'reply' ? 'New message in a chat you are handling'
+    : 'New chat on harmansharma.in';
   const res = await fetch((env.RESEND_API_BASE || 'https://api.resend.com') + '/emails', {
     method: 'POST',
     headers: { authorization: 'Bearer ' + env.RESEND_API_KEY, 'content-type': 'application/json' },
     body: JSON.stringify({
       from: env.NOTIFY_FROM || "Harman's Assistant <onboarding@resend.dev>",
       to: [env.NOTIFY_EMAIL],
-      subject: (kind === 'reply' ? 'Visitor replied: ' : 'New website chat: ') + c.text.replace(/\s+/g, ' ').slice(0, 70),
+      subject: (kind === 'lead' ? 'New lead: ' : kind === 'reply' ? 'Visitor replied: ' : 'New website chat: ') + c.text.replace(/\s+/g, ' ').slice(0, 70),
       text: title + '\n\n"' + c.text.slice(0, 500) + '"\n\n' + where + '\n' + link,
     }),
   });
@@ -552,6 +588,7 @@ function systemPrompt(k, siteText) {
     '9. Never write out a phone number (the website deliberately hides it). For WhatsApp, give the link as [Chat on WhatsApp](link) if a WhatsApp link is listed in LIVE FACTS; otherwise point to the contact page. Email: contact@harmansharma.in.',
     "10. If the visitor writes Hindi or Punjabi in English letters (Hinglish), reply the same way in English letters, not in Devanagari or Gurmukhi script.",
     '11. If asked how Harman compares with agencies or freelancers, do not criticise or compare anyone else; instead explain what working with Harman directly offers, using only the KNOWLEDGE (e.g. direct contact with the developer, fixed free quotes, support after launch).',
+    '12. Leads: when the visitor clearly wants to hire Harman or get a quote, after answering, invite them once (not in every message) to leave their name and email or WhatsApp number right here in the chat so Harman can get back to them personally, or to use the contact form. When they share contact details, thank them and say Harman will get in touch soon; do not repeat their details back.',
     '',
     'LIVE FACTS (always up to date; if the KNOWLEDGE shows an older number for these, use these):',
     '- Today is ' + today + '.',
@@ -687,7 +724,9 @@ export async function onRequestPost(context) {
             device: deviceLabel(request.headers.get('user-agent') || ''),
           };
           await saveUserMessage(db, info);
-          context.waitUntil(notifyHarman(env, info, 'reply').catch(() => {}));
+          const lead = await saveLead(db, conversationId, text).catch(() => null);
+          if (lead) info.contact = [lead.email, lead.phone].filter(Boolean).join(', ');
+          context.waitUntil(notifyHarman(env, info, lead ? 'lead' : 'reply').catch(() => {}));
           const enc = new TextEncoder();
           const ev = (o) => 'data: ' + JSON.stringify(o) + '\n\n';
           return new Response(enc.encode(ev({ type: 'start', conversationId }) + ev({ type: 'human' }) + ev({ type: 'done' })), {
@@ -765,7 +804,10 @@ export async function onRequestPost(context) {
         country: (request.cf && request.cf.country) || '',
         device: deviceLabel(request.headers.get('user-agent') || ''),
       };
-      if (await saveUserMessage(db, info)) context.waitUntil(notifyHarman(env, info, 'new').catch(() => {}));
+      const isNew = await saveUserMessage(db, info);
+      const lead = await saveLead(db, conversationId, text).catch(() => null);
+      if (lead) info.contact = [lead.email, lead.phone].filter(Boolean).join(', ');
+      if (isNew || lead) context.waitUntil(notifyHarman(env, info, lead ? 'lead' : 'new').catch(() => {}));
     } catch (err) {
       console.error('[api/chat] could not save the message', err && err.message);
     }
