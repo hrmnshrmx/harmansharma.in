@@ -30,3 +30,64 @@
 	 </div>
   </div>
 </footer>
+<!-- Chat assistant ("Harman's Assistant"): only this button loads with the page.
+     The chat window (css/chat-widget.css + js/chat-widget.js) loads on first use.
+     After editing either file, update its ?v= below and run tools/build-includes.py. -->
+<button type="button" class="hs-chat-fab" id="hs-chat-fab" aria-label="Chat with Harman's Assistant" aria-haspopup="dialog" aria-expanded="false" aria-controls="hs-chat">
+  <svg class="hs-chat-fab__open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01" stroke-width="2.6"/></svg>
+  <svg class="hs-chat-fab__close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+</button>
+<style>
+.hs-chat-fab{position:fixed;right:24px;bottom:24px;z-index:9990;width:58px;height:58px;border:0;border-radius:50%;display:grid;place-items:center;color:#fff;cursor:pointer;background:linear-gradient(135deg,#8750f7,#6334d6);box-shadow:0 10px 28px rgba(135,80,247,.45),0 0 0 1px rgba(255,255,255,.08) inset;transition:transform .2s ease,box-shadow .2s ease;-webkit-tap-highlight-color:transparent}
+.hs-chat-fab:hover{transform:translateY(-2px) scale(1.04);box-shadow:0 14px 34px rgba(135,80,247,.55)}
+.hs-chat-fab:focus-visible{outline:3px solid #c7bfff;outline-offset:3px}
+.hs-chat-fab svg{width:26px;height:26px;grid-area:1/1;transition:opacity .18s,transform .18s}
+.hs-chat-fab__close{opacity:0;transform:rotate(-45deg) scale(.6)}
+.hs-chat-fab.is-open .hs-chat-fab__open{opacity:0;transform:rotate(45deg) scale(.6)}
+.hs-chat-fab.is-open .hs-chat-fab__close{opacity:1;transform:none}
+.hs-chat-fab.is-loading{cursor:progress}
+.hs-chat-fab.is-loading::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid transparent;border-top-color:#c7bfff;animation:hs-fab-spin .8s linear infinite}
+@keyframes hs-fab-spin{to{transform:rotate(360deg)}}
+.progress-wrap{right:30px;bottom:96px}
+@media (max-width:767px){.hs-chat-fab{right:16px;bottom:16px;width:54px;height:54px}.progress-wrap{right:20px;bottom:82px}}
+@media (prefers-reduced-motion:reduce){.hs-chat-fab,.hs-chat-fab svg{transition:none}.hs-chat-fab.is-loading::after{animation:none}}
+</style>
+<script>
+/* Loads the chat window on first use (or just before, on hover/touch), and
+   reopens it on the next page if it was open when the visitor left. */
+(function () {
+	var fab = document.getElementById('hs-chat-fab');
+	if (!fab) return;
+	var started = false, wantOpen = false;
+	function load(open) {
+		wantOpen = wantOpen || open;
+		if (window.hsChat) { if (open) window.hsChat.toggle(); return; }
+		if (started) { if (open) fab.classList.add('is-loading'); return; }
+		started = true;
+		if (open) fab.classList.add('is-loading');
+		var css = document.createElement('link');
+		css.rel = 'stylesheet';
+		css.href = '/css/chat-widget.css?v=5d3e1f7f';
+		document.head.appendChild(css);
+		var js = document.createElement('script');
+		js.src = '/js/chat-widget.js?v=3b86be95';
+		js.onload = function () {
+			fab.classList.remove('is-loading');
+			if (window.hsChat) window.hsChat.init({ open: wantOpen });
+		};
+		js.onerror = function () { started = false; fab.classList.remove('is-loading'); };
+		document.head.appendChild(js);
+	}
+	fab.addEventListener('click', function () { load(true); });
+	['pointerenter', 'touchstart', 'focus'].forEach(function (e) {
+		fab.addEventListener(e, function () { load(false); }, { once: true, passive: true });
+	});
+	try {
+		var saved = JSON.parse(localStorage.getItem('hs-chat') || 'null');
+		if (saved && saved.open) {
+			if (document.readyState === 'complete') load(true);
+			else window.addEventListener('load', function () { load(true); });
+		}
+	} catch (e) { /* ignore */ }
+})();
+</script>

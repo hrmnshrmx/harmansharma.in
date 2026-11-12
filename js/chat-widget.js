@@ -1,0 +1,381 @@
+/* Harman's Assistant: the chat window.
+ * Loaded only when the chat button (includes/footer.html) is first used.
+ * Talks to /api/chat (functions/api/chat.js), which streams the reply.
+ *
+ * Safety: replies are shown with a tiny Markdown renderer that escapes ALL HTML
+ * first and only allows bold/italic/lists/links (http(s) or same-site), so no
+ * reply can inject HTML or scripts into the page.
+ */
+(function () {
+	'use strict';
+	if (window.hsChat) return;
+
+	var STORE = 'hs-chat';
+	var MAX_CHARS = 1000;
+	var AVATAR = '/images/chat-avatar.webp';
+	var NAME = "Harman's Assistant";
+	var GREETING = "Hello! I am Harman Sharma's personal assistant. How can I help you today?";
+	var SUGGESTIONS = [
+		'What services does Harman offer?',
+		'How much does a website cost?',
+		'Show me his recent projects',
+		'How can I hire Harman?'
+	];
+	var ICON = {
+		restart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>',
+		close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+		send: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+		stop: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/></svg>'
+	};
+
+	// ---------------------------------------------------------------- state
+	var state = load();
+	function load() {
+		try {
+			var s = JSON.parse(localStorage.getItem(STORE) || 'null');
+			if (s && Array.isArray(s.messages)) return s;
+		} catch (e) { /* private mode etc. */ }
+		return { id: null, messages: [], open: false };
+	}
+	function save() {
+		try {
+			state.messages = state.messages.slice(-40);
+			localStorage.setItem(STORE, JSON.stringify(state));
+		} catch (e) { /* ignore */ }
+	}
+
+	// ---------------------------------------------------------------- safe Markdown
+	function esc(s) {
+		return String(s).replace(/[&<>"']/g, function (c) {
+			return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+		});
+	}
+	function isInternal(url) {
+		return url.charAt(0) === '/' || /^https?:\/\/(www\.)?harmansharma\.in(\/|$)/i.test(url) || url.indexOf(location.origin + '/') === 0;
+	}
+	function link(url, text) {
+		var internal = isInternal(url.replace(/&amp;/g, '&'));
+		return '<a href="' + url + '"' + (internal ? ' data-internal' : ' target="_blank" rel="noopener noreferrer nofollow"') + '>' + text + '</a>';
+	}
+	function inline(s) { // s is already HTML-escaped
+		var links = [];
+		var keep = function (html) { links.push(html); return '\u0000' + (links.length - 1) + '\u0000'; };
+		s = s.replace(/\[([^\]\n]{1,200})\]\(((?:https?:\/\/|\/)[^\s)]*)\)/g, function (m, t, u) { return keep(link(u, t)); });
+		s = s.replace(/(^|[\s(])(https?:\/\/[^\s<)]*[^\s<).,;:!?'"])/g, function (m, p, u) { return p + keep(link(u, u)); });
+		s = s.replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>')
+			.replace(/(^|[^*\w])\*([^*\n]+)\*(?![*\w])/g, '$1<em>$2</em>')
+			.replace(/`([^`\n]+)`/g, '<code>$1</code>');
+		return s.replace(/\u0000(\d+)\u0000/g, function (m, i) { return links[+i]; });
+	}
+	function markdown(src) {
+		var lines = esc(String(src).replace(/\u0000/g, '')).replace(/\r/g, '').split('\n');
+		var html = '', para = [], list = null;
+		function endPara() { if (para.length) { html += '<p>' + para.map(inline).join('<br>') + '</p>'; para = []; } }
+		function endList() { if (list) { html += '</' + list + '>'; list = null; } }
+		lines.forEach(function (raw) {
+			var line = raw.replace(/^\s*#{1,6}\s+/, '').replace(/\s+$/, '');
+			var ul = /^\s*[-*•]\s+(.*)$/.exec(line), ol = /^\s*\d+[.)]\s+(.*)$/.exec(line);
+			if (ul || ol) {
+				endPara();
+				var type = ul ? 'ul' : 'ol';
+				if (list !== type) { endList(); html += '<' + type + '>'; list = type; }
+				html += '<li>' + inline((ul || ol)[1]) + '</li>';
+			} else if (!line.trim()) {
+				endPara(); endList();
+			} else {
+				endList(); para.push(line);
+			}
+		});
+		endPara(); endList();
+		return html || '<p></p>';
+	}
+
+	// ---------------------------------------------------------------- DOM
+	var fab = document.getElementById('hs-chat-fab');
+	var root, body, form, input, sendBtn, count, controller = null, busy = false, lastFocus = null;
+
+	function el(tag, cls, html) {
+		var n = document.createElement(tag);
+		if (cls) n.className = cls;
+		if (html != null) n.innerHTML = html;
+		return n;
+	}
+
+	function build() {
+		root = el('div', 'hs-chat');
+		root.id = 'hs-chat';
+		root.hidden = true;
+		root.setAttribute('role', 'dialog');
+		root.setAttribute('aria-label', NAME);
+		root.setAttribute('data-lenis-prevent', ''); // let the chat scroll on its own (desktop smooth scrolling)
+		root.innerHTML =
+			'<div class="hs-chat__head">' +
+				'<img class="hs-chat__avatar" src="' + AVATAR + '" alt="" width="40" height="40">' +
+				'<div class="hs-chat__who"><p class="hs-chat__name">' + esc(NAME) + '</p>' +
+				'<div class="hs-chat__status"><span class="hs-chat__dot" aria-hidden="true"></span>Online · Ask about Harman\'s work</div></div>' +
+				'<button type="button" class="hs-chat__icon-btn" data-act="restart" aria-label="Start a new chat" title="New chat">' + ICON.restart + '</button>' +
+				'<button type="button" class="hs-chat__icon-btn" data-act="close" aria-label="Close chat" title="Close">' + ICON.close + '</button>' +
+			'</div>' +
+			'<div class="hs-chat__body" role="log" aria-live="polite" aria-relevant="additions" tabindex="-1"></div>' +
+			'<form class="hs-chat__form" novalidate>' +
+				'<textarea class="hs-chat__input" rows="1" maxlength="' + MAX_CHARS + '" placeholder="Ask about Harman\'s work…" aria-label="Your message" enterkeyhint="send"></textarea>' +
+				'<span class="hs-chat__count" hidden></span>' +
+				'<button type="submit" class="hs-chat__send" aria-label="Send message" disabled>' + ICON.send + '</button>' +
+			'</form>' +
+			'<div class="hs-chat__note">Chats are saved to help improve answers · <a href="/privacy-policy/#chat-assistant">Privacy</a></div>';
+		document.body.appendChild(root);
+
+		body = root.querySelector('.hs-chat__body');
+		form = root.querySelector('.hs-chat__form');
+		input = root.querySelector('.hs-chat__input');
+		sendBtn = root.querySelector('.hs-chat__send');
+		count = root.querySelector('.hs-chat__count');
+
+		root.querySelector('[data-act="close"]').addEventListener('click', close);
+		root.querySelector('[data-act="restart"]').addEventListener('click', restart);
+		form.addEventListener('submit', function (e) {
+			e.preventDefault();
+			if (busy) return stop();
+			send(input.value);
+		});
+		input.addEventListener('input', onInput);
+		input.addEventListener('keydown', function (e) {
+			if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) {
+				e.preventDefault();
+				if (!busy) send(input.value);
+			}
+		});
+		root.addEventListener('keydown', function (e) {
+			if (e.key === 'Escape') { e.stopPropagation(); close(); }
+		});
+		body.addEventListener('click', function (e) {
+			var a = e.target.closest('a[data-internal]');
+			if (a) { state.open = true; save(); } // keep the chat open on the next page
+			var chip = e.target.closest('.hs-chat__chip');
+			if (chip && !busy) send(chip.textContent);
+		});
+		render();
+	}
+
+	function onInput() {
+		input.style.height = 'auto';
+		input.style.height = Math.min(input.scrollHeight, 120) + 'px';
+		var n = input.value.length;
+		count.hidden = n < MAX_CHARS - 150;
+		count.textContent = n + '/' + MAX_CHARS;
+		count.classList.toggle('is-over', n >= MAX_CHARS);
+		if (!busy) sendBtn.disabled = !input.value.trim();
+	}
+
+	function scrollDown(force) {
+		var near = body.scrollHeight - body.scrollTop - body.clientHeight < 120;
+		if (force || near) body.scrollTop = body.scrollHeight;
+	}
+
+	function row(role, html, extraClass) {
+		var r = el('div', 'hs-chat__row hs-chat__row--' + (role === 'user' ? 'user' : 'bot'));
+		if (role !== 'user') r.appendChild(el('img', 'hs-chat__row-avatar')).setAttribute('src', AVATAR);
+		if (role !== 'user') r.firstChild.setAttribute('alt', '');
+		var b = el('div', 'hs-chat__bubble' + (extraClass ? ' ' + extraClass : ''), html);
+		r.appendChild(b);
+		body.appendChild(r);
+		return b;
+	}
+
+	function render() {
+		body.innerHTML = '';
+		var intro = el('div', 'hs-chat__intro',
+			'<img src="' + AVATAR + '" alt="" width="72" height="72"><h2>' + esc(NAME) + '</h2><p>Ask me anything about Harman, his work and services.</p>');
+		body.appendChild(intro);
+		row('assistant', markdown(GREETING));
+		state.messages.forEach(function (m) {
+			if (m.role === 'user') row('user', esc(m.content));
+			else if (m.error) errorRow(m.content, false);
+			else row('assistant', markdown(m.content));
+		});
+		if (!state.messages.length) {
+			var chips = el('div', 'hs-chat__chips');
+			SUGGESTIONS.forEach(function (q) {
+				var c = el('button', 'hs-chat__chip');
+				c.type = 'button';
+				c.textContent = q;
+				chips.appendChild(c);
+			});
+			body.appendChild(chips);
+		}
+		scrollDown(true);
+	}
+
+	function errorRow(text, canRetry) {
+		var b = row('assistant', markdown(text), 'hs-chat__bubble--error');
+		if (canRetry) {
+			var btn = el('button', 'hs-chat__retry', ICON.restart.replace('aria-hidden="true"', 'aria-hidden="true" width="14" height="14"') + 'Try again');
+			btn.type = 'button';
+			btn.addEventListener('click', function () {
+				var lastUser = null;
+				for (var i = state.messages.length - 1; i >= 0; i--) if (state.messages[i].role === 'user') { lastUser = state.messages[i]; break; }
+				if (!lastUser || busy) return;
+				// drop the failed attempt (the visitor message and the error) and resend it
+				state.messages = state.messages.slice(0, state.messages.lastIndexOf(lastUser));
+				save();
+				render();
+				send(lastUser.content);
+			});
+			b.appendChild(btn);
+		}
+		return b;
+	}
+
+	function setBusy(on) {
+		busy = on;
+		sendBtn.innerHTML = on ? ICON.stop : ICON.send;
+		sendBtn.setAttribute('aria-label', on ? 'Stop the reply' : 'Send message');
+		sendBtn.disabled = on ? false : !input.value.trim();
+	}
+
+	// ---------------------------------------------------------------- talking to /api/chat
+	function send(text) {
+		text = String(text || '').trim().slice(0, MAX_CHARS);
+		if (!text || busy) return;
+		var chips = body.querySelector('.hs-chat__chips');
+		if (chips) chips.remove();
+		input.value = '';
+		onInput();
+		var history = state.messages.filter(function (m) { return !m.error; }).slice(-12)
+			.map(function (m) { return { role: m.role, content: m.content }; });
+		state.messages.push({ role: 'user', content: text });
+		save();
+		row('user', esc(text));
+		var bubble = row('assistant', '<span class="hs-chat__typing" aria-label="Typing"><i></i><i></i><i></i></span>');
+		scrollDown(true);
+		setBusy(true);
+
+		controller = new AbortController();
+		var answer = '', frame = 0, gotFirst = false;
+		var timer = setTimeout(function () { if (!gotFirst && controller) controller.abort('timeout'); }, 30000);
+		var paint = function () {
+			frame = 0;
+			bubble.innerHTML = markdown(answer);
+			bubble.classList.add('is-streaming');
+			scrollDown(false);
+		};
+
+		fetch('/api/chat', {
+			method: 'POST',
+			headers: { 'content-type': 'application/json' },
+			body: JSON.stringify({ message: text, conversationId: state.id || undefined, page: location.pathname, history: history }),
+			signal: controller.signal
+		}).then(function (res) {
+			var type = res.headers.get('content-type') || '';
+			if (!res.ok || type.indexOf('text/event-stream') === -1) {
+				return res.json().catch(function () { return {}; }).then(function (data) {
+					if (data && data.conversationId) state.id = data.conversationId;
+					throw new Error(data && data.error ? data.error : 'Something went wrong. Please try again.');
+				});
+			}
+			var reader = res.body.getReader();
+			var decoder = new TextDecoder();
+			var buffer = '';
+			function pump() {
+				return reader.read().then(function (chunk) {
+					if (chunk.done) return;
+					buffer += decoder.decode(chunk.value, { stream: true });
+					var events = buffer.split('\n\n');
+					buffer = events.pop();
+					events.forEach(function (ev) {
+						if (ev.indexOf('data: ') !== 0) return;
+						var d;
+						try { d = JSON.parse(ev.slice(6)); } catch (e) { return; }
+						if (d.type === 'start' && d.conversationId) { state.id = d.conversationId; save(); }
+						else if (d.type === 'text') {
+							gotFirst = true;
+							answer += d.text;
+							if (!frame) frame = requestAnimationFrame(paint);
+						} else if (d.type === 'error') throw new Error(d.message || 'The reply was cut off. Please try again.');
+					});
+					return pump();
+				});
+			}
+			return pump();
+		}).then(function () {
+			finish(bubble, answer, null);
+		}).catch(function (err) {
+			var stopped = controller && controller.signal.aborted && controller.signal.reason !== 'timeout';
+			if (stopped && answer) return finish(bubble, answer + ' …', null);
+			var msg = stopped ? 'Stopped.'
+				: (controller && controller.signal.reason === 'timeout') ? 'This is taking too long. Please try again.'
+				: (err && err.message && !/fetch|network|load failed/i.test(err.message)) ? err.message
+				: "Couldn't connect. Please check your internet connection and try again.";
+			finish(bubble, answer, msg);
+		}).then(function () {
+			clearTimeout(timer);
+		});
+	}
+
+	function finish(bubble, answer, error) {
+		if (bubble.parentNode) bubble.parentNode.remove();
+		if (answer && answer.trim()) {
+			state.messages.push({ role: 'assistant', content: answer.trim() });
+			row('assistant', markdown(answer.trim()));
+		}
+		if (error) {
+			state.messages.push({ role: 'assistant', content: error, error: true });
+			errorRow(error, true);
+		}
+		save();
+		controller = null;
+		setBusy(false);
+		scrollDown(true);
+		if (window.matchMedia('(hover: hover)').matches) input.focus({ preventScroll: true });
+	}
+
+	function stop() {
+		if (controller) controller.abort('stop');
+	}
+
+	// ---------------------------------------------------------------- open / close
+	function open() {
+		if (!root) build();
+		if (!root.hidden) return;
+		lastFocus = document.activeElement;
+		root.hidden = false;
+		root.classList.remove('is-closing');
+		document.documentElement.classList.add('hs-chat-open');
+		if (fab) { fab.setAttribute('aria-expanded', 'true'); fab.classList.add('is-open'); }
+		state.open = true;
+		save();
+		scrollDown(true);
+		// don't pop the keyboard up on phones; do focus on desktop
+		if (window.matchMedia('(hover: hover)').matches) input.focus({ preventScroll: true });
+		else body.focus({ preventScroll: true });
+	}
+
+	function close() {
+		if (!root || root.hidden) return;
+		state.open = false;
+		save();
+		document.documentElement.classList.remove('hs-chat-open');
+		if (fab) { fab.setAttribute('aria-expanded', 'false'); fab.classList.remove('is-open'); }
+		var done = function () { root.hidden = true; root.classList.remove('is-closing'); };
+		if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) done();
+		else { root.classList.add('is-closing'); setTimeout(done, 160); }
+		(lastFocus && lastFocus.focus ? lastFocus : fab || document.body).focus({ preventScroll: true });
+	}
+
+	function restart() {
+		stop();
+		state = { id: null, messages: [], open: true };
+		save();
+		render();
+		input.value = '';
+		onInput();
+		if (window.matchMedia('(hover: hover)').matches) input.focus({ preventScroll: true });
+	}
+
+	window.hsChat = {
+		open: open,
+		close: close,
+		toggle: function () { (root && !root.hidden) ? close() : open(); },
+		init: function (opts) { if (opts && opts.open) open(); }
+	};
+})();
