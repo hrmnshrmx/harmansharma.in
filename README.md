@@ -127,15 +127,20 @@ It answers **only** about Harman, his work and this website.
 | Chat button + loader (~2 KB on every page) | `includes/footer.html` → run `python3 tools/build-includes.py` after editing |
 | Chat window (loads on first tap) | `css/chat-widget.css`, `js/chat-widget.js` (bump their `?v=` in `includes/footer.html` after editing) |
 | AI backend: `POST /api/chat` | `functions/api/chat.js` (Groq, free OpenRouter models as fallback) |
-| What it knows | `llms.txt`, `knowledge/assistant.md` (**your notes: edit any time**), `knowledge/site.md` (generated) |
+| What it knows | **the live pages** (every page in `sitemap.xml`, re-read every few minutes), `llms.txt`, `knowledge/assistant.md` (**your notes: edit any time**). Years of experience are calculated from the homepage counter's start date (`data-since`), so they update by themselves. `knowledge/site.md` is only a fallback copy. |
 | Saved chats | Cloudflare D1, read them at **admin.harmansharma.in → Chats** (repo `hrmnshrmx/admin`) |
 
 **Teach it something new:** write it in `knowledge/assistant.md` (plain sentences or bullets), commit and push.
-**After changing page text:** run `python3 tools/build-knowledge.py` and commit `knowledge/site.md`.
+**After changing page text:** nothing to do (new pages: add them to `sitemap.xml`). Optionally refresh the fallback copy with `python3 tools/build-knowledge.py`.
 `/knowledge/` and `/docs/` are not public (they answer 404).
 
 Cloudflare settings (Pages project → Settings): secret `GROQ_API_KEY` (optional `OPENROUTER_API_KEY`),
-D1 binding `CHATS_DB`, optional variable `CHAT_DAILY_LIMIT` (default 1500 visitor messages a day).
+D1 binding `CHATS_DB`, optional variable `CHAT_DAILY_LIMIT` (default 1500 visitor messages a day),
+optional `CHAT_MODELS` (override the AI model list, see `functions/api/chat.js`).
+
+**New-chat notifications** (optional, one per new conversation, with the first question and a link to it in the admin):
+- Telegram: secret `TELEGRAM_BOT_TOKEN` + variable `TELEGRAM_CHAT_ID`
+- Email: secret `RESEND_API_KEY` + variable `NOTIFY_EMAIL` (your Resend account's email address)
 
 ---
 
