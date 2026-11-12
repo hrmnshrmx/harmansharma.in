@@ -741,15 +741,15 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
      The chat window (css/chat-widget.css + js/chat-widget.js) loads on first use.
      After editing either file, update its ?v= below and run tools/build-includes.py. -->
 <button type="button" class="hs-chat-fab" id="hs-chat-fab" aria-label="Chat with Harman's Assistant" aria-haspopup="dialog" aria-expanded="false" aria-controls="hs-chat">
-  <svg class="hs-chat-fab__open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01" stroke-width="2.6"/></svg>
+  <svg class="hs-chat-fab__open" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M6 4h12a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-6.5l-4.3 3.4A.75.75 0 0 1 6 18.8V16a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3z"/><circle cx="8.25" cy="10" r="1.35" fill="#7a45ec"/><circle cx="12" cy="10" r="1.35" fill="#7a45ec"/><circle cx="15.75" cy="10" r="1.35" fill="#7a45ec"/></svg>
   <svg class="hs-chat-fab__close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
 </button>
 <style>
-.hs-chat-fab{position:fixed;right:24px;bottom:24px;z-index:9990;width:58px;height:58px;border:0;border-radius:50%;display:grid;place-items:center;color:#fff;cursor:pointer;background:linear-gradient(135deg,#8750f7,#6334d6);box-shadow:0 10px 28px rgba(135,80,247,.45),0 0 0 1px rgba(255,255,255,.08) inset;transition:transform .2s ease,box-shadow .2s ease;-webkit-tap-highlight-color:transparent}
-.hs-chat-fab:hover{transform:translateY(-2px) scale(1.04);box-shadow:0 14px 34px rgba(135,80,247,.55)}
+.hs-chat-fab{position:fixed;right:24px;bottom:24px;z-index:9990;width:58px;height:58px;border:0;border-radius:50%;display:grid;place-items:center;color:#fff;cursor:pointer;background:linear-gradient(135deg,#8750f7,#6334d6);box-shadow:0 6px 18px rgba(0,0,0,.35),0 2px 10px rgba(135,80,247,.4),0 0 0 1px rgba(255,255,255,.1) inset;transition:transform .2s ease,box-shadow .2s ease;-webkit-tap-highlight-color:transparent}
+.hs-chat-fab:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.4),0 4px 16px rgba(135,80,247,.5)}
 .hs-chat-fab:focus-visible{outline:3px solid #c7bfff;outline-offset:3px}
-.hs-chat-fab svg{width:26px;height:26px;grid-area:1/1;transition:opacity .18s,transform .18s}
-.hs-chat-fab__close{opacity:0;transform:rotate(-45deg) scale(.6)}
+.hs-chat-fab svg{width:28px;height:28px;grid-area:1/1;transition:opacity .18s,transform .18s}
+.hs-chat-fab__close{width:24px!important;height:24px!important;opacity:0;transform:rotate(-45deg) scale(.6)}
 .hs-chat-fab.is-open .hs-chat-fab__open{opacity:0;transform:rotate(45deg) scale(.6)}
 .hs-chat-fab.is-open .hs-chat-fab__close{opacity:1;transform:none}
 .hs-chat-fab.is-loading{cursor:progress}
@@ -777,7 +777,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 		css.href = '/css/chat-widget.css?v=9ece8d38';
 		document.head.appendChild(css);
 		var js = document.createElement('script');
-		js.src = '/js/chat-widget.js?v=91e079fc';
+		js.src = '/js/chat-widget.js?v=f9eb0411';
 		js.onload = function () {
 			fab.classList.remove('is-loading');
 			if (window.hsChat) window.hsChat.init({ open: wantOpen });

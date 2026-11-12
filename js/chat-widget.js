@@ -254,10 +254,18 @@
 		setBusy(true);
 
 		controller = new AbortController();
-		var answer = '', frame = 0, gotFirst = false;
+		var answer = '', frame = 0, gotFirst = false, ended = false;
+		// Stop any pending redraw, then show the final reply (without the typing cursor).
+		var end = function (text, error) {
+			ended = true;
+			if (frame) cancelAnimationFrame(frame);
+			frame = 0;
+			finish(bubble, text, error);
+		};
 		var timer = setTimeout(function () { if (!gotFirst && controller) controller.abort('timeout'); }, 30000);
 		var paint = function () {
 			frame = 0;
+			if (ended) return; // the reply already finished: don't bring the typing cursor back
 			bubble.innerHTML = markdown(answer);
 			bubble.classList.add('is-streaming');
 			scrollDown(false);
@@ -301,15 +309,15 @@
 			}
 			return pump();
 		}).then(function () {
-			finish(bubble, answer, null);
+			end(answer, null);
 		}).catch(function (err) {
 			var stopped = controller && controller.signal.aborted && controller.signal.reason !== 'timeout';
-			if (stopped && answer) return finish(bubble, answer + ' …', null);
+			if (stopped && answer) return end(answer + ' …', null);
 			var msg = stopped ? 'Stopped.'
 				: (controller && controller.signal.reason === 'timeout') ? 'This is taking too long. Please try again.'
 				: (err && err.message && !/fetch|network|load failed/i.test(err.message)) ? err.message
 				: "Couldn't connect. Please check your internet connection and try again.";
-			finish(bubble, answer, msg);
+			end(answer, msg);
 		}).then(function () {
 			clearTimeout(timer);
 		});
