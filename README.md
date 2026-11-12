@@ -139,10 +139,7 @@ Cloudflare settings (Pages project → Settings): secret `GROQ_API_KEY` (optiona
 D1 binding `CHATS_DB`, optional variable `CHAT_DAILY_LIMIT` (default 1500 visitor messages a day),
 optional `CHAT_MODELS` (override the AI model list, see `functions/api/chat.js`).
 
-**Notifications** (optional): one for each new conversation, and one for each visitor message in a chat you have taken over; with the message and a link to the chat in the admin.
-- Email: secret `RESEND_API_KEY` + variable `NOTIFY_EMAIL` (your Resend account's email address)
-- WhatsApp (CallMeBot, free, to your own number): variable `CALLMEBOT_PHONE` (e.g. +91…) + secret `CALLMEBOT_API_KEY`
-- Telegram: secret `TELEGRAM_BOT_TOKEN` + variable `TELEGRAM_CHAT_ID`
+**Email notifications** (optional): one for each new conversation, and one for each visitor message in a chat you have taken over, with the message and a link to the chat in the admin. Set secret `RESEND_API_KEY` + variable `NOTIFY_EMAIL` (your Resend account's email address).
 
 ---
 

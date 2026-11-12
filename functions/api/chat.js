@@ -18,7 +18,7 @@
  *   CHATS_DB            D1 binding (optional but needed to save chats)
  *   CHAT_DAILY_LIMIT    variable (optional, default 1500 visitor messages/day)
  *   CHAT_MODELS         variable (optional) override the model list, see DEFAULT_MODELS
- *   Notifications (optional, email / WhatsApp / Telegram): see notifyHarman()
+ *   RESEND_API_KEY + NOTIFY_EMAIL  (optional) email notifications, see notifyHarman()
  *
  * SQL: every query is a fixed statement with values passed through
  * .bind(), never built from visitor input, so SQL injection isn't possible.
@@ -242,52 +242,28 @@ async function saveUserMessage(db, c) {
 }
 
 // ---------------------------------------------------------------------------
-// Notifications for Harman (optional; set any of these in Cloudflare):
-//   Email (Resend): RESEND_API_KEY (secret) + NOTIFY_EMAIL (+ optional NOTIFY_FROM;
-//     the default sender only delivers to the email address of your Resend account)
-//   WhatsApp (CallMeBot, free, to your own number): CALLMEBOT_PHONE + CALLMEBOT_API_KEY (secret)
-//   Telegram: TELEGRAM_BOT_TOKEN (secret) + TELEGRAM_CHAT_ID
+// Email notifications for Harman (optional), sent with Resend:
+//   RESEND_API_KEY (secret) + NOTIFY_EMAIL (+ optional NOTIFY_FROM; the default
+//   sender only delivers to the email address of your Resend account).
 // Sent for each new conversation, and for each visitor message in a chat Harman
-// has taken over. Plain text only; a failed notification never affects the chat.
+// has taken over. Plain text only; a failed email never affects the chat.
 // ---------------------------------------------------------------------------
 async function notifyHarman(env, c, kind) {
+  if (!env.RESEND_API_KEY || !env.NOTIFY_EMAIL) return;
   const link = 'https://admin.harmansharma.in/#/chats/' + c.id;
   const where = [c.page === '/' ? 'Home page' : c.page, c.country, c.device].filter(Boolean).join(' · ');
   const title = kind === 'reply' ? 'New message in a chat you are handling' : 'New chat on harmansharma.in';
-  const body = title + '\n\n"' + c.text.slice(0, 500) + '"\n\n' + where + '\n' + link;
-  const jobs = [];
-  if (env.RESEND_API_KEY && env.NOTIFY_EMAIL) {
-    jobs.push(
-      fetch((env.RESEND_API_BASE || 'https://api.resend.com') + '/emails', {
-        method: 'POST',
-        headers: { authorization: 'Bearer ' + env.RESEND_API_KEY, 'content-type': 'application/json' },
-        body: JSON.stringify({
-          from: env.NOTIFY_FROM || "Harman's Assistant <onboarding@resend.dev>",
-          to: [env.NOTIFY_EMAIL],
-          subject: (kind === 'reply' ? 'Visitor replied: ' : 'New website chat: ') + c.text.replace(/\s+/g, ' ').slice(0, 70),
-          text: body,
-        }),
-      }),
-    );
-  }
-  if (env.CALLMEBOT_PHONE && env.CALLMEBOT_API_KEY) {
-    const q = new URLSearchParams({ phone: env.CALLMEBOT_PHONE, text: body, apikey: env.CALLMEBOT_API_KEY });
-    jobs.push(fetch((env.CALLMEBOT_API_BASE || 'https://api.callmebot.com') + '/whatsapp.php?' + q));
-  }
-  if (env.TELEGRAM_BOT_TOKEN && env.TELEGRAM_CHAT_ID) {
-    jobs.push(
-      fetch((env.TELEGRAM_API_BASE || 'https://api.telegram.org') + '/bot' + env.TELEGRAM_BOT_TOKEN + '/sendMessage', {
-        method: 'POST',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ chat_id: env.TELEGRAM_CHAT_ID, text: body, disable_web_page_preview: true }),
-      }),
-    );
-  }
-  const results = await Promise.allSettled(jobs);
-  for (const r of results) {
-    if (r.status === 'rejected') console.error('[api/chat] notification failed', r.reason && r.reason.message);
-    else if (!r.value.ok) console.error('[api/chat] notification failed', r.value.status);
-  }
+  const res = await fetch((env.RESEND_API_BASE || 'https://api.resend.com') + '/emails', {
+    method: 'POST',
+    headers: { authorization: 'Bearer ' + env.RESEND_API_KEY, 'content-type': 'application/json' },
+    body: JSON.stringify({
+      from: env.NOTIFY_FROM || "Harman's Assistant <onboarding@resend.dev>",
+      to: [env.NOTIFY_EMAIL],
+      subject: (kind === 'reply' ? 'Visitor replied: ' : 'New website chat: ') + c.text.replace(/\s+/g, ' ').slice(0, 70),
+      text: title + '\n\n"' + c.text.slice(0, 500) + '"\n\n' + where + '\n' + link,
+    }),
+  });
+  if (!res.ok) console.error('[api/chat] notification email failed', res.status);
 }
 
 async function saveAssistantMessage(db, id, text, model, page) {
