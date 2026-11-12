@@ -304,16 +304,27 @@ async function notifyHarman(env, c, kind) {
     return recordNotify(env, { ok: false, kind, error: 'Not set up: ' + missing.join(' and ') + ' missing in the Pages project settings (Production).' });
   }
   // Flood guard: if someone scripts hundreds of chats, stop emailing about new
-  // chats/leads after NOTIFY_DAILY_MAX in 24 hours (all chats are still saved in
-  // the admin). Replies in chats Harman is handling always notify.
+  // chats/leads after NOTIFY_DAILY_MAX emails in 24 hours (all chats are still
+  // saved in the admin). Replies in chats Harman is handling always notify.
   if (kind !== 'reply' && env.CHATS_DB) {
     const max = Number(env.NOTIFY_DAILY_MAX) || 60;
-    const row = await env.CHATS_DB
-      .prepare('SELECT COUNT(*) AS n FROM chat_conversations WHERE started_at > ?1')
-      .bind(Date.now() - 86400000)
-      .first()
-      .catch(() => null);
-    if (row && row.n > max) return;
+    const now = Date.now();
+    const row = await env.CHATS_DB.prepare("SELECT value FROM chat_meta WHERE key = 'notify_sent'").first().catch(() => null);
+    let sent = { since: now, n: 0 };
+    try { if (row) sent = JSON.parse(row.value); } catch { /* reset */ }
+    if (!(now - sent.since < 86400000)) sent = { since: now, n: 0 };
+    if (sent.n >= max) {
+      return recordNotify(env, { ok: false, kind, error: 'Skipped: ' + max + ' emails already sent in the last 24 hours (flood guard). Chats are still saved here.' });
+    }
+    sent.n += 1;
+    await env.CHATS_DB
+      .prepare(
+        `INSERT INTO chat_meta (key, value, updated_at) VALUES ('notify_sent', ?1, ?2)
+         ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at`,
+      )
+      .bind(JSON.stringify(sent), now)
+      .run()
+      .catch(() => {});
   }
   const link = 'https://admin.harmansharma.in/#/chats/' + c.id;
   const where = [c.page === '/' ? 'Home page' : c.page, c.country, c.device].filter(Boolean).join(' · ');
