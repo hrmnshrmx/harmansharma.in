@@ -18,7 +18,7 @@
  *   CHATS_DB            D1 binding (optional but needed to save chats)
  *   CHAT_DAILY_LIMIT    variable (optional, default 1500 visitor messages/day)
  *   CHAT_MODELS         variable (optional) override the model list, see DEFAULT_MODELS
- *   New-chat notifications (optional): see notifyNewChat()
+ *   Notifications (optional, email / WhatsApp / Telegram): see notifyHarman()
  *
  * SQL: every query is a fixed statement with values passed through
  * .bind(), never built from visitor input, so SQL injection isn't possible.
@@ -161,7 +161,8 @@ const SCHEMA = [
      country TEXT,
      device TEXT,
      message_count INTEGER NOT NULL DEFAULT 0,
-     first_message TEXT
+     first_message TEXT,
+     mode TEXT NOT NULL DEFAULT 'ai'
    )`,
   `CREATE TABLE IF NOT EXISTS chat_messages (
      id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -180,10 +181,16 @@ const SCHEMA = [
 let schemaReady = null;
 function ensureSchema(db) {
   if (!schemaReady) {
-    schemaReady = db.batch(SCHEMA.map((sql) => db.prepare(sql))).catch((err) => {
-      schemaReady = null; // retry next time
-      throw err;
-    });
+    schemaReady = db
+      .batch(SCHEMA.map((sql) => db.prepare(sql)))
+      // Databases created before human takeover existed get the "mode" column
+      // ('ai' = the assistant replies, 'human' = Harman replies from the admin).
+      // If it already exists this fails harmlessly.
+      .then(() => db.prepare("ALTER TABLE chat_conversations ADD COLUMN mode TEXT NOT NULL DEFAULT 'ai'").run().catch(() => {}))
+      .catch((err) => {
+        schemaReady = null; // retry next time
+        throw err;
+      });
   }
   return schemaReady;
 }
@@ -235,26 +242,20 @@ async function saveUserMessage(db, c) {
 }
 
 // ---------------------------------------------------------------------------
-// "New chat" notifications for Harman (optional; set either or both):
-//   Telegram: TELEGRAM_BOT_TOKEN (secret) + TELEGRAM_CHAT_ID
+// Notifications for Harman (optional; set any of these in Cloudflare):
 //   Email (Resend): RESEND_API_KEY (secret) + NOTIFY_EMAIL (+ optional NOTIFY_FROM;
 //     the default sender only delivers to the email address of your Resend account)
-// Plain text only; a failed notification never affects the chat.
+//   WhatsApp (CallMeBot, free, to your own number): CALLMEBOT_PHONE + CALLMEBOT_API_KEY (secret)
+//   Telegram: TELEGRAM_BOT_TOKEN (secret) + TELEGRAM_CHAT_ID
+// Sent for each new conversation, and for each visitor message in a chat Harman
+// has taken over. Plain text only; a failed notification never affects the chat.
 // ---------------------------------------------------------------------------
-async function notifyNewChat(env, c) {
+async function notifyHarman(env, c, kind) {
   const link = 'https://admin.harmansharma.in/#/chats/' + c.id;
   const where = [c.page === '/' ? 'Home page' : c.page, c.country, c.device].filter(Boolean).join(' · ');
-  const body = 'New chat on harmansharma.in\n\n"' + c.text.slice(0, 500) + '"\n\n' + where + '\n' + link;
+  const title = kind === 'reply' ? 'New message in a chat you are handling' : 'New chat on harmansharma.in';
+  const body = title + '\n\n"' + c.text.slice(0, 500) + '"\n\n' + where + '\n' + link;
   const jobs = [];
-  if (env.TELEGRAM_BOT_TOKEN && env.TELEGRAM_CHAT_ID) {
-    jobs.push(
-      fetch((env.TELEGRAM_API_BASE || 'https://api.telegram.org') + '/bot' + env.TELEGRAM_BOT_TOKEN + '/sendMessage', {
-        method: 'POST',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ chat_id: env.TELEGRAM_CHAT_ID, text: body, disable_web_page_preview: true }),
-      }),
-    );
-  }
   if (env.RESEND_API_KEY && env.NOTIFY_EMAIL) {
     jobs.push(
       fetch((env.RESEND_API_BASE || 'https://api.resend.com') + '/emails', {
@@ -263,9 +264,22 @@ async function notifyNewChat(env, c) {
         body: JSON.stringify({
           from: env.NOTIFY_FROM || "Harman's Assistant <onboarding@resend.dev>",
           to: [env.NOTIFY_EMAIL],
-          subject: 'New website chat: ' + c.text.replace(/\s+/g, ' ').slice(0, 70),
+          subject: (kind === 'reply' ? 'Visitor replied: ' : 'New website chat: ') + c.text.replace(/\s+/g, ' ').slice(0, 70),
           text: body,
         }),
+      }),
+    );
+  }
+  if (env.CALLMEBOT_PHONE && env.CALLMEBOT_API_KEY) {
+    const q = new URLSearchParams({ phone: env.CALLMEBOT_PHONE, text: body, apikey: env.CALLMEBOT_API_KEY });
+    jobs.push(fetch((env.CALLMEBOT_API_BASE || 'https://api.callmebot.com') + '/whatsapp.php?' + q));
+  }
+  if (env.TELEGRAM_BOT_TOKEN && env.TELEGRAM_CHAT_ID) {
+    jobs.push(
+      fetch((env.TELEGRAM_API_BASE || 'https://api.telegram.org') + '/bot' + env.TELEGRAM_BOT_TOKEN + '/sendMessage', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ chat_id: env.TELEGRAM_CHAT_ID, text: body, disable_web_page_preview: true }),
       }),
     );
   }
@@ -640,9 +654,27 @@ export async function onRequestPost(context) {
       if (!newConversation) {
         history = await loadHistory(db, conversationId);
         const row = await db
-          .prepare('SELECT message_count FROM chat_conversations WHERE id = ?1')
+          .prepare('SELECT message_count, mode FROM chat_conversations WHERE id = ?1')
           .bind(conversationId)
           .first();
+        if (row && row.mode === 'human') {
+          // Harman has taken over this chat: save the message, let him know, and
+          // don't let the AI answer. His replies reach the visitor via /api/chat-updates.
+          const info = {
+            id: conversationId,
+            text,
+            page,
+            country: (request.cf && request.cf.country) || '',
+            device: deviceLabel(request.headers.get('user-agent') || ''),
+          };
+          await saveUserMessage(db, info);
+          context.waitUntil(notifyHarman(env, info, 'reply').catch(() => {}));
+          const enc = new TextEncoder();
+          const ev = (o) => 'data: ' + JSON.stringify(o) + '\n\n';
+          return new Response(enc.encode(ev({ type: 'start', conversationId }) + ev({ type: 'human' }) + ev({ type: 'done' })), {
+            headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store' },
+          });
+        }
         if (row && row.message_count >= MAX_USER_MESSAGES_PER_CHAT * 2) {
           return json(
             { error: 'This chat has become quite long. Please start a new chat with the ↻ button, or contact Harman directly: https://harmansharma.in/contact/', code: 'chat_full' },
@@ -714,7 +746,7 @@ export async function onRequestPost(context) {
         country: (request.cf && request.cf.country) || '',
         device: deviceLabel(request.headers.get('user-agent') || ''),
       };
-      if (await saveUserMessage(db, info)) context.waitUntil(notifyNewChat(env, info).catch(() => {}));
+      if (await saveUserMessage(db, info)) context.waitUntil(notifyHarman(env, info, 'new').catch(() => {}));
     } catch (err) {
       console.error('[api/chat] could not save the message', err && err.message);
     }

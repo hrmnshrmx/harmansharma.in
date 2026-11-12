@@ -544,6 +544,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 .hs-chat-fab.is-open .hs-chat-fab__open{opacity:0;transform:rotate(45deg) scale(.6)}
 .hs-chat-fab.is-open .hs-chat-fab__close{opacity:1;transform:none}
 .hs-chat-fab.is-loading{cursor:progress}
+.hs-chat-fab.has-unread::before{content:"";position:absolute;top:1px;right:1px;width:14px;height:14px;border-radius:50%;background:#ff4d6d;box-shadow:0 0 0 2px #0f0715}
 .hs-chat-fab.is-loading::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid transparent;border-top-color:#c7bfff;animation:hs-fab-spin .8s linear infinite}
 @keyframes hs-fab-spin{to{transform:rotate(360deg)}}
 .progress-wrap{right:30px;bottom:96px}
@@ -565,10 +566,10 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 		if (open) fab.classList.add('is-loading');
 		var css = document.createElement('link');
 		css.rel = 'stylesheet';
-		css.href = '/css/chat-widget.css?v=0b19ab23';
+		css.href = '/css/chat-widget.css?v=a99492cb';
 		document.head.appendChild(css);
 		var js = document.createElement('script');
-		js.src = '/js/chat-widget.js?v=7b1e2a81';
+		js.src = '/js/chat-widget.js?v=b20facd2';
 		js.onload = function () {
 			fab.classList.remove('is-loading');
 			if (window.hsChat) window.hsChat.init({ open: wantOpen });
@@ -582,9 +583,12 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 	});
 	try {
 		var saved = JSON.parse(localStorage.getItem('hs-chat') || 'null');
-		if (saved && saved.open) {
-			if (document.readyState === 'complete') load(true);
-			else window.addEventListener('load', function () { load(true); });
+		// Reopen the chat if it was open; or, if Harman has taken this visitor's chat
+		// over, load it quietly so his replies can show up (dot on the button).
+		if (saved && (saved.open || saved.mode === 'human')) {
+			var go = function () { load(!!saved.open); };
+			if (document.readyState === 'complete') go();
+			else window.addEventListener('load', go);
 		}
 	} catch (e) { /* ignore */ }
 })();

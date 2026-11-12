@@ -129,6 +129,7 @@ It answers **only** about Harman, his work and this website.
 | AI backend: `POST /api/chat` | `functions/api/chat.js` (Groq, free OpenRouter models as fallback) |
 | What it knows | **the live pages** (every page in `sitemap.xml`, re-read every few minutes), `llms.txt`, `knowledge/assistant.md` (**your notes: edit any time**). Years of experience are calculated from the homepage counter's start date (`data-since`), so they update by themselves. `knowledge/site.md` is only a fallback copy. |
 | Saved chats | Cloudflare D1, read them at **admin.harmansharma.in → Chats** (repo `hrmnshrmx/admin`) |
+| Replying as Harman | In the admin, *Take over* a chat: the AI pauses there and your replies reach the visitor's window via `GET /api/chat-updates` (`functions/api/chat-updates.js`) |
 
 **Teach it something new:** write it in `knowledge/assistant.md` (plain sentences or bullets), commit and push.
 **After changing page text:** nothing to do (new pages: add them to `sitemap.xml`). Optionally refresh the fallback copy with `python3 tools/build-knowledge.py`.
@@ -138,9 +139,10 @@ Cloudflare settings (Pages project → Settings): secret `GROQ_API_KEY` (optiona
 D1 binding `CHATS_DB`, optional variable `CHAT_DAILY_LIMIT` (default 1500 visitor messages a day),
 optional `CHAT_MODELS` (override the AI model list, see `functions/api/chat.js`).
 
-**New-chat notifications** (optional, one per new conversation, with the first question and a link to it in the admin):
-- Telegram: secret `TELEGRAM_BOT_TOKEN` + variable `TELEGRAM_CHAT_ID`
+**Notifications** (optional): one for each new conversation, and one for each visitor message in a chat you have taken over; with the message and a link to the chat in the admin.
 - Email: secret `RESEND_API_KEY` + variable `NOTIFY_EMAIL` (your Resend account's email address)
+- WhatsApp (CallMeBot, free, to your own number): variable `CALLMEBOT_PHONE` (e.g. +91…) + secret `CALLMEBOT_API_KEY`
+- Telegram: secret `TELEGRAM_BOT_TOKEN` + variable `TELEGRAM_CHAT_ID`
 
 ---
 
