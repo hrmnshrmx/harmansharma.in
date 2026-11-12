@@ -55,7 +55,10 @@
 	}
 	function link(url, text) {
 		var internal = isInternal(url.replace(/&amp;/g, '&'));
-		return '<a href="' + url + '"' + (internal ? ' data-internal' : ' target="_blank" rel="noopener noreferrer nofollow"') + '>' + text + '</a>';
+		// Links to this site become relative ("/contact/"), so they also stay on
+		// preview/test addresses of the site.
+		var href = internal ? (url.replace(/^https?:\/\/(www\.)?harmansharma\.in/i, '').replace(location.origin, '') || '/') : url;
+		return '<a href="' + href + '"' + (internal ? ' data-internal' : ' target="_blank" rel="noopener noreferrer nofollow"') + '>' + text + '</a>';
 	}
 	function inline(s) { // s is already HTML-escaped
 		var links = [];
@@ -112,7 +115,7 @@
 			'<div class="hs-chat__head">' +
 				'<img class="hs-chat__avatar" src="' + AVATAR + '" alt="" width="40" height="40">' +
 				'<div class="hs-chat__who"><p class="hs-chat__name">' + esc(NAME) + '</p>' +
-				'<div class="hs-chat__status"><span class="hs-chat__dot" aria-hidden="true"></span>Online · Ask about Harman\'s work</div></div>' +
+				'<div class="hs-chat__status"><span class="hs-chat__dot" aria-hidden="true"></span>Online · Replies in seconds</div></div>' +
 				'<button type="button" class="hs-chat__icon-btn" data-act="restart" aria-label="Start a new chat" title="New chat">' + ICON.restart + '</button>' +
 				'<button type="button" class="hs-chat__icon-btn" data-act="close" aria-label="Close chat" title="Close">' + ICON.close + '</button>' +
 			'</div>' +
@@ -313,10 +316,13 @@
 	}
 
 	function finish(bubble, answer, error) {
-		if (bubble.parentNode) bubble.parentNode.remove();
 		if (answer && answer.trim()) {
+			// Keep the same bubble (no re-animation/flicker), just show the final text.
 			state.messages.push({ role: 'assistant', content: answer.trim() });
-			row('assistant', markdown(answer.trim()));
+			bubble.innerHTML = markdown(answer.trim());
+			bubble.classList.remove('is-streaming');
+		} else if (bubble.parentNode) {
+			bubble.parentNode.remove(); // typing dots only: replace with the error below
 		}
 		if (error) {
 			state.messages.push({ role: 'assistant', content: error, error: true });
