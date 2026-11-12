@@ -1,0 +1,4 @@
+# Local tooling (Cloudflare wrangler, npm) - never commit
+.wrangler/
+node_modules/
+.dev.vars

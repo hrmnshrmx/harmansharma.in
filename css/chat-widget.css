@@ -16,11 +16,11 @@
 
 	position: fixed;
 	right: 24px;
-	bottom: 96px;
+	bottom: 24px; /* the round chat button hides while the window is open, so use its space too */
 	z-index: 2147483000; /* above the music player, greeting popup etc. (only the loading screen is higher) */
 	width: 384px;
-	height: min(620px, calc(100vh - 128px));
-	height: min(620px, calc(100dvh - 128px));
+	height: min(700px, calc(100vh - 48px));
+	height: min(700px, calc(100dvh - 48px));
 	display: flex;
 	flex-direction: column;
 	background: var(--c-bg);
@@ -31,7 +31,7 @@
 	font-family: var(--hs-ff-body, "Sora", sans-serif);
 	font-size: 14.5px;
 	line-height: 1.55;
-	transform-origin: calc(100% - 28px) calc(100% + 40px);
+	transform-origin: calc(100% - 28px) calc(100% - 28px); /* grows from where the round button sits */
 	animation: hs-chat-in 0.22s cubic-bezier(0.2, 0.9, 0.3, 1.15);
 }
 .hs-chat[hidden] { display: none; }
@@ -182,6 +182,7 @@
 
 /* suggestion chips */
 .hs-chat__chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 2px 0 4px 36px; }
+.hs-chat__chips::before { content: 'Try asking'; flex-basis: 100%; font-size: 11.5px; color: var(--c-muted); margin-bottom: -2px; }
 .hs-chat__chip {
 	border: 1px solid var(--c-border);
 	background: rgba(135, 80, 247, 0.1);
@@ -193,6 +194,7 @@
 	border-radius: 999px;
 	cursor: pointer;
 	text-align: left;
+	white-space: nowrap;
 	transition: background-color 0.15s, border-color 0.15s, transform 0.15s;
 }
 .hs-chat__chip:hover { background: rgba(135, 80, 247, 0.25); border-color: var(--c-user-1); transform: translateY(-1px); }
@@ -288,8 +290,9 @@
 	.hs-chat__head { padding-top: calc(12px + env(safe-area-inset-top)); }
 	.hs-chat__bubble { max-width: 86%; }
 	html.hs-chat-open, html.hs-chat-open body { overflow: hidden !important; }
-	html.hs-chat-open .hs-chat-fab { display: none !important; }
 }
+/* While the chat is open, its own header has the close (✕) button: hide the round button. */
+html.hs-chat-open .hs-chat-fab { opacity: 0; visibility: hidden; transform: scale(0.6); }
 
 @media (prefers-reduced-motion: reduce) {
 	.hs-chat, .hs-chat.is-closing, .hs-chat__bubble, .hs-chat__typing i, .hs-chat__bubble.is-streaming > :last-child::after { animation: none !important; }

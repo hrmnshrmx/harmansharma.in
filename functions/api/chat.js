@@ -17,6 +17,7 @@
  *   OPENROUTER_API_KEY  secret   (optional fallback)
  *   CHATS_DB            D1 binding (optional but needed to save chats)
  *   CHAT_DAILY_LIMIT    variable (optional, default 1500 visitor messages/day)
+ *   CHAT_MODELS         variable (optional) override the model list, see DEFAULT_MODELS
  *
  * SQL: every query is a fixed statement with values passed through
  * .bind(), never built from visitor input, so SQL injection isn't possible.
@@ -40,20 +41,31 @@ const PROVIDERS = {
 };
 
 // Tried in order; a model that just failed is "cooled down" and tried last.
-// Each Groq model has its own free per-minute limit, so several Groq models
-// come first; free OpenRouter models are the last resort (if its key is set).
-const MODELS = [
+// Checked against the providers' own lists (Nov 2026): Groq's free key can use
+// the two gpt-oss models; the rest are current free OpenRouter models.
+// Providers rename/retire models often: set the CHAT_MODELS variable in
+// Cloudflare to override this list without a code change, e.g.
+//   groq:openai/gpt-oss-120b, openrouter:google/gemma-4-31b-it:free
+const DEFAULT_MODELS = [
   { id: 'openai/gpt-oss-120b', provider: 'groq' },
-  { id: 'llama-3.3-70b-versatile', provider: 'groq' },
   { id: 'openai/gpt-oss-20b', provider: 'groq' },
-  { id: 'meta-llama/llama-4-scout-17b-16e-instruct', provider: 'groq' },
-  { id: 'llama-3.1-8b-instant', provider: 'groq' },
-  { id: 'nvidia/nemotron-3-super-120b-a12b:free', provider: 'openrouter' },
-  { id: 'openai/gpt-oss-20b:free', provider: 'openrouter' },
   { id: 'google/gemma-4-31b-it:free', provider: 'openrouter' },
-  { id: 'z-ai/glm-5.2:free', provider: 'openrouter' },
-  { id: 'nvidia/nemotron-nano-9b-v2:free', provider: 'openrouter' },
+  { id: 'nvidia/nemotron-3.5-lightning:free', provider: 'openrouter' },
+  { id: 'google/gemma-4-26b-a4b-it:free', provider: 'openrouter' },
+  { id: 'nvidia/nemotron-3.5-super-vl:free', provider: 'openrouter' },
+  { id: 'baidu/ernie-5.5-flash-preview:free', provider: 'openrouter' },
+  { id: 'nvidia/nemotron-3-ultra-550b-a55b:free', provider: 'openrouter' },
 ];
+
+function modelList(env) {
+  const custom = String(env.CHAT_MODELS || '')
+    .split(',')
+    .map((x) => x.trim())
+    .map((x) => /^(groq|openrouter):(.+)$/.exec(x))
+    .filter(Boolean)
+    .map((m) => ({ provider: m[1], id: m[2].trim() }));
+  return custom.length ? custom : DEFAULT_MODELS;
+}
 
 const MAX_MESSAGE_CHARS = 1000;        // one visitor message
 const MAX_HISTORY_MESSAGES = 16;       // earlier turns sent to the AI
@@ -460,7 +472,7 @@ export async function onRequestPost(context) {
   const newConversation = !(typeof body.conversationId === 'string' && UUID_RE.test(body.conversationId));
   const conversationId = newConversation ? crypto.randomUUID() : body.conversationId;
 
-  const pool = MODELS.filter((m) => PROVIDERS[m.provider].key(env));
+  const pool = modelList(env).filter((m) => PROVIDERS[m.provider].key(env));
   if (!pool.length) return json({ error: BUSY_MESSAGE, code: 'not_configured' }, 503);
 
   const db = env.CHATS_DB || null;
@@ -483,13 +495,6 @@ export async function onRequestPost(context) {
           );
         }
       }
-      await saveUserMessage(db, {
-        id: conversationId,
-        text,
-        page,
-        country: (request.cf && request.cf.country) || '',
-        device: deviceLabel(request.headers.get('user-agent') || ''),
-      });
     } catch (err) {
       console.error('[api/chat] database error', err && err.message);
       // Keep chatting even if saving fails; fall back to the history the browser sent.
@@ -534,16 +539,29 @@ export async function onRequestPost(context) {
       break;
     }
     // 429 = busy (rest 90s); 400/404 = model unknown or retired (skip it for 10 min).
-    const rest = attempt.status === 429 ? 90_000 : attempt.status === 400 || attempt.status === 404 ? 600_000 : 15_000;
+    const rest = attempt.status === 429 ? 60_000 : attempt.status === 400 || attempt.status === 404 ? 600_000 : 15_000;
     cooldown[m.provider + m.id] = Date.now() + rest;
     tried.push(m.provider + ' ' + attempt.status);
     console.error('[api/chat] model failed', m.provider, m.id, attempt.status);
   }
   if (!model) {
-    if (db) {
-      context.waitUntil(saveAssistantMessage(db, conversationId, BUSY_MESSAGE, 'none', page).catch(() => {}));
-    }
+    // Nothing is saved for an attempt no model accepted, so a retry isn't recorded twice.
     return json({ error: BUSY_MESSAGE, code: 'busy', conversationId, tried }, 503);
+  }
+
+  // A model accepted the question: save it now (the reply is saved when it finishes).
+  if (db) {
+    try {
+      await saveUserMessage(db, {
+        id: conversationId,
+        text,
+        page,
+        country: (request.cf && request.cf.country) || '',
+        device: deviceLabel(request.headers.get('user-agent') || ''),
+      });
+    } catch (err) {
+      console.error('[api/chat] could not save the message', err && err.message);
+    }
   }
 
   // Stream to the browser as simple SSE events:

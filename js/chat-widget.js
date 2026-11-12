@@ -15,12 +15,26 @@
 	var AVATAR = '/images/chat-avatar.webp?v=a551debc';
 	var NAME = "Harman's Assistant";
 	var GREETING = "Hello! I am Harman Sharma's personal assistant. How can I help you today?";
+	// Suggested questions: a short label on the chip, the full question is sent.
+	// Four random ones are shown each time a new chat starts.
 	var SUGGESTIONS = [
-		'What services does Harman offer?',
-		'How much does a website cost?',
-		'Show me his recent projects',
-		'How can I hire Harman?'
+		['💼 Services', 'What services does Harman offer?'],
+		['💰 Website cost', 'How much does a website cost?'],
+		['🗂️ Recent projects', 'Show me his recent projects'],
+		['🤝 Hire Harman', 'How can I hire Harman?'],
+		['🛍️ Shopify stores', 'Does Harman build Shopify stores?'],
+		['⭐ Experience', 'How much experience does Harman have?'],
+		['⏱️ Timelines', 'How long does it take to build a website?'],
+		['🛠️ Maintenance', 'Does Harman offer maintenance and support after launch?']
 	];
+	function pickSuggestions(n) {
+		var pool = SUGGESTIONS.slice();
+		for (var i = pool.length - 1; i > 0; i--) {
+			var j = Math.floor(Math.random() * (i + 1));
+			var t = pool[i]; pool[i] = pool[j]; pool[j] = t;
+		}
+		return pool.slice(0, n);
+	}
 	var ICON = {
 		restart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>',
 		close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
@@ -155,7 +169,7 @@
 			var a = e.target.closest('a[data-internal]');
 			if (a) { state.open = true; save(); } // keep the chat open on the next page
 			var chip = e.target.closest('.hs-chat__chip');
-			if (chip && !busy) send(chip.textContent);
+			if (chip && !busy) send(chip.getAttribute('data-q') || chip.textContent);
 		});
 		render();
 	}
@@ -198,10 +212,13 @@
 		});
 		if (!state.messages.length) {
 			var chips = el('div', 'hs-chat__chips');
-			SUGGESTIONS.forEach(function (q) {
+			pickSuggestions(4).forEach(function (q) {
 				var c = el('button', 'hs-chat__chip');
 				c.type = 'button';
-				c.textContent = q;
+				c.textContent = q[0];
+				c.setAttribute('data-q', q[1]);
+				c.setAttribute('aria-label', q[1]);
+				c.title = q[1];
 				chips.appendChild(c);
 			});
 			body.appendChild(chips);
@@ -271,7 +288,10 @@
 			scrollDown(false);
 		};
 
-		fetch('/api/chat', {
+		// If every AI model is briefly busy, wait a moment and ask once more before
+		// showing the "busy" message (free per-minute limits usually clear quickly).
+		var run = function (retried) {
+		return fetch('/api/chat', {
 			method: 'POST',
 			headers: { 'content-type': 'application/json' },
 			body: JSON.stringify({ message: text, conversationId: state.id || undefined, page: location.pathname, history: history }),
@@ -281,7 +301,9 @@
 			if (!res.ok || type.indexOf('text/event-stream') === -1) {
 				return res.json().catch(function () { return {}; }).then(function (data) {
 					if (data && data.conversationId) state.id = data.conversationId;
-					throw new Error(data && data.error ? data.error : 'Something went wrong. Please try again.');
+					var e = new Error(data && data.error ? data.error : 'Something went wrong. Please try again.');
+					e.code = data && data.code;
+					throw e;
 				});
 			}
 			var reader = res.body.getReader();
@@ -311,6 +333,12 @@
 		}).then(function () {
 			end(answer, null);
 		}).catch(function (err) {
+			if (!retried && err && err.code === 'busy' && controller && !controller.signal.aborted) {
+				return new Promise(function (resolve) { setTimeout(resolve, 4000); }).then(function () {
+					if (controller && !controller.signal.aborted) return run(true);
+					end(answer, 'Stopped.');
+				});
+			}
 			var stopped = controller && controller.signal.aborted && controller.signal.reason !== 'timeout';
 			if (stopped && answer) return end(answer + ' …', null);
 			var msg = stopped ? 'Stopped.'
@@ -318,7 +346,9 @@
 				: (err && err.message && !/fetch|network|load failed/i.test(err.message)) ? err.message
 				: "Couldn't connect. Please check your internet connection and try again.";
 			end(answer, msg);
-		}).then(function () {
+		});
+		};
+		run(false).then(function () {
 			clearTimeout(timer);
 		});
 	}
