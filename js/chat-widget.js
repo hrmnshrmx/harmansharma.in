@@ -168,7 +168,7 @@
 		statusEl = root.querySelector('.hs-chat__status');
 		setStatus();
 
-		root.querySelector('[data-act="close"]').addEventListener('click', close);
+		root.querySelector('[data-act="close"]').addEventListener('click', function () { if (window.hsHaptic) window.hsHaptic(); close(); });
 		root.querySelector('[data-act="restart"]').addEventListener('click', restart);
 		form.addEventListener('submit', function (e) {
 			e.preventDefault();

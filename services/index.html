@@ -1039,7 +1039,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 		css.href = '/css/chat-widget.css?v=a99492cb';
 		document.head.appendChild(css);
 		var js = document.createElement('script');
-		js.src = '/js/chat-widget.js?v=d8df3552';
+		js.src = '/js/chat-widget.js?v=81d9aa41';
 		js.onload = function () {
 			fab.classList.remove('is-loading');
 			if (window.hsChat) window.hsChat.init({ open: wantOpen });
@@ -1047,7 +1047,25 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 		js.onerror = function () { started = false; fab.classList.remove('is-loading'); };
 		document.head.appendChild(js);
 	}
-	fab.addEventListener('click', function () { load(true); });
+	// A light tap on the phone when the chat opens or closes. Android: vibrate.
+	// iPhone (iOS 18+): Safari gives a system tap when a hidden switch is toggled.
+	// Only ever runs inside the visitor's own tap; desktops simply do nothing.
+	var tick;
+	window.hsHaptic = function () {
+		try {
+			if (!window.matchMedia('(pointer: coarse)').matches) return;
+			if (navigator.vibrate) { navigator.vibrate(12); return; }
+			if (!tick) {
+				tick = document.createElement('label');
+				tick.setAttribute('aria-hidden', 'true');
+				tick.style.cssText = 'position:fixed;left:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none';
+				tick.innerHTML = '<input type="checkbox" switch tabindex="-1">';
+				document.body.appendChild(tick);
+			}
+			tick.click();
+		} catch (e) { /* no haptics: fine */ }
+	};
+	fab.addEventListener('click', function () { window.hsHaptic(); load(true); });
 	['pointerenter', 'touchstart', 'focus'].forEach(function (e) {
 		fab.addEventListener(e, function () { load(false); }, { once: true, passive: true });
 	});
