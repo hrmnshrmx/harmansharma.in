@@ -76,7 +76,7 @@ const PER_MINUTE_LIMIT = 12;           // per visitor (best effort, per server i
 const DEFAULT_DAILY_LIMIT = 1500;      // all visitors together
 const SITE_CONTEXT_CHARS = 5000;       // site text sent per question (keeps each request small)
 const KNOWLEDGE_TTL_MS = 5 * 60 * 1000;
-const MAX_OUTPUT_TOKENS = 500;
+const MAX_OUTPUT_TOKENS = 900; // includes the model's own thinking on some models; replies are asked to stay short
 
 const BUSY_MESSAGE =
   "Sorry, I'm a bit busy right now. Please try again in a minute, or reach Harman directly through the contact page: https://harmansharma.in/contact/";
@@ -548,7 +548,7 @@ function systemPrompt(k, siteText) {
     '5. Be warm, helpful and brief: usually 1-4 short sentences, or a short bullet list for lists of items. Use simple Markdown (bold, bullet lists, links) only when it helps. No tables, no headings.',
     "6. Reply in the visitor's language (for example Hindi, Punjabi or Hinglish if they write that way).",
     '7. When someone wants to hire Harman or get a quote, point them to https://harmansharma.in/contact/ (and mention prices are starting prices if you quote any).',
-    '8. Prices: use the PRICE LIST. Always quote the exact package name with its own price exactly as written; never mix packages. For visitors outside India, give the "outside India" (USD) price. Never convert currencies yourself: if no USD price is listed for something, say Harman will quote it in USD on request.',
+    '8. Prices: use the PRICE LIST. Always quote the exact package name with its own price exactly as written; never mix packages. List at most the 6 most relevant prices and link https://harmansharma.in/services/ for the full list. If they ask for something that is an add-on (logo, extra page, language version, domain/hosting setup, WhatsApp integration), quote that add-on by name and price. For visitors outside India, give the "outside India" (USD) price. Never convert currencies yourself: if no USD price is listed for something, say Harman will quote it in USD on request.',
     '9. Never write out a phone number (the website deliberately hides it). For WhatsApp, give the link as [Chat on WhatsApp](link) if a WhatsApp link is listed in LIVE FACTS; otherwise point to the contact page. Email: contact@harmansharma.in.',
     "10. If the visitor writes Hindi or Punjabi in English letters (Hinglish), reply the same way in English letters, not in Devanagari or Gurmukhi script.",
     '11. If asked how Harman compares with agencies or freelancers, do not criticise or compare anyone else; instead explain what working with Harman directly offers, using only the KNOWLEDGE (e.g. direct contact with the developer, fixed free quotes, support after launch).',
