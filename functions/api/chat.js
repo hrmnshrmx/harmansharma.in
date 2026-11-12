@@ -40,8 +40,14 @@ const PROVIDERS = {
 };
 
 // Tried in order; a model that just failed is "cooled down" and tried last.
+// Each Groq model has its own free per-minute limit, so several Groq models
+// come first; free OpenRouter models are the last resort (if its key is set).
 const MODELS = [
   { id: 'openai/gpt-oss-120b', provider: 'groq' },
+  { id: 'llama-3.3-70b-versatile', provider: 'groq' },
+  { id: 'openai/gpt-oss-20b', provider: 'groq' },
+  { id: 'meta-llama/llama-4-scout-17b-16e-instruct', provider: 'groq' },
+  { id: 'llama-3.1-8b-instant', provider: 'groq' },
   { id: 'nvidia/nemotron-3-super-120b-a12b:free', provider: 'openrouter' },
   { id: 'openai/gpt-oss-20b:free', provider: 'openrouter' },
   { id: 'google/gemma-4-31b-it:free', provider: 'openrouter' },
@@ -55,9 +61,9 @@ const HISTORY_CHAR_BUDGET = 8000;
 const MAX_USER_MESSAGES_PER_CHAT = 60; // per conversation
 const PER_MINUTE_LIMIT = 12;           // per visitor (best effort, per server instance)
 const DEFAULT_DAILY_LIMIT = 1500;      // all visitors together
-const SITE_CONTEXT_CHARS = 9000;       // site text sent per question
+const SITE_CONTEXT_CHARS = 5000;       // site text sent per question (keeps each request small)
 const KNOWLEDGE_TTL_MS = 5 * 60 * 1000;
-const MAX_OUTPUT_TOKENS = 700;
+const MAX_OUTPUT_TOKENS = 500;
 
 const BUSY_MESSAGE =
   "Sorry, I'm a bit busy right now. Please try again in a minute, or reach Harman directly through the contact page: https://harmansharma.in/contact/";
@@ -519,6 +525,7 @@ export async function onRequestPost(context) {
   const ordered = [...pool.filter((m) => !cooling(m)), ...pool.filter(cooling)];
   let attempt = null;
   let model = null;
+  const tried = [];
   for (const m of ordered) {
     attempt = await tryModel(env, m, messages, request.signal);
     if (attempt.ok) {
@@ -526,14 +533,17 @@ export async function onRequestPost(context) {
       delete cooldown[m.provider + m.id];
       break;
     }
-    cooldown[m.provider + m.id] = Date.now() + (attempt.status === 429 ? 90_000 : 15_000);
+    // 429 = busy (rest 90s); 400/404 = model unknown or retired (skip it for 10 min).
+    const rest = attempt.status === 429 ? 90_000 : attempt.status === 400 || attempt.status === 404 ? 600_000 : 15_000;
+    cooldown[m.provider + m.id] = Date.now() + rest;
+    tried.push(m.provider + ' ' + attempt.status);
     console.error('[api/chat] model failed', m.provider, m.id, attempt.status);
   }
   if (!model) {
     if (db) {
       context.waitUntil(saveAssistantMessage(db, conversationId, BUSY_MESSAGE, 'none', page).catch(() => {}));
     }
-    return json({ error: BUSY_MESSAGE, code: 'busy', conversationId }, 503);
+    return json({ error: BUSY_MESSAGE, code: 'busy', conversationId, tried }, 503);
   }
 
   // Stream to the browser as simple SSE events:
