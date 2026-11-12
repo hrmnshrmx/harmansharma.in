@@ -12,7 +12,7 @@
 
 	var STORE = 'hs-chat';
 	var MAX_CHARS = 1000;
-	var AVATAR = '/images/chat-avatar.webp';
+	var AVATAR = '/images/chat-avatar.webp?v=a551debc';
 	var NAME = "Harman's Assistant";
 	var GREETING = "Hello! I am Harman Sharma's personal assistant. How can I help you today?";
 	var SUGGESTIONS = [
