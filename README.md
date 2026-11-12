@@ -45,9 +45,11 @@ A modern, fast, and SEO-friendly personal portfolio website showcasing my work, 
 ├── css/
 ├── js/
 ├── images/
+├── functions/          (Cloudflare Pages Functions: /api/…)
 ├── includes/
 │   ├── header.html
 │   └── footer.html
+├── knowledge/          (what the chat assistant knows; not public)
 ├── index.html
 ├── sitemap.xml
 ├── robots.txt
@@ -112,6 +114,28 @@ node tools/critical-css.mjs
 ```
 
 Commit the updated pages and `css/bundles/`.
+
+---
+
+## 💬 Chat assistant ("Harman's Assistant")
+
+The chat button on every page is our own lightweight assistant (it replaced Botpress).
+It answers **only** about Harman, his work and this website.
+
+| Part | Where |
+|---|---|
+| Chat button + loader (~2 KB on every page) | `includes/footer.html` → run `python3 tools/build-includes.py` after editing |
+| Chat window (loads on first tap) | `css/chat-widget.css`, `js/chat-widget.js` (bump their `?v=` in `includes/footer.html` after editing) |
+| AI backend: `POST /api/chat` | `functions/api/chat.js` (Groq, free OpenRouter models as fallback) |
+| What it knows | `llms.txt`, `knowledge/assistant.md` (**your notes: edit any time**), `knowledge/site.md` (generated) |
+| Saved chats | Cloudflare D1, read them at **admin.harmansharma.in → Chats** (repo `hrmnshrmx/admin`) |
+
+**Teach it something new:** write it in `knowledge/assistant.md` (plain sentences or bullets), commit and push.
+**After changing page text:** run `python3 tools/build-knowledge.py` and commit `knowledge/site.md`.
+`/knowledge/` and `/docs/` are not public (they answer 404).
+
+Cloudflare settings (Pages project → Settings): secret `GROQ_API_KEY` (optional `OPENROUTER_API_KEY`),
+D1 binding `CHATS_DB`, optional variable `CHAT_DAILY_LIMIT` (default 1500 visitor messages a day).
 
 ---
 

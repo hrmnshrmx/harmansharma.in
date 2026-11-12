@@ -1,9 +1,10 @@
-# Chat assistant: plan (agreed, not built yet)
+# Chat assistant: plan and status
 
 Replace the Botpress chat widget with our own lightweight assistant, and show
 every conversation in the admin dashboard (admin.harmansharma.in).
 
-Status: **scope agreed with Harman; do not build until he says go.**
+Status: **built** (website branch `ccr-16fb738a-jce74i`, admin branch `chats-page`); tested locally;
+Cloudflare D1 + keys set up by Harman on 2026-11-12. Next: test the preview, then merge to `main`.
 Last updated: 2026-11-12.
 
 ---
