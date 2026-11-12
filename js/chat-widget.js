@@ -27,13 +27,30 @@
 		'How long does a website take?',
 		'Does he offer support after launch?'
 	];
-	function pickSuggestions(n) {
-		var pool = SUGGESTIONS.slice();
+	// Questions that fit the page the visitor is on (two of these + one general).
+	var PAGE_SUGGESTIONS = [
+		[/^\/services/, ['How much does a website cost?', 'What are the prices in USD?', 'What is in the Business website package?', 'Does he offer maintenance plans?', 'How do payments work?']],
+		[/^\/(creations|lab)/, ['Can I see his projects?', 'Has he built online stores?', 'Which technologies does he use?', 'Can he build something similar for me?']],
+		[/^\/apps/, ['Does he build Android apps?', 'Can he build an app for my business?', 'Which apps has he made?']],
+		[/^\/contact/, ['How can I hire Harman?', 'How quickly does he reply?', 'Can I get a free quote?', 'Does he work with clients abroad?']],
+		[/^\/about/, ['How experienced is Harman?', 'Where has he worked?', 'What are his main skills?']]
+	];
+	function shuffled(list) {
+		var pool = list.slice();
 		for (var i = pool.length - 1; i > 0; i--) {
 			var j = Math.floor(Math.random() * (i + 1));
 			var t = pool[i]; pool[i] = pool[j]; pool[j] = t;
 		}
-		return pool.slice(0, n);
+		return pool;
+	}
+	function pickSuggestions(n) {
+		var page = [];
+		PAGE_SUGGESTIONS.forEach(function (p) { if (p[0].test(location.pathname)) page = p[1]; });
+		var picked = shuffled(page).slice(0, page.length ? n - 1 : 0);
+		shuffled(SUGGESTIONS).forEach(function (q) {
+			if (picked.length < n && picked.indexOf(q) === -1) picked.push(q);
+		});
+		return picked;
 	}
 	var ICON = {
 		restart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>',
