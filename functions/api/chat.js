@@ -179,6 +179,8 @@ const SCHEMA = [
   'CREATE INDEX IF NOT EXISTS idx_chat_messages_conversation ON chat_messages(conversation_id, id)',
   'CREATE INDEX IF NOT EXISTS idx_chat_messages_created ON chat_messages(created_at)',
   'CREATE INDEX IF NOT EXISTS idx_chat_conversations_updated ON chat_conversations(updated_at)',
+  // Small key/value table: the result of the last notification email, shown in the admin.
+  'CREATE TABLE IF NOT EXISTS chat_meta (key TEXT PRIMARY KEY, value TEXT NOT NULL, updated_at INTEGER NOT NULL)',
 ];
 
 let schemaReady = null;
@@ -282,8 +284,25 @@ async function saveUserMessage(db, c) {
 // Sent for each new conversation, and for each visitor message in a chat Harman
 // has taken over. Plain text only; a failed email never affects the chat.
 // ---------------------------------------------------------------------------
+// Remembers how the last email attempt went, so the admin can show it
+// (never the key or address themselves).
+async function recordNotify(env, result) {
+  if (!env.CHATS_DB) return;
+  await env.CHATS_DB
+    .prepare(
+      `INSERT INTO chat_meta (key, value, updated_at) VALUES ('notify', ?1, ?2)
+       ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at`,
+    )
+    .bind(JSON.stringify(result), Date.now())
+    .run()
+    .catch(() => {});
+}
+
 async function notifyHarman(env, c, kind) {
-  if (!env.RESEND_API_KEY || !env.NOTIFY_EMAIL) return;
+  if (!env.RESEND_API_KEY || !env.NOTIFY_EMAIL) {
+    const missing = ['RESEND_API_KEY', 'NOTIFY_EMAIL'].filter((k) => !env[k]);
+    return recordNotify(env, { ok: false, kind, error: 'Not set up: ' + missing.join(' and ') + ' missing in the Pages project settings (Production).' });
+  }
   // Flood guard: if someone scripts hundreds of chats, stop emailing about new
   // chats/leads after NOTIFY_DAILY_MAX in 24 hours (all chats are still saved in
   // the admin). Replies in chats Harman is handling always notify.
@@ -312,7 +331,14 @@ async function notifyHarman(env, c, kind) {
       text: title + '\n\n"' + c.text.slice(0, 500) + '"\n\n' + where + '\n' + link,
     }),
   });
-  if (!res.ok) console.error('[api/chat] notification email failed', res.status);
+  if (res.ok) return recordNotify(env, { ok: true, kind });
+  let detail = '';
+  try {
+    const j = await res.json();
+    detail = String((j && (j.message || j.error || j.name)) || '').slice(0, 300);
+  } catch { /* not JSON */ }
+  console.error('[api/chat] notification email failed', res.status, detail);
+  await recordNotify(env, { ok: false, kind, status: res.status, error: 'Resend refused the email (' + res.status + ')' + (detail ? ': ' + detail : '') });
 }
 
 async function saveAssistantMessage(db, id, text, model, page) {
@@ -742,7 +768,7 @@ export async function onRequestPost(context) {
           await saveUserMessage(db, info);
           const lead = await saveLead(db, conversationId, text).catch(() => null);
           if (lead) info.contact = [lead.email, lead.phone].filter(Boolean).join(', ');
-          context.waitUntil(notifyHarman(env, info, lead ? 'lead' : 'reply').catch(() => {}));
+          context.waitUntil(notifyHarman(env, info, lead ? 'lead' : 'reply').catch((e) => recordNotify(env, { ok: false, error: 'Could not reach Resend: ' + String(e && e.message).slice(0, 200) })));
           const enc = new TextEncoder();
           const ev = (o) => 'data: ' + JSON.stringify(o) + '\n\n';
           return new Response(enc.encode(ev({ type: 'start', conversationId }) + ev({ type: 'human' }) + ev({ type: 'done' })), {
@@ -823,7 +849,7 @@ export async function onRequestPost(context) {
       const isNew = await saveUserMessage(db, info);
       const lead = await saveLead(db, conversationId, text).catch(() => null);
       if (lead) info.contact = [lead.email, lead.phone].filter(Boolean).join(', ');
-      if (isNew || lead) context.waitUntil(notifyHarman(env, info, lead ? 'lead' : 'new').catch(() => {}));
+      if (isNew || lead) context.waitUntil(notifyHarman(env, info, lead ? 'lead' : 'new').catch((e) => recordNotify(env, { ok: false, error: 'Could not reach Resend: ' + String(e && e.message).slice(0, 200) })));
     } catch (err) {
       console.error('[api/chat] could not save the message', err && err.message);
     }
