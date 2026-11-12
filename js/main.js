@@ -35,17 +35,17 @@
 		const lenis = new Lenis({ lerp: 0.085, smoothWheel: true, wheelMultiplier: 1 });
 
 		if (window.ScrollTrigger) lenis.on("scroll", ScrollTrigger.update);
-		gsap.ticker.add(time => {
-			lenis.raf(time * 1000);
-		});
-		gsap.ticker.lagSmoothing(0);
+		(function raf(time) {
+			lenis.raf(time);
+			requestAnimationFrame(raf);
+		})(performance.now());
 	}
 
 	var windowSize = $(window).width();
 
 	$(window).on("load resize", function () {
-		if (windowSize > 991) {
-			// Stacking Cards Js
+		if (windowSize > 991 && window.gsap && window.ScrollTrigger) {
+			// Stacking Cards Js (needs gsap.min.js + ScrollTrigger.min.js on the page)
 			const cards = document.querySelectorAll(".stack-item");
 			const stickySpace = document.querySelector(".stack-offset");
 			const animation = gsap.timeline();
@@ -372,39 +372,44 @@
 		}).init();
 
 		// Preloader Js
+		// The exit animation, in plain JS (it used to need the 71 KB GSAP library). Same
+		// steps and timings as before; every step uses GSAP's default ease (power1.out),
+		// which is what the old code ended up with.
 		const svg = document.getElementById("preloaderSvg");
 		const svgText = document.querySelector(
 			".hero-section .intro_text svg text"
 		);
-		const tl = gsap.timeline({
-			onComplete: startStrokeAnimation,
-		});
-		const curve = "M0 502S175 272 500 272s500 230 500 230V0H0Z";
-		const flat = "M0 2S175 1 500 1s500 1 500 1V0H0Z";
-
-		tl.to(".preloader-heading .load-text , .preloader-heading .cont", {
-			duration: 0.1,
-			y: -100,
-			opacity: 0,
-		});
-		tl.to(svg, {
-			duration: 0.12,
-			attr: { d: curve },
-			ease: "power2.easeIn",
-		}).to(svg, {
-			duration: 0.12,
-			attr: { d: flat },
-			ease: "power2.easeOut",
-		});
-		tl.to(".preloader", {
-			duration: 0.16,
-			y: -1500,
-			ease: "power2.easeIn",
-		});
-		tl.to(".preloader", {
-			duration: 0,
-			zIndex: -1,
-			display: "none",
+		const pre = document.querySelector(".preloader");
+		const ease = (t) => 1 - (1 - t) * (1 - t);
+		const nums = (d) => d.match(/-?\d*\.?\d+/g).map(Number);
+		const pathD = (n) => "M" + n[0] + " " + n[1] + "S" + n[2] + " " + n[3] + " " + n[4] + " " + n[5] +
+			"s" + n[6] + " " + n[7] + " " + n[8] + " " + n[9] + "V" + n[10] + "H" + n[11] + "Z";
+		const curve = nums("M0 502S175 272 500 272s500 230 500 230V0H0Z");
+		const flat = nums("M0 2S175 1 500 1s500 1 500 1V0H0Z");
+		const startD = svg ? nums(svg.getAttribute("d")) : null;
+		const heading = Array.prototype.slice.call(document.querySelectorAll(".preloader-heading .load-text, .preloader-heading .cont"));
+		const headingOpacity = heading.map((el) => parseFloat(getComputedStyle(el).opacity) || 1);
+		const lerpD = (from, to, e) => pathD(from.map((v, i) => v + (to[i] - v) * e));
+		// One clock, steps back to back exactly like the old GSAP timeline:
+		// text 0-100ms, curve 100-220ms, flatten 220-340ms, slide up 340-500ms.
+		const seg = (t, a, b) => ease(Math.min(1, Math.max(0, (t - a) / (b - a))));
+		let t0 = null;
+		requestAnimationFrame(function frame(now) {
+			if (t0 === null) t0 = now;
+			const t = now - t0;
+			const e1 = seg(t, 0, 100);
+			heading.forEach((el, i) => {
+				el.style.transform = "translate(0px, " + (-100 * e1) + "px)";
+				el.style.opacity = headingOpacity[i] * (1 - e1);
+			});
+			if (svg && t >= 100) svg.setAttribute("d", t < 220 ? lerpD(startD, curve, seg(t, 100, 220)) : lerpD(curve, flat, seg(t, 220, 340)));
+			if (pre && t >= 340) pre.style.transform = "translate(0px, " + (-1500 * seg(t, 340, 500)) + "px)";
+			if (t < 500) return requestAnimationFrame(frame);
+			if (pre) {
+				pre.style.zIndex = -1;
+				pre.style.display = "none";
+			}
+			startStrokeAnimation();
 		});
 
 		function startStrokeAnimation() {

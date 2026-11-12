@@ -486,7 +486,7 @@ function initHireButton() {
 		}
 	}
 	function kick() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
-	update();
+	kick(); // first measure on the next frame, not mid-load (avoids a forced layout)
 	window.addEventListener("scroll", kick, { passive: true });
 	window.addEventListener("resize", kick);
 })();
@@ -558,7 +558,7 @@ function initHireButton() {
 		});
 	}
 	function kick() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
-	update();
+	kick(); // first measure on the next frame, not mid-load (avoids a forced layout)
 	window.addEventListener("scroll", kick, { passive: true });
 	window.addEventListener("resize", kick);
 })();
