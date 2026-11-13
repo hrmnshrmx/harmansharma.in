@@ -305,7 +305,6 @@
 		state.messages.push({ role: 'user', content: text });
 		touch();
 		save();
-		askNotifyPermission();
 		row('user', esc(text));
 		var bubble = row('assistant', '<span class="hs-chat__typing" aria-label="Typing"><i></i><i></i><i></i></span>');
 		scrollDown(true);
@@ -402,9 +401,8 @@
 			bubble.innerHTML = markdown(answer.trim());
 			bubble.classList.remove('is-streaming');
 			touch();
-			if (root.hidden) notify(answer.trim(), NAME); // closed while the reply was being written
-			else if (document.visibilityState === 'hidden') chime();
-			systemNotify(answer.trim(), NAME); // visitor switched to another tab or app meanwhile
+			if (root.hidden) notify(answer.trim(), NAME); // closed while the reply was being written (beeps too)
+			else alertNew();
 		} else if (bubble.parentNode) {
 			bubble.parentNode.remove(); // typing dots only: replace with the error below
 		}
@@ -481,7 +479,21 @@
 		state.preview = { from: from, text: shortText(text) };
 		save();
 		showUnread(true);
+		alertNew();
+	}
+	// Every new message: a short beep plus a little buzz on phones.
+	function alertNew() {
 		chime();
+		buzz();
+	}
+	// Android: a double vibration. iPhone has no vibration for web pages, so it
+	// falls back to the site's own tap (hsHaptic), which works where Safari allows.
+	function buzz() {
+		try {
+			if (!window.matchMedia('(pointer: coarse)').matches) return;
+			if (navigator.vibrate) navigator.vibrate([40, 60, 40]);
+			else if (window.hsHaptic) window.hsHaptic();
+		} catch (e) { /* no haptics: fine */ }
 	}
 	function markRead() {
 		state.unread = 0;
@@ -535,66 +547,52 @@
 		clearTimeout(previewTimer);
 		previewTimer = setTimeout(hidePreview, 15000);
 	}
-	// System notifications (the browser's own pop-up, shown even when the visitor
-	// is on another tab or app). Permission is asked once, when the visitor sends
-	// their first message (browsers only allow asking after a click/tap). Shown
-	// only while this tab is hidden; on the page itself the alerts above are enough.
-	var NOTIFY_ASKED = 'hs-chat-notify-asked';
-	function canSystemNotify() {
-		return 'Notification' in window && window.isSecureContext;
-	}
-	function askNotifyPermission() {
-		if (!canSystemNotify() || Notification.permission !== 'default') return;
-		try { if (localStorage.getItem(NOTIFY_ASKED)) return; localStorage.setItem(NOTIFY_ASKED, '1'); } catch (e) { /* ask anyway */ }
-		try {
-			var p = Notification.requestPermission();
-			if (p && p.catch) p.catch(function () {});
-		} catch (e) { /* old browsers: no notifications */ }
-	}
-	function systemNotify(text, from) {
-		if (!canSystemNotify() || Notification.permission !== 'granted') return;
-		if (document.visibilityState !== 'hidden') return;
-		try {
-			// Same tag: a newer message replaces the older pop-up instead of stacking,
-			// and several open tabs of the site show it only once.
-			var n = new Notification(from, {
-				body: shortText(text),
-				icon: AVATAR,
-				badge: AVATAR,
-				tag: 'hs-chat',
-				renotify: true,
-				lang: 'en'
-			});
-			n.onclick = function () {
-				try { window.focus(); } catch (e) {}
-				open();
-				n.close();
-			};
-		} catch (e) { /* e.g. Android Chrome only allows these from a service worker: the alerts above still show */ }
-	}
 	function hidePreview() {
 		clearTimeout(previewTimer);
 		if (previewEl) { previewEl.hidden = true; previewEl.classList.remove('is-in'); }
 	}
-	// Two soft notes (Web Audio, no file). Browsers only allow sound after the
-	// visitor has interacted with the page; otherwise this silently does nothing.
+	// Modern notification sound: a soft two-note "ding" (bell-like tone with a
+	// quick pop at the start and a smooth fade), made with Web Audio, no file.
+	// Browsers only allow sound after the visitor has tapped/clicked the page, so
+	// the sound is unlocked on their first tap; before that it stays silent.
+	function audioCtx() {
+		var Ctx = window.AudioContext || window.webkitAudioContext;
+		if (!Ctx) return null;
+		audio = audio || new Ctx();
+		if (audio.state === 'suspended') audio.resume();
+		return audio;
+	}
+	['pointerdown', 'keydown', 'touchend'].forEach(function (e) {
+		document.addEventListener(e, function unlock() {
+			try { if (audioCtx() && audio.state === 'running') document.removeEventListener(e, unlock, true); } catch (x) {}
+		}, true);
+	});
 	function chime() {
 		try {
-			var Ctx = window.AudioContext || window.webkitAudioContext;
-			if (!Ctx) return;
-			audio = audio || new Ctx();
-			if (audio.state === 'suspended') audio.resume();
-			if (audio.state !== 'running') return;
-			var t = audio.currentTime;
-			[[880, 0], [1318.5, 0.11]].forEach(function (n) {
-				var o = audio.createOscillator(), g = audio.createGain();
-				o.type = 'sine';
-				o.frequency.value = n[0];
-				g.gain.setValueAtTime(0.0001, t + n[1]);
-				g.gain.exponentialRampToValueAtTime(0.08, t + n[1] + 0.02);
-				g.gain.exponentialRampToValueAtTime(0.0001, t + n[1] + 0.35);
-				o.connect(g); g.connect(audio.destination);
-				o.start(t + n[1]); o.stop(t + n[1] + 0.4);
+			var ctx = audioCtx();
+			if (!ctx || ctx.state !== 'running') return;
+			var t = ctx.currentTime + 0.01;
+			var out = ctx.createGain();
+			out.gain.value = 0.22;
+			var lp = ctx.createBiquadFilter();
+			lp.type = 'lowpass';
+			lp.frequency.value = 5000;
+			out.connect(lp); lp.connect(ctx.destination);
+			// [start, pitch]: a rising fifth, like a phone's message tone
+			[[0, 987.77], [0.12, 1479.98]].forEach(function (n) {
+				var at = t + n[0];
+				// bell: fundamental + soft overtones that fade faster
+				[[1, 1, 0.9], [2, 0.25, 0.35], [3, 0.08, 0.2]].forEach(function (h) {
+					var o = ctx.createOscillator(), g = ctx.createGain();
+					o.type = 'sine';
+					o.frequency.setValueAtTime(n[1] * h[0] * 1.03, at); // tiny pitch drop = "pop"
+					o.frequency.exponentialRampToValueAtTime(n[1] * h[0], at + 0.03);
+					g.gain.setValueAtTime(0.0001, at);
+					g.gain.exponentialRampToValueAtTime(h[1], at + 0.006);
+					g.gain.exponentialRampToValueAtTime(0.0001, at + h[2]);
+					o.connect(g); g.connect(out);
+					o.start(at); o.stop(at + h[2] + 0.05);
+				});
 			});
 		} catch (e) { /* no sound: fine */ }
 	}
@@ -643,8 +641,7 @@
 						scrollDown(false);
 					}
 					if (!isOpen) notify(m.content, 'Harman');
-					else if (document.visibilityState === 'hidden') chime();
-					systemNotify(m.content, 'Harman');
+					else alertNew();
 				});
 				save();
 			})
