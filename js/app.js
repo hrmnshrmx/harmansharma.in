@@ -440,6 +440,18 @@ function initHireButton() {
     });
 }
 
+// Hero animations (big "HI" outline, spinning photo border, typing cursor) loop forever.
+// While the hero is off-screen they are paused (html.hs-hero-off, see index.html), so
+// they don't cost a layout/repaint on every frame of scrolling further down the page.
+// They resume just before the hero comes back into view.
+(function () {
+	var hero = document.querySelector(".hero-section");
+	if (!hero || !("IntersectionObserver" in window)) return;
+	new IntersectionObserver(function (entries) {
+		document.documentElement.classList.toggle("hs-hero-off", !entries[entries.length - 1].isIntersecting);
+	}, { rootMargin: "150px 0px" }).observe(hero);
+})();
+
 // Scroll progress line (see .hs-scroll-progress in enhancements.css).
 // Browsers with CSS scroll-driven animations animate it natively; others get
 // this fallback, which eases toward the target every frame so it never jumps.
