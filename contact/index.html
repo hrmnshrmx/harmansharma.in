@@ -457,15 +457,16 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 <link rel="stylesheet" href="/css/bundles/772983cb05.css" data-sources="/css/animate.purged.min.css?v=f423ca16 /css/bootstrap.purged.min.css /css/hs-icons.css?v=edc1e9ad /css/nice-select.css /css/backToTop.css?v=f928d258 /css/owl.carousel.min.css /css/odometer-theme-default.css /css/magnific-popup.css /css/main.purged.min.css?v=61beb5d6 /css/light-mode.css?v=6a6cd442 /css/enhancements.css?v=4d3ed6f4 /css/meanmenu.css /css/responsive.purged.min.css?v=ce391862 /css/spacing.css?ver=1.0.0">
 <!-- STYLESHEETS:END -->
 						 <script>
-						 /* reCAPTCHA is a fixed 304px wide; shrink it to fit narrow phones. */
+						 /* reCAPTCHA is a fixed 304x78px; shrink it to fit narrow phones. Its space is
+						    kept from the start, so nothing moves when it loads (only once the form is used). */
 						 (function () {
-							var box = document.currentScript.previousElementSibling;
+							var box = document.currentScript.parentNode.querySelector('.g-recaptcha');
 							function fit() {
 								var w = box.parentNode.clientWidth - parseFloat(getComputedStyle(box.parentNode).paddingLeft) - parseFloat(getComputedStyle(box.parentNode).paddingRight);
 								var s = Math.min(1, w / 304);
 								box.style.transform = s < 1 ? 'scale(' + s + ')' : '';
 								box.style.transformOrigin = '0 0';
-								box.style.height = s < 1 ? Math.ceil(78 * s) + 'px' : '';
+								box.style.height = Math.ceil(78 * s) + 'px';
 							}
 							fit();
 							window.addEventListener('resize', fit);
@@ -738,7 +739,8 @@ function scrollToContact() {
 </script>
 	
 
-<!-- reCAPTCHA (contact form checkbox) loads only when the form is about to come into view or is used -->
+<!-- reCAPTCHA (contact form checkbox, ~390 KB of Google code) loads only when the form is used:
+     pointer over / touching it, or a field getting focus. Its box already has its space. -->
 	<script>
 	(function () {
 		var form = document.getElementById('contact-form');
@@ -753,14 +755,11 @@ function scrollToContact() {
 			s.defer = true;
 			document.body.appendChild(s);
 		}
-		form.addEventListener('focusin', load, { once: true });
-		form.addEventListener('pointerenter', load, { once: true });
-		if ('IntersectionObserver' in window) {
-			var io = new IntersectionObserver(function (entries) {
-				if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); load(); }
-			}, { rootMargin: '800px 0px' });
-			io.observe(form);
-		} else { load(); }
+		['focusin', 'pointerenter', 'pointerdown', 'touchstart'].forEach(function (e) {
+			form.addEventListener(e, load, { once: true, passive: true });
+		});
+		// Browser autofill can fill the fields without focusing them; load before sending then.
+		form.addEventListener('input', load, { once: true });
 	})();
 	</script>
 	
