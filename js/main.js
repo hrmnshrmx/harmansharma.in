@@ -382,6 +382,9 @@
 		}).init();
 
 		// Preloader Js
+		// The exit animation now runs from a small script in the footer (includes/footer.html),
+		// so it doesn't wait for jQuery and this file to download. This is only the backup.
+		if (window.hsIntro) { window.hsIntro(); return; }
 		// The exit animation, in plain JS (it used to need the 71 KB GSAP library). Same
 		// steps and timings as before; every step uses GSAP's default ease (power1.out),
 		// which is what the old code ended up with.

@@ -536,6 +536,65 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 	} catch (e) { /* ignore */ }
 })();
 </script>
+<script>
+/* Lifts the loading screen as soon as this page's fonts are in (at the latest once the
+   page has been read), instead of waiting for jQuery and main.js to download first.
+   Same steps and timings as before: text 0-100ms, curve 100-220ms, flatten 220-340ms,
+   slide up 340-500ms (power1.out). main.js calls window.hsIntro() too, as a backup. */
+(function () {
+	var d = document.documentElement, started = false;
+	function start() {
+		if (started) return;
+		started = true;
+		d.classList.add('hs-intro');
+		var svg = document.getElementById('preloaderSvg');
+		var svgText = document.querySelector('.hero-section .intro_text svg text');
+		var pre = document.querySelector('.preloader');
+		var ease = function (t) { return 1 - (1 - t) * (1 - t); };
+		var nums = function (s) { return s.match(/-?\d*\.?\d+/g).map(Number); };
+		var pathD = function (n) {
+			return 'M' + n[0] + ' ' + n[1] + 'S' + n[2] + ' ' + n[3] + ' ' + n[4] + ' ' + n[5] +
+				's' + n[6] + ' ' + n[7] + ' ' + n[8] + ' ' + n[9] + 'V' + n[10] + 'H' + n[11] + 'Z';
+		};
+		var curve = nums('M0 502S175 272 500 272s500 230 500 230V0H0Z');
+		var flat = nums('M0 2S175 1 500 1s500 1 500 1V0H0Z');
+		var startD = svg ? nums(svg.getAttribute('d')) : null;
+		var heading = Array.prototype.slice.call(document.querySelectorAll('.preloader-heading .load-text, .preloader-heading .cont'));
+		var headingOpacity = heading.map(function (el) { return parseFloat(getComputedStyle(el).opacity) || 1; });
+		var lerpD = function (from, to, e) { return pathD(from.map(function (v, i) { return v + (to[i] - v) * e; })); };
+		var seg = function (t, a, b) { return ease(Math.min(1, Math.max(0, (t - a) / (b - a)))); };
+		var t0 = null;
+		requestAnimationFrame(function frame(now) {
+			if (t0 === null) t0 = now;
+			var t = now - t0, e1 = seg(t, 0, 100);
+			heading.forEach(function (el, i) {
+				el.style.transform = 'translate(0px, ' + (-100 * e1) + 'px)';
+				el.style.opacity = headingOpacity[i] * (1 - e1);
+			});
+			if (svg && t >= 100) svg.setAttribute('d', t < 220 ? lerpD(startD, curve, seg(t, 100, 220)) : lerpD(curve, flat, seg(t, 220, 340)));
+			if (pre && t >= 340) pre.style.transform = 'translate(0px, ' + (-1500 * seg(t, 340, 500)) + 'px)';
+			if (t < 500) return requestAnimationFrame(frame);
+			if (pre) { pre.style.zIndex = -1; pre.style.display = 'none'; }
+			if (svgText) {
+				svgText.classList.add('animate-stroke');
+				if (svgText.ownerSVGElement) svgText.ownerSVGElement.classList.add('is-on');
+			}
+		});
+	}
+	window.hsIntro = start;
+	document.addEventListener('DOMContentLoaded', start); // never later than before
+	if (window.hsHeroReady) {
+		// Home page: its script in <head> adds .hs-intro once the hero's fonts and typing line are ready.
+		if (d.classList.contains('hs-intro')) start();
+		else new MutationObserver(function (m, o) {
+			if (d.classList.contains('hs-intro')) { o.disconnect(); start(); }
+		}).observe(d, { attributes: true, attributeFilter: ['class'] });
+	} else if (document.fonts && document.fonts.load) {
+		// Other pages: wait for the main text font (preloaded in <head>), so text doesn't swap fonts after.
+		document.fonts.load('400 1em Sora', 'Hi').then(start, start);
+	} else start();
+})();
+</script>
 <!-- FOOTER:END -->
 
  
@@ -575,7 +634,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
    <script src="/js/wow.min.js" defer></script>
    <script src="/js/lenis.min.js" defer></script>
    <script src="/js/meanmenu.js" defer></script>
-   <script src="/js/main.js?v=f1d02cf9" defer></script>
+   <script src="/js/main.js?v=d3682565" defer></script>
    <script src="/js/app.js?v=1f2553da" defer></script>
 
 <script>
