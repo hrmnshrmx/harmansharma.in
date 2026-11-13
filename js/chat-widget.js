@@ -404,12 +404,6 @@
 			if (root.hidden) notify(answer.trim(), NAME); // closed while the reply was being written
 		} else if (bubble.parentNode) {
 			bubble.parentNode.remove(); // typing dots only: replace with the error below
-			// Harman is replying personally (the AI stays quiet): say the message got through.
-			if (!error && state.mode === 'human') {
-				var old = body.querySelector('.hs-chat__sys');
-				if (old) old.remove();
-				body.appendChild(el('div', 'hs-chat__sys', 'Sent · Harman will reply here. You can close this window, you\'ll see a badge when he does.'));
-			}
 		}
 		if (error) {
 			state.messages.push({ role: 'assistant', content: error, error: true });
@@ -605,8 +599,6 @@
 					if (root) {
 						var chips = body.querySelector('.hs-chat__chips');
 						if (chips) chips.remove();
-						var sys = body.querySelector('.hs-chat__sys');
-						if (sys) sys.remove();
 						harmanRow(m.content);
 						scrollDown(false);
 					}
