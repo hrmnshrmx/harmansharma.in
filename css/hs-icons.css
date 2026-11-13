@@ -15,6 +15,7 @@
       url("../fonts/hs-icons.woff") format("woff"),
       url("../fonts/hs-icons.ttf") format("truetype"),
       url("../images/hs-icons.svg#hs-icons") format("svg");
+   font-display: swap;
 }
 
 i[class^="flaticon-"]:before,
