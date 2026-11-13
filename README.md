@@ -139,7 +139,7 @@ Cloudflare settings (Pages project → Settings): secret `GROQ_API_KEY` (optiona
 D1 binding `CHATS_DB`, optional variable `CHAT_DAILY_LIMIT` (default 1500 visitor messages a day),
 optional `CHAT_MODELS` (override the AI model list, see `functions/api/chat.js`).
 
-**Email notifications** (optional): one for each new conversation, and one for each visitor message in a chat you have taken over, with the message and a link to the chat in the admin. Set secret `RESEND_API_KEY` + variable `NOTIFY_EMAIL` (your Resend account's email address).
+**Email notifications** (optional): one for each new conversation and one for each new lead (a visitor leaving an email or phone number), with the message and a link to the chat in the admin. Set secret `RESEND_API_KEY` + variable `NOTIFY_EMAIL` (your Resend account's email address).
 
 ---
 

@@ -281,8 +281,9 @@ async function saveUserMessage(db, c) {
 // Email notifications for Harman (optional), sent with Resend:
 //   RESEND_API_KEY (secret) + NOTIFY_EMAIL (+ optional NOTIFY_FROM; the default
 //   sender only delivers to the email address of your Resend account).
-// Sent for each new conversation, and for each visitor message in a chat Harman
-// has taken over. Plain text only; a failed email never affects the chat.
+// Sent for each new conversation and for each new lead (contact details), not
+// for ordinary messages in a chat Harman has taken over.
+// Plain text only; a failed email never affects the chat.
 // ---------------------------------------------------------------------------
 // Remembers how the last email attempt went, so the admin can show it
 // (never the key or address themselves).
@@ -305,8 +306,8 @@ async function notifyHarman(env, c, kind) {
   }
   // Flood guard: if someone scripts hundreds of chats, stop emailing about new
   // chats/leads after NOTIFY_DAILY_MAX emails in 24 hours (all chats are still
-  // saved in the admin). Replies in chats Harman is handling always notify.
-  if (kind !== 'reply' && env.CHATS_DB) {
+  // saved in the admin).
+  if (env.CHATS_DB) {
     const max = Number(env.NOTIFY_DAILY_MAX) || 60;
     const now = Date.now();
     const row = await env.CHATS_DB.prepare("SELECT value FROM chat_meta WHERE key = 'notify_sent'").first().catch(() => null);
@@ -330,7 +331,6 @@ async function notifyHarman(env, c, kind) {
   const where = [c.page === '/' ? 'Home page' : c.page, c.country, c.device].filter(Boolean).join(' · ');
   const title =
     kind === 'lead' ? 'New lead: a visitor left contact details' + (c.contact ? ' (' + c.contact + ')' : '')
-    : kind === 'reply' ? 'New message in a chat you are handling'
     : 'New chat on harmansharma.in';
   const res = await fetch((env.RESEND_API_BASE || 'https://api.resend.com') + '/emails', {
     method: 'POST',
@@ -338,7 +338,7 @@ async function notifyHarman(env, c, kind) {
     body: JSON.stringify({
       from: env.NOTIFY_FROM || "Harman's Assistant <onboarding@resend.dev>",
       to: [env.NOTIFY_EMAIL],
-      subject: (kind === 'lead' ? 'New lead: ' : kind === 'reply' ? 'Visitor replied: ' : 'New website chat: ') + c.text.replace(/\s+/g, ' ').slice(0, 70),
+      subject: (kind === 'lead' ? 'New lead: ' : 'New website chat: ') + c.text.replace(/\s+/g, ' ').slice(0, 70),
       text: title + '\n\n"' + c.text.slice(0, 500) + '"\n\n' + where + '\n' + link,
     }),
   });
@@ -767,8 +767,10 @@ export async function onRequestPost(context) {
           .bind(conversationId)
           .first();
         if (row && row.mode === 'human') {
-          // Harman has taken over this chat: save the message, let him know, and
-          // don't let the AI answer. His replies reach the visitor via /api/chat-updates.
+          // Harman has taken over this chat: save the message and don't let the AI
+          // answer. No email for ordinary messages here (he is already handling the
+          // chat in the admin); only if the visitor leaves contact details (a lead).
+          // His replies reach the visitor via /api/chat-updates.
           const info = {
             id: conversationId,
             text,
@@ -779,7 +781,7 @@ export async function onRequestPost(context) {
           await saveUserMessage(db, info);
           const lead = await saveLead(db, conversationId, text).catch(() => null);
           if (lead) info.contact = [lead.email, lead.phone].filter(Boolean).join(', ');
-          context.waitUntil(notifyHarman(env, info, lead ? 'lead' : 'reply').catch((e) => recordNotify(env, { ok: false, error: 'Could not reach Resend: ' + String(e && e.message).slice(0, 200) })));
+          if (lead) context.waitUntil(notifyHarman(env, info, 'lead').catch((e) => recordNotify(env, { ok: false, error: 'Could not reach Resend: ' + String(e && e.message).slice(0, 200) })));
           const enc = new TextEncoder();
           const ev = (o) => 'data: ' + JSON.stringify(o) + '\n\n';
           return new Response(enc.encode(ev({ type: 'start', conversationId }) + ev({ type: 'human' }) + ev({ type: 'done' })), {
