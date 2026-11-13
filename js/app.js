@@ -44,6 +44,24 @@ function initCustomCursor() {
     let ringY = mouseY;
     let active = false;
 
+    // Ring follows with easing. It only runs while it is catching up with the pointer,
+    // so it costs nothing on frames where the mouse is still (e.g. while wheel-scrolling).
+    let rendering = false;
+    function render() {
+        ringX += (mouseX - ringX) * 0.16;
+        ringY += (mouseY - ringY) * 0.16;
+        if (Math.abs(mouseX - ringX) < 0.1 && Math.abs(mouseY - ringY) < 0.1) {
+            ringX = mouseX;
+            ringY = mouseY;
+            rendering = false;
+        }
+        ring.style.transform = `translate3d(${ringX}px, ${ringY}px, 0) translate(-50%, -50%)`;
+        if (rendering) requestAnimationFrame(render);
+    }
+    function startRender() {
+        if (!rendering) { rendering = true; requestAnimationFrame(render); }
+    }
+
     window.addEventListener("mousemove", (e) => {
         mouseX = e.clientX;
         mouseY = e.clientY;
@@ -53,16 +71,9 @@ function initCustomCursor() {
             ringY = mouseY;
             ring.classList.add("is-active");
         }
+        startRender();
     }, { passive: true });
-
-    // Ring follows with easing
-    function render() {
-        ringX += (mouseX - ringX) * 0.16;
-        ringY += (mouseY - ringY) * 0.16;
-        ring.style.transform = `translate3d(${ringX}px, ${ringY}px, 0) translate(-50%, -50%)`;
-        requestAnimationFrame(render);
-    }
-    requestAnimationFrame(render);
+    startRender();
 
     // Grow over interactive elements
     const hoverSel = 'a, button, .hire-btn, .mode-btn, input, textarea, select, label, [role="button"], .cursor-pointer, [onclick]';
@@ -463,32 +474,40 @@ function initHireButton() {
 	if (!row) return;
 	var cards = Array.prototype.slice.call(row.querySelectorAll(".hs-process-card"));
 	var dots = Array.prototype.slice.call(row.querySelectorAll(".hs-process-track i"));
-	var ticking = false;
+	var ticking = false, lastP = null;
+	var icons = cards.map(function (card) { return card.querySelector(".hs-process-icon") || card; });
 	function update() {
 		ticking = false;
 		var vh = window.innerHeight;
-		var r = row.getBoundingClientRect();
 		if (window.innerWidth >= 992) {
-			var p = Math.min(Math.max((vh * 0.75 - r.top) / (r.height + vh * 0.25), 0), 1);
-			row.style.setProperty("--hs-process", p.toFixed(3));
+			var r = row.getBoundingClientRect();
+			var p = Math.min(Math.max((vh * 0.75 - r.top) / (r.height + vh * 0.25), 0), 1).toFixed(3);
+			if (p === lastP) return; // nothing changed since the last frame
+			lastP = p;
+			row.style.setProperty("--hs-process", p);
 			cards.forEach(function (card, i) {
-				var on = p >= Math.max(i / (cards.length - 1) - 0.05, 0.02);
+				var on = +p >= Math.max(i / (cards.length - 1) - 0.05, 0.02);
 				card.classList.toggle("is-active", on);
 				if (dots[i]) dots[i].classList.toggle("is-on", on);
 			});
 		} else {
+			lastP = null;
 			var mark = vh * 0.65;
-			cards.forEach(function (card) {
-				var ic = card.querySelector(".hs-process-icon") || card;
-				var b = ic.getBoundingClientRect();
-				card.classList.toggle("is-active", b.top + b.height / 2 <= mark);
-			});
+			// Measure all icons first, then write (no layout between them).
+			var mids = icons.map(function (ic) { var b = ic.getBoundingClientRect(); return b.top + b.height / 2; });
+			cards.forEach(function (card, i) { card.classList.toggle("is-active", mids[i] <= mark); });
 		}
 	}
 	function kick() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
 	kick(); // first measure on the next frame, not mid-load (avoids a forced layout)
-	window.addEventListener("scroll", kick, { passive: true });
-	window.addEventListener("resize", kick);
+	// Only follow the scroll while the row is on (or near) the screen.
+	var near = !("IntersectionObserver" in window);
+	if (!near) new IntersectionObserver(function (entries) {
+		near = entries[entries.length - 1].isIntersecting;
+		kick(); // catch up (also settles the row as it leaves)
+	}, { rootMargin: "50% 0px" }).observe(row);
+	window.addEventListener("scroll", function () { if (near) kick(); }, { passive: true });
+	window.addEventListener("resize", function () { lastP = null; kick(); });
 })();
 
 // Smooth image loading: lazy photos/screenshots fade in from a soft blur.
@@ -540,25 +559,39 @@ function initHireButton() {
 	var lists = document.querySelectorAll(".works-inner");
 	if (!lists.length) return;
 	var ticking = false;
+	var items = [];
+	Array.prototype.forEach.call(lists, function (list) {
+		var its = list.querySelectorAll(".works-item");
+		Array.prototype.forEach.call(its, function (item, i) { items.push({ el: item, next: its[i + 1] || null, lit: null, fill: null }); });
+	});
 	function dotY(item) { var r = item.getBoundingClientRect(); return r.top + 31; } // matches the ::before dot (top 25px + half of 13px)
 	function update() {
 		ticking = false;
 		var mark = window.innerHeight * 0.6;
-		Array.prototype.forEach.call(lists, function (list) {
-			var items = list.querySelectorAll(".works-item");
-			Array.prototype.forEach.call(items, function (item, i) {
-				var y = dotY(item);
-				item.classList.toggle("is-lit", y <= mark);
-				var next = items[i + 1];
-				if (!next) return;
-				var len = dotY(next) - y; // distance to the next dot
-				var px = Math.min(Math.max(mark - y, 0), len);
-				item.style.setProperty("--fill", Math.round(px) + "px");
-			});
+		// Measure every dot first, then write: measuring between writes made the
+		// browser redo the layout once per item, on every scroll frame.
+		var ys = items.map(function (it) { return dotY(it.el); });
+		items.forEach(function (it, i) {
+			var y = ys[i];
+			var lit = y <= mark;
+			if (lit !== it.lit) { it.el.classList.toggle("is-lit", lit); it.lit = lit; }
+			if (!it.next) return;
+			var len = ys[i + 1] - y; // distance to the next dot (next item is always next in the list)
+			var fill = Math.round(Math.min(Math.max(mark - y, 0), len));
+			if (fill !== it.fill) { it.el.style.setProperty("--fill", fill + "px"); it.fill = fill; }
 		});
 	}
 	function kick() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
 	kick(); // first measure on the next frame, not mid-load (avoids a forced layout)
-	window.addEventListener("scroll", kick, { passive: true });
+	// Only follow the scroll while a timeline is on (or near) the screen.
+	var watchAll = !("IntersectionObserver" in window), near = new Set();
+	if (!watchAll) {
+		var io = new IntersectionObserver(function (entries) {
+			entries.forEach(function (e) { if (e.isIntersecting) near.add(e.target); else near.delete(e.target); });
+			kick(); // catch up with where the page is now (also settles a list that just left)
+		}, { rootMargin: "50% 0px" });
+		Array.prototype.forEach.call(lists, function (list) { io.observe(list); });
+	}
+	window.addEventListener("scroll", function () { if (watchAll || near.size) kick(); }, { passive: true });
 	window.addEventListener("resize", kick);
 })();

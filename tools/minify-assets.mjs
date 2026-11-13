@@ -5,6 +5,7 @@
 //   js/main.js              -> js/main.min.js
 //   js/meanmenu.js          -> js/meanmenu.min.js
 //   js/imagesloaded-pkgd.js -> js/imagesloaded-pkgd.min.js
+//   js/backToTop.js         -> js/backToTop.min.js
 //   css/popup.css           -> css/popup.min.css
 //
 // Always edit the readable file on the left, never the .min one. Then run:
@@ -19,7 +20,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const jobs = ['js/app.js', 'js/main.js', 'js/meanmenu.js', 'js/imagesloaded-pkgd.js', 'css/popup.css'];
+const jobs = ['js/app.js', 'js/main.js', 'js/meanmenu.js', 'js/imagesloaded-pkgd.js', 'js/backToTop.js', 'css/popup.css'];
 
 const versions = {};
 for (const src of jobs) {
