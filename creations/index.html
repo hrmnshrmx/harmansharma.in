@@ -1368,7 +1368,13 @@ Supabase was used to handle the custom backend logic behind the health quiz, Che
 		// Harman is replying personally, or the visitor chatted in the last hour,
 		// load it quietly so new replies still show up (badge + preview).
 		if (saved && (saved.open || saved.unread > 0 || (saved.id && (saved.mode === 'human' || Date.now() - (saved.active || 0) < 3600000)))) {
-			var go = function () { load(!!saved.open); };
+			// Reopening: right after load. Quiet background load: only once the page is
+			// idle (and a few seconds in), so it never competes with the page itself.
+			var go = saved.open ? function () { load(true); } : function () {
+				setTimeout(function () {
+					(window.requestIdleCallback || function (f) { f(); })(function () { load(false); }, { timeout: 5000 });
+				}, 3000);
+			};
 			if (document.readyState === 'complete') go();
 			else window.addEventListener('load', go);
 		}
