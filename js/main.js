@@ -150,6 +150,39 @@
 		// On the home page their scripts are not in the HTML: they are downloaded once the
 		// page has finished loading (or straight away if a popup link is clicked first),
 		// so they don't slow down the first load.
+		var portfolioGalleryOptions = {
+			items: 2,
+			loop: true,
+			lazyLoad: true,
+			center: true,
+			// autoWidth: true,
+			autoplayHoverPause: true,
+			autoplay: false,
+			autoplayTimeout: 5000,
+			smartSpeed: 800,
+			margin: 30,
+			nav: false,
+			dots: true,
+			responsive: {
+				// breakpoint from 0 up
+				0: {
+					items: 1,
+					margin: 0,
+				},
+				// breakpoint from 768 up
+				768: {
+					items: 2,
+					margin: 20,
+				},
+				992: {
+					items: 2,
+					margin: 30,
+				},
+			},
+		};
+		function initPortfolioGalleries($els) {
+			if ($.fn.owlCarousel && $els.length) $els.not(".owl-loaded").owlCarousel(portfolioGalleryOptions);
+		}
 		var popupOptions = {
 			type: "inline",
 			fixedContentPos: false,
@@ -168,6 +201,9 @@
 					if (!$c) return;
 					var $x = $c.find(".mfp-close").first();
 					if ($x.length) $c.prepend($x.attr("aria-label", "Close"));
+					// Screenshot carousels inside popups are set up the first time their popup
+					// opens (see initPortfolioGalleries), when they're visible and can be measured.
+					initPortfolioGalleries($c.find(".portfolio_gallery.owl-carousel"));
 				},
 			},
 		};
@@ -194,37 +230,12 @@
 				});
 			});
 
-			// Portfolio Carousel Js
-			if ($.fn.owlCarousel && $(".portfolio_gallery.owl-carousel").length) $(".portfolio_gallery.owl-carousel").owlCarousel({
-				items: 2,
-				loop: true,
-				lazyLoad: true,
-				center: true,
-				// autoWidth: true,
-				autoplayHoverPause: true,
-				autoplay: false,
-				autoplayTimeout: 5000,
-				smartSpeed: 800,
-				margin: 30,
-				nav: false,
-				dots: true,
-				responsive: {
-					// breakpoint from 0 up
-					0: {
-						items: 1,
-						margin: 0,
-					},
-					// breakpoint from 768 up
-					768: {
-						items: 2,
-						margin: 20,
-					},
-					992: {
-						items: 2,
-						margin: 30,
-					},
-				},
-			});
+			// Portfolio Carousel Js: only the ones already on the page. Those inside hidden
+			// popups wait until their popup opens; set up while hidden, each one would make
+			// Owl check every 500ms, forever, whether it had become visible.
+			initPortfolioGalleries($(".portfolio_gallery.owl-carousel").filter(function () {
+				return !$(this).closest(".mfp-hide").length;
+			}));
 
 			// Testimonial Carousel Js
 			if ($.fn.owlCarousel && $(".testimonial-carousel.owl-carousel").length) $(".testimonial-carousel.owl-carousel").owlCarousel({

@@ -9,11 +9,12 @@
 	  gtag('js', new Date());
 
 	  gtag('config', 'G-1SM7X2Y58N');
-	  // Load gtag.js after the page content, not alongside it: on the first scroll/tap/key,
-	  // when the page has finished loading and the browser is idle, or 5s after the HTML is
-	  // ready, whichever comes first. The page_view above is queued and sent when it loads.
+	  // Load gtag.js only once the visitor does something (scroll, tap, key press), or after
+	  // 10s if they do nothing, so it never competes with the page loading. It always waits
+	  // for scrolling to pause first so it never drops animation frames. The page_view
+	  // queued above is sent as soon as it loads.
 	  (function () {
-	    var loaded = false;
+	    var loaded = false, quiet;
 	    function loadGtag() {
 	      if (loaded) return;
 	      loaded = true;
@@ -22,22 +23,18 @@
 	      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-1SM7X2Y58N';
 	      document.head.appendChild(s);
 	    }
-	    // Never while the visitor is scrolling (it costs the phone ~250ms): load on a click
-	    // or key press, or once the page has loaded and scrolling has paused for 1.5s.
-	    var lastMove = 0;
-	    ['scroll', 'touchmove', 'wheel'].forEach(function (e) {
-	      window.addEventListener(e, function () { lastMove = Date.now(); }, { passive: true });
-	    });
-	    ['click', 'keydown'].forEach(function (e) {
-	      window.addEventListener(e, loadGtag, { once: true, passive: true });
-	    });
 	    function whenQuiet() {
-	      var wait = lastMove + 1500 - Date.now();
-	      if (wait > 0) return setTimeout(whenQuiet, wait);
-	      if ('requestIdleCallback' in window) requestIdleCallback(loadGtag, { timeout: 2000 });
-	      else loadGtag();
+	      if (loaded) return;
+	      clearTimeout(quiet);
+	      quiet = setTimeout(function () {
+	        if ('requestIdleCallback' in window) requestIdleCallback(loadGtag, { timeout: 1000 });
+	        else loadGtag();
+	      }, 400);
 	    }
-	    window.addEventListener('load', function () { setTimeout(whenQuiet, 1000); });
+	    ['scroll', 'touchmove', 'wheel', 'click', 'keydown'].forEach(function (e) {
+	      window.addEventListener(e, whenQuiet, { passive: true });
+	    });
+	    setTimeout(whenQuiet, 10000);
 	  })();
 	</script>
 
@@ -1191,6 +1188,6 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
    <script src="/js/wow.min.js" defer></script>
    <script src="/js/lenis.min.js" defer></script>
    <script src="/js/meanmenu.js" defer></script>
-   <script src="/js/main.js?v=d3682565" defer></script>
+   <script src="/js/main.js?v=4ea6b7a6" defer></script>
    <script src="/js/app.js?v=1f2553da" defer></script>
 </body></html>
