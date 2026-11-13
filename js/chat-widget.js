@@ -66,7 +66,13 @@
 			var s = JSON.parse(localStorage.getItem(STORE) || 'null');
 			if (s && Array.isArray(s.messages)) return s;
 		} catch (e) { /* private mode etc. */ }
-		return { id: null, messages: [], open: false, mode: 'ai', lastHumanId: 0 };
+		return fresh(false);
+	}
+	function fresh(isOpen) {
+		// unread: replies that arrived while the window was closed (badge count)
+		// preview: the latest of them, shown as a small card next to the button
+		// active: last time something happened in this chat (how long to keep checking)
+		return { id: null, messages: [], open: isOpen, mode: 'ai', lastHumanId: 0, unread: 0, preview: null, active: 0 };
 	}
 	function save() {
 		try {
@@ -74,6 +80,7 @@
 			localStorage.setItem(STORE, JSON.stringify(state));
 		} catch (e) { /* ignore */ }
 	}
+	function touch() { state.active = Date.now(); }
 
 	// ---------------------------------------------------------------- safe Markdown
 	function esc(s) {
@@ -127,7 +134,7 @@
 	// ---------------------------------------------------------------- DOM
 	var fab = document.getElementById('hs-chat-fab');
 	var root, body, form, input, sendBtn, count, statusEl, controller = null, busy = false, lastFocus = null;
-	var pollTimer = null, lastActivity = Date.now();
+	var pollTimer = null, previewEl = null, previewTimer = null, baseTitle = document.title, audio = null;
 
 	function el(tag, cls, html) {
 		var n = document.createElement(tag);
@@ -296,7 +303,7 @@
 		var history = state.messages.filter(function (m) { return !m.error; }).slice(-12)
 			.map(function (m) { return { role: m.role, content: m.content }; });
 		state.messages.push({ role: 'user', content: text });
-		lastActivity = Date.now();
+		touch();
 		save();
 		row('user', esc(text));
 		var bubble = row('assistant', '<span class="hs-chat__typing" aria-label="Typing"><i></i><i></i><i></i></span>');
@@ -393,8 +400,16 @@
 			state.messages.push({ role: 'assistant', content: answer.trim() });
 			bubble.innerHTML = markdown(answer.trim());
 			bubble.classList.remove('is-streaming');
+			touch();
+			if (root.hidden) notify(answer.trim(), NAME); // closed while the reply was being written
 		} else if (bubble.parentNode) {
 			bubble.parentNode.remove(); // typing dots only: replace with the error below
+			// Harman is replying personally (the AI stays quiet): say the message got through.
+			if (!error && state.mode === 'human') {
+				var old = body.querySelector('.hs-chat__sys');
+				if (old) old.remove();
+				body.appendChild(el('div', 'hs-chat__sys', 'Sent · Harman will reply here. You can close this window, you\'ll see a badge when he does.'));
+			}
 		}
 		if (error) {
 			state.messages.push({ role: 'assistant', content: error, error: true });
@@ -405,7 +420,7 @@
 		setBusy(false);
 		schedulePoll(true);
 		scrollDown(true);
-		if (window.matchMedia('(hover: hover)').matches) input.focus({ preventScroll: true });
+		if (!root.hidden && window.matchMedia('(hover: hover)').matches) input.focus({ preventScroll: true });
 	}
 
 	function stop() {
@@ -422,7 +437,7 @@
 		document.documentElement.classList.add('hs-chat-open');
 		if (fab) { fab.setAttribute('aria-expanded', 'true'); fab.classList.add('is-open'); }
 		state.open = true;
-		if (fab) fab.classList.remove('has-unread');
+		markRead();
 		save();
 		scrollDown(true);
 		schedulePoll(true);
@@ -445,8 +460,9 @@
 
 	function restart() {
 		stop();
-		state = { id: null, messages: [], open: true, mode: 'ai', lastHumanId: 0 };
+		state = fresh(true);
 		save();
+		markRead();
 		setStatus();
 		render();
 		input.value = '';
@@ -454,41 +470,148 @@
 		if (window.matchMedia('(hover: hover)').matches) input.focus({ preventScroll: true });
 	}
 
+	// ---------------------------------------------------------------- new-message alerts
+	// A reply that arrives while the window is closed: count badge on the round
+	// button, a preview card next to it (click to open), a soft chime, and
+	// "(1) New message" in the tab title while the visitor is on another tab.
+	// Unread state is saved, so it follows the visitor to the next page.
+	function shortText(t) {
+		t = String(t).replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[*_`#>]/g, '').replace(/\s+/g, ' ').trim();
+		return t.length > 110 ? t.slice(0, 107).replace(/\s+\S*$/, '') + '…' : t;
+	}
+	function notify(text, from) {
+		state.unread = (state.unread || 0) + 1;
+		state.preview = { from: from, text: shortText(text) };
+		save();
+		showUnread(true);
+		chime();
+	}
+	function markRead() {
+		state.unread = 0;
+		state.preview = null;
+		showUnread(false);
+	}
+	function showUnread(isNew) {
+		var n = state.unread || 0;
+		if (fab) {
+			fab.classList.toggle('has-unread', n > 0);
+			if (n > 0) fab.setAttribute('data-count', n > 9 ? '9+' : String(n));
+			else fab.removeAttribute('data-count');
+			fab.setAttribute('aria-label', n > 0
+				? "Chat with Harman's Assistant: " + n + ' new message' + (n > 1 ? 's' : '')
+				: "Chat with Harman's Assistant");
+			if (isNew && n > 0) { fab.classList.remove('is-bump'); void fab.offsetWidth; fab.classList.add('is-bump'); }
+		}
+		setTitle();
+		if (n > 0 && state.preview && (!root || root.hidden)) showPreview(isNew);
+		else hidePreview();
+	}
+	function setTitle() {
+		var n = state.unread || 0;
+		var t = n > 0 && document.visibilityState === 'hidden' ? '(' + n + ') New message · ' + baseTitle : baseTitle;
+		if (document.title !== t) document.title = t;
+	}
+	function showPreview(isNew) {
+		if (!previewEl) {
+			previewEl = el('div', 'hs-chat-preview');
+			previewEl.setAttribute('role', 'status');
+			previewEl.innerHTML =
+				'<button type="button" class="hs-chat-preview__open">' +
+					'<img src="' + AVATAR + '" alt="" width="32" height="32">' +
+					'<span class="hs-chat-preview__text"><b></b><span></span></span>' +
+				'</button>' +
+				'<button type="button" class="hs-chat-preview__x" aria-label="Dismiss">' + ICON.close + '</button>';
+			previewEl.querySelector('.hs-chat-preview__open').addEventListener('click', function () { if (window.hsHaptic) window.hsHaptic(); open(); });
+			previewEl.querySelector('.hs-chat-preview__x').addEventListener('click', function () {
+				state.preview = null; // the count on the button stays until the chat is opened
+				save();
+				hidePreview();
+			});
+			document.body.appendChild(previewEl);
+		}
+		previewEl.querySelector('b').textContent = state.preview.from;
+		previewEl.querySelector('.hs-chat-preview__text > span').textContent = state.preview.text;
+		previewEl.hidden = false;
+		if (isNew) { previewEl.classList.remove('is-in'); void previewEl.offsetWidth; }
+		previewEl.classList.add('is-in');
+		// Tuck the card away after a while; the count on the button stays.
+		clearTimeout(previewTimer);
+		previewTimer = setTimeout(hidePreview, 15000);
+	}
+	function hidePreview() {
+		clearTimeout(previewTimer);
+		if (previewEl) { previewEl.hidden = true; previewEl.classList.remove('is-in'); }
+	}
+	// Two soft notes (Web Audio, no file). Browsers only allow sound after the
+	// visitor has interacted with the page; otherwise this silently does nothing.
+	function chime() {
+		try {
+			var Ctx = window.AudioContext || window.webkitAudioContext;
+			if (!Ctx) return;
+			audio = audio || new Ctx();
+			if (audio.state === 'suspended') audio.resume();
+			if (audio.state !== 'running') return;
+			var t = audio.currentTime;
+			[[880, 0], [1318.5, 0.11]].forEach(function (n) {
+				var o = audio.createOscillator(), g = audio.createGain();
+				o.type = 'sine';
+				o.frequency.value = n[0];
+				g.gain.setValueAtTime(0.0001, t + n[1]);
+				g.gain.exponentialRampToValueAtTime(0.08, t + n[1] + 0.02);
+				g.gain.exponentialRampToValueAtTime(0.0001, t + n[1] + 0.35);
+				o.connect(g); g.connect(audio.destination);
+				o.start(t + n[1]); o.stop(t + n[1] + 0.4);
+			});
+		} catch (e) { /* no sound: fine */ }
+	}
+
 	// ---------------------------------------------------------------- Harman's replies
-	// When Harman takes a chat over in the admin, his messages are picked up here:
-	// every 5s while the window is open (30s after 15 quiet minutes), every 20s in
-	// the background once he has taken the chat over; never while the tab is hidden.
+	// Harman can take a chat over from the admin at any time, also after the
+	// visitor closed the window, so replies are checked for:
+	//   window open:   every 5s (every 30s after 15 quiet minutes)
+	//   window closed: every 15s while he is replying personally, and every 20s for
+	//                  an hour after the last message otherwise
+	//   tab hidden:    every 60s in those same cases (so the tab title can show it)
+	var KEEP_CHECKING = 60 * 60000;
 	function schedulePoll(soon) {
 		clearTimeout(pollTimer);
 		if (!state.id) return;
 		var isOpen = root && !root.hidden;
-		var delay = isOpen ? (Date.now() - lastActivity < 15 * 60000 ? 5000 : 30000) : state.mode === 'human' ? 20000 : 0;
+		var quiet = Date.now() - (state.active || 0);
+		var delay = isOpen ? (quiet < 15 * 60000 ? 5000 : 30000)
+			: state.mode === 'human' ? 15000
+			: quiet < KEEP_CHECKING ? 20000 : 0;
 		if (!delay) return;
+		if (document.visibilityState === 'hidden') delay = Math.max(delay, 60000);
 		pollTimer = setTimeout(poll, soon ? 800 : delay);
 	}
 	function poll() {
-		if (document.visibilityState !== 'visible' || !state.id) return schedulePoll();
+		if (!busy) sync();
+		if (!state.id) return;
 		var id = state.id;
 		fetch('/api/chat-updates?id=' + encodeURIComponent(id) + '&after=' + (state.lastHumanId || 0), { cache: 'no-store' })
 			.then(function (r) { return r.ok ? r.json() : null; })
 			.then(function (d) {
-				if (!d || id !== state.id) return;
+				if (!d) return;
+				if (!busy) sync(); // another tab may have picked these up meanwhile
+				if (id !== state.id) return;
 				if (d.mode && d.mode !== state.mode) { state.mode = d.mode; setStatus(); }
+				var isOpen = root && !root.hidden;
 				(d.messages || []).forEach(function (m) {
 					if (!(m.id > (state.lastHumanId || 0))) return;
 					state.lastHumanId = m.id;
-					lastActivity = Date.now();
+					touch();
 					state.messages.push({ role: 'assistant', content: m.content, from: 'harman' });
 					if (root) {
 						var chips = body.querySelector('.hs-chat__chips');
 						if (chips) chips.remove();
+						var sys = body.querySelector('.hs-chat__sys');
+						if (sys) sys.remove();
 						harmanRow(m.content);
 						scrollDown(false);
 					}
-					if ((!root || root.hidden) && fab) {
-						fab.classList.add('has-unread');
-						fab.setAttribute('aria-label', "Chat with Harman's Assistant: new message from Harman");
-					}
+					if (!isOpen) notify(m.content, 'Harman');
+					else if (document.visibilityState === 'hidden') chime();
 				});
 				save();
 			})
@@ -496,13 +619,42 @@
 			.then(function () { schedulePoll(); });
 	}
 	document.addEventListener('visibilitychange', function () {
-		if (document.visibilityState === 'visible') schedulePoll(true);
+		setTitle();
+		schedulePoll(document.visibilityState === 'visible');
+	});
+
+	// ---------------------------------------------------------------- several tabs
+	// Every tab of the site shares one saved chat. Pick up what another tab saved
+	// (new messages, read state) instead of overwriting it with an older copy.
+	function sync() {
+		var s;
+		try { s = JSON.parse(localStorage.getItem(STORE) || 'null'); } catch (e) { return false; }
+		if (!s || !Array.isArray(s.messages)) return false;
+		var changed = s.id !== state.id || s.messages.length !== state.messages.length ||
+			(s.lastHumanId || 0) !== (state.lastHumanId || 0) ||
+			JSON.stringify(s.messages.slice(-1)) !== JSON.stringify(state.messages.slice(-1));
+		var isOpen = root && !root.hidden;
+		var was = state;
+		state = s;
+		state.open = root ? isOpen : was.open; // each tab keeps its own window open or closed
+		if (isOpen && state.unread) { state.unread = 0; state.preview = null; save(); } // read here: clear it everywhere
+		if (changed && root && !busy) render();
+		setStatus();
+		showUnread(false);
+		return changed;
+	}
+	window.addEventListener('storage', function (e) {
+		if (e.key !== STORE || busy) return; // mid-reply: this tab saves its own copy when done
+		if (sync()) schedulePoll();
 	});
 
 	window.hsChat = {
 		open: open,
 		close: close,
 		toggle: function () { (root && !root.hidden) ? close() : open(); },
-		init: function (opts) { if (opts && opts.open) open(); else schedulePoll(true); }
+		init: function (opts) {
+			if (opts && opts.open) open();
+			else { showUnread(false); schedulePoll(true); }
+		}
 	};
 })();

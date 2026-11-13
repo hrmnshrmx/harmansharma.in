@@ -46,12 +46,16 @@
 .hs-chat-fab.is-open .hs-chat-fab__open{opacity:0;transform:rotate(45deg) scale(.6)}
 .hs-chat-fab.is-open .hs-chat-fab__close{opacity:1;transform:none}
 .hs-chat-fab.is-loading{cursor:progress}
-.hs-chat-fab.has-unread::before{content:"";position:absolute;top:1px;right:1px;width:14px;height:14px;border-radius:50%;background:#ff4d6d;box-shadow:0 0 0 2px #0f0715}
+.hs-chat-fab.has-unread::before{content:attr(data-count);position:absolute;top:-3px;right:-3px;min-width:20px;height:20px;padding:0 5px;box-sizing:border-box;border-radius:10px;background:#ff4d6d;color:#fff;font:700 11px/20px system-ui,sans-serif;text-align:center;box-shadow:0 0 0 2px #0f0715}
+.hs-chat-fab.has-unread{animation:hs-fab-ring 2.4s ease-out 3}
+.hs-chat-fab.is-bump::before{animation:hs-fab-bump .4s cubic-bezier(.2,.9,.3,1.5)}
+@keyframes hs-fab-bump{from{transform:scale(.3)}}
+@keyframes hs-fab-ring{0%{box-shadow:0 6px 18px rgba(0,0,0,.35),0 0 0 0 rgba(135,80,247,.55)}70%,100%{box-shadow:0 6px 18px rgba(0,0,0,.35),0 0 0 16px rgba(135,80,247,0)}}
 .hs-chat-fab.is-loading::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid transparent;border-top-color:#c7bfff;animation:hs-fab-spin .8s linear infinite}
 @keyframes hs-fab-spin{to{transform:rotate(360deg)}}
 .progress-wrap{right:30px;bottom:96px}
 @media (max-width:767px){.hs-chat-fab{right:16px;bottom:16px;width:54px;height:54px}.progress-wrap{right:20px;bottom:82px}}
-@media (prefers-reduced-motion:reduce){.hs-chat-fab,.hs-chat-fab svg{transition:none}.hs-chat-fab.is-loading::after{animation:none}}
+@media (prefers-reduced-motion:reduce){.hs-chat-fab,.hs-chat-fab svg{transition:none}.hs-chat-fab.is-loading::after,.hs-chat-fab.has-unread,.hs-chat-fab.is-bump::before{animation:none}}
 </style>
 <script>
 /* Loads the chat window on first use (or just before, on hover/touch), and
@@ -68,10 +72,10 @@
 		if (open) fab.classList.add('is-loading');
 		var css = document.createElement('link');
 		css.rel = 'stylesheet';
-		css.href = '/css/chat-widget.css?v=a99492cb';
+		css.href = '/css/chat-widget.css?v=7f612014';
 		document.head.appendChild(css);
 		var js = document.createElement('script');
-		js.src = '/js/chat-widget.js?v=81d9aa41';
+		js.src = '/js/chat-widget.js?v=35ab160d';
 		js.onload = function () {
 			fab.classList.remove('is-loading');
 			if (window.hsChat) window.hsChat.init({ open: wantOpen });
@@ -103,9 +107,15 @@
 	});
 	try {
 		var saved = JSON.parse(localStorage.getItem('hs-chat') || 'null');
-		// Reopen the chat if it was open; or, if Harman has taken this visitor's chat
-		// over, load it quietly so his replies can show up (dot on the button).
-		if (saved && (saved.open || saved.mode === 'human')) {
+		// Unread replies from an earlier page: show the count on the button right away.
+		if (saved && saved.unread > 0) {
+			fab.classList.add('has-unread');
+			fab.setAttribute('data-count', saved.unread > 9 ? '9+' : String(saved.unread));
+		}
+		// Reopen the chat if it was open; otherwise, if there are unread replies,
+		// Harman is replying personally, or the visitor chatted in the last hour,
+		// load it quietly so new replies still show up (badge + preview).
+		if (saved && (saved.open || saved.unread > 0 || (saved.id && (saved.mode === 'human' || Date.now() - (saved.active || 0) < 3600000)))) {
 			var go = function () { load(!!saved.open); };
 			if (document.readyState === 'complete') go();
 			else window.addEventListener('load', go);
