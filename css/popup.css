@@ -26,8 +26,8 @@ html:has(.mfp-wrap) .hs-toast { opacity: 0 !important; visibility: hidden !impor
 	background:
 		radial-gradient(90% 60% at 50% 0%, rgba(135, 80, 247, .22), transparent 70%),
 		#120a1b;
-	border: 1px solid rgba(135, 80, 247, .28);
-	box-shadow: 0 40px 120px rgba(0, 0, 0, .65), 0 0 0 1px rgba(255, 255, 255, .03) inset, 0 0 80px rgba(135, 80, 247, .12);
+	border: 1.5px solid rgba(160, 115, 255, .8); /* bright enough to read as the card's edge */
+	box-shadow: 0 40px 120px rgba(0, 0, 0, .65), 0 0 0 1px rgba(255, 255, 255, .03) inset, 0 0 24px rgba(135, 80, 247, .35), 0 0 80px rgba(135, 80, 247, .15);
 }
 
 /* opening animation: rise + fade instead of the old zoom */
@@ -173,6 +173,8 @@ html:has(.mfp-wrap) .hs-toast { opacity: 0 !important; visibility: hidden !impor
 	background: rgba(255, 255, 255, .03);
 	border: 1px solid rgba(255, 255, 255, .07);
 }
+/* The theme caps this text at 600px; in the popup card it should use the card's full width. */
+.mfp-wrap .portfolio_approach .approach_content { max-width: none; }
 .mfp-wrap .portfolio_approach .approach_title .title,
 .mfp-wrap .portfolio_story .story_title .title { font-size: 14px; letter-spacing: .14em; color: #c9b2ff; }
 .mfp-wrap .popup_modal_content .portfolio_navigation {
@@ -205,6 +207,10 @@ html:has(.mfp-wrap) .hs-toast { opacity: 0 !important; visibility: hidden !impor
 	.mfp-wrap .popup_modal_content .portfolio_description { padding: 0 20px; margin-top: 28px; }
 	.mfp-wrap .portfolio_story_approach .portfolio_approach,
 	.mfp-wrap .portfolio_story_approach .portfolio_story { padding: 18px; margin-bottom: 22px; }
+	/* Give the cards more of the phone's width: same side gap as the gallery above. */
+	.mfp-wrap .popup_modal_content .portfolio_story_approach { padding: 0 12px; }
+	.mfp-wrap .portfolio_story_approach .portfolio_approach,
+	.mfp-wrap .portfolio_story_approach .portfolio_story { padding: 18px 16px; }
 	.mfp-wrap .popup_modal_content .portfolio_navigation { margin: 0 12px 12px; padding: 18px; }
 	.mfp-wrap .service_details_content .service_info .btn,
 	.mfp-wrap .portfolio_info .portfolio_info_text .btn { width: 100%; }
@@ -213,8 +219,8 @@ html:has(.mfp-wrap) .hs-toast { opacity: 0 !important; visibility: hidden !impor
 /* --- light theme --- */
 body.light-mode .mfp-wrap .popup_content_area {
 	background: radial-gradient(90% 60% at 50% 0%, rgba(135, 80, 247, .12), transparent 70%), #fff;
-	border-color: rgba(135, 80, 247, .2);
-	box-shadow: 0 40px 100px rgba(42, 20, 84, .25);
+	border-color: rgba(135, 80, 247, .6);
+	box-shadow: 0 40px 100px rgba(42, 20, 84, .25), 0 0 20px rgba(135, 80, 247, .2);
 }
 body.light-mode .popup-mfp.mfp-bg { background: #1a0f2b; }
 body.light-mode .mfp-wrap .popup_modal_content,
