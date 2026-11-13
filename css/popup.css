@@ -9,7 +9,7 @@
 .popup-mfp.mfp-ready.mfp-bg { opacity: .82; }
 /* blur on the backdrop only: a filter on .mfp-wrap would break its fixed scroller */
 .popup-mfp.mfp-bg { -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
-.popup-mfp .mfp-container { padding: 48px 20px; }
+.popup-mfp .mfp-container { padding: 48px 16px; }
 
 /* keep the music player, chat button and back-to-top out of the way */
 html:has(.mfp-wrap) .music-widget,
@@ -19,7 +19,7 @@ html:has(.mfp-wrap) .hs-toast { opacity: 0 !important; visibility: hidden !impor
 
 /* the card */
 .mfp-wrap .popup_content_area {
-	max-width: 980px;
+	max-width: 1100px;
 	border-radius: 28px;
 	overflow: hidden;
 	overflow: clip; /* clips the corners without breaking the sticky close button */
@@ -60,7 +60,7 @@ html:has(.mfp-wrap) .hs-toast { opacity: 0 !important; visibility: hidden !impor
 .mfp-wrap .popup_content_area .mfp-close:focus-visible { outline: 3px solid #c7bfff; outline-offset: 3px; }
 
 /* hero image */
-.mfp-wrap .popup_modal_img { padding: 28px 28px 0; max-height: none; }
+.mfp-wrap .popup_modal_img { padding: 20px 20px 0; max-height: none; }
 .mfp-wrap .popup_modal_img img {
 	width: 100%;
 	height: auto;
@@ -73,7 +73,7 @@ html:has(.mfp-wrap) .hs-toast { opacity: 0 !important; visibility: hidden !impor
 .mfp-wrap .popup_modal_content { background: transparent; padding-top: 34px; color: #cfc8dc; }
 
 /* --- services --- */
-.mfp-wrap .service_details { padding: 0 44px 44px; }
+.mfp-wrap .service_details { padding: 0 32px 36px; }
 .mfp-wrap .service_details_content .service_info .subtitle {
 	display: inline-flex;
 	align-items: center;
@@ -147,7 +147,7 @@ html:has(.mfp-wrap) .hs-toast { opacity: 0 !important; visibility: hidden !impor
 }
 
 /* --- projects --- */
-.mfp-wrap .popup_modal_content .portfolio_info { padding: 0 44px; gap: 36px; }
+.mfp-wrap .popup_modal_content .portfolio_info { padding: 0 32px; gap: 36px; }
 .mfp-wrap .portfolio_info .portfolio_info_items {
 	align-self: stretch;
 	padding: 22px;
@@ -159,11 +159,11 @@ html:has(.mfp-wrap) .hs-toast { opacity: 0 !important; visibility: hidden !impor
 .mfp-wrap .portfolio_info_items .info_item .key { font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #9d8cc4; }
 .mfp-wrap .portfolio_info_items .info_item .value { font-size: 15.5px; color: #fff; margin-top: 6px; }
 .mfp-wrap .portfolio_info .portfolio_info_text .btn { margin-top: 24px; }
-.mfp-wrap .popup_modal_content .portfolio_gallery { margin-top: 36px; padding: 0 28px; }
+.mfp-wrap .popup_modal_content .portfolio_gallery { margin-top: 36px; padding: 0 20px; }
 .mfp-wrap .portfolio_gallery .gallery_item { max-width: none; }
 .mfp-wrap .portfolio_gallery .gallery_item img { border-radius: 16px; border: 1px solid rgba(255, 255, 255, .08); }
 .mfp-wrap .popup_modal_content .portfolio_story_approach,
-.mfp-wrap .popup_modal_content .portfolio_description { padding: 0 44px; margin-top: 40px; }
+.mfp-wrap .popup_modal_content .portfolio_description { padding: 0 32px; margin-top: 40px; }
 .mfp-wrap .portfolio_story_approach .portfolio_approach,
 .mfp-wrap .portfolio_story_approach .portfolio_story {
 	gap: 24px;
@@ -178,7 +178,7 @@ html:has(.mfp-wrap) .hs-toast { opacity: 0 !important; visibility: hidden !impor
 .mfp-wrap .portfolio_approach .approach_title .title,
 .mfp-wrap .portfolio_story .story_title .title { font-size: 14px; letter-spacing: .14em; color: #c9b2ff; }
 .mfp-wrap .popup_modal_content .portfolio_navigation {
-	margin: 0 28px 28px;
+	margin: 0 20px 20px;
 	padding: 22px 26px;
 	border-radius: 20px;
 	text-align: center;
@@ -190,28 +190,28 @@ html:has(.mfp-wrap) .hs-toast { opacity: 0 !important; visibility: hidden !impor
 
 /* --- phones --- */
 @media (max-width: 767px) {
-	.popup-mfp .mfp-container { padding: 14px 10px; }
+	.popup-mfp .mfp-container { padding: 10px 6px; }
 	.mfp-wrap .popup_content_area { border-radius: 22px; }
 	.mfp-wrap .popup_content_area .mfp-close { width: 40px; height: 40px; top: 12px; margin: 12px 12px -52px 0; }
-	.mfp-wrap .popup_modal_img { padding: 12px 12px 0; }
+	.mfp-wrap .popup_modal_img { padding: 10px 10px 0; }
 	.mfp-wrap .popup_modal_img img { border-radius: 14px; }
 	.mfp-wrap .popup_modal_content { padding-top: 24px; }
-	.mfp-wrap .service_details { padding: 0 20px 26px; }
+	.mfp-wrap .service_details { padding: 0 16px 22px; }
 	.mfp-wrap .service_details_content .service_info ul { grid-template-columns: 1fr; }
-	.mfp-wrap .popup_modal_content .portfolio_info { padding: 0 20px; gap: 22px; }
+	.mfp-wrap .popup_modal_content .portfolio_info { padding: 0 16px; gap: 22px; }
 	.mfp-wrap .popup_modal_content .portfolio_info .portfolio_info_text,
 	.mfp-wrap .popup_modal_content .portfolio_info .portfolio_info_items { max-width: 100%; }
 	.mfp-wrap .portfolio_info .portfolio_info_items { padding: 18px; }
-	.mfp-wrap .popup_modal_content .portfolio_gallery { padding: 0 12px; margin-top: 26px; }
+	.mfp-wrap .popup_modal_content .portfolio_gallery { padding: 0 10px; margin-top: 26px; }
 	.mfp-wrap .popup_modal_content .portfolio_story_approach,
-	.mfp-wrap .popup_modal_content .portfolio_description { padding: 0 20px; margin-top: 28px; }
+	.mfp-wrap .popup_modal_content .portfolio_description { padding: 0 16px; margin-top: 28px; }
 	.mfp-wrap .portfolio_story_approach .portfolio_approach,
 	.mfp-wrap .portfolio_story_approach .portfolio_story { padding: 18px; margin-bottom: 22px; }
 	/* Give the cards more of the phone's width: same side gap as the gallery above. */
-	.mfp-wrap .popup_modal_content .portfolio_story_approach { padding: 0 12px; }
+	.mfp-wrap .popup_modal_content .portfolio_story_approach { padding: 0 10px; }
 	.mfp-wrap .portfolio_story_approach .portfolio_approach,
 	.mfp-wrap .portfolio_story_approach .portfolio_story { padding: 18px 16px; }
-	.mfp-wrap .popup_modal_content .portfolio_navigation { margin: 0 12px 12px; padding: 18px; }
+	.mfp-wrap .popup_modal_content .portfolio_navigation { margin: 0 10px 10px; padding: 18px; }
 	.mfp-wrap .service_details_content .service_info .btn,
 	.mfp-wrap .portfolio_info .portfolio_info_text .btn { width: 100%; }
 }
