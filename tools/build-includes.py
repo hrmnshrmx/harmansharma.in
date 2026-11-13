@@ -41,7 +41,7 @@ for page in sorted(ROOT.rglob("index.html")):
     if ".git" in page.parts or "includes" in page.parts:
         continue
     text = page.read_text()
-    if 'id="content"' not in text or "js/app.js" not in text:
+    if 'id="content"' not in text or "js/app." not in text:
         continue
     out = put(text, H0, H1, HEADER, first_header)
     out = put(out, F0, F1, FOOTER, first_footer)

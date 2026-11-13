@@ -279,7 +279,7 @@
 			if ($.fn.magnificPopup && $(".modal-popup").length) $(".modal-popup").magnificPopup(popupOptions);
 		}
 
-		var GALLERY_SCRIPTS = ["/js/owl.carousel.min.js", "/js/imagesloaded-pkgd.js", "/js/isotope.pkgd.min.js", "/js/magnific-popup.js"];
+		var GALLERY_SCRIPTS = ["/js/owl.carousel.min.js", "/js/imagesloaded-pkgd.min.js", "/js/isotope.pkgd.min.js", "/js/magnific-popup.js"];
 		var galleryState = 0, pendingPopup = null; // 0 = not requested, 1 = loading, 2 = ready
 		function loadGalleryPlugins() {
 			if (galleryState) return;
