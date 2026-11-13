@@ -567,3 +567,36 @@ body[data-page="blog-single"] .hs-single__post .hs-post__thumb img {
 	body[data-page="blog-single"] .hs-single__post .hs-post__thumb { border-radius: 14px; margin-bottom: 26px; }
 	.hs-post__meta--top { gap: 8px 16px; font-size: 14px; }
 }
+
+/* Safari only: purple gradient headings (gradient clipped to the text) could turn
+   invisible after they faded in on scroll. Safari can drop the text clip while an
+   opacity animation runs on the same element, and it clips flex containers badly.
+   Give these headings their own layer, use inline-block instead of inline-flex, and
+   slide them in without the opacity fade, so the text is always painted. The look in
+   other browsers is unchanged. */
+@supports (font: -apple-system-body) and (-webkit-appearance: none) {
+	.section-header .section-title,
+	.hero-title,
+	.about-area .about-left-content .title {
+		-webkit-background-clip: text;
+		background-clip: text;
+		-webkit-box-decoration-break: clone;
+		box-decoration-break: clone;
+		-webkit-transform: translateZ(0);
+		transform: translateZ(0);
+	}
+	.section-header .section-title { display: inline-block; }
+	.section-header .section-title.animated,
+	.about-area .about-left-content .title.animated {
+		-webkit-animation-name: hsSafariGradientUp;
+		animation-name: hsSafariGradientUp;
+	}
+	@-webkit-keyframes hsSafariGradientUp {
+		from { -webkit-transform: translate3d(0, 20px, 0); transform: translate3d(0, 20px, 0); }
+		to { -webkit-transform: translateZ(0); transform: translateZ(0); }
+	}
+	@keyframes hsSafariGradientUp {
+		from { -webkit-transform: translate3d(0, 20px, 0); transform: translate3d(0, 20px, 0); }
+		to { -webkit-transform: translateZ(0); transform: translateZ(0); }
+	}
+}
