@@ -305,6 +305,7 @@
 		state.messages.push({ role: 'user', content: text });
 		touch();
 		save();
+		askNotifyPermission();
 		row('user', esc(text));
 		var bubble = row('assistant', '<span class="hs-chat__typing" aria-label="Typing"><i></i><i></i><i></i></span>');
 		scrollDown(true);
@@ -402,6 +403,8 @@
 			bubble.classList.remove('is-streaming');
 			touch();
 			if (root.hidden) notify(answer.trim(), NAME); // closed while the reply was being written
+			else if (document.visibilityState === 'hidden') chime();
+			systemNotify(answer.trim(), NAME); // visitor switched to another tab or app meanwhile
 		} else if (bubble.parentNode) {
 			bubble.parentNode.remove(); // typing dots only: replace with the error below
 		}
@@ -532,6 +535,43 @@
 		clearTimeout(previewTimer);
 		previewTimer = setTimeout(hidePreview, 15000);
 	}
+	// System notifications (the browser's own pop-up, shown even when the visitor
+	// is on another tab or app). Permission is asked once, when the visitor sends
+	// their first message (browsers only allow asking after a click/tap). Shown
+	// only while this tab is hidden; on the page itself the alerts above are enough.
+	var NOTIFY_ASKED = 'hs-chat-notify-asked';
+	function canSystemNotify() {
+		return 'Notification' in window && window.isSecureContext;
+	}
+	function askNotifyPermission() {
+		if (!canSystemNotify() || Notification.permission !== 'default') return;
+		try { if (localStorage.getItem(NOTIFY_ASKED)) return; localStorage.setItem(NOTIFY_ASKED, '1'); } catch (e) { /* ask anyway */ }
+		try {
+			var p = Notification.requestPermission();
+			if (p && p.catch) p.catch(function () {});
+		} catch (e) { /* old browsers: no notifications */ }
+	}
+	function systemNotify(text, from) {
+		if (!canSystemNotify() || Notification.permission !== 'granted') return;
+		if (document.visibilityState !== 'hidden') return;
+		try {
+			// Same tag: a newer message replaces the older pop-up instead of stacking,
+			// and several open tabs of the site show it only once.
+			var n = new Notification(from, {
+				body: shortText(text),
+				icon: AVATAR,
+				badge: AVATAR,
+				tag: 'hs-chat',
+				renotify: true,
+				lang: 'en'
+			});
+			n.onclick = function () {
+				try { window.focus(); } catch (e) {}
+				open();
+				n.close();
+			};
+		} catch (e) { /* e.g. Android Chrome only allows these from a service worker: the alerts above still show */ }
+	}
 	function hidePreview() {
 		clearTimeout(previewTimer);
 		if (previewEl) { previewEl.hidden = true; previewEl.classList.remove('is-in'); }
@@ -604,6 +644,7 @@
 					}
 					if (!isOpen) notify(m.content, 'Harman');
 					else if (document.visibilityState === 'hidden') chime();
+					systemNotify(m.content, 'Harman');
 				});
 				save();
 			})
