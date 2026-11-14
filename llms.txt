@@ -75,6 +75,7 @@ Working terms: 30% advance to start; the remaining 70% at completion or split in
 
 - [Blog](https://harmansharma.in/blog/)
 - [Why I Built HarmanSharma.in](https://harmansharma.in/blog/why-i-built-harmansharma-in/): The story and technology behind this portfolio.
+- [How I Built a Live Photo Frame Preview for a WooCommerce Store](https://harmansharma.in/blog/live-photo-frame-preview-woocommerce-html2canvas/): Live photo frame preview with html2canvas on lovecraftbyse.com, compressing phone photos before upload, and custom WhatsApp order messages with Meta's API.
 - [How I Built My Contact Form Without a Backend](https://harmansharma.in/blog/how-i-built-my-contact-form-without-a-backend/): A serverless contact form with Cloudflare Workers and D1.
 
 ## Profiles
