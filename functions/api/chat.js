@@ -7,14 +7,16 @@
  *      llms.txt, knowledge/assistant.md (Harman's notes) and knowledge/site.md
  *      (the site's own text, built by tools/build-knowledge.py). For each
  *      question only the most relevant parts of the site text are sent.
- *  - AI: Groq first, free OpenRouter models as fallbacks (same approach as
- *    hrmnshrmx/harman-ai). Replies stream back as Server-Sent Events.
+ *  - AI: Groq first, then Cloudflare Workers AI, then free OpenRouter models as
+ *    fallbacks (same approach as hrmnshrmx/harman-ai). Replies stream back as
+ *    Server-Sent Events.
  *  - Saves every conversation to Cloudflare D1 (binding CHATS_DB) so Harman can
  *    read them in the admin dashboard. No IP addresses are stored.
  *
  * Settings (Cloudflare Pages project -> Settings):
  *   GROQ_API_KEY        secret   (required)
  *   OPENROUTER_API_KEY  secret   (optional fallback)
+ *   AI                  Workers AI binding (optional fallback, no key needed)
  *   CHATS_DB            D1 binding (optional but needed to save chats)
  *   CHAT_DAILY_LIMIT    variable (optional, default 1500 visitor messages/day)
  *   CHAT_MODELS         variable (optional) override the model list, see DEFAULT_MODELS
@@ -39,17 +41,26 @@ const PROVIDERS = {
     key: (env) => env.OPENROUTER_API_KEY,
     headers: () => ({ 'HTTP-Referer': 'https://harmansharma.in', 'X-Title': "Harman's Assistant" }),
   },
+  // Cloudflare Workers AI through the Pages project's "AI" binding (Settings ->
+  // Bindings -> Workers AI, variable name AI). No API key: the binding is the key.
+  // Free allowance: 10,000 neurons/day (about 170 replies/day with the Gemma model below).
+  'workers-ai': {
+    key: (env) => (env.AI && typeof env.AI.run === 'function' ? 'binding' : ''),
+  },
 };
 
 // Tried in order; a model that just failed is "cooled down" and tried last.
-// Checked against the providers' own lists (Nov 2026): Groq's free key can use
-// the two gpt-oss models; the rest are current free OpenRouter models.
-// Providers rename/retire models often: set the CHAT_MODELS variable in
-// Cloudflare to override this list without a code change, e.g.
-//   groq:openai/gpt-oss-120b, openrouter:google/gemma-4-31b-it:free
+// Order: Groq (fastest) -> Workers AI (runs next to this function, reliable,
+// ~170 free replies/day) -> free OpenRouter models (shared and often busy;
+// only 50 free requests/day per account without credits).
+// Checked against the providers' own lists (Nov 2026). Providers rename/retire
+// models often: set the CHAT_MODELS variable in Cloudflare to override this list
+// without a code change, e.g.
+//   groq:openai/gpt-oss-120b, workers-ai:@cf/google/gemma-4-26b-a4b-it, openrouter:google/gemma-4-31b-it:free
 const DEFAULT_MODELS = [
   { id: 'openai/gpt-oss-120b', provider: 'groq' },
   { id: 'openai/gpt-oss-20b', provider: 'groq' },
+  { id: '@cf/google/gemma-4-26b-a4b-it', provider: 'workers-ai' },
   { id: 'google/gemma-4-31b-it:free', provider: 'openrouter' },
   { id: 'nvidia/nemotron-3.5-lightning:free', provider: 'openrouter' },
   { id: 'google/gemma-4-26b-a4b-it:free', provider: 'openrouter' },
@@ -62,7 +73,7 @@ function modelList(env) {
   const custom = String(env.CHAT_MODELS || '')
     .split(',')
     .map((x) => x.trim())
-    .map((x) => /^(groq|openrouter):(.+)$/.exec(x))
+    .map((x) => /^(groq|openrouter|workers-ai):(.+)$/.exec(x))
     .filter(Boolean)
     .map((m) => ({ provider: m[1], id: m[2].trim() }));
   return custom.length ? custom : DEFAULT_MODELS;
@@ -545,6 +556,27 @@ function experienceYears(since, now = new Date()) {
   return rest ? years + '.' + rest : String(years);
 }
 
+// llms.txt as sent to the AI with every question: identical to the file except
+// (1) blog lines keep their title and link but drop the description after it, and
+// (2) the "Optional" section (privacy/terms links) is left out. Both are already
+// in the site text the assistant searches, so no fact is lost; it just makes every
+// request ~1,500 characters smaller. The public llms.txt file is not changed.
+function compactLlms(text) {
+  const out = [];
+  let section = '';
+  for (const line of text.split('\n')) {
+    const h = /^## (.*)$/.exec(line);
+    if (h) section = h[1].trim().toLowerCase();
+    if (section === 'optional') continue;
+    if (section === 'blog') {
+      const m = /^(- \[[^\]]+\]\([^)]+\)):\s.*$/.exec(line);
+      if (m) { out.push(m[1]); continue; }
+    }
+    out.push(line);
+  }
+  return out.join('\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+
 async function getKnowledge(env, request) {
   if (knowledgeCache && Date.now() - knowledgeCache.at < KNOWLEDGE_TTL_MS) return knowledgeCache;
   const [llms, notes, live] = await Promise.all([
@@ -579,7 +611,7 @@ async function getKnowledge(env, request) {
     since: live.since || '2022-04',
     whatsapp: /^https:\/\/wa\.me\/\d{8,15}$/.test(live.whatsapp || '') ? live.whatsapp : WHATSAPP_LINK,
     source: live.md.length > 3000 ? 'live' : 'saved copy',
-    llms: llms.trim(),
+    llms: compactLlms(llms.trim()),
     notes: notes.replace(/<!--[\s\S]*?-->/g, '').trim(),
     sections,
     idf,
@@ -663,18 +695,81 @@ function systemPrompt(k, siteText) {
 const cooldown = Object.create(null);
 const cooling = (m) => (cooldown[m.provider + m.id] || 0) > Date.now();
 
-async function tryModel(env, model, messages, signal) {
-  const p = PROVIDERS[model.provider];
-  let res;
+// Workers AI streams Server-Sent Events too, but older models send
+// {"response": "..."} instead of OpenAI's {"choices":[{"delta":{"content":"..."}}]}.
+// Rewrite every event into the OpenAI shape so the rest of the code reads all
+// providers the same way.
+function openAiShape(stream) {
+  const dec = new TextDecoder();
+  const enc = new TextEncoder();
+  let buf = '';
+  const fix = (ev) =>
+    ev
+      .split('\n')
+      .map((line) => {
+        const t = line.trim();
+        if (!t.startsWith('data:')) return line;
+        const data = t.slice(5).trim();
+        if (!data || data === '[DONE]') return line;
+        try {
+          const o = JSON.parse(data);
+          if (o && typeof o.response === 'string' && !o.choices) {
+            return 'data: ' + JSON.stringify({ choices: [{ delta: { content: o.response } }] });
+          }
+        } catch { /* not JSON: leave as is */ }
+        return line;
+      })
+      .join('\n');
+  return stream.pipeThrough(
+    new TransformStream({
+      transform(chunk, ctl) {
+        buf += dec.decode(chunk, { stream: true });
+        const events = buf.split('\n\n');
+        buf = events.pop() || '';
+        for (const ev of events) ctl.enqueue(enc.encode(fix(ev) + '\n\n'));
+      },
+      flush(ctl) {
+        buf += dec.decode();
+        if (buf.trim()) ctl.enqueue(enc.encode(fix(buf) + '\n\n'));
+      },
+    }),
+  );
+}
+
+async function workersAiStream(env, model, messages) {
   try {
-    res = await fetch(p.url(env), {
-      method: 'POST',
-      headers: { authorization: 'Bearer ' + p.key(env), 'content-type': 'application/json', ...p.headers() },
-      body: JSON.stringify({ model: model.id, messages, stream: true, temperature: 0.3, max_tokens: MAX_OUTPUT_TOKENS }),
-      signal,
-    });
-  } catch {
-    return { ok: false, status: 502 };
+    const out = await env.AI.run(model.id, { messages, stream: true, temperature: 0.3, max_tokens: MAX_OUTPUT_TOKENS });
+    if (!out || typeof out.getReader !== 'function') return { ok: false, status: 502 };
+    return { ok: true, body: openAiShape(out) };
+  } catch (err) {
+    // Daily free allowance used up / too many requests -> rest it like a busy model;
+    // unknown or retired model -> skip it for longer; anything else -> short rest.
+    const msg = String((err && err.message) || err);
+    const status = /4006|allocation|neurons|rate|limit|capacity|429/i.test(msg) ? 429
+      : /5007|no such model|not found|invalid model/i.test(msg) ? 404 : 502;
+    console.error('[api/chat] workers-ai error', model.id, msg.slice(0, 200));
+    return { ok: false, status };
+  }
+}
+
+async function tryModel(env, model, messages, signal) {
+  let res;
+  if (model.provider === 'workers-ai') {
+    const w = await workersAiStream(env, model, messages);
+    if (!w.ok) return w;
+    res = { ok: true, status: 200, body: w.body };
+  } else {
+    const p = PROVIDERS[model.provider];
+    try {
+      res = await fetch(p.url(env), {
+        method: 'POST',
+        headers: { authorization: 'Bearer ' + p.key(env), 'content-type': 'application/json', ...p.headers() },
+        body: JSON.stringify({ model: model.id, messages, stream: true, temperature: 0.3, max_tokens: MAX_OUTPUT_TOKENS }),
+        signal,
+      });
+    } catch {
+      return { ok: false, status: 502 };
+    }
   }
   if (!res.ok || !res.body) {
     try { await res.body?.cancel(); } catch { /* ignore */ }
