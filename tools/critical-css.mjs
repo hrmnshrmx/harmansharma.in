@@ -37,7 +37,8 @@ const PAGES = [
   'blog/why-i-built-harmansharma-in/index.html',
   'blog/live-photo-frame-preview-woocommerce-html2canvas/index.html', 'blog/website-cost-in-india/index.html',
   'blog/woocommerce-shiprocket-integration/index.html',
-  'blog/woocommerce-whatsapp-notifications/index.html', 'contact/index.html',
+  'blog/woocommerce-whatsapp-notifications/index.html',
+  'blog/replaced-botpress-with-own-ai-chatbot/index.html', 'contact/index.html',
   'creations/index.html', 'faq/index.html', 'lab/index.html', 'lab/2/index.html',
   'privacy-policy/index.html', 'services/index.html', 'terms-conditions/index.html',
 ];
