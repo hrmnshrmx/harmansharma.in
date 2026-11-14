@@ -96,6 +96,9 @@
 		// Links to this site become relative ("/contact/"), so they also stay on
 		// preview/test addresses of the site.
 		var href = internal ? (url.replace(/^https?:\/\/(www\.)?harmansharma\.in/i, '').replace(location.origin, '') || '/') : url;
+		// Links to the contact page land straight on the enquiry form (on phones the
+		// form sits below the phone/email/address boxes, out of sight).
+		if (internal && /^\/contact\/?(\?[^#]*)?$/.test(href)) href += '#enquiry-form';
 		return '<a href="' + href + '"' + (internal ? ' data-internal' : ' target="_blank" rel="noopener noreferrer nofollow"') + '>' + text + '</a>';
 	}
 	function inline(s) { // s is already HTML-escaped
