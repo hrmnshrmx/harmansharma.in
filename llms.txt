@@ -75,6 +75,7 @@ Working terms: 30% advance to start; the remaining 70% at completion or split in
 
 - [Blog](https://harmansharma.in/blog/)
 - [Why I Built HarmanSharma.in](https://harmansharma.in/blog/why-i-built-harmansharma-in/): The story and technology behind this portfolio.
+- [How I Connected WooCommerce to Shiprocket (Without a Plugin)](https://harmansharma.in/blog/woocommerce-shiprocket-integration/): Custom WooCommerce to Shiprocket sync on lovecraftbyse.com using Shiprocket's API: automatic sync for prepaid orders, a one-click admin button for confirmed COD orders, WhatsApp and email updates, padded delivery dates, and why COD was removed.
 - [How Much Does a Website Cost in India in 2026?](https://harmansharma.in/blog/website-cost-in-india/): Real website prices in India from a freelance developer in Mohali, what makes a project cost more (logins, stores), and why domain and hosting are paid separately.
 - [How I Built a Live Photo Frame Preview for a WooCommerce Store](https://harmansharma.in/blog/live-photo-frame-preview-woocommerce-html2canvas/): Live photo frame preview with html2canvas on lovecraftbyse.com, compressing phone photos before upload, and custom WhatsApp order messages with Meta's API.
 - [How I Built My Contact Form Without a Backend](https://harmansharma.in/blog/how-i-built-my-contact-form-without-a-backend/): A serverless contact form with Cloudflare Workers and D1.

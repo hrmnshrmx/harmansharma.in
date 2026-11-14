@@ -123,3 +123,9 @@
 .light-mode .blog-card__readmore:hover {
 	color: var(--hs-theme-secondary);
 }
+/* Blog cards: frame matches the 1338x726 post covers so nothing is cropped;
+   the category badge sits above the date instead of on the image. */
+.blog-grid .blog-card__thumb{aspect-ratio:1338/726}
+.blog-grid .blog-card__thumb img{object-position:center top}
+.blog-grid .blog-card:hover .blog-card__thumb img{transform:scale(1.03)}
+.blog-grid .blog-card__body .blog-card__category{position:static;align-self:flex-start;margin:0 0 14px}
