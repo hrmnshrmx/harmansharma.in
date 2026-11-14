@@ -498,7 +498,7 @@ Android v1.0.0
 Personal note-saving app to keep your thoughts secure and organized.
 Download App
 
-## Page: How I Built My Contact Form Without a Backend | Harman Sharma (https://harmansharma.in/blog/how-i-built-my-contact-form-without-a-backend/)
+## Page: How I Built My Contact Form Without a Backend (https://harmansharma.in/blog/how-i-built-my-contact-form-without-a-backend/)
 
 ### How I Built My Contact Form Without a Backend
 Home Blog
@@ -632,7 +632,7 @@ Aug 02, 2026
 Learn why I created HarmanSharma.in, the technologies behind it, and the journey of building a fast, modern developer portfolio...
 Read More
 
-## Page: Live Photo Frame Preview in WooCommerce with html2canvas (https://harmansharma.in/blog/live-photo-frame-preview-woocommerce-html2canvas/)
+## Page: How I Built a Live Photo Frame Preview for a WooCommerce Store (https://harmansharma.in/blog/live-photo-frame-preview-woocommerce-html2canvas/)
 
 ### How I Built a Live Photo Frame Preview for a WooCommerce Store
 Home Blog
@@ -697,7 +697,7 @@ Aug 2026
 
 ##### Popular tag
 
-## Page: Why I Replaced Botpress with My Own AI Chatbot (https://harmansharma.in/blog/replaced-botpress-with-own-ai-chatbot/)
+## Page: Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter) (https://harmansharma.in/blog/replaced-botpress-with-own-ai-chatbot/)
 
 ### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 Home Blog
@@ -767,7 +767,7 @@ Aug 2026
 
 ##### Popular tag
 
-## Page: Website Cost in India 2026: Real Prices | Harman Sharma (https://harmansharma.in/blog/website-cost-in-india/)
+## Page: How Much Does a Website Cost in India in 2026? (https://harmansharma.in/blog/website-cost-in-india/)
 
 ### How Much Does a Website Cost in India in 2026?
 Home Blog
@@ -839,7 +839,7 @@ Aug 2026
 
 ##### Popular tag
 
-## Page: Why I Built HarmanSharma.in | Behind My Developer Portfolio (https://harmansharma.in/blog/why-i-built-harmansharma-in/)
+## Page: Why I Built HarmanSharma.in (https://harmansharma.in/blog/why-i-built-harmansharma-in/)
 
 ### Why I Built HarmanSharma.in
 Home Blog
@@ -891,7 +891,7 @@ Aug 2026
 
 ##### Popular tag
 
-## Page: WooCommerce Shiprocket Integration Without a Plugin (https://harmansharma.in/blog/woocommerce-shiprocket-integration/)
+## Page: How I Connected WooCommerce to Shiprocket (Without a Plugin) (https://harmansharma.in/blog/woocommerce-shiprocket-integration/)
 
 ### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 Home Blog
@@ -961,7 +961,7 @@ Aug 2026
 
 ##### Popular tag
 
-## Page: WooCommerce WhatsApp Notifications with Meta's API (https://harmansharma.in/blog/woocommerce-whatsapp-notifications/)
+## Page: How I Send WooCommerce Order Updates on WhatsApp (No Plugin) (https://harmansharma.in/blog/woocommerce-whatsapp-notifications/)
 
 ### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 Home Blog

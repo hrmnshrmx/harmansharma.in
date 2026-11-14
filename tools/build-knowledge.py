@@ -151,7 +151,12 @@ def main():
         body = "\n".join(lines).strip()
         if not body:
             continue
-        out.append("## Page: %s (%s)" % (page_title(raw) or path.parent.name, page_url(path)))
+        # Blog posts use their headline (as llms.txt does), not the shorter SEO <title>,
+        # so the assistant sees one post with one name (same as functions/api/chat.js).
+        url = page_url(path)
+        h1 = next((t for k, t in parser.items if k == "h1"), "")
+        name = h1 if re.fullmatch(r".*/blog/[^/]+/", url) and h1 else (page_title(raw) or path.parent.name)
+        out.append("## Page: %s (%s)" % (name, url))
         out.append("")
         out.append(body)
         out.append("")

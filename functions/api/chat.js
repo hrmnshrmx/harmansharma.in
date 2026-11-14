@@ -473,7 +473,7 @@ function decodeEntities(t) {
 async function readPage(env, request, path) {
   const res = await env.ASSETS.fetch(new URL(path, request.url));
   if (!res.ok) return null;
-  const out = { title: '', since: '', whatsapp: '', text: '' };
+  const out = { title: '', h1: '', since: '', whatsapp: '', text: '' };
   let inMain = 0;
   const parts = [];
   const cleaned = new HTMLRewriter()
@@ -490,6 +490,7 @@ async function readPage(env, request, path) {
     .transform(res);
   const rw = new HTMLRewriter()
     .on('title', { text(t) { out.title += t.text; } })
+    .on('main h1', { text(t) { out.h1 += t.text; } })
     .on('[data-since]', { element(e) { out.since = out.since || e.getAttribute('data-since') || ''; } })
     .on('main', { element(e) { inMain++; e.onEndTag(() => { inMain--; }); } })
     .on('main h1, main h2, main h3, main h4, main h5, main h6', {
@@ -508,6 +509,7 @@ async function readPage(env, request, path) {
     .onDocument({ text(t) { if (inMain) parts.push(t.text); } });
   await rw.transform(cleaned).arrayBuffer(); // run the parser
   out.title = decodeEntities(out.title).replace(/\s+/g, ' ').trim();
+  out.h1 = decodeEntities(out.h1).replace(/\s+/g, ' ').trim();
   out.text = decodeEntities(parts.join(''))
     .split('\n')
     .map((l) => l.replace(/[ \t\u00a0]+/g, ' ').trim())
@@ -540,7 +542,11 @@ async function liveSite(env, request) {
       seen.add(k);
       return true;
     });
-    md.push('## Page: ' + (pg.title || paths[i]) + ' (https://harmansharma.in' + paths[i] + ')\n\n' + lines.join('\n'));
+    // Blog posts are labelled with their headline (the title llms.txt uses), not the
+    // shorter SEO <title>, so the assistant sees one post with one name and one link.
+    const isPost = /^\/blog\/[^/]+\/$/.test(paths[i]);
+    const name = (isPost && pg.h1) || pg.title || paths[i];
+    md.push('## Page: ' + name + ' (https://harmansharma.in' + paths[i] + ')\n\n' + lines.join('\n'));
   });
   return { md: md.join('\n\n'), since, whatsapp };
 }
@@ -557,10 +563,9 @@ function experienceYears(since, now = new Date()) {
 }
 
 // llms.txt as sent to the AI with every question: identical to the file except
-// (1) blog lines keep their title and link but drop the description after it, and
-// (2) the "Optional" section (privacy/terms links) is left out. Both are already
-// in the site text the assistant searches, so no fact is lost; it just makes every
-// request ~1,500 characters smaller. The public llms.txt file is not changed.
+// the "Optional" section (privacy/terms links), which is already in the site text
+// the assistant searches. The blog descriptions stay: a live test without them gave
+// a vaguer, partly invented summary of a post. The public llms.txt is not changed.
 function compactLlms(text) {
   const out = [];
   let section = '';
@@ -568,10 +573,6 @@ function compactLlms(text) {
     const h = /^## (.*)$/.exec(line);
     if (h) section = h[1].trim().toLowerCase();
     if (section === 'optional') continue;
-    if (section === 'blog') {
-      const m = /^(- \[[^\]]+\]\([^)]+\)):\s.*$/.exec(line);
-      if (m) { out.push(m[1]); continue; }
-    }
     out.push(line);
   }
   return out.join('\n').replace(/\n{3,}/g, '\n\n').trim();
