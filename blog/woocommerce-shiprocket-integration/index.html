@@ -48,6 +48,7 @@
 
 	<meta name="description" content="How I synced WooCommerce orders to Shiprocket with custom code: auto-sync for prepaid, one click for COD, WhatsApp updates, and a costly COD lesson.">
 
+	<link rel="alternate" type="application/rss+xml" title="Harman Sharma Blog" href="https://harmansharma.in/blog/feed.xml">
 	<link rel="canonical" href="https://harmansharma.in/blog/woocommerce-shiprocket-integration/">
 
 	<meta name="author" content="Harman Sharma">
@@ -155,12 +156,12 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 		"@type":"Person",
 		"@id":"https://harmansharma.in/#person",
 		"name":"Harman Sharma",
-		"url":"https://harmansharma.in"
+		"url":"https://harmansharma.in/"
 	  },
 	  "publisher":{
 		"@type":"Person", "@id": "https://harmansharma.in/#person",
 		"name":"Harman Sharma",
-		"url":"https://harmansharma.in"
+		"url":"https://harmansharma.in/"
 	  },
 	  "inLanguage":"en-IN",
 	  "about":[{"@type":"SoftwareApplication","name":"WooCommerce","applicationCategory":"BusinessApplication"},{"@type":"Organization","name":"Shiprocket","url":"https://www.shiprocket.in/"}],
@@ -476,7 +477,7 @@ add_action('woocommerce_payment_complete', function ($order_id) {
                      <div class="post-author">
                         <img src="/images/harman.png" alt="Harman Sharma">
                         <div>
-                           <h5 class="post-author__name">Harman Sharma</h5>
+                           <h5 class="post-author__name"><a href="/about/" rel="author" style="color:inherit">Harman Sharma</a></h5>
                            <p class="post-author__bio">Web developer working across WordPress, WooCommerce, and Cloudflare's ecosystem. Writes about performance, hosting, and the practical side of freelance dev work.</p>
                         </div>
                      </div>
