@@ -194,7 +194,11 @@
 		});
 		body.addEventListener('click', function (e) {
 			var a = e.target.closest('a[data-internal]');
-			if (a) { state.open = true; save(); } // keep the chat open on the next page
+			// A link to another page of the site: on computers the chat stays open on the
+			// next page (it sits beside the page). On phones the chat covers the whole
+			// screen, so close it and let the visitor see the page they asked for (e.g. the
+			// contact form). The conversation is kept; the chat button reopens it.
+			if (a) { state.open = !window.matchMedia('(max-width: 575px)').matches; save(); }
 			var chip = e.target.closest('.hs-chat__chip');
 			if (chip && !busy) send(chip.textContent);
 		});
