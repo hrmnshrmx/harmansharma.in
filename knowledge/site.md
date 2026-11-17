@@ -564,22 +564,24 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Case Study (6)
-Guide (3)
+Guide4
+Case Study6
 
-##### Recent post
-Nov 2026
+##### Latest articles
+Guide Instagram or a Website? What Your Small Business Actually Needs Nov 17, 2026 · 4 min read
+Guide How to Start an Online Store in India in 2026 (Step by Step) Nov 16, 2026 · 5 min read
+Guide WordPress vs Shopify vs Custom Code: Which Should Your Business Pick? Nov 15, 2026 · 5 min read
+Case Study Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter) Nov 14, 2026 · 5 min read
+Case Study How I Send WooCommerce Order Updates on WhatsApp (No Plugin) Nov 13, 2026 · 4 min read
+View all articles
 
-###### How to Start an Online Store in India in 2026 (Step by Step)
-Nov 2026
+##### Topics
+#WooCommerce #WordPress #Shopify #WhatsApp #Shiprocket #Chatbot #Portfolio
+Available for projects
 
-###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
-Aug 2026
-
-###### Why I Built Harman Sharma.in
-
-##### Popular tag
-WordPress Performance Hosting Freelancing
+##### Need a website or online store?
+I build fast WordPress, WooCommerce and custom sites for businesses in India. Tell me what you need.
+Let's talk
 
 ## Page: Blog | Web Development Articles by Harman Sharma (https://harmansharma.in/blog/)
 
@@ -588,15 +590,23 @@ Home Blog
 
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
+All Guides Case Studies
 Guide
 Nov 17, 2026
+4 min read
+
+##### Instagram or a Website? What Your Small Business Actually Needs
+Is Instagram enough, or do you need a website? An honest answer from someone who builds them, with a quick checklist and what it really costs.
+Read More
+Guide
+Nov 16, 2026
 5 min read
 
 ##### How to Start an Online Store in India in 2026 (Step by Step)
 Selling on Instagram and ready for a proper store? The order I would do it in, from GST to shipping, and the COD lesson that left 2,000+ returns in a warehouse.
 Read More
 Guide
-Nov 17, 2026
+Nov 15, 2026
 5 min read
 
 ##### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
@@ -652,6 +662,82 @@ Aug 02, 2026
 Learn why I created HarmanSharma.in, the technologies behind it, and the journey of building a fast, modern developer portfolio...
 Read More
 
+## Page: Instagram or a Website? What Your Small Business Actually Needs (https://harmansharma.in/blog/instagram-vs-website/)
+
+### Instagram or a Website? What Your Small Business Actually Needs
+Home Blog
+Guide By Harman Sharma Nov 17, 2026 4 min read
+"I already have Instagram. Do I really need a website?"
+I get asked this a lot. Usually by someone who's been running their business off an Instagram page for a year or two. It's going fine. Orders come in through DMs, people find them through reels, and they're wondering if a website would actually change anything or if it's just one more expense.
+My answer surprises people: sometimes Instagram is enough. I build websites for a living, so you'd expect me to say everyone needs one. They don't. But a lot more businesses need one than think they do, and the reasons usually aren't the ones people expect.
+
+###### What Instagram is genuinely good at
+Let's be fair to Instagram first. It's free, you can start today, and people discover you just by scrolling. A good reel can bring in more attention in a day than a website gets in a month. DMs feel personal too. Customers like talking to a real person.
+If you're still testing an idea, keep it on Instagram. Seriously. Don't spend ₹40,000 on a store for a product nobody has bought yet. Sell twenty of them through DMs first.
+
+###### Where it starts letting you down
+1. Google can't really find you. When someone searches "cake shop in Mohali" or "physiotherapist near me", Instagram posts mostly don't show up. Websites and Google Maps listings do. That person searching has their wallet out and is looking for exactly what you do, and you're not there. Someone else is.
+2. You don't own your page. You're renting space on someone else's app. When the algorithm changes, your reach drops and there's nothing you can do about it. And if your account gets hacked or disabled (it happens more than people think), your whole business can disappear overnight, along with every customer conversation. Your website and your domain are yours. Nobody can switch them off.
+3. "DM for price" quietly loses customers. A lot of people won't DM. They want to see the price, the sizes and the delivery time right now, at 11pm, without starting a conversation. Every DM you reply to the next morning is a customer who may have already bought from someone else.
+4. Some buyers don't trust an Instagram-only business. Especially older customers, companies, and anyone spending a bit more. They'll Google you before paying. If all they find is an Instagram page, a few of them will hesitate. There are enough scam pages on Instagram now that people have got careful, and that's not your fault, but it does affect you.
+5. Simple things take ten messages. Seeing the catalogue, checking a price, booking a slot, paying, asking "where's my order?". On Instagram each of those is a back-and-forth. On a website it's one click, and you don't have to be awake for it.
+Instagram is where people find you. Your website is where they decide to trust you.
+
+###### You probably need a website if...
+People search for what you do on Google. Clinics, salons, coaching classes, repair shops, restaurants, anyone local.
+You answer the same questions in DMs every day: price, location, timings, sizes.
+You sell to people outside your city who don't already know you.
+Your customers spend more than a couple of thousand rupees per order.
+You want bookings or payments without the back-and-forth.
+You'd be in real trouble if your Instagram account vanished tomorrow.
+If two or three of these sound like you, you've outgrown Instagram-only.
+
+###### You can wait if...
+You've just started and you're still figuring out what sells.
+You mostly sell to people who already know you.
+Your sales come from reels and quick buys, and you're keeping up with DMs fine.
+Even then, do one free thing this week: set up a Google Business Profile. It takes an evening, it puts you on Google Maps, and it's where your first reviews will live.
+
+###### It's not one or the other
+The setup that works best is both. Instagram brings people in. The website is where they check you out and buy.
+Put your website in your bio, not a link page with eight buttons on it.
+Use reels to show the product. Let the website hold the prices, the policies and the checkout.
+Add a WhatsApp button on the site, so people who still want to chat can.
+On Lovecraftbyse, a personalised photo frame store I built, customers upload their own photo and see it inside the frame before they pay. You can't do that in a DM. That one feature does more selling than any amount of back-and-forth over screenshots.
+
+###### What it actually costs
+Less than most people assume. For most of the businesses asking me this question, a simple site is enough:
+Starter business website, up to 5 pages, with a contact form and WhatsApp button: from ₹12,000, ready in 7 to 10 days
+Online store with payments and shipping: from ₹40,000
+Domain: usually under ₹1,500 a year
+Hosting: a small yearly cost, depending on the site
+It doesn't need to be fancy. It needs to load fast on a phone and answer the questions you're tired of answering in DMs: what you do, what it costs, where you are, what other customers say, and how to reach you. If you're selling products, read how to start an online store in India first. For the full price breakdown, see how much a website costs in India.
+
+###### Not sure? Send me your Instagram
+If you're still on the fence, send me your Instagram handle through the contact page. I'll have a look at your page and tell you honestly whether a website would help you right now, or whether you're fine for another six months. No charge for that. And if you don't need one yet, I'll tell you.
+
+###### Tags:
+Small Business Instagram Google WordPress
+
+###### Harman Sharma
+Previous
+
+###### How to Start an Online Store in India in 2026 (Step by Step)
+
+##### Categories
+Guide4
+Case Study6
+
+##### Latest articles
+Case Study How I Connected WooCommerce to Shiprocket (Without a Plugin) Nov 12, 2026 · 4 min read
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
 ## Page: How I Built a Live Photo Frame Preview for a WooCommerce Store (https://harmansharma.in/blog/live-photo-frame-preview-woocommerce-html2canvas/)
 
 ### How I Built a Live Photo Frame Preview for a WooCommerce Store
@@ -704,24 +790,17 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Case Study (6)
-Guide (3)
+Guide4
+Case Study6
 
-##### Recent post
-Nov 2026
+##### Latest articles
+View all articles
 
-###### How to Start an Online Store in India in 2026 (Step by Step)
-Nov 2026
+##### Topics
+Available for projects
 
-###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
-Aug 2026
-
-###### How I Built My Contact Form Without a Backend
-Aug 2026
-
-###### Why I Built Harman Sharma.in
-
-##### Popular tag
+##### Need a website or online store?
+Let's talk
 
 ## Page: Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter) (https://harmansharma.in/blog/replaced-botpress-with-own-ai-chatbot/)
 
@@ -771,42 +850,23 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Case Study (6)
-Guide (3)
+Guide4
+Case Study6
 
-##### Recent post
-Nov 2026
+##### Latest articles
+View all articles
 
-###### How to Start an Online Store in India in 2026 (Step by Step)
-Nov 2026
+##### Topics
+Available for projects
 
-###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
-Nov 2026
-
-###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
-Nov 2026
-
-###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
-Nov 2026
-
-###### How Much Does a Website Cost in India in 2026?
-Nov 2026
-
-###### How I Built a Live Photo Frame Preview for a WooCommerce Store
-Aug 2026
-
-###### How I Built My Contact Form Without a Backend
-Aug 2026
-
-###### Why I Built Harman Sharma.in
-
-##### Popular tag
+##### Need a website or online store?
+Let's talk
 
 ## Page: How to Start an Online Store in India in 2026 (Step by Step) (https://harmansharma.in/blog/start-online-store-india/)
 
 ### How to Start an Online Store in India in 2026 (Step by Step)
 Home Blog
-Guide By Harman Sharma Nov 17, 2026 5 min read
+Guide By Harman Sharma Nov 16, 2026 5 min read
 Most people who message me about an online store already have products. They've been selling on Instagram or WhatsApp for a while, taking orders in DMs, writing addresses in a notebook, chasing people for payment screenshots. At some point it gets too much, and that's when they want a "proper website".
 Honestly, that's the best time to start one. You already know people want what you sell. The store just makes it easier for them to pay you.
 Here's the order I'd do things in. It's based on stores I've actually built and run orders through, mostly Lovecraftbyse, a personalised photo frame store. Some of these I learned the expensive way.
@@ -868,38 +928,22 @@ WordPress Shopify Laravel Small Business
 Previous
 
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
+Next
+
+###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Case Study (6)
-Guide (3)
+Guide4
+Case Study6
 
-##### Recent post
-Nov 2026
+##### Latest articles
+View all articles
 
-###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
-Nov 2026
+##### Topics
+Available for projects
 
-###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
-Nov 2026
-
-###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
-Nov 2026
-
-###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
-Nov 2026
-
-###### How Much Does a Website Cost in India in 2026?
-Nov 2026
-
-###### How I Built a Live Photo Frame Preview for a WooCommerce Store
-Aug 2026
-
-###### How I Built My Contact Form Without a Backend
-Aug 2026
-
-###### Why I Built Harman Sharma.in
-
-##### Popular tag
+##### Need a website or online store?
+Let's talk
 
 ## Page: How Much Does a Website Cost in India in 2026? (https://harmansharma.in/blog/website-cost-in-india/)
 
@@ -957,27 +1001,17 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Case Study (6)
-Guide (3)
+Guide4
+Case Study6
 
-##### Recent post
-Nov 2026
+##### Latest articles
+View all articles
 
-###### How to Start an Online Store in India in 2026 (Step by Step)
-Nov 2026
+##### Topics
+Available for projects
 
-###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
-Nov 2026
-
-###### How I Built a Live Photo Frame Preview for a WooCommerce Store
-Aug 2026
-
-###### How I Built My Contact Form Without a Backend
-Aug 2026
-
-###### Why I Built Harman Sharma.in
-
-##### Popular tag
+##### Need a website or online store?
+Let's talk
 
 ## Page: Why I Built HarmanSharma.in (https://harmansharma.in/blog/why-i-built-harmansharma-in/)
 
@@ -1021,21 +1055,17 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Case Study (6)
-Guide (3)
+Guide4
+Case Study6
 
-##### Recent post
-Nov 2026
+##### Latest articles
+View all articles
 
-###### How to Start an Online Store in India in 2026 (Step by Step)
-Nov 2026
+##### Topics
+Available for projects
 
-###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
-Aug 2026
-
-###### How I Built My Contact Form Without a Backend
-
-##### Popular tag
+##### Need a website or online store?
+Let's talk
 
 ## Page: How I Connected WooCommerce to Shiprocket (Without a Plugin) (https://harmansharma.in/blog/woocommerce-shiprocket-integration/)
 
@@ -1088,30 +1118,17 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Case Study (6)
-Guide (3)
+Guide4
+Case Study6
 
-##### Recent post
-Nov 2026
+##### Latest articles
+View all articles
 
-###### How to Start an Online Store in India in 2026 (Step by Step)
-Nov 2026
+##### Topics
+Available for projects
 
-###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
-Nov 2026
-
-###### How Much Does a Website Cost in India in 2026?
-Nov 2026
-
-###### How I Built a Live Photo Frame Preview for a WooCommerce Store
-Aug 2026
-
-###### How I Built My Contact Form Without a Backend
-Aug 2026
-
-###### Why I Built Harman Sharma.in
-
-##### Popular tag
+##### Need a website or online store?
+Let's talk
 
 ## Page: How I Send WooCommerce Order Updates on WhatsApp (No Plugin) (https://harmansharma.in/blog/woocommerce-whatsapp-notifications/)
 
@@ -1168,38 +1185,23 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Case Study (6)
-Guide (3)
+Guide4
+Case Study6
 
-##### Recent post
-Nov 2026
+##### Latest articles
+View all articles
 
-###### How to Start an Online Store in India in 2026 (Step by Step)
-Nov 2026
+##### Topics
+Available for projects
 
-###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
-Nov 2026
-
-###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
-Nov 2026
-
-###### How Much Does a Website Cost in India in 2026?
-Nov 2026
-
-###### How I Built a Live Photo Frame Preview for a WooCommerce Store
-Aug 2026
-
-###### How I Built My Contact Form Without a Backend
-Aug 2026
-
-###### Why I Built Harman Sharma.in
-
-##### Popular tag
+##### Need a website or online store?
+Let's talk
 
 ## Page: WordPress vs Shopify vs Custom Code: Which Should Your Business Pick? (https://harmansharma.in/blog/wordpress-vs-shopify-vs-custom-code/)
 
 ### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 Home Blog
+Guide By Harman Sharma Nov 15, 2026 5 min read
 After "how much for a website?", the question I get most is some version of "should I go with WordPress or Shopify?" Usually a friend or a cousin has already told them one of the two is the best. Sometimes someone has told them to skip both and get it "properly coded" instead.
 None of them is the best. Each one is the best at a different job. I build on all three (WordPress, Shopify and custom code in Laravel), so I don't win anything by pushing you towards one. Here's how I actually decide.
 
@@ -1264,36 +1266,17 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Case Study (6)
-Guide (3)
+Guide4
+Case Study6
 
-##### Recent post
-Nov 2026
+##### Latest articles
+View all articles
 
-###### How to Start an Online Store in India in 2026 (Step by Step)
-Nov 2026
+##### Topics
+Available for projects
 
-###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
-Nov 2026
-
-###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
-Nov 2026
-
-###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
-Nov 2026
-
-###### How Much Does a Website Cost in India in 2026?
-Nov 2026
-
-###### How I Built a Live Photo Frame Preview for a WooCommerce Store
-Aug 2026
-
-###### How I Built My Contact Form Without a Backend
-Aug 2026
-
-###### Why I Built Harman Sharma.in
-
-##### Popular tag
+##### Need a website or online store?
+Let's talk
 
 ## Page: Contact Harman Sharma | Hire a Full Stack Web Developer (https://harmansharma.in/contact/)
 
