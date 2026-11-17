@@ -132,7 +132,7 @@ It answers **only** about Harman, his work and this website.
 | Replying as Harman | In the admin, *Take over* a chat: the AI pauses there and your replies reach the visitor's window via `GET /api/chat-updates` (`functions/api/chat-updates.js`) |
 
 **Teach it something new:** write it in `knowledge/assistant.md` (plain sentences or bullets), commit and push.
-**After changing page text:** nothing to do (new pages: add them to `sitemap.xml`). Optionally refresh the fallback copy with `python3 tools/build-knowledge.py`.
+**After changing page text:** nothing to do (new pages: add them to `sitemap.xml`; the assistant reads the first 40 pages listed there, see `liveSite()` in `functions/api/chat.js`). Optionally refresh the fallback copy with `python3 tools/build-knowledge.py`.
 `/knowledge/` and `/docs/` are not public (they answer 404).
 
 Cloudflare settings (Pages project → Settings): secret `GROQ_API_KEY` (optional `OPENROUTER_API_KEY`),
@@ -140,6 +140,20 @@ D1 binding `CHATS_DB`, optional variable `CHAT_DAILY_LIMIT` (default 1500 visito
 optional `CHAT_MODELS` (override the AI model list, see `functions/api/chat.js`).
 
 **Email notifications** (optional): one for each new conversation and one for each new lead (a visitor leaving an email or phone number), with the message and a link to the chat in the admin. Set secret `RESEND_API_KEY` + variable `NOTIFY_EMAIL` (your Resend account's email address).
+
+---
+
+## 🔎 Free Website Check (`/free-website-check/`)
+
+A free tool linked from the footer: visitors enter a website address and get a mobile report, then can ask for "the 3 things I'd fix first".
+
+| Part | Where |
+|---|---|
+| Page | `free-website-check/index.html`, `css/site-check.css`, `js/site-check.js` (bump their `?v=` in the page after editing) |
+| Backend: `POST /api/site-check` | `functions/api/site-check.js`. `scan`: a quick direct check (HTTPS, title, description, mobile viewport, response time) plus Google PageSpeed Insights on mobile. `lead`: saves the request |
+| Requests | Saved as a conversation in the chat tables (`CHATS_DB`), so they show in **admin.harmansharma.in → Chats**, starting on `/free-website-check/`, with the visitor's email or WhatsApp as the lead. Emailed through the same Resend settings as chat leads |
+
+Cloudflare settings: secret `PAGESPEED_API_KEY` (Google Cloud → enable "PageSpeed Insights API" → Credentials → API key, restricted to that API, no application restriction). Without it the check still runs, but Google's shared anonymous quota is often used up and visitors only see the quick checks. Redeploy after adding or changing it.
 
 ---
 
