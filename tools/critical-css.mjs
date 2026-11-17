@@ -38,7 +38,7 @@ const PAGES = [
   'blog/live-photo-frame-preview-woocommerce-html2canvas/index.html', 'blog/website-cost-in-india/index.html',
   'blog/woocommerce-shiprocket-integration/index.html',
   'blog/woocommerce-whatsapp-notifications/index.html',
-  'blog/replaced-botpress-with-own-ai-chatbot/index.html', 'blog/wordpress-vs-shopify-vs-custom-code/index.html', 'blog/start-online-store-india/index.html', 'blog/instagram-vs-website/index.html', 'blog/website-mistakes-losing-customers/index.html', 'blog/website-maintenance-cost-india/index.html', 'blog/why-wordpress-website-slow/index.html', 'blog/ai-website-builder-vs-web-developer/index.html', 'blog/hire-shopify-developer-custom-features/index.html', 'blog/wordpress-website-redesign-signs/index.html', 'contact/index.html',
+  'blog/replaced-botpress-with-own-ai-chatbot/index.html', 'blog/wordpress-vs-shopify-vs-custom-code/index.html', 'blog/start-online-store-india/index.html', 'blog/instagram-vs-website/index.html', 'blog/website-mistakes-losing-customers/index.html', 'blog/website-maintenance-cost-india/index.html', 'blog/why-wordpress-website-slow/index.html', 'blog/ai-website-builder-vs-web-developer/index.html', 'blog/hire-shopify-developer-custom-features/index.html', 'blog/wordpress-website-redesign-signs/index.html', 'blog/common-wordpress-problems-fixed/index.html', 'blog/woocommerce-customization-features/index.html', 'blog/custom-api-integrations-guide/index.html', 'blog/developer-vs-wordpress-plugin/index.html', 'contact/index.html',
   'creations/index.html', 'faq/index.html', 'lab/index.html', 'lab/2/index.html',
   'privacy-policy/index.html', 'services/index.html', 'terms-conditions/index.html',
 ];

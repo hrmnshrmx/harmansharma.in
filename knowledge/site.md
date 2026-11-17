@@ -502,7 +502,7 @@ Download App
 
 ### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 Home Blog
-Guide By Harman Sharma Nov 18, 2026 5 min read
+Guide By Harman Sharma Nov 14, 2026 5 min read
 "Why should I pay a developer when AI can build a website in two minutes?"
 Fair question. I get it more often every month, and I'm not going to pretend AI website builders are useless. Type in your business name, pick a style, and you get a decent-looking page with text and photos before your chai gets cold. That's genuinely impressive.
 I'm a developer, so yes, I have a side in this. But I also use AI every day in my own work. So here's my honest take on where AI builders are good enough, and where they quietly cost you more than they save.
@@ -567,15 +567,15 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide10
+Guide14
 Case Study6
 
 ##### Latest articles
-Guide WordPress Website Redesign: 7 Signs Your Business Needs One Nov 20, 2026 · 5 min read
-Guide Need a Custom Shopify Feature? When to Hire a Shopify Developer Nov 19, 2026 · 5 min read
-Guide Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins) Nov 17, 2026 · 5 min read
-Guide Website Maintenance Cost in India (2026): What Happens After Launch? Nov 16, 2026 · 5 min read
-Guide 5 Mistakes That Make Your Business Website Lose Customers Nov 15, 2026 · 4 min read
+Guide When Should You Hire a Developer Instead of Installing Another WordPress Plugin? Nov 20, 2026 · 4 min read
+Guide Need to Connect Two Platforms? A Guide to Custom API Integrations Nov 19, 2026 · 4 min read
+Guide WooCommerce Customization: Features Your Online Store Might Be Missing Nov 18, 2026 · 4 min read
+Guide Website Not Working Properly? Common WordPress Problems I Can Fix Nov 17, 2026 · 5 min read
+Guide WordPress Website Redesign: 7 Signs Your Business Needs One Nov 16, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -586,11 +586,254 @@ Available for projects
 I build fast WordPress, WooCommerce and custom sites for businesses in India. Tell me what you need.
 Let's talk
 
+## Page: Website Not Working Properly? Common WordPress Problems I Can Fix (https://harmansharma.in/blog/common-wordpress-problems-fixed/)
+
+### Website Not Working Properly? Common WordPress Problems I Can Fix
+Home Blog
+Guide By Harman Sharma Nov 17, 2026 5 min read
+Most messages I get about WordPress don't start with "I'd like a new website". They start with "something's wrong with my website and I don't know what happened".
+The site was fine yesterday. Today the contact form doesn't send, or the page is blank, or Google is showing a warning, or the layout has gone strange on phones. And whoever built it isn't answering.
+If that's you, take a breath. Most WordPress problems look scary and are fixable, usually in hours, not days. Here are the ones I see most often, what's usually behind them, and what I do about them.
+
+###### 1. White screen, or "There has been a critical error"
+The site shows nothing at all, or just that one line. It feels like everything's gone. It almost never is.
+Usually caused by: a plugin or theme update that clashed with something else, or the hosting company upgrading PHP and an old plugin not coping with it.
+What I do: check the error logs to find exactly which plugin or file is failing, get the site back up, then fix the actual cause so it doesn't happen again on the next update. Your content is almost always still there, untouched.
+
+###### 2. The contact form says "sent", but nothing arrives
+This is the sneaky one, because the site looks fine. Customers fill the form, get a "thank you", and you never see their message. Some businesses lose enquiries for months before they notice.
+Usually caused by: WordPress sending email straight from the server, which Gmail and others treat as spam or block completely.
+What I do: set up proper email sending through a real mail service, with the right settings on your domain, so emails actually land in your inbox. Then I test it, end to end.
+
+###### 3. The site got hacked
+Strange pages in Google search results, redirects to spammy sites, a warning in the browser, or your hosting company suspending the account.
+Usually caused by: an outdated plugin or theme with a known security hole, or a weak admin password.
+What I do: clean out the malicious code, close the hole it came in through, update everything, change all passwords, and help get any Google warnings removed. Then I set up backups and updates so it doesn't happen again. A hack is the one problem that genuinely gets worse every day you wait.
+
+###### 4. The layout is broken, especially on phones
+Text overlapping images, menus that won't open, buttons off the edge of the screen, a section that suddenly looks completely different.
+Usually caused by: a theme or page builder update, a plugin adding its own styles, or a change someone made without checking on mobile.
+What I do: find what changed and fix it properly, in a way that won't be undone by the next update.
+
+###### 5. The site is very slow
+Pages take five, ten seconds to load, or the admin dashboard crawls.
+Usually caused by: heavy images, too many plugins, no caching, or hosting that can't keep up. I've written a whole post on why WordPress sites get slow.
+What I do: measure, find the real bottleneck, and fix it without paid plugins.
+
+###### 6. "Your connection is not private" (SSL problems)
+Visitors see a scary browser warning before your site loads. Most of them leave right there.
+Usually caused by: an SSL certificate that expired or wasn't renewed, or a site that loads some images over the old "http" address.
+What I do: get the certificate working and set to renew on its own, and fix any mixed content so the padlock stays green on every page.
+
+###### 7. Locked out of your own admin
+Forgotten password, an email address nobody can access anymore, a developer who left with the only admin login, or a security plugin that locked you out.
+What I do: with access to your hosting account, I can get you back in, set up a proper admin account in your name, and remove any accounts that shouldn't be there.
+
+###### 8. WooCommerce problems
+Orders not coming through, payments taking money but orders showing as "pending", wrong shipping charges, or emails not reaching customers after they pay.
+What I do: these cost you money every hour, so I treat them as urgent. Usually it's a payment gateway setting, a webhook that stopped working, or a plugin conflict at checkout. I've built and run stores like Lovecraftbyse, so I know where to look.
+Most WordPress problems aren't disasters. They're one broken thing, hiding behind a scary message.
+
+###### Before you message anyone, do this
+Don't start deleting plugins at random. It sometimes fixes the symptom and loses your settings at the same time.
+Note what changed. Did you update something, install a plugin, or did your host send an email? That one detail can save an hour of searching.
+Take a screenshot of the error, exactly as it appears.
+Find your hosting login. If the WordPress admin is down, that's the way in.
+
+###### How I work on a fix
+I take a backup before touching anything.
+I find the cause, not just the symptom, so it doesn't come back next week.
+I tell you in plain words what was wrong and what I changed.
+I test the things that make you money afterwards: forms, checkout, WhatsApp button.
+
+###### What it costs
+Fixes and small changes are billed by the hour, from ₹800 an hour, and most common problems take one to three hours. You'll know the estimate before I start. If the site keeps breaking because it's old and unsupported, I'll tell you honestly whether it's worth fixing or whether a redesign makes more sense. And if you'd rather not deal with this again, a maintenance plan keeps updates and backups handled every month.
+
+###### Site broken right now?
+Send me your website link and a screenshot of what's wrong through the contact page. I'll tell you what's likely going on and how long it should take to fix. Prices for everything are on the services page.
+
+###### Tags:
+WordPress Bug Fixes Security WooCommerce
+
+###### Harman Sharma
+Previous
+
+###### WordPress Website Redesign: 7 Signs Your Business Needs One
+Next
+
+###### WooCommerce Customization: Features Your Online Store Might Be Missing
+
+##### Categories
+Guide14
+Case Study6
+
+##### Latest articles
+Guide Need a Custom Shopify Feature? When to Hire a Shopify Developer Nov 15, 2026 · 5 min read
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Need to Connect Two Platforms? A Guide to Custom API Integrations (https://harmansharma.in/blog/custom-api-integrations-guide/)
+
+### Need to Connect Two Platforms? A Guide to Custom API Integrations
+Home Blog
+Guide By Harman Sharma Nov 19, 2026 4 min read
+Here's a pattern I see in a lot of small businesses. Orders come in on the website. Someone copies them into the courier's dashboard. Someone else copies the tracking number back. Another person sends the customer a WhatsApp message. At the end of the month, it all gets typed into the accounting software.
+Four people doing the same order four times. And every copy is a chance for a typo.
+Most of the tools you use already know how to talk to each other. They just need someone to connect them. That's what an API integration is.
+
+###### What an API actually is (no jargon)
+Most online platforms, like Shiprocket, WhatsApp, Razorpay, Shopify, WooCommerce, Google Sheets and Zoho, have a back door built specifically for other software. That's the API. Through it, one system can send information to another, or ask it for information, automatically.
+So instead of a person reading an order on one screen and typing it into another, your website hands the order straight to the courier the moment it's paid. In under a second, every time, with no typos.
+
+###### Things I've connected
+A few real examples from my own work:
+WooCommerce → Shiprocket. On Lovecraftbyse, paid orders go to Shiprocket automatically, and confirmed COD orders go with one click from the admin. No more copying addresses.
+WooCommerce → WhatsApp. Customers get order updates on WhatsApp through Meta's official API: placed, shipped, delivered, plus a review request. There's even an AI auto-reply for common questions, and the owner gets push alerts on their phone.
+Website → AI models. The chat assistant on this site talks to AI models through their APIs, with a backup provider if the first one is busy, and emails me when a new lead comes in.
+Contact form → database. My own contact form saves every enquiry through a small serverless function, with no traditional backend server to maintain.
+
+###### Common integrations businesses ask for
+Website orders to a courier (Shiprocket, Delhivery and others).
+Order and booking updates on WhatsApp.
+Payment confirmations from Razorpay or another gateway updating your order or booking automatically.
+Leads from your website straight into a CRM or a Google Sheet your sales team actually uses.
+Stock syncing between your website and your inventory or billing software, so you don't sell what you don't have.
+Invoices created automatically in your accounting software.
+Two websites or stores sharing products, orders or customers.
+
+###### Why not just use Zapier or a plugin?
+Sometimes you should. If a ready-made connector or plugin does exactly what you need, it's often the quickest and cheapest way. I'll tell you if that's the case.
+Custom integrations make sense when:
+The connector doesn't do the whole job. It handles the simple case but not your rules: "send to courier only if prepaid, or COD and confirmed".
+Monthly fees grow with your orders. Connector tools often charge by the number of tasks. At a few orders a day it's fine. At a few hundred, it adds up.
+You need it to be reliable. When something fails, you want to know about it and have it retried, not find out a week later that 30 orders never reached the courier.
+Your data stays yours. Customer details go directly between your systems, not through another company in the middle.
+Every time someone copies data from one screen to another, that's a job a few lines of code could be doing.
+
+###### What makes an integration good (the developer side)
+Connecting two systems is the easy part. Making it reliable is where the real work is:
+Webhooks, not constant checking. The best integrations react the moment something happens, like "order paid", instead of checking every few minutes.
+Handling failures. APIs go down, time out and change. A good integration retries, logs what happened, and alerts someone if it still can't get through.
+No duplicates. If the same event arrives twice (it happens), it shouldn't create two shipments or send two messages.
+Secure keys. API keys are kept on the server, never in the website's code where anyone can see them.
+Respecting the rules. Every platform has limits on how many requests you can send, and some have strict rules. WhatsApp, for example, only lets businesses start conversations with templates Meta has approved. Building around that from the start saves a lot of pain.
+Testing with real cases. Prepaid, COD, cancelled, refunded, half-shipped. The odd cases are where integrations break.
+
+###### What to have ready before you ask for a quote
+Which two (or more) tools you want connected.
+What should happen, step by step. "When X happens in this tool, do Y in that one."
+Whether you have access to the API keys or developer settings for each tool (I can help you find them).
+Roughly how many orders, leads or bookings a day it'll handle.
+
+###### What it costs
+It depends on how many systems are involved and how many rules there are. A single, simple connection is a small job. Something with several systems and lots of rules is a project. Either way you'll get a fixed quote before anything starts. Small changes and fixes to existing integrations are billed from ₹800 an hour. Everything else is on the services page.
+
+###### Got two tools that should be talking?
+Tell me which tools you use and what you're currently doing by hand on the contact page. I'll tell you whether it can be connected, whether an off-the-shelf tool would do, and what a custom integration would cost.
+
+###### Tags:
+API Automation WhatsApp WooCommerce
+
+###### Harman Sharma
+Previous
+
+###### WooCommerce Customization: Features Your Online Store Might Be Missing
+Next
+
+###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
+
+##### Categories
+Guide14
+Case Study6
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: When Should You Hire a Developer Instead of Installing Another WordPress Plugin? (https://harmansharma.in/blog/developer-vs-wordpress-plugin/)
+
+### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
+Home Blog
+Guide By Harman Sharma Nov 20, 2026 4 min read
+WordPress has a plugin for everything. That's its best feature, and honestly, it's also how most WordPress sites end up slow, fragile and a bit scary to update.
+Need a popup? Plugin. Need a WhatsApp button? Plugin. Need to hide one field on the checkout? Plugin. Each one makes sense on the day you install it. Two years later you have 40 of them, half of them nobody remembers installing, and every update feels like defusing a bomb.
+I'm not anti-plugin. I use them on almost every site I build. But there's a point where adding another one costs you more than having a developer do it properly. Here's how to spot it.
+
+###### When a plugin is the right answer
+Let's start fair. Install the plugin when:
+It's a solved problem. Contact forms, SEO basics, backups, security. Good, well-maintained plugins exist for these and rebuilding them would be silly.
+It's popular and actively updated. Lots of active installs, updated in the last few months, and good recent reviews.
+It does exactly what you need, without three workarounds.
+It's light. It doesn't load its files on every page for something you use on one.
+
+###### 7 signs it's time for a developer instead
+1. You need a plugin to do a tiny thing. Hiding a field, changing some text, adding a button, redirecting one page. A whole plugin (with its own settings page, updates and code loaded everywhere) for something that's a few lines of code is a bad trade.
+2. You need two or three plugins to get close. One does half of it, another fixes what the first one does wrong, and a third adds the bit that's missing. They'll eventually clash, usually right after an update.
+3. It's core to how you make money. If the feature is your checkout, your booking flow or your main product page, you don't want it depending on a plugin someone else might abandon next year. Lovecraftbyse's live photo preview is the whole reason the store sells, so it was built, not installed.
+4. The "free" plugin keeps asking you to upgrade. The feature you actually need is in the Pro version, which is yearly, per site, and goes up every year. Sometimes it's worth it. Often a developer could build the one feature you need, once.
+5. Your site has slowed down. Every plugin adds a bit of code. Many add scripts and styles to every page. If your site got slower as the plugin list grew, that's not a coincidence. I covered this in why WordPress sites get slow.
+6. You're scared to press "Update". If updating plugins has broken your site before, and now you just don't, your site is getting less secure every month. Fewer, better plugins make updates boring again, which is how they should be.
+7. The plugin hasn't been updated in a year. Abandoned plugins are one of the most common ways WordPress sites get hacked. If something you depend on is abandoned, replace it, either with a maintained alternative or with custom code.
+A plugin is someone else's code running on your website. Install it like you'd hire someone: carefully, and not for jobs you could do yourself in five minutes.
+
+###### What "custom code" actually means here
+It sounds bigger than it is. For most of these cases, it's not a big custom system. It's usually:
+A few lines using WordPress's own hooks, for small changes like hiding a field or changing a label.
+A small custom plugin just for your site, for a feature that would otherwise need several plugins. It does exactly your thing and nothing else.
+A direct API connection instead of a heavy "integration" plugin. For example, I send WooCommerce order updates on WhatsApp and orders to Shiprocket without plugins.
+
+###### How I do it properly (the developer side)
+Never in the theme's functions file. Code pasted there disappears when you change or update the theme. I put it in a small site-specific plugin, so it survives both.
+Using WordPress and WooCommerce hooks, not by editing their core files, so it keeps working after updates.
+Loaded only where it's used. A checkout tweak doesn't load on your blog.
+Written down. You get a short note of what was built and why, so the next developer isn't guessing.
+Tested on a copy of your site first, with the things that make you money (forms, checkout) checked afterwards.
+
+###### A quick plugin clean-up you can ask for
+If your site has a long plugin list, a plugin audit is often the best value for money. I go through every plugin and sort them into: keep, update, replace with a lighter one, replace with a few lines of code, or remove. Most sites come out faster, safer and easier to update, without losing a single feature.
+
+###### What it costs
+Small custom changes and plugin clean-ups are billed by the hour, from ₹800 an hour, and you'll get an estimate first. Bigger custom features get a fixed quote. If you'd like someone to handle updates every month so nothing gets abandoned again, there are maintenance plans too. Everything is on the services page.
+
+###### About to install another plugin?
+Tell me what you're trying to do on the contact page, before you install it. I'll tell you honestly whether the plugin is fine, or whether it's a small job to do properly. Sometimes the best plugin is the one you don't install.
+
+###### Tags:
+WordPress Plugins Performance Security
+
+###### Harman Sharma
+Previous
+
+###### Need to Connect Two Platforms? A Guide to Custom API Integrations
+
+##### Categories
+Guide14
+Case Study6
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
 ## Page: Need a Custom Shopify Feature? When to Hire a Shopify Developer (https://harmansharma.in/blog/hire-shopify-developer-custom-features/)
 
 ### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 Home Blog
-Guide By Harman Sharma Nov 19, 2026 5 min read
+Guide By Harman Sharma Nov 15, 2026 5 min read
 Shopify gets you about 90% of the way to a great store. Products, checkout, payments, orders: it all just works, and that's why so many people pick it.
 The last 10% is where store owners get stuck. You want something slightly different from what your theme does. You search the app store, find three apps that almost do it, install one, and now you're paying another monthly fee for something that still isn't quite right.
 That's usually the point where hiring a Shopify developer makes sense. But not always. Here's how to tell the difference.
@@ -659,11 +902,10 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide10
+Guide14
 Case Study6
 
 ##### Latest articles
-Guide AI Website Builders vs Professional Web Developers: Which Is Better in 2026? Nov 18, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -737,7 +979,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide10
+Guide14
 Case Study6
 
 ##### Latest articles
@@ -759,97 +1001,125 @@ Explore my latest blog posts, featuring insights and tips on web development and
 All Guides Case Studies
 Guide
 Nov 20, 2026
+4 min read
+
+##### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
+A plugin for everything is how WordPress sites end up slow and scary to update. When a plugin is the right call, and seven signs it's time for a developer instead.
+Read More
+Guide
+Nov 19, 2026
+4 min read
+
+##### Need to Connect Two Platforms? A Guide to Custom API Integrations
+Orders typed into the courier dashboard, tracking copied back, invoices entered again. How custom API integrations connect your tools, and when a ready-made connector is enough.
+Read More
+Guide
+Nov 18, 2026
+4 min read
+
+##### WooCommerce Customization: Features Your Online Store Might Be Missing
+A standard WooCommerce store works the same for everyone. Eight small features, from live previews to WhatsApp updates and smart COD rules, that help yours sell more.
+Read More
+Guide
+Nov 17, 2026
+5 min read
+
+##### Website Not Working Properly? Common WordPress Problems I Can Fix
+White screen, hacked site, contact form that never sends? The WordPress problems I fix most often, what usually causes them, and what to do before you message anyone.
+Read More
+Guide
+Nov 16, 2026
 5 min read
 
 ##### WordPress Website Redesign: 7 Signs Your Business Needs One
 Slow, dated, broken on phones or impossible to edit? Seven signs your WordPress site needs a redesign, when a few fixes are enough, and how to keep your Google rankings.
 Read More
 Guide
-Nov 19, 2026
+Nov 15, 2026
 5 min read
 
 ##### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 Paying for five apps that almost do what you need? When the free options are enough, the six signs you need a Shopify developer, and what custom work costs.
 Read More
 Guide
-Nov 18, 2026
+Nov 14, 2026
 5 min read
 
 ##### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 AI can build a website in two minutes. A developer who uses AI every day on where that's good enough, and where it quietly costs you customers.
 Read More
 Guide
-Nov 17, 2026
+Nov 13, 2026
 5 min read
 
 ##### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 Heavy images, plugin bloat, cheap hosting. Why WordPress sites get slow, what I fix without buying a single premium plugin, and why speed settings quietly break checkouts.
 Read More
 Guide
-Nov 16, 2026
+Nov 12, 2026
 5 min read
 
 ##### Website Maintenance Cost in India (2026): What Happens After Launch?
 Domain renewals, hosting, updates, backups. What your website really costs every year after it goes live, and how much maintenance you actually need.
 Read More
 Guide
-Nov 15, 2026
+Nov 11, 2026
 4 min read
 
 ##### 5 Mistakes That Make Your Business Website Lose Customers
 Getting visitors but no calls? The five things I see most often on small business websites, and a 10-minute check you can do on your phone today.
 Read More
 Guide
-Nov 14, 2026
+Nov 10, 2026
 4 min read
 
 ##### Instagram or a Website? What Your Small Business Actually Needs
 Is Instagram enough, or do you need a website? An honest answer from someone who builds them, with a quick checklist and what it really costs.
 Read More
 Guide
-Nov 13, 2026
+Nov 09, 2026
 5 min read
 
 ##### How to Start an Online Store in India in 2026 (Step by Step)
 Selling on Instagram and ready for a proper store? The order I would do it in, from GST to shipping, and the COD lesson that left 2,000+ returns in a warehouse.
 Read More
 Guide
-Nov 12, 2026
+Nov 08, 2026
 5 min read
 
 ##### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 Read, buy or log in: what your visitors need to do decides the platform. When I pick WordPress, Shopify, WooCommerce or custom code, and what each costs.
 Read More
 Case Study
-Nov 11, 2026
+Nov 07, 2026
 5 min read
 
 ##### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 Botpress cost every visitor 609 KB for a chat most never opened. Here's the chatbot I built instead, and how I can take over a chat myself.
 Read More
 Case Study
-Nov 10, 2026
+Nov 06, 2026
 4 min read
 
 ##### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 Every order update goes out on WhatsApp straight from Meta's API, Meta only lets you start with approved templates, and an AI handles the replies.
 Read More
 Case Study
-Nov 09, 2026
+Nov 05, 2026
 4 min read
 
 ##### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 Prepaid orders sync on their own, COD gets a one-click button, delivery dates get padded, and why COD left 2,000+ returns in a warehouse.
 Read More
 Case Study
-Nov 08, 2026
+Nov 04, 2026
 5 min read
 
 ##### How I Built a Live Photo Frame Preview for a WooCommerce Store
 Customers wanted to see their own photo in the frame before paying. Here's how the live preview works, and why phone photos nearly broke it.
 Read More
 Guide
-Nov 07, 2026
+Nov 03, 2026
 4 min read
 
 ##### How Much Does a Website Cost in India in 2026?
@@ -874,7 +1144,7 @@ Read More
 
 ### Instagram or a Website? What Your Small Business Actually Needs
 Home Blog
-Guide By Harman Sharma Nov 14, 2026 4 min read
+Guide By Harman Sharma Nov 10, 2026 4 min read
 "I already have Instagram. Do I really need a website?"
 I get asked this a lot. Usually by someone who's been running their business off an Instagram page for a year or two. It's going fine. Orders come in through DMs, people find them through reels, and they're wondering if a website would actually change anything or if it's just one more expense.
 My answer surprises people: sometimes Instagram is enough. I build websites for a living, so you'd expect me to say everyone needs one. They don't. But a lot more businesses need one than think they do, and the reasons usually aren't the ones people expect.
@@ -936,7 +1206,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide10
+Guide14
 Case Study6
 
 ##### Latest articles
@@ -952,7 +1222,7 @@ Let's talk
 
 ### How I Built a Live Photo Frame Preview for a WooCommerce Store
 Home Blog
-Case Study By Harman Sharma Nov 08, 2026 5 min read
+Case Study By Harman Sharma Nov 04, 2026 5 min read
 Selling photo frames online sounds simple until you look at it from the customer's side. They're not really buying a frame. They're buying their photo, in that frame, on their wall. If they can't see that before paying, a lot of them just don't pay.
 That was the whole brief behind Lovecraftbyse, a personalised gifting store I built on WordPress and WooCommerce. Birthday frames, anniversary frames, baby frames. Upload your photo, add your text, see the finished thing, order it. The "see the finished thing" part is what this post is about.
 
@@ -1000,7 +1270,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide10
+Guide14
 Case Study6
 
 ##### Latest articles
@@ -1016,7 +1286,7 @@ Let's talk
 
 ### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 Home Blog
-Case Study By Harman Sharma Nov 11, 2026 5 min read
+Case Study By Harman Sharma Nov 07, 2026 5 min read
 There's a little purple chat button in the corner of this site. Tap it and you can ask about my work, my prices, how long a website takes. Until recently that button was Botpress. Now it's something I built myself, and this post is about why.
 
 ###### Botpress was fine. Until I measured it.
@@ -1060,7 +1330,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide10
+Guide14
 Case Study6
 
 ##### Latest articles
@@ -1076,7 +1346,7 @@ Let's talk
 
 ### How to Start an Online Store in India in 2026 (Step by Step)
 Home Blog
-Guide By Harman Sharma Nov 13, 2026 5 min read
+Guide By Harman Sharma Nov 09, 2026 5 min read
 Most people who message me about an online store already have products. They've been selling on Instagram or WhatsApp for a while, taking orders in DMs, writing addresses in a notebook, chasing people for payment screenshots. At some point it gets too much, and that's when they want a "proper website".
 Honestly, that's the best time to start one. You already know people want what you sell. The store just makes it easier for them to pay you.
 Here's the order I'd do things in. It's based on stores I've actually built and run orders through, mostly Lovecraftbyse, a personalised photo frame store. Some of these I learned the expensive way.
@@ -1143,7 +1413,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide10
+Guide14
 Case Study6
 
 ##### Latest articles
@@ -1159,7 +1429,7 @@ Let's talk
 
 ### How Much Does a Website Cost in India in 2026?
 Home Blog
-Guide By Harman Sharma Nov 07, 2026 4 min read
+Guide By Harman Sharma Nov 03, 2026 4 min read
 "How much for a website?" is easily the message I get the most. And my first answer is always the same annoying one: depends what you need. I know. Nobody likes that answer. So here's the long version, with actual numbers, so you have a rough idea before you message anyone - me or someone else.
 These are my prices as a freelance web developer in Mohali, for clients in India. Some developers will charge more, some a lot less. But at least you'll know what goes into the number.
 
@@ -1211,7 +1481,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide10
+Guide14
 Case Study6
 
 ##### Latest articles
@@ -1227,7 +1497,7 @@ Let's talk
 
 ### Website Maintenance Cost in India (2026): What Happens After Launch?
 Home Blog
-Guide By Harman Sharma Nov 16, 2026 5 min read
+Guide By Harman Sharma Nov 12, 2026 5 min read
 Everyone asks how much a website costs to build. Almost nobody asks what it costs after it goes live.
 Then a year later the questions come all at once. Why is there a renewal email for the domain? Why did the hosting bill go up? Why is the contact form suddenly not working? Who's supposed to fix that?
 So here's the honest version, from someone who builds websites and then looks after them: what you'll pay every year, what "maintenance" actually means, and how much of it you really need.
@@ -1291,7 +1561,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide10
+Guide14
 Case Study6
 
 ##### Latest articles
@@ -1307,7 +1577,7 @@ Let's talk
 
 ### 5 Mistakes That Make Your Business Website Lose Customers
 Home Blog
-Guide By Harman Sharma Nov 15, 2026 4 min read
+Guide By Harman Sharma Nov 11, 2026 4 min read
 A lot of business websites aren't bad. They look fine, the logo is there, the colours are right. They just don't bring in any customers, and the owner ends up thinking "websites don't work for my kind of business".
 Usually the website works. It's losing people at one of a few points where visitors give up and leave. When someone sends me their site and asks why nobody's calling, it's almost always one of these five things. Often three of them.
 None of them need a redesign to fix. Most need an afternoon.
@@ -1366,7 +1636,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide10
+Guide14
 Case Study6
 
 ##### Latest articles
@@ -1420,7 +1690,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide10
+Guide14
 Case Study6
 
 ##### Latest articles
@@ -1436,7 +1706,7 @@ Let's talk
 
 ### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 Home Blog
-Guide By Harman Sharma Nov 17, 2026 5 min read
+Guide By Harman Sharma Nov 13, 2026 5 min read
 "Why is my website so slow?"
 If you're asking this, someone probably told you. A customer said the page "didn't open". Your developer mentioned it. Or you tried it on your phone, waited, and felt a bit embarrassed.
 The usual advice online is "install a speed plugin". Most of them are paid, and honestly, a plugin on its own rarely fixes it. A slow WordPress site is almost never one problem. It's five or six small ones stacked on top of each other.
@@ -1493,7 +1763,90 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide10
+Guide14
+Case Study6
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: WooCommerce Customization: Features Your Online Store Might Be Missing (https://harmansharma.in/blog/woocommerce-customization-features/)
+
+### WooCommerce Customization: Features Your Online Store Might Be Missing
+Home Blog
+Guide By Harman Sharma Nov 18, 2026 4 min read
+A WooCommerce store out of the box is a good shop with plain shelves. Products, cart, checkout, payments. It works. But it works the same way for every store, and your customers aren't every store's customers.
+The stores that do well usually have a few small features built around how their customers actually buy. Not flashy things. Things that remove a question, a doubt or a WhatsApp message from the buying process.
+Here are the ones I'd look at first, especially for stores in India. Some you can get from a plugin. Some are better built properly. I'll say which is which.
+
+###### 1. Let customers see what they're getting
+If you sell anything personalised (names, photos, messages, colours, sizes made to order), customers worry whether it'll look right. That worry kills sales.
+On Lovecraftbyse, a photo frame store, customers upload their own photo and see it inside the frame before they pay. They can see exactly what they'll get. That one feature is the main reason the store sells. No standard plugin did it the way the store needed, so I built it.
+
+###### 2. Order updates on WhatsApp, not just email
+WooCommerce sends emails. Your customers in India mostly read WhatsApp. "Order confirmed", "shipped", "out for delivery" on WhatsApp gets seen in minutes and cuts the "where's my order?" calls right down.
+I built WhatsApp order updates for Lovecraftbyse using Meta's official API, no plugin: order placed, COD confirmation, shipped, delivered, cancelled, and a review request after delivery.
+
+###### 3. Shipping that books itself
+If someone on your team copies every order into the courier dashboard by hand, that's an hour a day you're paying for, and a typo away from a parcel going to the wrong address.
+On Lovecraftbyse, paid orders go straight to Shiprocket automatically. COD orders get a one-click button in the admin once they're confirmed. Nobody types addresses anymore.
+
+###### 4. Smarter COD rules
+COD brings orders and returns. Instead of a simple on/off, WooCommerce can be set up with rules that fit you: COD only up to a certain order value, only in some pincodes, a small advance for COD, or a WhatsApp confirmation before a COD order ships. Lovecraftbyse ended up turning COD off completely after the returns piled up, but the right answer depends on your products.
+
+###### 5. A delivery date customers can trust
+"When will it arrive?" is one of the most asked questions before buying, especially for gifts. Showing an estimated delivery date on the product page or at checkout answers it before it's asked. One tip from experience: add a buffer day or two to whatever the courier says. Early never upsets anyone. Late does.
+
+###### 6. Pricing that matches how you sell
+Bulk discounts that kick in at certain quantities.
+Wholesale prices for approved business customers.
+Bundles ("frame + gift wrap + card") at a combined price.
+Different prices for different options, worked out automatically.
+Simple versions of these exist as plugins. Once your rules get specific, it's usually cleaner as custom code than three plugins fighting each other.
+
+###### 7. A checkout with fewer steps
+Default checkouts ask for more than they need to. Removing fields you don't use, making the phone number required (your courier will need it), auto-filling city and state from the pincode, and showing all charges before the last step all reduce people giving up halfway.
+
+###### 8. Product pages that answer questions
+A size guide, a "how it's made" section, delivery and return info right next to the button, real customer photos. Whatever your customers keep asking on WhatsApp, the product page should answer first.
+The best store features don't add anything new. They remove a reason not to buy.
+
+###### Plugin or custom? How I decide
+Use a plugin when it's well maintained, does exactly what you need, and doesn't load its files on every page of your store.
+Build it when the feature is central to how you sell, no plugin fits without workarounds, or you'd need three plugins and a monthly fee to get close.
+Custom code isn't automatically better. It's better when it's the one thing your store is built around. I wrote more about this in WordPress vs Shopify vs custom code.
+
+###### How I build store features (the developer side)
+Built as a small custom plugin, not pasted into the theme, so a theme update or change never wipes it out.
+Using WooCommerce's own hooks, so it keeps working when WooCommerce updates.
+Tested on a copy of the store with real test orders, prepaid and COD, before it goes live.
+Loads only where it's needed. A product page feature doesn't slow down your homepage.
+Settings you can change yourself, like messages, limits and prices, without calling me.
+
+###### What it costs
+Small changes start from ₹800 an hour. A new WooCommerce store starts from ₹40,000. Custom features depend on what they need to do, so I'll send a fixed quote after understanding it. Most of the features above are a few days of work, not months. Prices are on the services page.
+
+###### Missing something in your store?
+Tell me what your customers keep asking, or what your team keeps doing by hand, on the contact page. I'll tell you whether a plugin will do, or whether it's worth building, and send a fixed quote. If you're just getting started, read how to start an online store in India first.
+
+###### Tags:
+WooCommerce E-commerce WhatsApp Shiprocket
+
+###### Harman Sharma
+Previous
+
+###### Website Not Working Properly? Common WordPress Problems I Can Fix
+Next
+
+###### Need to Connect Two Platforms? A Guide to Custom API Integrations
+
+##### Categories
+Guide14
 Case Study6
 
 ##### Latest articles
@@ -1509,7 +1862,7 @@ Let's talk
 
 ### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 Home Blog
-Case Study By Harman Sharma Nov 09, 2026 4 min read
+Case Study By Harman Sharma Nov 05, 2026 4 min read
 Shipping is the part of an online store nobody thinks about until the orders start coming in. Then it's suddenly the whole job.
 On Lovecraftbyse - the personalised photo frame store I wrote about in the live preview post - every order has to get from WooCommerce into Shiprocket, get picked up, and reach the customer, with the customer kept in the loop the whole way. Doing that by hand for every order works for about a week.
 
@@ -1556,7 +1909,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide10
+Guide14
 Case Study6
 
 ##### Latest articles
@@ -1572,7 +1925,7 @@ Let's talk
 
 ### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 Home Blog
-Case Study By Harman Sharma Nov 10, 2026 4 min read
+Case Study By Harman Sharma Nov 06, 2026 4 min read
 In India, if you want a customer to actually see a message, you send it on WhatsApp. Emails get opened eventually. Maybe. WhatsApp gets read in minutes.
 On Lovecraftbyse - the personalised frame store from my live preview and Shiprocket posts - every order update goes to the customer on WhatsApp. No plugin, no WhatsApp middleman service. It's custom code talking straight to Meta's WhatsApp API.
 
@@ -1623,7 +1976,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide10
+Guide14
 Case Study6
 
 ##### Latest articles
@@ -1639,7 +1992,7 @@ Let's talk
 
 ### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 Home Blog
-Guide By Harman Sharma Nov 12, 2026 5 min read
+Guide By Harman Sharma Nov 08, 2026 5 min read
 After "how much for a website?", the question I get most is some version of "should I go with WordPress or Shopify?" Usually a friend or a cousin has already told them one of the two is the best. Sometimes someone has told them to skip both and get it "properly coded" instead.
 None of them is the best. Each one is the best at a different job. I build on all three (WordPress, Shopify and custom code in Laravel), so I don't win anything by pushing you towards one. Here's how I actually decide.
 
@@ -1704,7 +2057,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide10
+Guide14
 Case Study6
 
 ##### Latest articles
@@ -1720,7 +2073,7 @@ Let's talk
 
 ### WordPress Website Redesign: 7 Signs Your Business Needs One
 Home Blog
-Guide By Harman Sharma Nov 20, 2026 5 min read
+Guide By Harman Sharma Nov 16, 2026 5 min read
 Most business websites don't break all at once. They just get a little older every year. A plugin stops updating. The design starts to look like 2018. The phone version never quite worked. And one day you notice you've stopped sharing the link because you're a bit embarrassed by it.
 That's usually when people ask me about a redesign. Sometimes they need one. Sometimes a few fixes would do. Here are the signs I look for, and how to tell which one you need.
 
@@ -1778,9 +2131,12 @@ WordPress Redesign SEO Small Business
 Previous
 
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
+Next
+
+###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide10
+Guide14
 Case Study6
 
 ##### Latest articles
