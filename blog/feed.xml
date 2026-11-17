@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Wed, 18 Nov 2026 10:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Thu, 19 Nov 2026 10:00:00 +0530</lastBuildDate>
+    <item>
+      <title>Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)</title>
+      <link>https://harmansharma.in/blog/why-wordpress-website-slow/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/why-wordpress-website-slow/</guid>
+      <pubDate>Thu, 19 Nov 2026 10:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Slow WordPress site losing visitors? The real reasons, from heavy images to plugin bloat and cheap hosting, and how I make sites fast without paid plugins.</description>
+    </item>
     <item>
       <title>Website Maintenance Cost in India (2026): What Happens After Launch?</title>
       <link>https://harmansharma.in/blog/website-maintenance-cost-india/</link>
