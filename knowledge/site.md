@@ -564,15 +564,15 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide4
+Guide5
 Case Study6
 
 ##### Latest articles
-Guide Instagram or a Website? What Your Small Business Actually Needs Nov 17, 2026 · 4 min read
-Guide How to Start an Online Store in India in 2026 (Step by Step) Nov 16, 2026 · 5 min read
-Guide WordPress vs Shopify vs Custom Code: Which Should Your Business Pick? Nov 15, 2026 · 5 min read
-Case Study Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter) Nov 14, 2026 · 5 min read
-Case Study How I Send WooCommerce Order Updates on WhatsApp (No Plugin) Nov 13, 2026 · 4 min read
+Guide 5 Mistakes That Make Your Business Website Lose Customers Nov 17, 2026 · 4 min read
+Guide Instagram or a Website? What Your Small Business Actually Needs Nov 16, 2026 · 4 min read
+Guide How to Start an Online Store in India in 2026 (Step by Step) Nov 15, 2026 · 5 min read
+Guide WordPress vs Shopify vs Custom Code: Which Should Your Business Pick? Nov 14, 2026 · 5 min read
+Case Study Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter) Nov 13, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -595,53 +595,60 @@ Guide
 Nov 17, 2026
 4 min read
 
+##### 5 Mistakes That Make Your Business Website Lose Customers
+Getting visitors but no calls? The five things I see most often on small business websites, and a 10-minute check you can do on your phone today.
+Read More
+Guide
+Nov 16, 2026
+4 min read
+
 ##### Instagram or a Website? What Your Small Business Actually Needs
 Is Instagram enough, or do you need a website? An honest answer from someone who builds them, with a quick checklist and what it really costs.
 Read More
 Guide
-Nov 16, 2026
+Nov 15, 2026
 5 min read
 
 ##### How to Start an Online Store in India in 2026 (Step by Step)
 Selling on Instagram and ready for a proper store? The order I would do it in, from GST to shipping, and the COD lesson that left 2,000+ returns in a warehouse.
 Read More
 Guide
-Nov 15, 2026
+Nov 14, 2026
 5 min read
 
 ##### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 Read, buy or log in: what your visitors need to do decides the platform. When I pick WordPress, Shopify, WooCommerce or custom code, and what each costs.
 Read More
 Case Study
-Nov 14, 2026
+Nov 13, 2026
 5 min read
 
 ##### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 Botpress cost every visitor 609 KB for a chat most never opened. Here's the chatbot I built instead, and how I can take over a chat myself.
 Read More
 Case Study
-Nov 13, 2026
+Nov 12, 2026
 4 min read
 
 ##### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 Every order update goes out on WhatsApp straight from Meta's API, Meta only lets you start with approved templates, and an AI handles the replies.
 Read More
 Case Study
-Nov 12, 2026
+Nov 11, 2026
 4 min read
 
 ##### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 Prepaid orders sync on their own, COD gets a one-click button, delivery dates get padded, and why COD left 2,000+ returns in a warehouse.
 Read More
 Case Study
-Nov 11, 2026
+Nov 10, 2026
 5 min read
 
 ##### How I Built a Live Photo Frame Preview for a WooCommerce Store
 Customers wanted to see their own photo in the frame before paying. Here's how the live preview works, and why phone photos nearly broke it.
 Read More
 Guide
-Nov 10, 2026
+Nov 09, 2026
 4 min read
 
 ##### How Much Does a Website Cost in India in 2026?
@@ -666,7 +673,7 @@ Read More
 
 ### Instagram or a Website? What Your Small Business Actually Needs
 Home Blog
-Guide By Harman Sharma Nov 17, 2026 4 min read
+Guide By Harman Sharma Nov 16, 2026 4 min read
 "I already have Instagram. Do I really need a website?"
 I get asked this a lot. Usually by someone who's been running their business off an Instagram page for a year or two. It's going fine. Orders come in through DMs, people find them through reels, and they're wondering if a website would actually change anything or if it's just one more expense.
 My answer surprises people: sometimes Instagram is enough. I build websites for a living, so you'd expect me to say everyone needs one. They don't. But a lot more businesses need one than think they do, and the reasons usually aren't the ones people expect.
@@ -723,13 +730,16 @@ Small Business Instagram Google WordPress
 Previous
 
 ###### How to Start an Online Store in India in 2026 (Step by Step)
+Next
+
+###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide4
+Guide5
 Case Study6
 
 ##### Latest articles
-Case Study How I Connected WooCommerce to Shiprocket (Without a Plugin) Nov 12, 2026 · 4 min read
+Case Study How I Send WooCommerce Order Updates on WhatsApp (No Plugin) Nov 12, 2026 · 4 min read
 View all articles
 
 ##### Topics
@@ -742,7 +752,7 @@ Let's talk
 
 ### How I Built a Live Photo Frame Preview for a WooCommerce Store
 Home Blog
-Case Study By Harman Sharma Nov 11, 2026 5 min read
+Case Study By Harman Sharma Nov 10, 2026 5 min read
 Selling photo frames online sounds simple until you look at it from the customer's side. They're not really buying a frame. They're buying their photo, in that frame, on their wall. If they can't see that before paying, a lot of them just don't pay.
 That was the whole brief behind Lovecraftbyse, a personalised gifting store I built on WordPress and WooCommerce. Birthday frames, anniversary frames, baby frames. Upload your photo, add your text, see the finished thing, order it. The "see the finished thing" part is what this post is about.
 
@@ -790,7 +800,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide4
+Guide5
 Case Study6
 
 ##### Latest articles
@@ -806,7 +816,7 @@ Let's talk
 
 ### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 Home Blog
-Case Study By Harman Sharma Nov 14, 2026 5 min read
+Case Study By Harman Sharma Nov 13, 2026 5 min read
 There's a little purple chat button in the corner of this site. Tap it and you can ask about my work, my prices, how long a website takes. Until recently that button was Botpress. Now it's something I built myself, and this post is about why.
 
 ###### Botpress was fine. Until I measured it.
@@ -850,7 +860,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide4
+Guide5
 Case Study6
 
 ##### Latest articles
@@ -866,7 +876,7 @@ Let's talk
 
 ### How to Start an Online Store in India in 2026 (Step by Step)
 Home Blog
-Guide By Harman Sharma Nov 16, 2026 5 min read
+Guide By Harman Sharma Nov 15, 2026 5 min read
 Most people who message me about an online store already have products. They've been selling on Instagram or WhatsApp for a while, taking orders in DMs, writing addresses in a notebook, chasing people for payment screenshots. At some point it gets too much, and that's when they want a "proper website".
 Honestly, that's the best time to start one. You already know people want what you sell. The store just makes it easier for them to pay you.
 Here's the order I'd do things in. It's based on stores I've actually built and run orders through, mostly Lovecraftbyse, a personalised photo frame store. Some of these I learned the expensive way.
@@ -933,7 +943,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide4
+Guide5
 Case Study6
 
 ##### Latest articles
@@ -949,7 +959,7 @@ Let's talk
 
 ### How Much Does a Website Cost in India in 2026?
 Home Blog
-Guide By Harman Sharma Nov 10, 2026 4 min read
+Guide By Harman Sharma Nov 09, 2026 4 min read
 "How much for a website?" is easily the message I get the most. And my first answer is always the same annoying one: depends what you need. I know. Nobody likes that answer. So here's the long version, with actual numbers, so you have a rough idea before you message anyone - me or someone else.
 These are my prices as a freelance web developer in Mohali, for clients in India. Some developers will charge more, some a lot less. But at least you'll know what goes into the number.
 
@@ -1001,7 +1011,79 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide4
+Guide5
+Case Study6
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: 5 Mistakes That Make Your Business Website Lose Customers (https://harmansharma.in/blog/website-mistakes-losing-customers/)
+
+### 5 Mistakes That Make Your Business Website Lose Customers
+Home Blog
+Guide By Harman Sharma Nov 17, 2026 4 min read
+A lot of business websites aren't bad. They look fine, the logo is there, the colours are right. They just don't bring in any customers, and the owner ends up thinking "websites don't work for my kind of business".
+Usually the website works. It's losing people at one of a few points where visitors give up and leave. When someone sends me their site and asks why nobody's calling, it's almost always one of these five things. Often three of them.
+None of them need a redesign to fix. Most need an afternoon.
+
+###### 1. It's slow on a phone
+You probably check your own website on a laptop, on your office Wi-Fi, after it's already been cached. Your customers open it on a phone, on mobile data, from an Instagram link, for the first time. Those are very different experiences.
+If the page is still blank after three or four seconds, a lot of people just go back. They don't wait to see how nice the design is.
+The usual causes are boring: photos uploaded straight from the camera at 5 MB each, a big slider on the homepage, and too many plugins and widgets loading on every page. I had this on my own site. The chat widget I used was adding 609 KB to every single page, so I replaced it with my own. One widget.
+Quick test: turn off Wi-Fi on your phone, open your website, and count. If you get bored before it loads, so do your customers.
+
+###### 2. Nobody can tell what you do in five seconds
+"Welcome to our website." "Quality you can trust." "Your success is our mission." I see these at the top of homepages all the time, and they tell the visitor nothing.
+Someone landing on your site wants three answers straight away: what do you do, where, and is it for me? Put that in the first line, in plain words. "Physiotherapy clinic in Mohali, open till 8pm" beats any clever tagline. And add one clear button under it: Book, Call, WhatsApp, or Shop.
+Show the homepage to a friend for five seconds, then close it. Ask them what you do. If they can't say it, change the headline.
+
+###### 3. No prices anywhere
+I understand why people hide prices. Every job is different, you don't want competitors copying you, and you'd rather explain it on a call. I get it.
+But think about what the visitor does. They see "contact us for pricing", they assume it's expensive, and they open the next website in the search results. The one that shows a price gets the enquiry.
+You don't need a full rate card. A starting price is enough: "Website from ₹12,000", "Facial from ₹800", "Classes from ₹2,500 a month". It filters out people who were never going to afford it, and it gives everyone else the confidence to message you. Every package on my own services page has a "from" price for exactly this reason.
+If they have to ask the price, a lot of them won't ask.
+
+###### 4. It's hard to actually reach you
+This one hurts the most, because by this point the visitor has already decided they want to talk to you.
+The phone number isn't tappable. On a phone, people expect to tap the number and call. If they have to copy it, some won't bother.
+There's no WhatsApp button. In India, a lot of people would rather send a WhatsApp message than fill a form or make a call. Give them the option.
+The contact form doesn't work. More common than you'd think. The form says "thank you", but the email goes to spam, or to an old address nobody checks, or nowhere at all. Fill in your own form today and see if it reaches you. (I wrote about how I built mine, if you're curious.)
+The contact details are only on the Contact page. Put the button where people make up their mind: the top of the page, the bottom of the page, and after your prices.
+
+###### 5. Nothing proves you're real
+People are careful about who they pay online now, and they should be. Before contacting you, they look for small signs that you're a real business that's still open.
+What puts them off: stock photos of smiling people in suits, no reviews anywhere, a "Latest News" section last updated in 2021, a copyright year from three years ago, and an Instagram icon that links to nothing.
+What helps: real photos of your shop, your team or your work (phone photos are fine), a few genuine Google reviews, your address with a map, and a couple of examples of work you've done. If you have happy customers, ask them for a Google review this week. Most of them are happy to do it. They just need the link.
+
+###### A 10-minute check you can do today
+Open your site on your phone, on mobile data. Does it load in under three seconds?
+Read the first line. Does it say what you do and where?
+Can a visitor find at least a starting price?
+Tap your phone number. Does it call? Is there a WhatsApp button?
+Fill in your contact form. Did the message reach you?
+Are there real photos and real reviews on the page?
+If you got a "no" on two or more of these, you've probably found where your customers are going.
+
+###### Want a second pair of eyes?
+It's hard to see these problems on your own site, because you already know what everything means. Send me your website link through the contact page and I'll tell you the three things I'd fix first. No charge for that, and you're free to fix them yourself.
+And if you don't have a website yet, start with whether you need one at all, then see what a website costs in India.
+
+###### Tags:
+Small Business Website Tips Performance WhatsApp
+
+###### Harman Sharma
+Previous
+
+###### Instagram or a Website? What Your Small Business Actually Needs
+
+##### Categories
+Guide5
 Case Study6
 
 ##### Latest articles
@@ -1055,7 +1137,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide4
+Guide5
 Case Study6
 
 ##### Latest articles
@@ -1071,7 +1153,7 @@ Let's talk
 
 ### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 Home Blog
-Case Study By Harman Sharma Nov 12, 2026 4 min read
+Case Study By Harman Sharma Nov 11, 2026 4 min read
 Shipping is the part of an online store nobody thinks about until the orders start coming in. Then it's suddenly the whole job.
 On Lovecraftbyse - the personalised photo frame store I wrote about in the live preview post - every order has to get from WooCommerce into Shiprocket, get picked up, and reach the customer, with the customer kept in the loop the whole way. Doing that by hand for every order works for about a week.
 
@@ -1118,7 +1200,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide4
+Guide5
 Case Study6
 
 ##### Latest articles
@@ -1134,7 +1216,7 @@ Let's talk
 
 ### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 Home Blog
-Case Study By Harman Sharma Nov 13, 2026 4 min read
+Case Study By Harman Sharma Nov 12, 2026 4 min read
 In India, if you want a customer to actually see a message, you send it on WhatsApp. Emails get opened eventually. Maybe. WhatsApp gets read in minutes.
 On Lovecraftbyse - the personalised frame store from my live preview and Shiprocket posts - every order update goes to the customer on WhatsApp. No plugin, no WhatsApp middleman service. It's custom code talking straight to Meta's WhatsApp API.
 
@@ -1185,7 +1267,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide4
+Guide5
 Case Study6
 
 ##### Latest articles
@@ -1201,7 +1283,7 @@ Let's talk
 
 ### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 Home Blog
-Guide By Harman Sharma Nov 15, 2026 5 min read
+Guide By Harman Sharma Nov 14, 2026 5 min read
 After "how much for a website?", the question I get most is some version of "should I go with WordPress or Shopify?" Usually a friend or a cousin has already told them one of the two is the best. Sometimes someone has told them to skip both and get it "properly coded" instead.
 None of them is the best. Each one is the best at a different job. I build on all three (WordPress, Shopify and custom code in Laravel), so I don't win anything by pushing you towards one. Here's how I actually decide.
 
@@ -1266,7 +1348,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide4
+Guide5
 Case Study6
 
 ##### Latest articles
