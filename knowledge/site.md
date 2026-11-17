@@ -565,9 +565,12 @@ Next
 
 ##### Categories
 Case Study (6)
-Guide (1)
+Guide (2)
 
 ##### Recent post
+Nov 2026
+
+###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 Aug 2026
 
 ###### Why I Built Harman Sharma.in
@@ -582,6 +585,13 @@ Home Blog
 
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
+Guide
+Nov 17, 2026
+5 min read
+
+##### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
+Read, buy or log in: what your visitors need to do decides the platform. When I pick WordPress, Shopify, WooCommerce or custom code, and what each costs.
+Read More
 Case Study
 Nov 14, 2026
 5 min read
@@ -685,9 +695,12 @@ Next
 
 ##### Categories
 Case Study (6)
-Guide (1)
+Guide (2)
 
 ##### Recent post
+Nov 2026
+
+###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 Aug 2026
 
 ###### How I Built My Contact Form Without a Backend
@@ -740,12 +753,18 @@ AI Chatbot Groq Performance Cloudflare
 Previous
 
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
+Next
+
+###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
 Case Study (6)
-Guide (1)
+Guide (2)
 
 ##### Recent post
+Nov 2026
+
+###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 Nov 2026
 
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
@@ -824,9 +843,12 @@ Next
 
 ##### Categories
 Case Study (6)
-Guide (1)
+Guide (2)
 
 ##### Recent post
+Nov 2026
+
+###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 Nov 2026
 
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
@@ -882,9 +904,12 @@ Next
 
 ##### Categories
 Case Study (6)
-Guide (1)
+Guide (2)
 
 ##### Recent post
+Nov 2026
+
+###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 Aug 2026
 
 ###### How I Built My Contact Form Without a Backend
@@ -943,9 +968,12 @@ Next
 
 ##### Categories
 Case Study (6)
-Guide (1)
+Guide (2)
 
 ##### Recent post
+Nov 2026
+
+###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 Nov 2026
 
 ###### How Much Does a Website Cost in India in 2026?
@@ -1017,9 +1045,107 @@ Next
 
 ##### Categories
 Case Study (6)
-Guide (1)
+Guide (2)
 
 ##### Recent post
+Nov 2026
+
+###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
+Nov 2026
+
+###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
+Nov 2026
+
+###### How Much Does a Website Cost in India in 2026?
+Nov 2026
+
+###### How I Built a Live Photo Frame Preview for a WooCommerce Store
+Aug 2026
+
+###### How I Built My Contact Form Without a Backend
+Aug 2026
+
+###### Why I Built Harman Sharma.in
+
+##### Popular tag
+
+## Page: WordPress vs Shopify vs Custom Code: Which Should Your Business Pick? (https://harmansharma.in/blog/wordpress-vs-shopify-vs-custom-code/)
+
+### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
+Home Blog
+Guide By Harman Sharma Nov 17, 2026 5 min read
+After "how much for a website?", the question I get most is some version of "should I go with WordPress or Shopify?" Usually a friend or a cousin has already told them one of the two is the best. Sometimes someone has told them to skip both and get it "properly coded" instead.
+None of them is the best. Each one is the best at a different job. I build on all three (WordPress, Shopify and custom code in Laravel), so I don't win anything by pushing you towards one. Here's how I actually decide.
+
+###### The short answer
+Your website mostly shows information (services, a blog, enquiries): WordPress.
+Your website mostly sells products and you want to run the store yourself: Shopify, or WooCommerce if you need something unusual.
+Your website has to remember people (logins, bookings, dashboards, your own business rules): custom code.
+That covers most projects I get. The rest of this post is the reasoning, so you can check it against your own business.
+
+###### The one question I ask first
+Before talking about platforms, I ask: what should a visitor be able to do on your website?
+If the answer is "read about us and contact us", that's one kind of website. If it's "buy something and pay", that's another. If it's "sign up, log in and see their own stuff", that's a third. The platform follows from that answer, not from what your competitor's website runs on.
+Pick the platform for what your website has to do, not for what your friend's website uses.
+
+###### WordPress: for websites that mostly talk
+Most business websites are really a brochure with a contact form: who you are, what you do, some photos, maybe a blog, and a way to get in touch. WordPress is very good at exactly that.
+You can edit it yourself. Change a price, add a blog post, swap a photo, all without calling a developer.
+No monthly platform fee. You pay for hosting and your domain, and that's it.
+It does almost anything. There's a plugin for nearly everything.
+That last point is also its weak spot. Every plugin adds weight and one more thing that needs updating. A WordPress site with 30 plugins gets slow, and an outdated one is the easiest kind of site to hack. So I keep plugins to a minimum, and when a plugin would be heavy or paid I write the feature myself. That's how I added Shiprocket shipping and WhatsApp order updates to a client's store without a single extra plugin.
+WordPress also needs updates every few weeks. You can click the update button yourself, or leave it to someone on a maintenance plan. Just don't ignore it.
+
+###### Shopify: for stores you want to run yourself
+If you're selling products and you want the store to just work, Shopify is hard to beat. Hosting, security, checkout and payments are all handled for you. Adding products and processing orders is simple enough that most owners pick it up in a day.
+The catch is that you're renting. You pay Shopify a monthly plan, and a lot of useful features are paid apps that each add their own monthly fee. Those add up quietly. Shopify also doesn't like unusual requirements: if you need something its themes and apps can't do, it needs custom Shopify development, and that costs more than the same feature would on WooCommerce.
+Shopify's fees change, so check their current India pricing before you decide. Don't go by a number someone quoted you two years ago.
+
+###### WooCommerce: the store you fully own
+WooCommerce turns a WordPress site into a store. There's no monthly platform fee, and you can change literally anything. For Lovecraftbyse, customers upload their own photo and see it inside the frame before paying. I built that live photo preview on WooCommerce, and doing the same on Shopify would have been a lot harder.
+The trade-off: hosting, updates, backups and security are now your job (or your developer's). For a store with simple needs where the owner wants zero headaches, I'll usually suggest Shopify. For a store with custom features, or one that doesn't want monthly app fees eating into small margins, WooCommerce.
+
+###### Custom code: when the website is really an app
+Logins, bookings, user dashboards, a portal for your customers or staff, pricing rules that are specific to how your business works: this is where WordPress and Shopify start fighting you. You can bolt it on with plugins, but you end up with something slow and fragile that nobody fully understands.
+For this kind of project I build in Laravel. TippedYou is one example: a platform where creators sign up, upload videos and get tipped by viewers. That needed real accounts, uploads and payments, so it was built from scratch instead of being squeezed into WordPress. You get exactly the rules your business needs, no plugin fees, and a site that stays fast.
+It costs more upfront, and that's fair, because it is more work. What it isn't is "more premium" for a normal business website. If your site doesn't need logins or custom logic, paying for custom code just gets you a brochure website that's harder to edit.
+
+###### What each one costs with me
+WordPress business website: from ₹12,000 (starter, up to 5 pages) or ₹25,000 (up to 10 pages, custom design, blog)
+Online store on Shopify or WooCommerce: from ₹40,000
+Custom Shopify features: from ₹30,000
+Custom web app in Laravel: from ₹60,000
+On top of that: your domain and hosting on WordPress or Laravel, or Shopify's monthly plan on Shopify. The full breakdown is in my website cost in India post, and every package is on the services page.
+
+###### Quick cheat sheet
+Clinic, coaching centre, CA firm, agency, restaurant: WordPress
+Clothing, jewellery or gift store with standard products: Shopify
+Store with personalised products or custom shipping rules: WooCommerce
+Booking system, member portal, marketplace, internal dashboard: custom Laravel
+
+###### Whatever you pick, own it
+The same rule as always: your domain, hosting and Shopify account should be in your name, on your own login. If you ever stop working with a developer, your business shouldn't go with them. On every project I build, you get the full access and the code.
+Still not sure which one fits? Tell me what your visitors should be able to do on the contact page. I'll tell you which platform I'd use and send a fixed quote for free, usually within a few hours. Even if the honest answer is "you don't need me for this".
+
+###### Tags:
+WordPress Shopify Laravel Small Business
+
+###### Harman Sharma
+Previous
+
+###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
+
+##### Categories
+Case Study (6)
+Guide (2)
+
+##### Recent post
+Nov 2026
+
+###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
+Nov 2026
+
+###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 Nov 2026
 
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
@@ -1047,6 +1173,8 @@ Phone
 Email
 contact@harmansharma.in
 Address
+Google Reviews
+Leave a review on Google
 
 #### Let’s work together!
 
@@ -1585,7 +1713,7 @@ Yes. Switch the prices above to USD to see my international pricing, which appli
 See all FAQs
 
 #### Not sure which fits?
-Tell me about your project and I will suggest the right package with a free, fixed quote, usually within a few hours.
+Tell me about your project and I will suggest the right package with a free, fixed quote, usually within a few hours. Torn between platforms? Read WordPress vs Shopify vs custom code.
 Get a free quote See my work
 
 ## Page: Terms & Conditions | Harman Sharma (https://harmansharma.in/terms-conditions/)
