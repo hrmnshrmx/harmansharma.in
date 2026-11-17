@@ -2391,7 +2391,7 @@ No questions match your search.Try another word, or ask me directly.
 Tell me about your project and I’ll reply within a few hours with answers or a free quote.
 Start a project contact@harmansharma.in
 
-## Page: Free Website Check: Test Your Site Speed on Mobile | Harman Sharma (https://harmansharma.in/free-website-check/)
+## Page: Free Website Speed Check (Mobile & Desktop) | Harman Sharma (https://harmansharma.in/free-website-check/)
 
 ### Free Website Check
 Home Free Website Check
@@ -2416,6 +2416,20 @@ Secure HTTPS connection, mobile-friendly setup and best practices that stop brow
 ##### What to fix first
 The biggest things slowing your page down, with how much time each one could save.
 Why is it free? Because some people who run the check will want help fixing what it finds. If you'd rather fix it yourself, that's completely fine too. If you do want help, my Speed & SEO Fix-up starts from ₹8,000, and you can read why WordPress sites get slow first.
+
+#### Questions people ask
+Is the website check really free?
+Yes. Running the check is free and needs no sign-up. Asking me for the 3 things I'd fix first is free too, and there's no obligation to hire me.
+Where do the speed scores come from?
+From Google PageSpeed Insights, the same test Google's own tools use. Your site is tested twice: once like a mid-range phone on mobile data, and once like a desktop computer.
+Why is my mobile score lower than desktop?
+The phone test uses a slower processor and a slower connection, like many real visitors have. Heavy images, big scripts and sliders hurt much more there, so most sites score lower on mobile.
+What is a good PageSpeed score?
+90 or above is fast, 50 to 89 needs work, and under 50 is slow. Don't chase a perfect 100: what matters most is that the main content shows up in under about 2.5 seconds on a phone.
+What happens after I ask for the 3 fixes?
+I look at your website myself and send you the three changes that would make the biggest difference, by email or WhatsApp, usually within 24 hours. If you want help making them, my Speed & SEO Fix-up starts from ₹8,000.
+Do you save my website address?
+Not when you only run the check. If you ask for suggestions, I save your name, contact details, website address and the results so I can reply to you. The privacy policy has the details.
 
 ## Page: Lab - Page 2 | Harman Sharma - Web Experiments & Side Projects (https://harmansharma.in/lab/2/)
 
