@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Sat, 14 Nov 2026 10:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 17 Nov 2026 10:00:00 +0530</lastBuildDate>
+    <item>
+      <title>WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?</title>
+      <link>https://harmansharma.in/blog/wordpress-vs-shopify-vs-custom-code/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/wordpress-vs-shopify-vs-custom-code/</guid>
+      <pubDate>Tue, 17 Nov 2026 10:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>WordPress, Shopify or custom code? A Mohali developer who builds all three explains which fits your business, what each costs in India, and the catches.</description>
+    </item>
     <item>
       <title>Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)</title>
       <link>https://harmansharma.in/blog/replaced-botpress-with-own-ai-chatbot/</link>
