@@ -75,20 +75,44 @@
 	function mBand(m) { return !m || m.score == null ? 'none' : m.score >= 0.9 ? 'good' : m.score >= 0.5 ? 'ok' : 'bad'; }
 	function kb(n) { return n == null ? '–' : n >= 1024 ? (n / 1024).toFixed(1) + ' MB' : n + ' KB'; }
 
+	var lastData = null;
+	var view = 'mobile';
+	var ICON = {
+		mobile: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18h2" stroke-linecap="round"/></svg>',
+		desktop: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="2.5" y="4" width="19" height="12.5" rx="2"/><path d="M8 20.5h8M12 16.5v4" stroke-linecap="round"/></svg>'
+	};
+
 	function render(data) {
-		var q = data.quick, p = data.psi;
+		lastData = data;
+		view = data.psi || !data.psiDesktop ? 'mobile' : 'desktop';
+		draw();
+		summary = buildSummary(data);
+	}
+
+	function tab(name, label, p) {
+		var sc = p ? p.scores.performance : null;
+		return '<button type="button" role="tab" class="hs-check__tab' + (view === name ? ' is-active' : '') + '" data-view="' + name + '" aria-selected="' + (view === name) + '">' +
+			ICON[name] + label + (sc == null ? '' : '<span class="hs-check__tab-score is-' + band(sc) + '">' + sc + '</span>') + '</button>';
+	}
+
+	function draw() {
+		var data = lastData, q = data.quick;
+		var p = view === 'desktop' ? data.psiDesktop : data.psi;
+		var on = view === 'desktop' ? 'on computers' : 'on phones';
 		var perf = p ? p.scores.performance : null;
 		var verdict, vb;
 		if (perf == null) { verdict = 'Quick check done'; vb = 'ok'; }
-		else if (perf >= 90) { verdict = 'Fast on phones. Nice work.'; vb = 'good'; }
-		else if (perf >= 50) { verdict = "Okay, but you're losing some visitors"; vb = 'ok'; }
-		else { verdict = "Slow on phones. You're likely losing visitors"; vb = 'bad'; }
+		else if (perf >= 90) { verdict = 'Fast ' + on + '. Nice work.'; vb = 'good'; }
+		else if (perf >= 50) { verdict = "Okay " + on + ", but you're losing some visitors"; vb = 'ok'; }
+		else { verdict = 'Slow ' + on + ". You're likely losing visitors"; vb = 'bad'; }
 
-		var html = '<div class="hs-check__head"><div class="hs-check__site">Tested on mobile<b>' + esc(prettyUrl((p && p.testedUrl) || (q && q.finalUrl) || data.url)) + '</b></div>' +
+		var html = '<div class="hs-check__head"><div class="hs-check__site">Tested on ' + view + '<b>' + esc(prettyUrl((p && p.testedUrl) || (q && q.finalUrl) || data.url)) + '</b></div>' +
 			'<span class="hs-check__verdict is-' + vb + '">' + esc(verdict) + '</span></div>';
 
+		html += '<div class="hs-check__tabs" role="tablist" aria-label="Device">' + tab('mobile', 'Mobile', data.psi) + tab('desktop', 'Desktop', data.psiDesktop) + '</div>';
+
 		if (p) {
-			html += '<div class="hs-check__scores">' + ring('Speed (mobile)', p.scores.performance) + ring('SEO', p.scores.seo) +
+			html += '<div class="hs-check__scores">' + ring('Speed (' + view + ')', p.scores.performance) + ring('SEO', p.scores.seo) +
 				ring('Accessibility', p.scores.accessibility) + ring('Best practices', p.scores.bestPractices) + '</div>';
 			var m = p.metrics || {};
 			html += '<div class="hs-check__metrics">' +
@@ -127,38 +151,49 @@
 		}
 
 		html += '<div class="hs-check__cols"><div class="hs-check__box"><h3>Quick health checks</h3><ul class="hs-check__list">' + checks + '</ul></div>' +
-			(issues ? '<div class="hs-check__box"><h3>What\'s slowing it down</h3><ul class="hs-check__list">' + issues + '</ul></div>' : '') + '</div>';
+			(issues ? '<div class="hs-check__box"><h3>What\'s slowing it down (' + view + ')</h3><ul class="hs-check__list">' + issues + '</ul></div>' : '') + '</div>';
 
 		if (!p) {
 			html += '<p class="hs-check__note">' + (data.psiError === 'busy'
-				? "Google's speed test is busy right now, so the speed scores are missing. Try again in a minute, or ask for the free review below and I'll run the full test myself."
-				: "Google's speed test couldn't finish for this site (some sites block automated tests). Ask for the free review below and I'll check it myself.") + '</p>';
+				? "Google's speed test is busy right now, so the " + view + " scores are missing. Try again in a minute, or ask for the free review below and I'll run the full test myself."
+				: "Google's " + view + " speed test couldn't finish for this site (some sites block automated tests). Ask for the free review below and I'll check it myself.") + '</p>';
 		}
 
 		result.innerHTML = html;
 		result.hidden = false;
+		[].forEach.call(result.querySelectorAll('.hs-check__tab'), function (b) {
+			b.addEventListener('click', function () {
+				if (view === b.getAttribute('data-view')) return;
+				view = b.getAttribute('data-view');
+				draw();
+				var t = result.querySelector('.hs-check__tab.is-active');
+				if (t) t.focus();
+			});
+		});
 		// animate the rings
 		requestAnimationFrame(function () {
 			requestAnimationFrame(function () {
 				[].forEach.call(result.querySelectorAll('.fg'), function (c) { c.style.strokeDashoffset = c.getAttribute('data-off'); });
 			});
 		});
+	}
 
-		// plain-text summary that goes with the lead
-		var s = [];
-		if (p) {
-			s.push('Mobile speed ' + p.scores.performance + '/100, SEO ' + p.scores.seo + ', accessibility ' + p.scores.accessibility + ', best practices ' + p.scores.bestPractices + '.');
+	// plain-text summary that goes with the lead
+	function buildSummary(data) {
+		var q = data.quick, s = [];
+		[['Mobile', data.psi], ['Desktop', data.psiDesktop]].forEach(function (d) {
+			var p = d[1];
+			if (!p) { s.push(d[0] + ': PageSpeed did not finish (' + (data.psiError || 'unknown') + ').'); return; }
 			var mm = p.metrics || {};
-			s.push('LCP ' + ((mm.lcp && mm.lcp.display) || '-') + ', FCP ' + ((mm.fcp && mm.fcp.display) || '-') + ', TBT ' + ((mm.tbt && mm.tbt.display) || '-') + ', CLS ' + ((mm.cls && mm.cls.display) || '-') + ', page size ' + kb(p.pageWeightKb) + '.');
-			if (p.issues && p.issues.length) s.push('Top issues: ' + p.issues.map(function (x) { return x.title; }).join('; ') + '.');
-		} else {
-			s.push('PageSpeed did not finish (' + (data.psiError || 'unknown') + ').');
-		}
+			s.push(d[0] + ': speed ' + p.scores.performance + '/100, SEO ' + p.scores.seo + ', accessibility ' + p.scores.accessibility + ', best practices ' + p.scores.bestPractices +
+				'. LCP ' + ((mm.lcp && mm.lcp.display) || '-') + ', FCP ' + ((mm.fcp && mm.fcp.display) || '-') + ', TBT ' + ((mm.tbt && mm.tbt.display) || '-') + ', CLS ' + ((mm.cls && mm.cls.display) || '-') + ', page size ' + kb(p.pageWeightKb) + '.' +
+				(p.issues && p.issues.length ? ' Top issues: ' + p.issues.map(function (x) { return x.title; }).join('; ') + '.' : ''));
+		});
 		if (q) {
 			s.push('HTTPS ' + (q.https ? 'yes' : 'NO') + ', mobile viewport ' + (q.viewport ? 'yes' : 'NO') + ', title ' + (q.title ? 'yes' : 'NO') + ', meta description ' + (q.description ? 'yes' : 'NO') +
 				', server response ' + (q.responseMs / 1000).toFixed(2) + ' s' + (q.wordpress ? ', WordPress' : '') + (q.shopify ? ', Shopify' : '') + '.');
 		}
-		summary = s.join('\n');
+		return s.join('\n');
 	}
 
 	// ---- scan ----
@@ -190,7 +225,7 @@
 				var leadUrl = $('hs-lead-url');
 				if (leadUrl) leadUrl.value = data.url;
 				setTimeout(function () { result.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 450);
-				if (window.gtag) window.gtag('event', 'website_check', { performance: data.psi ? data.psi.scores.performance : -1 });
+				if (window.gtag) window.gtag('event', 'website_check', { performance: data.psi ? data.psi.scores.performance : -1, performance_desktop: data.psiDesktop ? data.psiDesktop.scores.performance : -1 });
 			})
 			.catch(function () {
 				clearTimeout(killer);

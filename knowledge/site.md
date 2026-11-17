@@ -2397,15 +2397,15 @@ Start a project contact@harmansharma.in
 Home Free Website Check
 
 #### How does your website do on a phone?
-Paste your website address. In about 30 seconds you'll see how fast it loads on a phone, how Google sees it, and what's slowing it down. Free, no sign-up.
+Paste your website address. In about 30 seconds you'll see how fast it loads on phones and computers, how Google sees it, and what's slowing it down. Free, no sign-up.
 Takes about 30 seconds
 No sign-up needed
-Tested on mobile with Google PageSpeed
+Tested on mobile and desktop with Google PageSpeed
 
 #### What this checks
 
-##### Speed on phones
-How long people wait before they see your page, tested like a normal phone on mobile data, not your office Wi-Fi.
+##### Speed on phones and computers
+How long people wait before they see your page, tested on a normal phone on mobile data (not your office Wi-Fi) and on a desktop computer.
 
 ##### How Google sees it
 Page title, description and the basics Google looks for before it shows your site to people searching.

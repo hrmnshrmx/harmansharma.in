@@ -8,8 +8,8 @@
  *    small report:
  *      - a quick direct check (status, HTTPS, response time, page weight,
  *        title, meta description, mobile viewport), done here;
- *      - Google PageSpeed Insights on mobile (scores, Core Web Vitals and the
- *        biggest things slowing the page down).
+ *      - Google PageSpeed Insights on mobile and on desktop, at the same time
+ *        (scores, Core Web Vitals and the biggest things slowing the page down).
  *    If PageSpeed is busy or fails, the quick check is still returned.
  *
  *  action "lead"  { url, name, contact, note, summary, company }
@@ -149,7 +149,7 @@ async function quickCheck(url) {
 }
 
 // ---------------------------------------------------------------------------
-// 2. Google PageSpeed Insights (mobile)
+// 2. Google PageSpeed Insights (mobile or desktop)
 // ---------------------------------------------------------------------------
 const METRICS = [
   ['largest-contentful-paint', 'lcp'],
@@ -159,10 +159,10 @@ const METRICS = [
   ['speed-index', 'si'],
 ];
 
-async function pageSpeed(url, env) {
+async function pageSpeed(url, env, strategy = 'mobile') {
   const api = new URL(env.PAGESPEED_API_BASE || 'https://www.googleapis.com/pagespeedonline/v5/runPagespeed');
   api.searchParams.set('url', url);
-  api.searchParams.set('strategy', 'mobile');
+  api.searchParams.set('strategy', strategy);
   for (const c of ['performance', 'seo', 'accessibility', 'best-practices']) api.searchParams.append('category', c);
   if (env.PAGESPEED_API_KEY) api.searchParams.set('key', env.PAGESPEED_API_KEY);
   const res = await fetch(api.toString(), { headers: { accept: 'application/json' } });
@@ -349,11 +349,12 @@ export async function onRequestPost({ request, env }) {
     if (!url) return json({ error: 'Please enter a full website address, like yourbusiness.com' }, 400);
     if (tooMany('scan:' + ip, 8, 10 * 60_000)) return json({ error: 'Too many checks in a short time. Please try again in a few minutes.' }, 429);
 
-    const [quick, psi] = await Promise.allSettled([
+    const [quick, psi, desk] = await Promise.allSettled([
       withTimeout(quickCheck(url), 15_000, 'quick check'),
-      withTimeout(pageSpeed(url, env), 75_000, 'PageSpeed'),
+      withTimeout(pageSpeed(url, env, 'mobile'), 75_000, 'PageSpeed'),
+      withTimeout(pageSpeed(url, env, 'desktop'), 75_000, 'PageSpeed desktop'),
     ]);
-    if (quick.status === 'rejected' && psi.status === 'rejected') {
+    if (quick.status === 'rejected' && psi.status === 'rejected' && desk.status === 'rejected') {
       return json({ error: "I couldn't open that website. Check the address and try again." }, 422);
     }
     return json({
@@ -361,6 +362,7 @@ export async function onRequestPost({ request, env }) {
       url,
       quick: quick.status === 'fulfilled' ? quick.value : null,
       psi: psi.status === 'fulfilled' ? psi.value : null,
+      psiDesktop: desk.status === 'fulfilled' ? desk.value : null,
       psiError: psi.status === 'rejected' ? (psi.reason && psi.reason.busy ? 'busy' : 'failed') : null,
     });
   }
@@ -371,7 +373,7 @@ export async function onRequestPost({ request, env }) {
     const name = clean(body.name, 80);
     const contact = clean(body.contact, 120);
     const note = clean(body.note, 600);
-    const summary = clean(body.summary, 1500);
+    const summary = clean(body.summary, 3000);
     if (!url) return json({ error: 'Please enter your website address.' }, 400);
     if (!name) return json({ error: 'Please enter your name.' }, 400);
     const c = parseContact(contact);
