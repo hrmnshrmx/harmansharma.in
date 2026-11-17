@@ -26,7 +26,8 @@
  *   PAGESPEED_API_KEY   secret  Google PageSpeed Insights API key. Without it the
  *                               scan still works, but Google's shared anonymous
  *                               quota is small and often busy.
- *   RECAPTCHA_SECRET    secret  reCAPTCHA secret key for the site key used on the
+ *   RECAPTCHA_SECRET    secret  (or RECAPTCHA_SECRET_KEY / RECAPTCHA_KEY / GOOGLE_RECAPTCHA_SECRET /
+ *                               CAPTCHA_SECRET / SECRET_KEY) reCAPTCHA secret key for the site key used on the
  *                               page (the same key pair as the contact form). Until
  *                               it is set, a request only needs a token to be present.
  *   CHATS_DB            D1 binding (already used by the chat assistant)
@@ -299,10 +300,15 @@ function cleanReport(r) {
   };
 }
 
+// The reCAPTCHA secret may already be saved under another common name.
+const CAPTCHA_SECRET_NAMES = ['RECAPTCHA_SECRET', 'RECAPTCHA_SECRET_KEY', 'RECAPTCHA_KEY', 'GOOGLE_RECAPTCHA_SECRET', 'CAPTCHA_SECRET', 'SECRET_KEY'];
+const captchaSecret = (env) => CAPTCHA_SECRET_NAMES.map((n) => env[n]).find((v) => typeof v === 'string' && v.trim()) || '';
+
 async function verifyCaptcha(env, token, ip) {
   if (!token) return false;
-  if (!env.RECAPTCHA_SECRET) return true; // not set up yet: the widget still has to be ticked in the browser
-  const form = new URLSearchParams({ secret: env.RECAPTCHA_SECRET, response: token });
+  const secret = captchaSecret(env);
+  if (!secret) return true; // not set up yet: the widget still has to be ticked in the browser
+  const form = new URLSearchParams({ secret: secret.trim(), response: token });
   if (ip && ip !== 'local') form.set('remoteip', ip);
   const res = await fetch('https://www.google.com/recaptcha/api/siteverify', { method: 'POST', body: form }).catch(() => null);
   const data = res && res.ok ? await res.json().catch(() => null) : null;

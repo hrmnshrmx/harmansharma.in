@@ -154,7 +154,7 @@ A free tool linked from the footer: visitors enter a website address and get a m
 | Requests | Saved in the table `site_checks` (database `CHATS_DB`) and shown on **admin.harmansharma.in → Website checks** (repo `hrmnshrmx/admin`). Emailed through the same Resend settings as chat leads |
 
 Cloudflare settings: secret `PAGESPEED_API_KEY` (Google Cloud → enable "PageSpeed Insights API" → Credentials → API key, restricted to that API, no application restriction). Without it the check still runs, but Google's shared anonymous quota is often used up and visitors only see the quick checks. Redeploy after adding or changing it.
-The request form is protected by Google reCAPTCHA (same site key as the contact form): add secret `RECAPTCHA_SECRET` (the matching secret key from the reCAPTCHA admin console). Until it is set, the server only checks that a captcha token was sent.
+The request form is protected by Google reCAPTCHA (same site key as the contact form): the server reads the secret from `RECAPTCHA_SECRET` (or `RECAPTCHA_SECRET_KEY`, `RECAPTCHA_KEY`, `GOOGLE_RECAPTCHA_SECRET`, `CAPTCHA_SECRET`, `SECRET_KEY`) in the Pages project. The contact form itself is handled by a separate Worker (`/api/contact` is not in this repo), which has its own copy of the secret. Until it is set, the server only checks that a captcha token was sent.
 
 ---
 
