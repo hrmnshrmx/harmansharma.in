@@ -210,3 +210,7 @@ body.light-mode .hs-check__tab-score.is-bad { color: #b91c1c; }
 	.hs-check__tabs { display: flex; }
 	.hs-check__tab { flex: 1; justify-content: center; }
 }
+
+/* reCAPTCHA box: 304x78 from Google; space kept so nothing jumps when it loads */
+.hs-check__captcha { height: 78px; overflow: visible; }
+.hs-check__captcha-box { width: 304px; height: 78px; }

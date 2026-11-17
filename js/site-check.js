@@ -235,6 +235,50 @@
 			.then(function () { btn.disabled = false; btn.removeAttribute('aria-busy'); });
 	});
 
+	// ---- reCAPTCHA (same site key as the contact form) ----
+	// Google's script (~390 KB) loads only once the visitor starts using the form;
+	// its box already has its space, so nothing moves when it appears.
+	var capBox = $('hs-lead-captcha');
+	var capId = null;
+	var capLoading = false;
+	function fitCaptcha() {
+		if (!capBox) return;
+		var w = capBox.parentNode.clientWidth;
+		var sc = Math.min(1, w / 304);
+		capBox.style.transform = sc < 1 ? 'scale(' + sc + ')' : '';
+		capBox.style.transformOrigin = '0 0';
+		capBox.parentNode.style.height = Math.ceil(78 * sc) + 'px';
+	}
+	window.hsCheckCaptchaReady = function () {
+		if (!capBox || capId !== null || !window.grecaptcha) return;
+		capId = window.grecaptcha.render(capBox, {
+			sitekey: capBox.getAttribute('data-sitekey'),
+			theme: document.body.classList.contains('light-mode') ? 'light' : 'dark',
+		});
+	};
+	function loadCaptcha() {
+		if (capLoading || !capBox) return;
+		capLoading = true;
+		var sc = document.createElement('script');
+		sc.src = 'https://www.google.com/recaptcha/api.js?onload=hsCheckCaptchaReady&render=explicit';
+		sc.async = true;
+		sc.defer = true;
+		document.body.appendChild(sc);
+	}
+	function captchaToken() {
+		try { return capId !== null && window.grecaptcha ? window.grecaptcha.getResponse(capId) : ''; } catch (e) { return ''; }
+	}
+	function resetCaptcha() {
+		try { if (capId !== null && window.grecaptcha) window.grecaptcha.reset(capId); } catch (e) { /* ignore */ }
+	}
+	if (leadForm) {
+		['focusin', 'pointerenter', 'pointerdown', 'touchstart', 'input'].forEach(function (ev) {
+			leadForm.addEventListener(ev, loadCaptcha, { once: true, passive: true });
+		});
+		fitCaptcha();
+		window.addEventListener('resize', fitCaptcha);
+	}
+
 	// ---- lead ----
 	if (leadForm) leadForm.addEventListener('submit', function (e) {
 		e.preventDefault();
@@ -248,8 +292,11 @@
 			note: $('hs-lead-note').value,
 			company: $('hs-lead-company').value,
 			summary: summary,
+			report: lastData ? { mobile: lastData.psi, desktop: lastData.psiDesktop, quick: lastData.quick } : null,
+			captcha: captchaToken(),
 		};
 		if (!payload.name.trim() || !payload.contact.trim()) { err.textContent = 'Please add your name and an email or WhatsApp number.'; err.hidden = false; return; }
+		if (!payload.captcha) { loadCaptcha(); err.textContent = 'Please tick "I\'m not a robot" first.'; err.hidden = false; return; }
 		err.hidden = true;
 		send.disabled = true;
 		var label = send.innerHTML;
@@ -263,6 +310,7 @@
 						'<h3>Thanks, ' + esc(first) + '! Got it.</h3><p>I\'ll look at ' + esc(prettyUrl(payload.url)) + ' myself and send you the 3 things I\'d fix first, usually within 24 hours.</p></div>';
 					if (window.gtag) window.gtag('event', 'generate_lead', { method: 'website_check' });
 				} else {
+					resetCaptcha();
 					err.textContent = (data && data.error) || 'Something went wrong. Please try the contact page instead.';
 					err.hidden = false;
 					send.disabled = false;
@@ -270,6 +318,7 @@
 				}
 			})
 			.catch(function () {
+				resetCaptcha();
 				err.textContent = 'Connection problem. Please try again.';
 				err.hidden = false;
 				send.disabled = false;

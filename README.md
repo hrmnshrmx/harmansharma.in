@@ -151,9 +151,10 @@ A free tool linked from the footer: visitors enter a website address and get a m
 |---|---|
 | Page | `free-website-check/index.html`, `css/site-check.css`, `js/site-check.js` (bump their `?v=` in the page after editing) |
 | Backend: `POST /api/site-check` | `functions/api/site-check.js`. `scan`: a quick direct check (HTTPS, title, description, mobile viewport, response time) plus Google PageSpeed Insights on mobile. `lead`: saves the request |
-| Requests | Saved as a conversation in the chat tables (`CHATS_DB`), so they show in **admin.harmansharma.in → Chats**, starting on `/free-website-check/`, with the visitor's email or WhatsApp as the lead. Emailed through the same Resend settings as chat leads |
+| Requests | Saved in the table `site_checks` (database `CHATS_DB`) and shown on **admin.harmansharma.in → Website checks** (repo `hrmnshrmx/admin`). Emailed through the same Resend settings as chat leads |
 
 Cloudflare settings: secret `PAGESPEED_API_KEY` (Google Cloud → enable "PageSpeed Insights API" → Credentials → API key, restricted to that API, no application restriction). Without it the check still runs, but Google's shared anonymous quota is often used up and visitors only see the quick checks. Redeploy after adding or changing it.
+The request form is protected by Google reCAPTCHA (same site key as the contact form): add secret `RECAPTCHA_SECRET` (the matching secret key from the reCAPTCHA admin console). Until it is set, the server only checks that a captcha token was sent.
 
 ---
 

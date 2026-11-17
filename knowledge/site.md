@@ -2539,7 +2539,7 @@ The Website may use cookies and similar technologies to remember your preference
 #### 4. Third-Party Services
 The Website relies on trusted third-party services that may process limited data on my behalf:
 Cloudflare - hosting, content delivery and security.
-Google reCAPTCHA - to protect the contact form from spam and abuse (subject to Google's Privacy Policy and Terms).
+Google reCAPTCHA - to protect the contact form and the Free Website Check request form from spam and abuse (subject to Google's Privacy Policy and Terms).
 Groq and OpenRouter - AI providers that generate the chat assistant's replies; your chat messages are sent to them for that purpose.
 Google PageSpeed Insights - tests the website address you enter in the Free Website Check (subject to Google's Privacy Policy and Terms).
 Resend - delivers the email notifications I receive about new chat leads and website check requests, which include the details you provided.

@@ -12,18 +12,23 @@
  *        (scores, Core Web Vitals and the biggest things slowing the page down).
  *    If PageSpeed is busy or fails, the quick check is still returned.
  *
- *  action "lead"  { url, name, contact, note, summary, company }
- *    The visitor asks for "the 3 things I'd fix first". Saved into the same D1
- *    tables as the chat assistant (binding CHATS_DB), as a conversation that
- *    starts on /free-website-check/, with the contact details as the lead, so
- *    it shows up in the admin dashboard's Chats page. Harman also gets the
- *    same Resend email as for chat leads (same flood guard).
- *    "company" is a hidden honeypot field: bots fill it, people don't.
+ *  action "lead"  { url, name, contact, note, report, summary, company, captcha }
+ *    The visitor asks for "the 3 things I'd fix first". Saved as one row in the
+ *    D1 table site_checks (database binding CHATS_DB, the same database as the
+ *    chat assistant), which the admin dashboard shows on its "Website checks"
+ *    page (admin.harmansharma.in/#/checks). Harman also gets a Resend email
+ *    (same flood guard as chat emails).
+ *    Bot protection: Google reCAPTCHA ("captcha" = the widget's token, checked
+ *    with RECAPTCHA_SECRET), a hidden honeypot field ("company": bots fill it,
+ *    people don't) and per-visitor limits.
  *
- * Settings (Cloudflare Pages project -> Settings), all optional:
+ * Settings (Cloudflare Pages project -> Settings):
  *   PAGESPEED_API_KEY   secret  Google PageSpeed Insights API key. Without it the
  *                               scan still works, but Google's shared anonymous
  *                               quota is small and often busy.
+ *   RECAPTCHA_SECRET    secret  reCAPTCHA secret key for the site key used on the
+ *                               page (the same key pair as the contact form). Until
+ *                               it is set, a request only needs a token to be present.
  *   CHATS_DB            D1 binding (already used by the chat assistant)
  *   RESEND_API_KEY + NOTIFY_EMAIL (+ NOTIFY_FROM, NOTIFY_DAILY_MAX)  as for the chat
  *
@@ -211,35 +216,31 @@ async function pageSpeed(url, env, strategy = 'mobile') {
 }
 
 // ---------------------------------------------------------------------------
-// Saving a lead (same D1 tables as the chat assistant)
+// Saving a request (table site_checks in CHATS_DB; read by the admin dashboard)
 // ---------------------------------------------------------------------------
 const SCHEMA = [
-  `CREATE TABLE IF NOT EXISTS chat_conversations (
+  `CREATE TABLE IF NOT EXISTS site_checks (
      id TEXT PRIMARY KEY,
-     started_at INTEGER NOT NULL,
+     created_at INTEGER NOT NULL,
      updated_at INTEGER NOT NULL,
-     start_page TEXT,
+     status TEXT NOT NULL DEFAULT 'new',
+     url TEXT NOT NULL,
+     name TEXT NOT NULL,
+     contact TEXT NOT NULL,
+     email TEXT,
+     phone TEXT,
+     note TEXT,
      country TEXT,
      device TEXT,
-     message_count INTEGER NOT NULL DEFAULT 0,
-     first_message TEXT,
-     mode TEXT NOT NULL DEFAULT 'ai',
-     lead_email TEXT,
-     lead_phone TEXT
+     mobile_score INTEGER,
+     desktop_score INTEGER,
+     seo_score INTEGER,
+     report TEXT,
+     summary TEXT
    )`,
-  `CREATE TABLE IF NOT EXISTS chat_messages (
-     id INTEGER PRIMARY KEY AUTOINCREMENT,
-     conversation_id TEXT NOT NULL REFERENCES chat_conversations(id) ON DELETE CASCADE,
-     role TEXT NOT NULL CHECK (role IN ('user', 'assistant')),
-     content TEXT NOT NULL,
-     page TEXT,
-     model TEXT,
-     created_at INTEGER NOT NULL
-   )`,
+  'CREATE INDEX IF NOT EXISTS idx_site_checks_created ON site_checks(created_at)',
   'CREATE TABLE IF NOT EXISTS chat_meta (key TEXT PRIMARY KEY, value TEXT NOT NULL, updated_at INTEGER NOT NULL)',
 ];
-
-const PAGE = '/free-website-check/';
 
 function parseContact(raw) {
   const s = String(raw || '').trim().slice(0, 120);
@@ -251,6 +252,61 @@ function parseContact(raw) {
 
 function clean(s, max) {
   return String(s || '').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '').trim().slice(0, max);
+}
+
+// The report comes from the visitor's browser (it is what they saw). Keep only
+// the known fields, as numbers, booleans and short strings.
+const num = (v, min, max) => (typeof v === 'number' && Number.isFinite(v) && v >= min && v <= max ? Math.round(v * 1000) / 1000 : null);
+function cleanPsi(p) {
+  if (!p || typeof p !== 'object') return null;
+  const sc = p.scores || {};
+  const m = p.metrics || {};
+  const metric = (x) => (x && typeof x === 'object' ? { display: clean(x.display, 20), score: num(x.score, 0, 1) } : null);
+  return {
+    scores: {
+      performance: num(sc.performance, 0, 100),
+      seo: num(sc.seo, 0, 100),
+      accessibility: num(sc.accessibility, 0, 100),
+      bestPractices: num(sc.bestPractices, 0, 100),
+    },
+    metrics: { lcp: metric(m.lcp), fcp: metric(m.fcp), tbt: metric(m.tbt), cls: metric(m.cls), si: metric(m.si) },
+    pageWeightKb: num(p.pageWeightKb, 0, 1e7),
+    issues: (Array.isArray(p.issues) ? p.issues : []).slice(0, 6).map((x) => ({
+      title: clean(x && x.title, 120),
+      savingsMs: num(x && x.savingsMs, 0, 1e6),
+      savingsKb: num(x && x.savingsKb, 0, 1e7),
+    })),
+  };
+}
+function cleanReport(r) {
+  if (!r || typeof r !== 'object') return null;
+  const q = r.quick && typeof r.quick === 'object' ? r.quick : null;
+  return {
+    mobile: cleanPsi(r.mobile),
+    desktop: cleanPsi(r.desktop),
+    quick: q
+      ? {
+          status: num(q.status, 0, 999),
+          https: !!q.https,
+          viewport: !!q.viewport,
+          title: clean(q.title, 160),
+          description: q.description == null ? null : clean(q.description, 300),
+          responseMs: num(q.responseMs, 0, 600000),
+          wordpress: !!q.wordpress,
+          shopify: !!q.shopify,
+        }
+      : null,
+  };
+}
+
+async function verifyCaptcha(env, token, ip) {
+  if (!token) return false;
+  if (!env.RECAPTCHA_SECRET) return true; // not set up yet: the widget still has to be ticked in the browser
+  const form = new URLSearchParams({ secret: env.RECAPTCHA_SECRET, response: token });
+  if (ip && ip !== 'local') form.set('remoteip', ip);
+  const res = await fetch('https://www.google.com/recaptcha/api/siteverify', { method: 'POST', body: form }).catch(() => null);
+  const data = res && res.ok ? await res.json().catch(() => null) : null;
+  return !!(data && data.success);
 }
 
 async function notifyHarman(env, id, subject, text) {
@@ -282,7 +338,7 @@ async function notifyHarman(env, id, subject, text) {
       from: env.NOTIFY_FROM || "Harman's Assistant <onboarding@resend.dev>",
       to: [env.NOTIFY_EMAIL],
       subject,
-      text: text + '\n\nhttps://admin.harmansharma.in/#/chats/' + id,
+      text: text + '\n\nhttps://admin.harmansharma.in/#/checks/' + id,
     }),
   }).catch(() => null);
   if (!res || !res.ok) console.error('[api/site-check] notification email failed', res && res.status);
@@ -296,41 +352,32 @@ async function saveLead(env, request, lead) {
   const device = /mobile|android|iphone|ipad/i.test(ua) ? 'mobile' : 'desktop';
   const country = (request.cf && request.cf.country) || null;
   const c = parseContact(lead.contact);
-  const request_text =
-    'Free website check request\n' +
-    'Website: ' + lead.url + '\n' +
-    'Name: ' + lead.name + '\n' +
-    'Contact: ' + lead.contact +
-    (lead.note ? '\nWhat they said: ' + lead.note : '');
-  const report = lead.summary ? 'Report they saw:\n' + lead.summary : 'Report: not available (the scan did not finish).';
+  const r = lead.report;
+  const mobile = r && r.mobile ? r.mobile.scores.performance : null;
+  const desktop = r && r.desktop ? r.desktop.scores.performance : null;
+  const seo = r ? ((r.mobile && r.mobile.scores.seo) ?? (r.desktop && r.desktop.scores.seo) ?? null) : null;
   if (db) {
     await db.batch(SCHEMA.map((sql) => db.prepare(sql)));
-    await db.batch([
-      db
-        .prepare(
-          `INSERT INTO chat_conversations (id, started_at, updated_at, start_page, country, device, message_count, first_message, lead_email, lead_phone)
-           VALUES (?1, ?2, ?2, ?3, ?4, ?5, 2, ?6, NULLIF(?7, ''), NULLIF(?8, ''))`,
-        )
-        .bind(id, now, PAGE, country, device, ('Free website check: ' + lead.url).slice(0, 200), c.email, c.phone),
-      db
-        .prepare(
-          `INSERT INTO chat_messages (conversation_id, role, content, page, model, created_at)
-           VALUES (?1, 'user', ?2, ?3, NULL, ?4)`,
-        )
-        .bind(id, request_text, PAGE, now),
-      db
-        .prepare(
-          `INSERT INTO chat_messages (conversation_id, role, content, page, model, created_at)
-           VALUES (?1, 'assistant', ?2, ?3, 'site-check', ?4)`,
-        )
-        .bind(id, report, PAGE, now + 1),
-    ]);
+    await db
+      .prepare(
+        `INSERT INTO site_checks (id, created_at, updated_at, status, url, name, contact, email, phone, note, country, device,
+                                  mobile_score, desktop_score, seo_score, report, summary)
+         VALUES (?1, ?2, ?2, 'new', ?3, ?4, ?5, NULLIF(?6, ''), NULLIF(?7, ''), NULLIF(?8, ''), ?9, ?10, ?11, ?12, ?13, ?14, NULLIF(?15, ''))`,
+      )
+      .bind(id, now, lead.url, lead.name, lead.contact, c.email, c.phone, lead.note, country, device,
+        mobile, desktop, seo, r ? JSON.stringify(r) : null, lead.summary)
+      .run();
   }
+  const scores = [mobile != null ? 'mobile ' + mobile : '', desktop != null ? 'desktop ' + desktop : ''].filter(Boolean).join(', ');
   await notifyHarman(
     env,
     id,
     'Free website check: ' + lead.url.replace(/^https?:\/\//, '').replace(/\/$/, '') + ' (' + lead.name + ')',
-    'New free website check request.\n\n' + request_text + '\n\n' + report,
+    'New free website check request.\n\n' +
+      'Website: ' + lead.url + '\nName: ' + lead.name + '\nContact: ' + lead.contact +
+      (lead.note ? '\nWhat they said: ' + lead.note : '') +
+      (scores ? '\nSpeed scores: ' + scores : '') +
+      (lead.summary ? '\n\nReport they saw:\n' + lead.summary : ''),
   );
   return id;
 }
@@ -379,11 +426,16 @@ export async function onRequestPost({ request, env }) {
     const c = parseContact(contact);
     if (!c.email && !c.phone) return json({ error: 'Please enter a valid email or WhatsApp number.' }, 400);
     if (tooMany('lead:' + ip, 3, 10 * 60_000)) return json({ error: 'Too many requests. Please try again in a few minutes.' }, 429);
+    if (!(await verifyCaptcha(env, clean(body.captcha, 4000), ip))) {
+      return json({ error: 'Please tick "I\'m not a robot" and try again.', captcha: true }, 400);
+    }
+    let report = null;
+    try { report = cleanReport(body.report); } catch { report = null; }
     try {
-      const id = await saveLead(env, request, { url, name, contact, note, summary });
+      const id = await saveLead(env, request, { url, name, contact, note, summary, report });
       return json({ ok: true, id });
     } catch (err) {
-      console.error('[api/site-check] saving lead failed', err && err.message);
+      console.error('[api/site-check] saving request failed', err && err.message);
       return json({ error: 'Something went wrong saving your request. Please use the contact page instead.' }, 500);
     }
   }
