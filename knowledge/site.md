@@ -502,7 +502,7 @@ Download App
 
 ### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 Home Blog
-Guide By Harman Sharma Nov 20, 2026 5 min read
+Guide By Harman Sharma Nov 18, 2026 5 min read
 "Why should I pay a developer when AI can build a website in two minutes?"
 Fair question. I get it more often every month, and I'm not going to pretend AI website builders are useless. Type in your business name, pick a style, and you get a decent-looking page with text and photos before your chai gets cold. That's genuinely impressive.
 I'm a developer, so yes, I have a side in this. But I also use AI every day in my own work. So here's my honest take on where AI builders are good enough, and where they quietly cost you more than they save.
@@ -562,17 +562,20 @@ Web developer working across WordPress, WooCommerce, and Cloudflare's ecosystem.
 Previous
 
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
+Next
+
+###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide8
+Guide10
 Case Study6
 
 ##### Latest articles
-Guide Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins) Nov 19, 2026 · 5 min read
-Guide Website Maintenance Cost in India (2026): What Happens After Launch? Nov 18, 2026 · 5 min read
-Guide 5 Mistakes That Make Your Business Website Lose Customers Nov 17, 2026 · 4 min read
-Guide Instagram or a Website? What Your Small Business Actually Needs Nov 16, 2026 · 4 min read
-Guide How to Start an Online Store in India in 2026 (Step by Step) Nov 15, 2026 · 5 min read
+Guide WordPress Website Redesign: 7 Signs Your Business Needs One Nov 20, 2026 · 5 min read
+Guide Need a Custom Shopify Feature? When to Hire a Shopify Developer Nov 19, 2026 · 5 min read
+Guide Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins) Nov 17, 2026 · 5 min read
+Guide Website Maintenance Cost in India (2026): What Happens After Launch? Nov 16, 2026 · 5 min read
+Guide 5 Mistakes That Make Your Business Website Lose Customers Nov 15, 2026 · 4 min read
 View all articles
 
 ##### Topics
@@ -581,6 +584,92 @@ Available for projects
 
 ##### Need a website or online store?
 I build fast WordPress, WooCommerce and custom sites for businesses in India. Tell me what you need.
+Let's talk
+
+## Page: Need a Custom Shopify Feature? When to Hire a Shopify Developer (https://harmansharma.in/blog/hire-shopify-developer-custom-features/)
+
+### Need a Custom Shopify Feature? When to Hire a Shopify Developer
+Home Blog
+Guide By Harman Sharma Nov 19, 2026 5 min read
+Shopify gets you about 90% of the way to a great store. Products, checkout, payments, orders: it all just works, and that's why so many people pick it.
+The last 10% is where store owners get stuck. You want something slightly different from what your theme does. You search the app store, find three apps that almost do it, install one, and now you're paying another monthly fee for something that still isn't quite right.
+That's usually the point where hiring a Shopify developer makes sense. But not always. Here's how to tell the difference.
+
+###### First, try the free options
+I'll save you some money before anything else. Before you hire anyone, check these:
+Your theme settings. Modern Shopify themes can do a lot more than people realise. Open the theme editor and go through every section's settings. The thing you want might be a checkbox away.
+One good app. If a well-reviewed app does exactly what you need, at a price that makes sense, use it. Paying a developer to rebuild a ₹500-a-month app usually isn't worth it.
+Your theme's support. If you bought a paid theme, its developers often answer "can it do X?" for free.
+If none of that works, keep reading.
+
+###### 6 signs you need a Shopify developer
+1. Your app bill is bigger than your Shopify plan. Each app is small on its own. A reviews app, a bundle app, a size chart app, a WhatsApp app, a delivery date app... Add them up over a year and you're often paying more than a developer would charge to build the ones you actually rely on, once.
+2. Apps are slowing your store down. Most apps add their own scripts to every page, even pages that don't use them. Ten apps means ten extra things loading before your customer sees a product. On a phone with average mobile data, that adds up, and slow product pages lose sales.
+3. The feature you need simply doesn't exist. Some things are too specific to your business for anyone to have built an app for them. For example:
+Customers personalising a product (name, photo, message) and seeing a preview before they buy.
+Pricing rules that are specific to you: wholesale prices for some customers, special rates for bulk orders.
+Checking delivery by pincode, or rules about which areas get COD.
+Showing a product size guide, calculator or comparison that's specific to what you sell.
+4. Your design is boxed in by the theme. You want a homepage section, a product page layout or a landing page that your theme doesn't offer, and the workarounds look clumsy.
+5. Shopify needs to talk to your other tools. Your courier, your WhatsApp, your accounting software, a warehouse, a CRM. If someone on your team is copying order details from one system to another by hand, that's a job for code.
+6. Someone already "customised" your theme and now it's a mess. Edits pasted into theme files, nobody remembers what changed, and you're scared to update the theme. A developer can clean that up so it's safe to maintain again.
+An app is renting a feature. Custom code is owning it.
+
+###### What custom Shopify development actually looks like
+It usually falls into one of three buckets:
+Custom theme sections. New sections built into your theme, so you can add them, move them and edit them yourself from the normal theme editor. No code needed on your side once they're built.
+Theme changes. Adjusting how product pages, collections or the cart look and behave, done properly so it survives future theme updates.
+Private apps and integrations. A small app built only for your store that connects Shopify to something else. For example: an order gets paid, the courier gets the shipment, and the customer gets a WhatsApp message. No one touches it.
+I've built exactly that order flow on WooCommerce, sending orders to Shiprocket and sending WhatsApp updates automatically. The idea is the same on Shopify: listen for the order, send it where it needs to go.
+
+###### What a good Shopify developer does (that a quick fix doesn't)
+This is the developer side, and it's where cheap work tends to cut corners:
+Never edits your live theme directly. I work on a copy of the theme, test it, and only publish when it's ready. Your store keeps selling while the work happens.
+Keeps your changes separate. Custom code goes into its own sections and files, not pasted into the middle of the theme, so a theme update doesn't wipe it out.
+Makes it editable. If it's text, images or settings, you should be able to change them yourself from the theme editor. You shouldn't need to call a developer to change a heading.
+Knows Shopify's limits. Some parts of Shopify, especially checkout, can only be changed in certain ways or on certain plans. A good developer tells you that upfront instead of promising something that can't be done.
+Tests on a phone. Most of your customers shop on mobile. If it hasn't been tested on a real phone, it hasn't been tested.
+
+###### What it costs
+Small changes and fixes: from ₹800 an hour. A tweak to a section, fixing something that broke, a small layout change.
+Custom Shopify features: from ₹30,000. Custom sections, theme work and private apps for features your store needs.
+A new Shopify store: from ₹40,000, ready to take orders and payments.
+Before deciding, add up what your apps cost you in a year. If you're replacing two or three of them with one custom feature, it often pays for itself. More on choosing between platforms in WordPress vs Shopify vs custom code.
+
+###### How to brief a developer (so you get an accurate quote)
+You don't need technical words. Just tell them:
+What should happen, step by step, from the customer's side.
+Which pages it should be on.
+An example of another website that does something similar, if you've seen one.
+Which apps you're using now, and which you'd like to get rid of.
+That's enough for a fixed quote.
+
+###### Have a feature in mind?
+Tell me what you want your store to do on the contact page, in plain words. I'll tell you honestly whether an app will do it, whether your theme already can, or whether it needs custom work, and send a fixed quote if it does. All my prices are on the services page.
+
+###### Tags:
+Shopify E-commerce Small Business Pricing
+
+###### Harman Sharma
+Previous
+
+###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
+Next
+
+###### WordPress Website Redesign: 7 Signs Your Business Needs One
+
+##### Categories
+Guide10
+Case Study6
+
+##### Latest articles
+Guide AI Website Builders vs Professional Web Developers: Which Is Better in 2026? Nov 18, 2026 · 5 min read
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
 Let's talk
 
 ## Page: How I Built My Contact Form Without a Backend (https://harmansharma.in/blog/how-i-built-my-contact-form-without-a-backend/)
@@ -648,11 +737,10 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide8
+Guide10
 Case Study6
 
 ##### Latest articles
-Guide AI Website Builders vs Professional Web Developers: Which Is Better in 2026? Nov 20, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -673,81 +761,95 @@ Guide
 Nov 20, 2026
 5 min read
 
+##### WordPress Website Redesign: 7 Signs Your Business Needs One
+Slow, dated, broken on phones or impossible to edit? Seven signs your WordPress site needs a redesign, when a few fixes are enough, and how to keep your Google rankings.
+Read More
+Guide
+Nov 19, 2026
+5 min read
+
+##### Need a Custom Shopify Feature? When to Hire a Shopify Developer
+Paying for five apps that almost do what you need? When the free options are enough, the six signs you need a Shopify developer, and what custom work costs.
+Read More
+Guide
+Nov 18, 2026
+5 min read
+
 ##### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 AI can build a website in two minutes. A developer who uses AI every day on where that's good enough, and where it quietly costs you customers.
 Read More
 Guide
-Nov 19, 2026
+Nov 17, 2026
 5 min read
 
 ##### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 Heavy images, plugin bloat, cheap hosting. Why WordPress sites get slow, what I fix without buying a single premium plugin, and why speed settings quietly break checkouts.
 Read More
 Guide
-Nov 18, 2026
+Nov 16, 2026
 5 min read
 
 ##### Website Maintenance Cost in India (2026): What Happens After Launch?
 Domain renewals, hosting, updates, backups. What your website really costs every year after it goes live, and how much maintenance you actually need.
 Read More
 Guide
-Nov 17, 2026
+Nov 15, 2026
 4 min read
 
 ##### 5 Mistakes That Make Your Business Website Lose Customers
 Getting visitors but no calls? The five things I see most often on small business websites, and a 10-minute check you can do on your phone today.
 Read More
 Guide
-Nov 16, 2026
+Nov 14, 2026
 4 min read
 
 ##### Instagram or a Website? What Your Small Business Actually Needs
 Is Instagram enough, or do you need a website? An honest answer from someone who builds them, with a quick checklist and what it really costs.
 Read More
 Guide
-Nov 15, 2026
+Nov 13, 2026
 5 min read
 
 ##### How to Start an Online Store in India in 2026 (Step by Step)
 Selling on Instagram and ready for a proper store? The order I would do it in, from GST to shipping, and the COD lesson that left 2,000+ returns in a warehouse.
 Read More
 Guide
-Nov 14, 2026
+Nov 12, 2026
 5 min read
 
 ##### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 Read, buy or log in: what your visitors need to do decides the platform. When I pick WordPress, Shopify, WooCommerce or custom code, and what each costs.
 Read More
 Case Study
-Nov 13, 2026
+Nov 11, 2026
 5 min read
 
 ##### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 Botpress cost every visitor 609 KB for a chat most never opened. Here's the chatbot I built instead, and how I can take over a chat myself.
 Read More
 Case Study
-Nov 12, 2026
+Nov 10, 2026
 4 min read
 
 ##### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 Every order update goes out on WhatsApp straight from Meta's API, Meta only lets you start with approved templates, and an AI handles the replies.
 Read More
 Case Study
-Nov 11, 2026
+Nov 09, 2026
 4 min read
 
 ##### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 Prepaid orders sync on their own, COD gets a one-click button, delivery dates get padded, and why COD left 2,000+ returns in a warehouse.
 Read More
 Case Study
-Nov 10, 2026
+Nov 08, 2026
 5 min read
 
 ##### How I Built a Live Photo Frame Preview for a WooCommerce Store
 Customers wanted to see their own photo in the frame before paying. Here's how the live preview works, and why phone photos nearly broke it.
 Read More
 Guide
-Nov 09, 2026
+Nov 07, 2026
 4 min read
 
 ##### How Much Does a Website Cost in India in 2026?
@@ -772,7 +874,7 @@ Read More
 
 ### Instagram or a Website? What Your Small Business Actually Needs
 Home Blog
-Guide By Harman Sharma Nov 16, 2026 4 min read
+Guide By Harman Sharma Nov 14, 2026 4 min read
 "I already have Instagram. Do I really need a website?"
 I get asked this a lot. Usually by someone who's been running their business off an Instagram page for a year or two. It's going fine. Orders come in through DMs, people find them through reels, and they're wondering if a website would actually change anything or if it's just one more expense.
 My answer surprises people: sometimes Instagram is enough. I build websites for a living, so you'd expect me to say everyone needs one. They don't. But a lot more businesses need one than think they do, and the reasons usually aren't the ones people expect.
@@ -834,7 +936,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide8
+Guide10
 Case Study6
 
 ##### Latest articles
@@ -850,7 +952,7 @@ Let's talk
 
 ### How I Built a Live Photo Frame Preview for a WooCommerce Store
 Home Blog
-Case Study By Harman Sharma Nov 10, 2026 5 min read
+Case Study By Harman Sharma Nov 08, 2026 5 min read
 Selling photo frames online sounds simple until you look at it from the customer's side. They're not really buying a frame. They're buying their photo, in that frame, on their wall. If they can't see that before paying, a lot of them just don't pay.
 That was the whole brief behind Lovecraftbyse, a personalised gifting store I built on WordPress and WooCommerce. Birthday frames, anniversary frames, baby frames. Upload your photo, add your text, see the finished thing, order it. The "see the finished thing" part is what this post is about.
 
@@ -898,7 +1000,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide8
+Guide10
 Case Study6
 
 ##### Latest articles
@@ -914,7 +1016,7 @@ Let's talk
 
 ### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 Home Blog
-Case Study By Harman Sharma Nov 13, 2026 5 min read
+Case Study By Harman Sharma Nov 11, 2026 5 min read
 There's a little purple chat button in the corner of this site. Tap it and you can ask about my work, my prices, how long a website takes. Until recently that button was Botpress. Now it's something I built myself, and this post is about why.
 
 ###### Botpress was fine. Until I measured it.
@@ -958,7 +1060,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide8
+Guide10
 Case Study6
 
 ##### Latest articles
@@ -974,7 +1076,7 @@ Let's talk
 
 ### How to Start an Online Store in India in 2026 (Step by Step)
 Home Blog
-Guide By Harman Sharma Nov 15, 2026 5 min read
+Guide By Harman Sharma Nov 13, 2026 5 min read
 Most people who message me about an online store already have products. They've been selling on Instagram or WhatsApp for a while, taking orders in DMs, writing addresses in a notebook, chasing people for payment screenshots. At some point it gets too much, and that's when they want a "proper website".
 Honestly, that's the best time to start one. You already know people want what you sell. The store just makes it easier for them to pay you.
 Here's the order I'd do things in. It's based on stores I've actually built and run orders through, mostly Lovecraftbyse, a personalised photo frame store. Some of these I learned the expensive way.
@@ -1041,7 +1143,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide8
+Guide10
 Case Study6
 
 ##### Latest articles
@@ -1057,7 +1159,7 @@ Let's talk
 
 ### How Much Does a Website Cost in India in 2026?
 Home Blog
-Guide By Harman Sharma Nov 09, 2026 4 min read
+Guide By Harman Sharma Nov 07, 2026 4 min read
 "How much for a website?" is easily the message I get the most. And my first answer is always the same annoying one: depends what you need. I know. Nobody likes that answer. So here's the long version, with actual numbers, so you have a rough idea before you message anyone - me or someone else.
 These are my prices as a freelance web developer in Mohali, for clients in India. Some developers will charge more, some a lot less. But at least you'll know what goes into the number.
 
@@ -1109,7 +1211,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide8
+Guide10
 Case Study6
 
 ##### Latest articles
@@ -1125,7 +1227,7 @@ Let's talk
 
 ### Website Maintenance Cost in India (2026): What Happens After Launch?
 Home Blog
-Guide By Harman Sharma Nov 18, 2026 5 min read
+Guide By Harman Sharma Nov 16, 2026 5 min read
 Everyone asks how much a website costs to build. Almost nobody asks what it costs after it goes live.
 Then a year later the questions come all at once. Why is there a renewal email for the domain? Why did the hosting bill go up? Why is the contact form suddenly not working? Who's supposed to fix that?
 So here's the honest version, from someone who builds websites and then looks after them: what you'll pay every year, what "maintenance" actually means, and how much of it you really need.
@@ -1189,7 +1291,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide8
+Guide10
 Case Study6
 
 ##### Latest articles
@@ -1205,7 +1307,7 @@ Let's talk
 
 ### 5 Mistakes That Make Your Business Website Lose Customers
 Home Blog
-Guide By Harman Sharma Nov 17, 2026 4 min read
+Guide By Harman Sharma Nov 15, 2026 4 min read
 A lot of business websites aren't bad. They look fine, the logo is there, the colours are right. They just don't bring in any customers, and the owner ends up thinking "websites don't work for my kind of business".
 Usually the website works. It's losing people at one of a few points where visitors give up and leave. When someone sends me their site and asks why nobody's calling, it's almost always one of these five things. Often three of them.
 None of them need a redesign to fix. Most need an afternoon.
@@ -1264,7 +1366,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide8
+Guide10
 Case Study6
 
 ##### Latest articles
@@ -1318,7 +1420,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide8
+Guide10
 Case Study6
 
 ##### Latest articles
@@ -1334,7 +1436,7 @@ Let's talk
 
 ### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 Home Blog
-Guide By Harman Sharma Nov 19, 2026 5 min read
+Guide By Harman Sharma Nov 17, 2026 5 min read
 "Why is my website so slow?"
 If you're asking this, someone probably told you. A customer said the page "didn't open". Your developer mentioned it. Or you tried it on your phone, waited, and felt a bit embarrassed.
 The usual advice online is "install a speed plugin". Most of them are paid, and honestly, a plugin on its own rarely fixes it. A slow WordPress site is almost never one problem. It's five or six small ones stacked on top of each other.
@@ -1391,7 +1493,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide8
+Guide10
 Case Study6
 
 ##### Latest articles
@@ -1407,7 +1509,7 @@ Let's talk
 
 ### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 Home Blog
-Case Study By Harman Sharma Nov 11, 2026 4 min read
+Case Study By Harman Sharma Nov 09, 2026 4 min read
 Shipping is the part of an online store nobody thinks about until the orders start coming in. Then it's suddenly the whole job.
 On Lovecraftbyse - the personalised photo frame store I wrote about in the live preview post - every order has to get from WooCommerce into Shiprocket, get picked up, and reach the customer, with the customer kept in the loop the whole way. Doing that by hand for every order works for about a week.
 
@@ -1454,7 +1556,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide8
+Guide10
 Case Study6
 
 ##### Latest articles
@@ -1470,7 +1572,7 @@ Let's talk
 
 ### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 Home Blog
-Case Study By Harman Sharma Nov 12, 2026 4 min read
+Case Study By Harman Sharma Nov 10, 2026 4 min read
 In India, if you want a customer to actually see a message, you send it on WhatsApp. Emails get opened eventually. Maybe. WhatsApp gets read in minutes.
 On Lovecraftbyse - the personalised frame store from my live preview and Shiprocket posts - every order update goes to the customer on WhatsApp. No plugin, no WhatsApp middleman service. It's custom code talking straight to Meta's WhatsApp API.
 
@@ -1521,7 +1623,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide8
+Guide10
 Case Study6
 
 ##### Latest articles
@@ -1537,7 +1639,7 @@ Let's talk
 
 ### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 Home Blog
-Guide By Harman Sharma Nov 14, 2026 5 min read
+Guide By Harman Sharma Nov 12, 2026 5 min read
 After "how much for a website?", the question I get most is some version of "should I go with WordPress or Shopify?" Usually a friend or a cousin has already told them one of the two is the best. Sometimes someone has told them to skip both and get it "properly coded" instead.
 None of them is the best. Each one is the best at a different job. I build on all three (WordPress, Shopify and custom code in Laravel), so I don't win anything by pushing you towards one. Here's how I actually decide.
 
@@ -1602,7 +1704,83 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide8
+Guide10
+Case Study6
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: WordPress Website Redesign: 7 Signs Your Business Needs One (https://harmansharma.in/blog/wordpress-website-redesign-signs/)
+
+### WordPress Website Redesign: 7 Signs Your Business Needs One
+Home Blog
+Guide By Harman Sharma Nov 20, 2026 5 min read
+Most business websites don't break all at once. They just get a little older every year. A plugin stops updating. The design starts to look like 2018. The phone version never quite worked. And one day you notice you've stopped sharing the link because you're a bit embarrassed by it.
+That's usually when people ask me about a redesign. Sometimes they need one. Sometimes a few fixes would do. Here are the signs I look for, and how to tell which one you need.
+
+###### 1. It doesn't work properly on phones
+Most of your visitors are on a phone. If they have to pinch and zoom, if buttons are too small to tap, if the menu doesn't open or text runs off the screen, they leave. A lot of older WordPress themes were built for desktop first and "made mobile" later, and it shows.
+Quick check: open your site on your phone and try to do the one thing you want visitors to do. Call you, book, buy, send a message. If it's awkward for you, it's worse for a stranger.
+
+###### 2. It's slow
+If your homepage takes more than a few seconds to show anything on mobile data, you're losing people before they've seen a single word. On older WordPress sites, the cause is usually a heavy theme, a page builder, and years of plugins piled on top of each other. Sometimes a speed fix-up is enough. If the theme itself is the problem, a redesign usually is the fix.
+
+###### 3. It looks dated
+You can usually tell a site's age at a glance. Big auto-playing sliders. Tiny grey text. Stock photos of people shaking hands. A "Latest News" section last updated years ago. A copyright year that's three years old.
+This matters more than people think. Visitors judge whether your business is still active, and whether it's any good, from how the website looks. An old-looking site makes a good business look tired.
+
+###### 4. You can't update it yourself
+Changing a price or a phone number shouldn't need a developer. But on a lot of older sites, every small edit is a battle with a page builder, or the person who built it set it up so only they can change anything. If you've stopped updating your site because it's too painful, it slowly goes out of date, and you end up back at sign 3.
+
+###### 5. It doesn't bring in enquiries
+People visit, but nobody calls, books or messages. Usually the site doesn't say clearly what you do in the first few seconds, has no prices, and makes contacting you harder than it should be. No WhatsApp button, a phone number you can't tap, a form hidden on one page. I went through these in detail in 5 mistakes that make your website lose customers.
+
+###### 6. It's running on old, unsupported stuff
+This is the one owners can't see, and it's the riskiest. The theme hasn't had an update in years because its developer stopped supporting it. Some plugins were abandoned. The site runs on an old PHP version because updating breaks something. Nobody wants to touch it.
+Sites like this are the ones that get hacked, or that suddenly stop working when the hosting company upgrades its servers. If you've had a hack, a "white screen", or a hosting company warning about your PHP version, take that as the sign.
+
+###### 7. Your business has outgrown it
+You've added new services, changed your prices, moved, rebranded, or started selling online, and the website still describes the business you were three years ago. Adding pages to a structure that wasn't built for them just makes it messier. At some point it's cleaner to rebuild it around what you do now.
+Your website is often the first time someone meets your business. Make sure it's meeting them as the business you are today.
+
+###### Redesign, rebuild or just fix it?
+Not every old site needs to be redone from scratch. Roughly:
+One or two problems (it's slow, or one page is broken): fix those. A speed fix-up starts from ₹8,000, and small changes are billed hourly from ₹800.
+Three or more of the signs above: a redesign usually costs less than fixing everything one by one, and you get a site that'll last.
+The site needs to do new things (bookings, an online store, customer logins): that's a bigger rebuild, and it's worth planning properly.
+I'll tell you honestly which one you're in. I'd rather do a ₹8,000 fix you're happy with than sell you a redesign you didn't need.
+
+###### What a good redesign keeps (the developer side)
+The biggest risk in a redesign isn't the design. It's losing what the old site had already earned. This is what I'm careful about:
+Your Google rankings. If pages already show up on Google, I keep their addresses (URLs) the same, or set up proper redirects from old addresses to new ones. Skip this, and a new site can drop off Google for months.
+Your content. Every page, blog post and image that's worth keeping comes across. Nothing gets lost in the move.
+Page titles and descriptions that are already working on Google.
+Your forms, emails and tracking. Contact forms, Google Analytics and anything else connected to the site get tested before launch, not after.
+Your live site, while I work. The new design is built on a copy. Your current site keeps running until the new one is ready, tested and switched over.
+And the new site is built so you can edit your own text, prices and photos without calling anyone.
+
+###### What it costs
+A WordPress redesign with me starts from ₹18,000: a modern, faster version of your current site without losing your content. The exact price depends on how many pages you have and what needs to change. You get a fixed quote before anything starts. All packages are on the services page, and there's more on pricing in how much a website costs in India.
+
+###### Not sure if yours needs one?
+Send me your website link through the contact page. I'll go through it against these seven signs and tell you whether it needs a redesign, a few fixes, or nothing at all right now.
+
+###### Tags:
+WordPress Redesign SEO Small Business
+
+###### Harman Sharma
+Previous
+
+###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
+
+##### Categories
+Guide10
 Case Study6
 
 ##### Latest articles
