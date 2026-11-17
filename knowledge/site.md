@@ -565,9 +565,12 @@ Next
 
 ##### Categories
 Case Study (6)
-Guide (2)
+Guide (3)
 
 ##### Recent post
+Nov 2026
+
+###### How to Start an Online Store in India in 2026 (Step by Step)
 Nov 2026
 
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
@@ -585,6 +588,13 @@ Home Blog
 
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
+Guide
+Nov 17, 2026
+5 min read
+
+##### How to Start an Online Store in India in 2026 (Step by Step)
+Selling on Instagram and ready for a proper store? The order I would do it in, from GST to shipping, and the COD lesson that left 2,000+ returns in a warehouse.
+Read More
 Guide
 Nov 17, 2026
 5 min read
@@ -695,9 +705,12 @@ Next
 
 ##### Categories
 Case Study (6)
-Guide (2)
+Guide (3)
 
 ##### Recent post
+Nov 2026
+
+###### How to Start an Online Store in India in 2026 (Step by Step)
 Nov 2026
 
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
@@ -759,12 +772,114 @@ Next
 
 ##### Categories
 Case Study (6)
-Guide (2)
+Guide (3)
+
+##### Recent post
+Nov 2026
+
+###### How to Start an Online Store in India in 2026 (Step by Step)
+Nov 2026
+
+###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
+Nov 2026
+
+###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
+Nov 2026
+
+###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
+Nov 2026
+
+###### How Much Does a Website Cost in India in 2026?
+Nov 2026
+
+###### How I Built a Live Photo Frame Preview for a WooCommerce Store
+Aug 2026
+
+###### How I Built My Contact Form Without a Backend
+Aug 2026
+
+###### Why I Built Harman Sharma.in
+
+##### Popular tag
+
+## Page: How to Start an Online Store in India in 2026 (Step by Step) (https://harmansharma.in/blog/start-online-store-india/)
+
+### How to Start an Online Store in India in 2026 (Step by Step)
+Home Blog
+Guide By Harman Sharma Nov 17, 2026 5 min read
+Most people who message me about an online store already have products. They've been selling on Instagram or WhatsApp for a while, taking orders in DMs, writing addresses in a notebook, chasing people for payment screenshots. At some point it gets too much, and that's when they want a "proper website".
+Honestly, that's the best time to start one. You already know people want what you sell. The store just makes it easier for them to pay you.
+Here's the order I'd do things in. It's based on stores I've actually built and run orders through, mostly Lovecraftbyse, a personalised photo frame store. Some of these I learned the expensive way.
+
+###### 1. Do the boring paperwork first
+Nobody wants to start here. Start here anyway, because the payment gateway is going to ask for it, and that's the step that holds up launches the most.
+A bank account for the business. Your payment gateway pays out to it.
+PAN and business details. The gateway will ask for these when you apply.
+GST. If you're going to ship to other states, there's a good chance you'll need GST registration even if your sales are small. The rules depend on what you sell, so don't guess. Sit with a CA for half an hour. It's the cheapest advice you'll get all year.
+Also: your store needs a refund policy, a shipping policy, terms and a privacy policy before launch. Payment gateways look for these when they review your website. I add them on every store I build, but you need to decide what they actually say. How many days for returns? Do you refund shipping? Better to decide that now than in an argument with a customer later.
+
+###### 2. Get the domain, in your name
+Buy the domain yourself, on your own account. Not your developer's, not your cousin's. If your Instagram handle is free as a .com or .in, take it, so people find you in both places by the same name. It costs a few hundred rupees a year, usually under ₹1,500. It's the cheapest part of the whole store and the one that causes the most trouble when someone else owns it.
+
+###### 3. Pick the platform
+For most small stores it's Shopify or WooCommerce. Short version: Shopify if you want something simple that just works and you're fine paying monthly. WooCommerce if you need something unusual or don't want monthly app fees eating your margin. I wrote a whole post on this: WordPress vs Shopify vs custom code.
+Lovecraftbyse is on WooCommerce for one reason. Customers upload their own photo and see it inside the frame before they pay. That live preview was the whole point of the store, and it was much easier to build on WooCommerce.
+
+###### 4. Payments: apply early
+Razorpay is the one I set up most, and there are others that work much the same way. Expect to pay around 2% per payment (check their current rates). UPI is how most of your customers will pay, and all the gateways support it.
+The thing people don't expect: approval isn't instant. The gateway reviews your business and your website, and they want to see a real store with products and those policy pages. So apply as soon as the site is mostly ready, not the night before launch. It can take a few days, longer if they ask you to fix something on the site.
+
+###### 5. Shipping is the part that becomes the whole job
+You can book every courier yourself. That works for about a week. After that you want a shipping aggregator like Shiprocket, which gives you several couriers in one dashboard and handles pickups. On Lovecraftbyse I connected it straight to the store, so paid orders go to Shiprocket without anyone touching them.
+Two things I'd tell anyone starting out:
+Couriers charge by size, not just weight. A light product in a big box gets billed like a heavy one. Pack small, and weigh and measure a real packed order before you set your shipping prices.
+Don't promise the courier's delivery date. I add 2 days to whatever Shiprocket says before the customer sees it. Early never upsets anyone. A birthday gift arriving the day after the birthday does.
+
+###### 6. Decide about COD before you launch
+Cash on delivery will get you more orders. Some of those orders are returns that just haven't happened yet. People order on a whim, then refuse the parcel at the door, and you pay shipping both ways.
+On Lovecraftbyse we first asked COD customers to pay 5% upfront, then turned COD off completely. By then there were 2,000+ products sitting in the warehouse that had come back as returns. Most of them were personalised, so they couldn't just be sold again.
+COD looks like more sales. Count the returns before you believe it.
+You don't have to skip COD. Just decide your rule before launch: no COD, a small advance, or a quick WhatsApp confirmation before any COD order ships. And watch your returns from day one.
+
+###### 7. Photos matter more than the design
+I can make a store look great, but if the product photos are dark and blurry, nobody's buying. You don't need a studio. A phone, daylight from a window and a plain background get you most of the way. Show the product in someone's hand or on a table so people get a sense of the size, because "it was smaller than I thought" is a return you can avoid with one photo.
+And launch with your 20 best products, not all 300. You can add the rest later. A store with 20 products and good photos sells better than one with 300 products and stock images.
+
+###### 8. Talk to customers on WhatsApp
+Your customers in India are on WhatsApp, not in their inbox. Order emails get ignored. A WhatsApp message saying "your order has shipped" gets read in minutes and saves you ten "where is my order?" calls.
+You can do this by hand when you're starting out. Once orders pick up, it can be automated. On Lovecraftbyse every order status goes out on WhatsApp on its own, including a review request after delivery.
+
+###### What it roughly costs
+Store build with me: from ₹40,000 (up to 50 products, payments, shipping, order emails)
+Domain: usually under ₹1,500 a year
+Hosting for WooCommerce, or Shopify's monthly plan
+Payment gateway: around 2% per payment
+Shipping: per order, depending on size, weight and distance
+More detail in how much a website costs in India, and every package is on my services page.
+
+###### Don't wait for perfect
+The stores that do well usually aren't the ones with the fanciest design. They launched, watched what customers actually did, and kept fixing things. If you're already selling on Instagram, you've done the hardest part. You have customers.
+If you want help setting it up, tell me what you sell on the contact page. I'll tell you what I'd do for your store and send a fixed quote, usually within a few hours.
+
+###### Tags:
+WordPress Shopify Laravel Small Business
+
+###### Harman Sharma
+Previous
+
+###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
+
+##### Categories
+Case Study (6)
+Guide (3)
 
 ##### Recent post
 Nov 2026
 
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
+Nov 2026
+
+###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 Nov 2026
 
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
@@ -806,7 +921,7 @@ Starter business website, up to 5 pages: from ₹12,000
 Business website, up to 10 pages with a custom design and blog: from ₹25,000
 Online store on WooCommerce or Shopify: from ₹40,000
 Custom web app in Laravel: from ₹60,000
-The full list, with maintenance plans and add-ons, is on my services page.
+The full list, with maintenance plans and add-ons, is on my services page. Planning a store? Here is how to start an online store in India, step by step.
 
 ###### What actually pushes the price up
 Number of pages matters a bit. Design matters a bit. But the thing that changes a quote the most is when the website has to start remembering people.
@@ -843,9 +958,12 @@ Next
 
 ##### Categories
 Case Study (6)
-Guide (2)
+Guide (3)
 
 ##### Recent post
+Nov 2026
+
+###### How to Start an Online Store in India in 2026 (Step by Step)
 Nov 2026
 
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
@@ -904,9 +1022,12 @@ Next
 
 ##### Categories
 Case Study (6)
-Guide (2)
+Guide (3)
 
 ##### Recent post
+Nov 2026
+
+###### How to Start an Online Store in India in 2026 (Step by Step)
 Nov 2026
 
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
@@ -968,9 +1089,12 @@ Next
 
 ##### Categories
 Case Study (6)
-Guide (2)
+Guide (3)
 
 ##### Recent post
+Nov 2026
+
+###### How to Start an Online Store in India in 2026 (Step by Step)
 Nov 2026
 
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
@@ -1045,9 +1169,12 @@ Next
 
 ##### Categories
 Case Study (6)
-Guide (2)
+Guide (3)
 
 ##### Recent post
+Nov 2026
+
+###### How to Start an Online Store in India in 2026 (Step by Step)
 Nov 2026
 
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
@@ -1073,7 +1200,6 @@ Aug 2026
 
 ### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 Home Blog
-Guide By Harman Sharma Nov 17, 2026 5 min read
 After "how much for a website?", the question I get most is some version of "should I go with WordPress or Shopify?" Usually a friend or a cousin has already told them one of the two is the best. Sometimes someone has told them to skip both and get it "properly coded" instead.
 None of them is the best. Each one is the best at a different job. I build on all three (WordPress, Shopify and custom code in Laravel), so I don't win anything by pushing you towards one. Here's how I actually decide.
 
@@ -1128,18 +1254,23 @@ The same rule as always: your domain, hosting and Shopify account should be in y
 Still not sure which one fits? Tell me what your visitors should be able to do on the contact page. I'll tell you which platform I'd use and send a fixed quote for free, usually within a few hours. Even if the honest answer is "you don't need me for this".
 
 ###### Tags:
-WordPress Shopify Laravel Small Business
 
 ###### Harman Sharma
 Previous
 
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
+Next
+
+###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
 Case Study (6)
-Guide (2)
+Guide (3)
 
 ##### Recent post
+Nov 2026
+
+###### How to Start an Online Store in India in 2026 (Step by Step)
 Nov 2026
 
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)

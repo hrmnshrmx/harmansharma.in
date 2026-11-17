@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 17 Nov 2026 10:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 17 Nov 2026 16:00:00 +0530</lastBuildDate>
+    <item>
+      <title>How to Start an Online Store in India in 2026 (Step by Step)</title>
+      <link>https://harmansharma.in/blog/start-online-store-india/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/start-online-store-india/</guid>
+      <pubDate>Tue, 17 Nov 2026 16:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Starting an online store in India? The steps in order: GST and paperwork, Shopify or WooCommerce, payments, shipping, COD and WhatsApp, with real costs.</description>
+    </item>
     <item>
       <title>WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?</title>
       <link>https://harmansharma.in/blog/wordpress-vs-shopify-vs-custom-code/</link>
