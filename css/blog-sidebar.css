@@ -349,3 +349,127 @@ body.light-mode .hs-sb-all:hover { color: #fff; }
    which stops position:sticky; "clip" still cuts off sideways overflow */
 body[data-page="blog-single"] { overflow-x: clip; overflow-y: visible; }
 body[data-page="blog-single"] .site-content { overflow: clip; }
+
+/* ===== Previous / Next post cards (bottom of every post) ===== */
+.hs-post-details__container .single-post__navigation {
+	--pn-bg: linear-gradient(135deg, rgba(135, 80, 247, .12), rgba(135, 80, 247, .03)), #120a1a;
+	--pn-border: rgba(135, 80, 247, .18);
+	--pn-title: #ffffff;
+	--pn-accent: #b996ff;
+	--pn-thumb-bg: #1a1124;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 20px;
+	margin-top: 40px;
+	padding: 0;
+	border: 0;
+}
+.hs-post-details__container .single-post__navigation .hs-navigation_post {
+	max-width: none;
+	width: auto;
+	min-height: 0;
+	margin: 0;
+	overflow: visible;
+}
+.hs-post-details__container .single-post__navigation .hs-navigation_post.next { grid-column: 2; }
+/* newest / oldest post: the one card gets the full row instead of leaving half of it empty */
+.hs-post-details__container .single-post__navigation .hs-navigation_post:only-child { grid-column: 1 / -1; }
+
+.hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 18px;
+	height: 100%;
+	padding: 16px;
+	border-radius: 18px;
+	background: var(--pn-bg);
+	border: 1px solid var(--pn-border);
+	transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+}
+.hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner:hover {
+	transform: translateY(-3px);
+	border-color: rgba(135, 80, 247, .5);
+	box-shadow: 0 18px 40px -18px rgba(135, 80, 247, .55);
+}
+
+/* thumbnail: same shape as the post covers, so nothing important is cropped */
+.hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner .navigation-post_img {
+	flex: 0 0 136px;
+	max-width: 136px;
+	height: auto;
+	aspect-ratio: 1338 / 726;
+	border-radius: 12px;
+	overflow: hidden;
+	border: 1px solid var(--pn-border);
+	background: var(--pn-thumb-bg);
+}
+.hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner .navigation-post_img a img {
+	object-fit: cover;
+	object-position: left top;
+	transition: transform .5s ease;
+}
+.hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner:hover .navigation-post_img a img { transform: scale(1.06); }
+
+.hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner .hs-content { flex: 1; min-width: 0; }
+.hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner .hs-content .post_pagination_nav {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 8px;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: .14em;
+	text-transform: uppercase;
+	color: var(--pn-accent);
+}
+.hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner .hs-content .post_pagination_nav i {
+	margin: 0;
+	transition: transform .3s ease;
+}
+.hs-post-details__container .single-post__navigation .prev_post:hover .post_pagination_nav i { transform: translateX(-4px); }
+.hs-post-details__container .single-post__navigation .next_post:hover .post_pagination_nav i { transform: translateX(4px); }
+
+.hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner .hs-content .post_pagination_title .title {
+	font-size: 16px;
+	line-height: 1.45;
+	font-weight: 600;
+	margin: 0;
+	color: var(--pn-title);
+}
+.hs-post-details__container .single-post__navigation .post_pagination_title .title a { color: inherit; transition: color .25s ease; }
+.hs-post-details__container .single-post__navigation .hs-navigation-post_inner:hover .post_pagination_title .title a { color: #c9b2ff; }
+/* the whole card is clickable, not just the title */
+.hs-post-details__container .single-post__navigation .post_pagination_title .title a::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	border-radius: 18px;
+}
+.hs-post-details__container .single-post__navigation .post_pagination_title .title a:focus-visible { outline: none; }
+.hs-post-details__container .single-post__navigation .post_pagination_title .title a:focus-visible::after { outline: 2px solid #c9b2ff; outline-offset: 2px; }
+
+body.light-mode .hs-post-details__container .single-post__navigation {
+	--pn-bg: #ffffff;
+	--pn-border: rgba(135, 80, 247, .16);
+	--pn-title: #14082a;
+	--pn-accent: #6a35e0;
+	--pn-thumb-bg: #efeaf9;
+}
+body.light-mode .hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner { box-shadow: 0 12px 32px -20px rgba(42, 20, 84, .25); }
+body.light-mode .hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner .hs-content .post_pagination_title .title { color: var(--pn-title); }
+body.light-mode .hs-post-details__container .single-post__navigation .hs-navigation-post_inner:hover .post_pagination_title .title a { color: #6a35e0; }
+
+@media (max-width: 1199px) {
+	.hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner .navigation-post_img { flex-basis: 112px; max-width: 112px; }
+}
+@media (max-width: 767px) {
+	.hs-post-details__container .single-post__navigation { grid-template-columns: 1fr; gap: 14px; }
+	.hs-post-details__container .single-post__navigation .hs-navigation_post.next { grid-column: auto; }
+	/* stacked cards read better when both start on the left */
+	.hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner.next_post { flex-direction: row-reverse; }
+	.hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner.next_post .hs-content { text-align: start; }
+	.hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner { padding: 14px; gap: 14px; }
+	.hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner .navigation-post_img { flex-basis: 104px; max-width: 104px; }
+	.hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner .hs-content .post_pagination_title .title { font-size: 15px; }
+}
