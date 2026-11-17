@@ -3736,7 +3736,9 @@ body.absolute_header .breadcrumb_area {
 .breadcrumb_area {
 	position: relative;
 	z-index: 1;
-	padding: 100px 0;
+	/* same total height as before, but shifted down past the header that sits
+	   over the banner, so the title looks centred in the visible area */
+	padding: 150px 0 50px;
 	min-height: 350px;
 	display: flex;
 	align-items: center;

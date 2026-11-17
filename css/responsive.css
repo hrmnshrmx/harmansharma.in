@@ -470,9 +470,8 @@
 		padding-top: 160px;
 	}
 	.breadcrumb_area {
-		padding: 80px 0;
+		padding: 120px 0 40px;
 		min-height: 300px;
-		align-items: end;
 	}
 
 	/* blog standard */
@@ -950,9 +949,8 @@
 		padding-top: 150px;
 	}
 	.breadcrumb_area {
-		padding: 60px 0;
+		padding: 95px 0 25px;
 		min-height: 250px;
-		align-items: end;
 	}
 
 	/* blog standard */
