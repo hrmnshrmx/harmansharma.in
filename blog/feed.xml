@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Thu, 19 Nov 2026 10:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Fri, 20 Nov 2026 10:00:00 +0530</lastBuildDate>
+    <item>
+      <title>AI Website Builders vs Professional Web Developers: Which Is Better in 2026?</title>
+      <link>https://harmansharma.in/blog/ai-website-builder-vs-web-developer/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/ai-website-builder-vs-web-developer/</guid>
+      <pubDate>Fri, 20 Nov 2026 10:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>AI website builders are fast and cheap, but are they right for your business? An honest comparison from a developer who uses AI daily, with costs and when to pick each.</description>
+    </item>
     <item>
       <title>Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)</title>
       <link>https://harmansharma.in/blog/why-wordpress-website-slow/</link>
