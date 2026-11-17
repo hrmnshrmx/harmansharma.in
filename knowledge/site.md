@@ -552,7 +552,7 @@ You want to own your website, not rent it.
 Plenty of businesses start on a builder and move to a proper site once they're growing. That's a perfectly good path. Just don't stay on the builder out of habit once it's holding you back.
 
 ###### Already on a builder?
-If your site is on an AI builder and it's not bringing in enquiries, send me the link through the contact page. I'll tell you honestly whether it's worth moving, or whether a few changes on the builder would do the job. If moving makes sense, I'll send a fixed quote, and your content comes with you.
+If your site is on an AI builder and it's not bringing in enquiries, run it through my free website check and ask for my suggestions at the end. I'll tell you honestly whether it's worth moving, or whether a few changes on the builder would do the job. If moving makes sense, I'll send a fixed quote, and your content comes with you.
 
 ###### Tags:
 AI Web Development Small Business Pricing
@@ -1621,7 +1621,7 @@ Are there real photos and real reviews on the page?
 If you got a "no" on two or more of these, you've probably found where your customers are going.
 
 ###### Want a second pair of eyes?
-It's hard to see these problems on your own site, because you already know what everything means. Send me your website link through the contact page and I'll tell you the three things I'd fix first. No charge for that, and you're free to fix them yourself.
+It's hard to see these problems on your own site, because you already know what everything means. Run it through my free website check: you'll see how it scores on phones straight away, and if you leave your details at the end, I'll send you the three things I'd fix first. No charge for that, and you're free to fix them yourself.
 And if you don't have a website yet, start with whether you need one at all, then see what a website costs in India.
 
 ###### Tags:
@@ -1748,7 +1748,7 @@ Open Google's PageSpeed Insights, paste your website address, and look at the mo
 Don't panic about getting a perfect 100. Real customers don't see the score. They feel whether the page opens quickly or not.
 
 ###### Want me to look at it?
-Send me your website link through the contact page. I'll run the tests and tell you, in plain words, what's slowing it down and what fixing it would involve. That first look is free.
+Run your site through my free website check. You'll see your mobile speed score and what's slowing it down in about 30 seconds. Leave your details at the end and I'll tell you, in plain words, what fixing it would involve. That first look is free.
 If you want me to fix it, my Speed & SEO Fix-up starts from ₹8,000, with a fixed quote before I start and a before-and-after report at the end. Details are on the services page. And if speed is only one of the problems, these five common website mistakes are worth a read too.
 
 ###### Tags:
@@ -2122,7 +2122,7 @@ And the new site is built so you can edit your own text, prices and photos witho
 A WordPress redesign with me starts from ₹18,000: a modern, faster version of your current site without losing your content. The exact price depends on how many pages you have and what needs to change. You get a fixed quote before anything starts. All packages are on the services page, and there's more on pricing in how much a website costs in India.
 
 ###### Not sure if yours needs one?
-Send me your website link through the contact page. I'll go through it against these seven signs and tell you whether it needs a redesign, a few fixes, or nothing at all right now.
+Run it through my free website check and leave your details at the end. I'll go through it against these seven signs and tell you whether it needs a redesign, a few fixes, or nothing at all right now.
 
 ###### Tags:
 WordPress Redesign SEO Small Business
@@ -2499,7 +2499,7 @@ Visit Live
 
 ### Privacy Policy
 Home Privacy Policy
-Last updated: 12 November 2026
+Last updated: 17 November 2026
 This Privacy Policy explains how Harman Sharma ("I", "me" or "my") collects, uses and protects your information when you visit harmansharma.in (the "Website"). By using the Website, you agree to the practices described below.
 
 #### 1. Information I Collect
@@ -2512,6 +2512,9 @@ Like most websites, some data is collected automatically when you browse, such a
 
 ##### Chat assistant
 If you use the chat assistant ("Harman's Assistant"), the messages you type and the assistant's replies are saved, together with the page you started the chat on, your approximate country and a general device type (for example "Mobile, Chrome"). Your IP address is not stored with your chats. I read saved chats to answer follow-ups and to improve the assistant's answers. To generate a reply, your message is sent to an AI provider (see section 4). Please don't share sensitive personal information in the chat.
+
+##### Free Website Check
+If you use the Free Website Check, the website address you enter is sent to Google PageSpeed Insights, which loads that page and measures it, and the page is also opened once directly to check basics such as HTTPS and the page title. Only enter the address of a public website. The address on its own is not saved. If you then ask for my suggestions, I save your name, the email address or WhatsApp number you give, anything you write in the note, the website address and a short summary of its results, along with your approximate country and a general device type, so I can reply to you. Your IP address is not stored with your request.
 
 #### 2. How I Use Your Information
 To respond to your enquiries and provide the services you request.
@@ -2527,6 +2530,8 @@ The Website relies on trusted third-party services that may process limited data
 Cloudflare - hosting, content delivery and security.
 Google reCAPTCHA - to protect the contact form from spam and abuse (subject to Google's Privacy Policy and Terms).
 Groq and OpenRouter - AI providers that generate the chat assistant's replies; your chat messages are sent to them for that purpose.
+Google PageSpeed Insights - tests the website address you enter in the Free Website Check (subject to Google's Privacy Policy and Terms).
+Resend - delivers the email notifications I receive about new chat leads and website check requests, which include the details you provided.
 These providers have their own privacy policies governing how they handle data.
 
 #### 5. Data Sharing
