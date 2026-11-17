@@ -2380,6 +2380,32 @@ No questions match your search.Try another word, or ask me directly.
 Tell me about your project and I’ll reply within a few hours with answers or a free quote.
 Start a project contact@harmansharma.in
 
+## Page: Free Website Check: Test Your Site Speed on Mobile | Harman Sharma (https://harmansharma.in/free-website-check/)
+
+### Free Website Check
+Home Free Website Check
+
+#### How does your website do on a phone?
+Paste your website address. In about 30 seconds you'll see how fast it loads on a phone, how Google sees it, and what's slowing it down. Free, no sign-up.
+Takes about 30 seconds
+No sign-up needed
+Tested on mobile with Google PageSpeed
+
+#### What this checks
+
+##### Speed on phones
+How long people wait before they see your page, tested like a normal phone on mobile data, not your office Wi-Fi.
+
+##### How Google sees it
+Page title, description and the basics Google looks for before it shows your site to people searching.
+
+##### Trust and safety
+Secure HTTPS connection, mobile-friendly setup and best practices that stop browsers warning your visitors.
+
+##### What to fix first
+The biggest things slowing your page down, with how much time each one could save.
+Why is it free? Because some people who run the check will want help fixing what it finds. If you'd rather fix it yourself, that's completely fine too. If you do want help, my Speed & SEO Fix-up starts from ₹8,000, and you can read why WordPress sites get slow first.
+
 ## Page: Lab - Page 2 | Harman Sharma - Web Experiments & Side Projects (https://harmansharma.in/lab/2/)
 
 ### Lab

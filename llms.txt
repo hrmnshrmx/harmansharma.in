@@ -49,6 +49,7 @@ Working terms: 30% advance to start; the remaining 70% at completion or split in
 ## Hire or contact
 
 - [Contact page](https://harmansharma.in/contact/): Project enquiry form.
+- [Free Website Check](https://harmansharma.in/free-website-check/): Free tool: paste a website address to see its mobile speed score (Google PageSpeed Insights), SEO, accessibility and best-practice scores, Core Web Vitals, basic health checks (HTTPS, mobile viewport, title, meta description) and the biggest things slowing it down. Visitors can then ask Harman for the 3 things he'd fix first, free, usually within 24 hours.
 - Email: contact@harmansharma.in
 
 ## Portfolio
