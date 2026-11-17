@@ -222,6 +222,7 @@
 				lastUrl = data.url;
 				render(data);
 				lead.hidden = false;
+				if (typeof fitCaptcha === 'function') fitCaptcha();
 				var leadUrl = $('hs-lead-url');
 				if (leadUrl) leadUrl.value = data.url;
 				setTimeout(function () { result.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 450);
@@ -244,6 +245,8 @@
 	function fitCaptcha() {
 		if (!capBox) return;
 		var w = capBox.parentNode.clientWidth;
+		// While the form is hidden its width is 0: leave the box at full size then.
+		if (!w) { capBox.style.transform = ''; capBox.parentNode.style.height = ''; return; }
 		var sc = Math.min(1, w / 304);
 		capBox.style.transform = sc < 1 ? 'scale(' + sc + ')' : '';
 		capBox.style.transformOrigin = '0 0';
@@ -255,6 +258,7 @@
 			sitekey: capBox.getAttribute('data-sitekey'),
 			theme: document.body.classList.contains('light-mode') ? 'light' : 'dark',
 		});
+		fitCaptcha();
 	};
 	function loadCaptcha() {
 		if (capLoading || !capBox) return;
