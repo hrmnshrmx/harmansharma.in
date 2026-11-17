@@ -28,8 +28,8 @@
  *                               quota is small and often busy.
  *   RECAPTCHA_SECRET    secret  (or RECAPTCHA_SECRET_KEY / RECAPTCHA_KEY / GOOGLE_RECAPTCHA_SECRET /
  *                               CAPTCHA_SECRET / SECRET_KEY) reCAPTCHA secret key for the site key used on the
- *                               page (the same key pair as the contact form). Until
- *                               it is set, a request only needs a token to be present.
+ *                               page (the same key pair as the contact form). Required:
+ *                               without it every request is refused.
  *   CHATS_DB            D1 binding (already used by the chat assistant)
  *   RESEND_API_KEY + NOTIFY_EMAIL (+ NOTIFY_FROM, NOTIFY_DAILY_MAX)  as for the chat
  *
@@ -307,7 +307,11 @@ const captchaSecret = (env) => CAPTCHA_SECRET_NAMES.map((n) => env[n]).find((v) 
 async function verifyCaptcha(env, token, ip) {
   if (!token) return false;
   const secret = captchaSecret(env);
-  if (!secret) return true; // not set up yet: the widget still has to be ticked in the browser
+  if (!secret) {
+    // Fail closed: without the secret nothing can be checked, so nothing is accepted.
+    console.error('[api/site-check] RECAPTCHA_SECRET is not set; refusing requests');
+    return false;
+  }
   const form = new URLSearchParams({ secret: secret.trim(), response: token });
   if (ip && ip !== 'local') form.set('remoteip', ip);
   const res = await fetch('https://www.google.com/recaptcha/api/siteverify', { method: 'POST', body: form }).catch(() => null);
