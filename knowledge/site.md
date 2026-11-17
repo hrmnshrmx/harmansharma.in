@@ -564,15 +564,15 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide5
+Guide6
 Case Study6
 
 ##### Latest articles
+Guide Website Maintenance Cost in India (2026): What Happens After Launch? Nov 18, 2026 · 5 min read
 Guide 5 Mistakes That Make Your Business Website Lose Customers Nov 17, 2026 · 4 min read
 Guide Instagram or a Website? What Your Small Business Actually Needs Nov 16, 2026 · 4 min read
 Guide How to Start an Online Store in India in 2026 (Step by Step) Nov 15, 2026 · 5 min read
 Guide WordPress vs Shopify vs Custom Code: Which Should Your Business Pick? Nov 14, 2026 · 5 min read
-Case Study Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter) Nov 13, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -591,6 +591,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Nov 18, 2026
+5 min read
+
+##### Website Maintenance Cost in India (2026): What Happens After Launch?
+Domain renewals, hosting, updates, backups. What your website really costs every year after it goes live, and how much maintenance you actually need.
+Read More
 Guide
 Nov 17, 2026
 4 min read
@@ -735,11 +742,11 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide5
+Guide6
 Case Study6
 
 ##### Latest articles
-Case Study How I Send WooCommerce Order Updates on WhatsApp (No Plugin) Nov 12, 2026 · 4 min read
+Case Study Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter) Nov 13, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -800,7 +807,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide5
+Guide6
 Case Study6
 
 ##### Latest articles
@@ -860,7 +867,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide5
+Guide6
 Case Study6
 
 ##### Latest articles
@@ -943,7 +950,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide5
+Guide6
 Case Study6
 
 ##### Latest articles
@@ -1011,7 +1018,84 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide5
+Guide6
+Case Study6
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Website Maintenance Cost in India (2026): What Happens After Launch? (https://harmansharma.in/blog/website-maintenance-cost-india/)
+
+### Website Maintenance Cost in India (2026): What Happens After Launch?
+Home Blog
+Guide By Harman Sharma Nov 18, 2026 5 min read
+Everyone asks how much a website costs to build. Almost nobody asks what it costs after it goes live.
+Then a year later the questions come all at once. Why is there a renewal email for the domain? Why did the hosting bill go up? Why is the contact form suddenly not working? Who's supposed to fix that?
+So here's the honest version, from someone who builds websites and then looks after them: what you'll pay every year, what "maintenance" actually means, and how much of it you really need.
+
+###### The costs you can't skip
+These keep your website online. Miss them and your site simply disappears.
+Domain: usually under ₹1,500 a year. One thing to watch: the first year is often cheap, and the renewal is priced higher. Check the renewal price before you buy, not after. And make sure the domain is in your name, on your own account.
+Hosting: anywhere from free to a few thousand rupees a year. A simple site with no admin panel can often run on Cloudflare Pages for free (that's how this website is hosted). A WordPress site needs paid hosting. A WooCommerce store needs better hosting than a 5-page site, because slow checkout pages lose sales. A Shopify store doesn't need hosting at all, but you pay Shopify's monthly plan instead.
+SSL (the padlock in the address bar): should be free. Most hosts include it now. If someone is charging you separately for it every year, it's worth asking why.
+
+###### The costs people forget about
+Business email. If you want name@yourbusiness.com, that's usually a monthly fee per person.
+Paid plugins and themes. Many WordPress plugins are paid yearly. When the licence runs out, the plugin stops getting updates, and that's how sites get hacked.
+Shopify apps. Each one is small. Five of them every month adds up to more than the plan itself.
+Payment gateway fees. Around 2% on each payment if you sell online. Not a bill, but it's a real cost.
+
+###### What "maintenance" actually means
+It's a vague word, so people either pay for it without knowing what they get, or skip it because it sounds optional. In practice it's five things:
+Updates. WordPress, the theme and every plugin get updates regularly, many of them security fixes. Sites that skip updates for a year are the ones I get calls about.
+Backups. A copy of your site stored somewhere other than the server it runs on. If the server dies or the site gets hacked, you restore it in minutes instead of rebuilding it.
+Monitoring. Someone gets an alert when the site goes down, so you hear about it before your customers do.
+Small changes. New prices, new photos, a Diwali offer banner, new timings. The little edits that keep a site from looking abandoned.
+Keeping it fast. Sites slow down over time as photos, plugins and pages pile up. Someone has to clean up now and then.
+Nobody notices maintenance until it stops happening.
+
+###### Three ways to handle it
+1. Do it yourself. Totally fine for a simple site, if you'll actually do it. Once a month: log in, run the updates, check that the contact form still reaches you, and open the site on your phone. Once a year: check the domain and hosting renewal dates and that the card on file still works. That's it.
+2. Call someone when it breaks. It's the cheapest option until the day it isn't. An emergency fix usually costs more than regular care would have, and your site is down while you look for someone to fix it. If the developer who built it isn't around anymore, a new one has to understand the site first.
+3. A monthly plan. You pay a fixed amount and someone else remembers all of the above. Mine look like this:
+Care Plan, from ₹2,500 a month: core, theme and plugin updates, weekly backups, security and uptime monitoring, and 1 hour of small changes every month.
+Growth Plan, from ₹6,000 a month: everything in Care, plus 4 hours of changes every month, a monthly speed and SEO report, and priority support.
+Every site I build also comes with free support after launch (30 days on smaller sites, 2 months on bigger ones), so nobody has to decide on day one. After that, you can pick a plan or just message me when you need something.
+
+###### Which one do you actually need?
+A simple portfolio or static site: almost nothing. Renew the domain and you're done.
+A small business site on WordPress: do it yourself or the Care Plan. Don't skip updates either way.
+An online store: at least the Care Plan. A broken checkout costs you sales every hour it's down, and you won't always notice straight away.
+A business that changes its site every month: the Growth Plan. It's usually cheaper than paying for each change separately.
+
+###### Ask these before you sign anything
+Whether it's me or anyone else, get clear answers to these:
+Are the domain and hosting in my name, on my own account?
+Do I get the admin login for my own website?
+Where are the backups kept, and have you ever restored one?
+What exactly is included each month, and what counts as extra?
+If I stop the plan, does my website stay mine?
+The last one is important. The answer should be a simple yes. If stopping maintenance means losing your site, you don't own your website. You're renting it.
+
+###### Not sure what you're paying for?
+If you already have a website and you're not sure what you're paying each year, or why, send me the link and the bills through the contact page. I'll tell you honestly if anything looks off. If your site isn't bringing in enquiries, check these five common mistakes first. And if you haven't built one yet, start with what a website costs to build in India. All my plans are on the services page.
+
+###### Tags:
+Pricing WordPress Hosting Small Business
+
+###### Harman Sharma
+Previous
+
+###### 5 Mistakes That Make Your Business Website Lose Customers
+
+##### Categories
+Guide6
 Case Study6
 
 ##### Latest articles
@@ -1081,9 +1165,12 @@ Small Business Website Tips Performance WhatsApp
 Previous
 
 ###### Instagram or a Website? What Your Small Business Actually Needs
+Next
+
+###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide5
+Guide6
 Case Study6
 
 ##### Latest articles
@@ -1137,7 +1224,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide5
+Guide6
 Case Study6
 
 ##### Latest articles
@@ -1200,7 +1287,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide5
+Guide6
 Case Study6
 
 ##### Latest articles
@@ -1267,7 +1354,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide5
+Guide6
 Case Study6
 
 ##### Latest articles
@@ -1348,7 +1435,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide5
+Guide6
 Case Study6
 
 ##### Latest articles

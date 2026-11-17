@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 17 Nov 2026 21:30:00 +0530</lastBuildDate>
+    <lastBuildDate>Wed, 18 Nov 2026 10:00:00 +0530</lastBuildDate>
+    <item>
+      <title>Website Maintenance Cost in India (2026): What Happens After Launch?</title>
+      <link>https://harmansharma.in/blog/website-maintenance-cost-india/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/website-maintenance-cost-india/</guid>
+      <pubDate>Wed, 18 Nov 2026 10:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>What a website costs after launch in India: domain, hosting, updates, backups and maintenance plans, with real prices and what you can safely do yourself.</description>
+    </item>
     <item>
       <title>5 Mistakes That Make Your Business Website Lose Customers</title>
       <link>https://harmansharma.in/blog/website-mistakes-losing-customers/</link>
