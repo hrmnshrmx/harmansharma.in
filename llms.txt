@@ -65,7 +65,7 @@ Working terms: 30% advance to start; the remaining 70% at completion or split in
 
 ## Apps
 
-- [Android apps](https://harmansharma.in/apps/): NoteMate (notes), Bright Light Pro and Bright Light Overlay (screen brightness and eye comfort), ClipVault (clipboard history with cloud sync), Harman Expense (expense tracker), MovieWatch and HarmanFlix (movies and series), Musik (offline Punjabi music).
+- [Android apps](https://harmansharma.in/apps/): Pingly (featured: a private peer-to-peer walkie-talkie for friends and groups; hold to talk and they hear you even with the app closed, encrypted voice, chat, voice notes and voice effects, no accounts), NoteMate (notes), Bright Light Pro and Bright Light Overlay (screen brightness and eye comfort), ClipVault (clipboard history with cloud sync), Harman Expense (expense tracker), MovieWatch and HarmanFlix (movies and series), Musik (offline Punjabi music).
 
 ## Lab (live side projects)
 

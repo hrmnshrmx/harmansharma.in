@@ -452,6 +452,12 @@ Home Apps
 
 #### My Apps
 Explore the mobile apps I’ve developed to enhance user experience and functionality.
+Featured
+
+##### Pingly
+Android Walkie-Talkie Peer-to-Peer
+A private walkie-talkie for friends and groups. Hold to talk and they hear you instantly, even with the app closed. Encrypted phone-to-phone voice, chat, voice notes, voice effects and app lock, with no accounts and no server storing your chats.
+Download App
 
 ##### Musik
 Android Music Streaming Background Playback
@@ -2276,6 +2282,11 @@ Shopify Hydrogen (React + TypeScript)
 
 #### My Apps
 Explore the mobile and web apps I’ve developed to enhance user experience and functionality.
+Featured
+
+##### Pingly
+Android Walkie-Talkie Peer-to-Peer
+Download App
 
 ##### Musik
 Download App
