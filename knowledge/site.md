@@ -2478,13 +2478,13 @@ Open live site
 Android App Music Streaming Cloudflare Pages
 An Android Punjabi music app — free and offline streaming with synced lyrics, charts, listening stats and crossfade. No account, no ads.
 Visit Live
-play.harmansharma.in
+weather.harmansharma.in
 Loading live preview…
 Open live site
 
-##### Harman Play
-Games Web App Vercel
-A hub of quick browser mini-games — Wordle, Snake, 2048, Trivia and more. No accounts, no ads, works on every device.
+##### Weather Now
+Weather React Vercel
+A real-time weather app with location search, current conditions and a multi-day forecast, built in React and deployed on Vercel.
 Visit Live
 1 2
 
@@ -2534,13 +2534,13 @@ Open live site
 AI Chat Web App Vercel
 A modern AI chat interface for fast, conversational answers in a clean, responsive UI.
 Visit Live
-weather.harmansharma.in
+play.harmansharma.in
 Loading live preview…
 Open live site
 
-##### Weather Now
-Weather React Vercel
-A real-time weather app with location search, current conditions and a multi-day forecast, built in React and deployed on Vercel.
+##### Harman Play
+Games Web App Vercel
+A hub of quick browser mini-games — Wordle, Snake, 2048, Trivia and more. No accounts, no ads, works on every device.
 Visit Live
 1 2
 

@@ -43,7 +43,7 @@
    <meta name="viewport" content="width=device-width, initial-scale=1">
    <title>Lab | Harman Sharma - Web Experiments & Side Projects</title>
       <!-- Meta Description -->
-   <meta name="description" content="Live side projects by Harman Sharma: PasswordGen password generator, DropKey encrypted secret sharing, HarmanLinks URL shortener, movie discovery, AI chat and weather.">
+   <meta name="description" content="Live side projects by Harman Sharma: PasswordGen password generator, DropKey encrypted secret sharing, HarmanLinks URL shortener, movies, AI chat and mini-games.">
 
    <!-- Place favicon.ico in the root directory -->
    <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
@@ -141,7 +141,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
       "@id":"https://harmansharma.in/lab/#page",
       "url":"https://harmansharma.in/lab/",
       "name":"Lab | Harman Sharma",
-      "description":"Live web experiments and side projects by Harman Sharma, including the PasswordGen free password generator, DropKey self-destructing encrypted links, the HarmanLinks URL shortener, AI projects, a movie discovery app and weather tools.",
+      "description":"Live web experiments and side projects by Harman Sharma, including the PasswordGen free password generator, DropKey self-destructing encrypted links, the HarmanLinks URL shortener, AI projects, a movie discovery app and Harman Play browser mini-games.",
       "isPartOf":{"@type":"WebSite","@id":"https://harmansharma.in/#website"},
       "about":{"@type":"Person","@id":"https://harmansharma.in/#person"},
       "mainEntity":{"@id":"https://harmansharma.in/lab/#projects"}
@@ -157,7 +157,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
         {"@type":"ListItem","position":3,"item":{"@type":"WebApplication","name":"HarmanLinks","url":"https://links.harmansharma.in/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","description":"A free URL shortener with custom aliases, expiring links, QR codes and privacy-friendly click tracking.","isAccessibleForFree":true,"creator":{"@id":"https://harmansharma.in/#person"}}},
         {"@type":"ListItem","position":4,"name":"HarmanFlix","url":"https://movies.harmansharma.in/"},
         {"@type":"ListItem","position":5,"name":"Harman AI","url":"https://ai.harmansharma.in/"},
-        {"@type":"ListItem","position":6,"name":"Weather Now","url":"https://weather.harmansharma.in/"}
+        {"@type":"ListItem","position":6,"name":"Harman Play","url":"https://play.harmansharma.in/"}
       ]
     }
   ]
@@ -546,37 +546,38 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 		  </div>
 	   </div>
 
-	   <!-- Weather -->
+	   <!-- Harman Play -->
 	   <div class="col-lg-6">
-		  <div class="lab-card wow fadeInUp" data-wow-delay=".3s">
-			 <a class="lab-browser" href="https://weather.harmansharma.in" target="_blank" rel="noopener" aria-label="Open Weather Now live site in a new tab">
+		  <div class="lab-card wow fadeInUp" data-wow-delay=".5s">
+			 <a class="lab-browser" href="https://play.harmansharma.in" target="_blank" rel="noopener" aria-label="Open Harman Play live site in a new tab">
 				<div class="lab-browser__bar">
 				   <div class="lab-browser__dots"><span></span><span></span><span></span></div>
-				   <div class="lab-browser__url"><i class="fas fa-lock" aria-hidden="true"></i> weather.harmansharma.in</div>
+				   <div class="lab-browser__url"><i class="fas fa-lock" aria-hidden="true"></i> play.harmansharma.in</div>
 				</div>
 				<div class="lab-viewport">
 				   <div class="lab-viewport__poster">
 					  <div class="lab-spinner" aria-hidden="true"></div>
 					  <span>Loading live preview…</span>
 				   </div>
-				   <iframe data-src="https://weather.harmansharma.in" title="Live preview of Weather Now" loading="lazy" tabindex="-1" aria-hidden="true" scrolling="no"></iframe>
+				   <iframe data-src="https://play.harmansharma.in" title="Live preview of Harman Play" loading="lazy" tabindex="-1" aria-hidden="true" scrolling="no"></iframe>
 				</div>
 				<div class="lab-browser__hint">Open live site <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></div>
 			 </a>
 			 <div class="lab-card__body">
-				<h3 class="lab-card__title">Weather Now</h3>
+				<h3 class="lab-card__title">Harman Play</h3>
 				<div class="lab-card__tags">
-				   <span class="lab-tag"><i class="fas fa-cloud-sun" aria-hidden="true"></i> Weather</span>
-				   <span class="lab-tag">React</span>
+				   <span class="lab-tag"><i class="fas fa-gamepad" aria-hidden="true"></i> Games</span>
+				   <span class="lab-tag">Web App</span>
 				   <span class="lab-tag">Vercel</span>
 				</div>
-				<p class="lab-card__desc">A real-time weather app with location search, current conditions and a multi-day forecast, built in React and deployed on Vercel.</p>
-				<a href="https://weather.harmansharma.in" target="_blank" rel="noopener" class="lab-card__btn">
+				<p class="lab-card__desc">A hub of quick browser mini-games — Wordle, Snake, 2048, Trivia and more. No accounts, no ads, works on every device.</p>
+				<a href="https://play.harmansharma.in" target="_blank" rel="noopener" class="lab-card__btn">
 				   <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Visit Live
 				</a>
 			 </div>
 		  </div>
 	   </div>
+
 
 
 	 </div>
