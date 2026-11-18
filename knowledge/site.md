@@ -2438,6 +2438,22 @@ Home Lab Page 2
 
 #### Lab
 Web experiments and side projects I build for fun - each one previewed live below. Click any preview to open the real site.
+lifeline.harmansharma.in
+Loading live preview…
+Open live site
+
+##### Lifeline
+Life & Time React Netlify
+An interactive life-visualization experience that transforms your age, milestones and the passage of time into a personal timeline. Explore how much time you have lived, how much may remain, and see your life represented in a simple, thoughtful and visually engaging way.
+Visit Live
+cookbook.harmansharma.in
+Loading live preview…
+Open live site
+
+##### Cookbook
+Recipes Next.js Netlify
+A fast, searchable recipe discovery website for exploring dishes and cooking ideas through a clean, responsive web experience.
+Visit Live
 harnavcrafts.com
 Loading live preview…
 Open live site
@@ -2470,6 +2486,22 @@ Visit Live
 Home Lab
 
 #### Lab
+dropkey.harmansharma.in
+Loading live preview…
+Open live site
+
+##### DropKey
+Secure Sharing Encryption Cloudflare
+Share passwords, API keys and private notes through end-to-end encrypted links that self-destruct after they are viewed. No account required.
+Visit Live
+links.harmansharma.in
+Loading live preview…
+Open live site
+
+##### HarmanLinks
+URL Shortener Web App Cloudflare
+A free URL shortener that turns long links into clean, shareable ones, with custom aliases, expiring links, QR codes and privacy-friendly click tracking.
+Visit Live
 movies.harmansharma.in
 Loading live preview…
 Open live site
@@ -2501,22 +2533,6 @@ Open live site
 ##### Global Pulse
 World Stats React Vercel
 A live world-statistics dashboard tracking global population, estimated births and deaths, demographics, country data and historical trends in real time.
-Visit Live
-lifeline.harmansharma.in
-Loading live preview…
-Open live site
-
-##### Lifeline
-Life & Time React Netlify
-An interactive life-visualization experience that transforms your age, milestones and the passage of time into a personal timeline. Explore how much time you have lived, how much may remain, and see your life represented in a simple, thoughtful and visually engaging way.
-Visit Live
-cookbook.harmansharma.in
-Loading live preview…
-Open live site
-
-##### Cookbook
-Recipes Next.js Netlify
-A fast, searchable recipe discovery website for exploring dishes and cooking ideas through a clean, responsive web experience.
 Visit Live
 1 2
 

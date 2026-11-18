@@ -69,6 +69,8 @@ Working terms: 30% advance to start; the remaining 70% at completion or split in
 
 ## Lab (live side projects)
 
+- [DropKey](https://dropkey.harmansharma.in/): Free web app by Harman for sharing passwords, API keys and private notes through end-to-end encrypted links that self-destruct after viewing or on expiry. Encrypted in the browser with AES-256-GCM; the decryption key stays in the link's URL fragment and never reaches the server. No account required. Also has a "request a secret" page (https://dropkey.harmansharma.in/request) to ask someone to send you a secret securely. Runs on Cloudflare.
+- [HarmanLinks](https://links.harmansharma.in/): Free URL shortener by Harman, no sign-up: custom aliases, optional expiry (1 hour to 90 days), QR codes, link preview (add "+" to a short link) and privacy-friendly click counts (no IP addresses stored). Runs on Cloudflare Workers and D1. Details: https://links.harmansharma.in/llms.txt
 - [Lab, page 1](https://harmansharma.in/lab/): DropKey self-destructing encrypted secret links (dropkey.harmansharma.in), HarmanLinks URL shortener (links.harmansharma.in), HarmanFlix (movies.harmansharma.in), Harman AI (ai.harmansharma.in), Weather Now (weather.harmansharma.in), Global Pulse (global.harmansharma.in).
 - [Lab, page 2](https://harmansharma.in/lab/2/): Lifeline (lifeline.harmansharma.in), Cookbook (cookbook.harmansharma.in), HarNavCrafts (harnavcrafts.com), Musik (musik.harmansharma.in), Harman Play browser mini-games (play.harmansharma.in).
 
