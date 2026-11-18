@@ -2438,6 +2438,14 @@ Home Lab Page 2
 
 #### Lab
 Web experiments and side projects I build for fun - each one previewed live below. Click any preview to open the real site.
+global.harmansharma.in
+Loading live preview…
+Open live site
+
+##### Global Pulse
+World Stats React Vercel
+A live world-statistics dashboard tracking global population, estimated births and deaths, demographics, country data and historical trends in real time.
+Visit Live
 lifeline.harmansharma.in
 Loading live preview…
 Open live site
@@ -2486,6 +2494,14 @@ Visit Live
 Home Lab
 
 #### Lab
+passgen.harmansharma.in
+Loading live preview…
+Open live site
+
+##### PasswordGen
+Password Tools Web Crypto Cloudflare
+A free, privacy-first toolkit to generate strong passwords, PINs, passphrases and random strings, and check password strength. Everything runs in your browser, so nothing is stored or sent.
+Visit Live
 dropkey.harmansharma.in
 Loading live preview…
 Open live site
@@ -2525,14 +2541,6 @@ Open live site
 ##### Weather Now
 Weather React Vercel
 A real-time weather app with location search, current conditions and a multi-day forecast, built in React and deployed on Vercel.
-Visit Live
-global.harmansharma.in
-Loading live preview…
-Open live site
-
-##### Global Pulse
-World Stats React Vercel
-A live world-statistics dashboard tracking global population, estimated births and deaths, demographics, country data and historical trends in real time.
 Visit Live
 1 2
 
