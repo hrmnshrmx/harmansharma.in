@@ -2438,6 +2438,14 @@ Home Lab Page 2
 
 #### Lab
 Web experiments and side projects I build for fun - each one previewed live below. Click any preview to open the real site.
+play.harmansharma.in
+Loading live preview…
+Open live site
+
+##### Harman Play
+Games Web App Vercel
+A hub of quick browser mini-games — Wordle, Snake, 2048, Trivia and more. No accounts, no ads, works on every device.
+Visit Live
 global.harmansharma.in
 Loading live preview…
 Open live site
@@ -2478,6 +2486,14 @@ Open live site
 Android App Music Streaming Cloudflare Pages
 An Android Punjabi music app — free and offline streaming with synced lyrics, charts, listening stats and crossfade. No account, no ads.
 Visit Live
+1 2 3
+
+## Page: Lab - Page 3 | Harman Sharma - Web Experiments & Side Projects (https://harmansharma.in/lab/3/)
+
+### Lab
+Home Lab Page 3
+
+#### Lab
 weather.harmansharma.in
 Loading live preview…
 Open live site
@@ -2486,7 +2502,7 @@ Open live site
 Weather React Vercel
 A real-time weather app with location search, current conditions and a multi-day forecast, built in React and deployed on Vercel.
 Visit Live
-1 2
+1 2 3
 
 ## Page: Lab | Harman Sharma - Web Experiments & Side Projects (https://harmansharma.in/lab/)
 
@@ -2494,6 +2510,14 @@ Visit Live
 Home Lab
 
 #### Lab
+img.harmansharma.in
+Loading live preview…
+Open live site
+
+##### ImgFlow
+Image Tools WebAssembly No Uploads
+A free image toolkit to convert, compress, resize, crop, rotate, flip and combine images into a PDF. Everything runs in your browser with WebAssembly, so your files are never uploaded.
+Visit Live
 passgen.harmansharma.in
 Loading live preview…
 Open live site
@@ -2534,15 +2558,7 @@ Open live site
 AI Chat Web App Vercel
 A modern AI chat interface for fast, conversational answers in a clean, responsive UI.
 Visit Live
-play.harmansharma.in
-Loading live preview…
-Open live site
-
-##### Harman Play
-Games Web App Vercel
-A hub of quick browser mini-games — Wordle, Snake, 2048, Trivia and more. No accounts, no ads, works on every device.
-Visit Live
-1 2
+1 2 3
 
 ## Page: Privacy Policy | Harman Sharma (https://harmansharma.in/privacy-policy/)
 

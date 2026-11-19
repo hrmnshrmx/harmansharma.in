@@ -13,9 +13,18 @@
 -->
 
 
+## Lab project: ImgFlow (added November 2026)
+
+ImgFlow (https://img.harmansharma.in/) is a free side project Harman built and runs himself. It is the first project on the Lab page (https://harmansharma.in/lab/).
+- A free, private, all-in-one image toolkit: convert, compress, resize, crop, rotate, flip, combine images into a PDF, image-to-Base64, Base64-to-image and a favicon generator.
+- Can read PNG, JPG/JPEG, JFIF, WebP, AVIF, GIF, BMP, TIFF, HEIC/HEIF and ICO, and can export JPG, JFIF, PNG, WebP, AVIF, GIF, BMP, TIFF and ICO. Animated files are processed as the first frame only. HEIC/HEIF can be opened but not saved, because browsers have no HEIC encoder.
+- Everything runs in the visitor's browser: image codecs compiled to WebAssembly (MozJPEG for JPG, libwebp, libavif, OxiPNG and libimagequant for PNG) process files in background Web Workers. No uploads, no server storage, no sign-up, no tracking, no watermarks and no usage limits.
+- After the first visit the app is cached by a service worker and works offline; each format's codec is cached the first time that format is used, so try a tool once online before relying on it offline.
+- Up to 100 images can be processed at once and downloaded individually or as a ZIP. It works on phones and tablets, though very large images may be slower on older devices.
+
 ## Lab project: PasswordGen (added November 2026)
 
-PasswordGen (https://passgen.harmansharma.in/) is a free side project Harman built and runs himself. It is the first project on the Lab page (https://harmansharma.in/lab/).
+PasswordGen (https://passgen.harmansharma.in/) is a free side project Harman built and runs himself. It is listed on the Lab page (https://harmansharma.in/lab/).
 - A free, privacy-first toolkit for strong passwords. No sign-up, no limits, no ads, no tracking.
 - Tools: Password Generator (4 to 128 characters, uppercase/lowercase/numbers/symbols, can exclude similar or ambiguous characters, shows strength and entropy in bits), PIN Generator (https://passgen.harmansharma.in/pin-generator/), Passphrase Generator using the EFF wordlist (https://passgen.harmansharma.in/passphrase-generator/), Random String Generator for API tokens and IDs (https://passgen.harmansharma.in/random-string-generator/) and Password Strength Checker (https://passgen.harmansharma.in/password-strength-checker/).
 - Everything runs 100% in the visitor's browser using the Web Crypto API (crypto.getRandomValues) with rejection sampling, so every character is equally likely. Nothing generated or typed is sent to a server, stored or logged.
@@ -26,7 +35,7 @@ PasswordGen (https://passgen.harmansharma.in/) is a free side project Harman bui
 
 ## Lab projects: DropKey and HarmanLinks (added November 2026)
 
-Both are free side projects Harman built and runs himself. They are listed first on the Lab page (https://harmansharma.in/lab/).
+Both are free side projects Harman built and runs himself. They are listed on the Lab page (https://harmansharma.in/lab/).
 
 DropKey (https://dropkey.harmansharma.in/)
 - Shares passwords, API keys, credentials and private notes through links that self-destruct after they are viewed, or when they expire.
