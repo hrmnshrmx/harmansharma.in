@@ -7,14 +7,14 @@
  *      llms.txt, knowledge/assistant.md (Harman's notes) and knowledge/site.md
  *      (the site's own text, built by tools/build-knowledge.py). For each
  *      question only the most relevant parts of the site text are sent.
- *  - AI: Groq first, then Cloudflare Workers AI, then free OpenRouter models as
- *    fallbacks (same approach as hrmnshrmx/harman-ai). Replies stream back as
- *    Server-Sent Events.
+ *  - AI: Gemini first, then Cloudflare Workers AI, then Groq, then free
+ *    OpenRouter models as fallbacks. Replies stream back as Server-Sent Events.
  *  - Saves every conversation to Cloudflare D1 (binding CHATS_DB) so Harman can
  *    read them in the admin dashboard. No IP addresses are stored.
  *
  * Settings (Cloudflare Pages project -> Settings):
- *   GROQ_API_KEY        secret   (required)
+ *   GEMINI_API_KEY      secret   (primary)
+ *   GROQ_API_KEY        secret   (fallback)
  *   OPENROUTER_API_KEY  secret   (optional fallback)
  *   AI                  Workers AI binding (optional fallback, no key needed)
  *   CHATS_DB            D1 binding (optional but needed to save chats)
@@ -31,6 +31,11 @@
 // ---------------------------------------------------------------------------
 
 const PROVIDERS = {
+  // Gemini is handled by geminiStream(): the model name is part of the URL path
+  // and the request body uses system_instruction / contents instead of messages.
+  gemini: {
+    key: (env) => env.GEMINI_API_KEY,
+  },
   groq: {
     url: (env) => (env.GROQ_BASE_URL || 'https://api.groq.com/openai/v1') + '/chat/completions',
     key: (env) => env.GROQ_API_KEY,
@@ -50,17 +55,19 @@ const PROVIDERS = {
 };
 
 // Tried in order; a model that just failed is "cooled down" and tried last.
-// Order: Groq (fastest) -> Workers AI (runs next to this function, reliable,
-// ~170 free replies/day) -> free OpenRouter models (shared and often busy;
-// only 50 free requests/day per account without credits).
+// Order: Gemini (full prompt, fast) -> Workers AI (runs next to this function)
+// -> Groq (fast, but its free tier allows only 8,000 tokens/minute) -> free
+// OpenRouter models (shared and often busy; only 50 free requests/day per
+// account without credits).
 // Checked against the providers' own lists (Nov 2026). Providers rename/retire
 // models often: set the CHAT_MODELS variable in Cloudflare to override this list
 // without a code change, e.g.
-//   groq:openai/gpt-oss-120b, workers-ai:@cf/google/gemma-4-26b-a4b-it, openrouter:google/gemma-4-31b-it:free
+//   gemini:gemini-3.5-flash-lite, workers-ai:@cf/google/gemma-4-26b-a4b-it, groq:openai/gpt-oss-120b, openrouter:google/gemma-4-31b-it:free
 const DEFAULT_MODELS = [
+  { id: 'gemini-3.5-flash-lite', provider: 'gemini' },
+  { id: '@cf/google/gemma-4-26b-a4b-it', provider: 'workers-ai' },
   { id: 'openai/gpt-oss-120b', provider: 'groq' },
   { id: 'openai/gpt-oss-20b', provider: 'groq' },
-  { id: '@cf/google/gemma-4-26b-a4b-it', provider: 'workers-ai' },
   { id: 'google/gemma-4-31b-it:free', provider: 'openrouter' },
   { id: 'nvidia/nemotron-3.5-lightning:free', provider: 'openrouter' },
   { id: 'google/gemma-4-26b-a4b-it:free', provider: 'openrouter' },
@@ -73,7 +80,7 @@ function modelList(env) {
   const custom = String(env.CHAT_MODELS || '')
     .split(',')
     .map((x) => x.trim())
-    .map((x) => /^(groq|openrouter|workers-ai):(.+)$/.exec(x))
+    .map((x) => /^(gemini|groq|openrouter|workers-ai):(.+)$/.exec(x))
     .filter(Boolean)
     .map((m) => ({ provider: m[1], id: m[2].trim() }));
   return custom.length ? custom : DEFAULT_MODELS;
@@ -755,12 +762,101 @@ async function workersAiStream(env, model, messages) {
   }
 }
 
+// Gemini's streamGenerateContent sends CRLF-delimited SSE events whose text is
+// nested in candidates[0].content.parts[]. Rewrite them into the OpenAI shape
+// the rest of this function already reads. Thinking parts are skipped.
+function geminiShape(stream) {
+  const dec = new TextDecoder();
+  const enc = new TextEncoder();
+  let buf = '';
+  const fix = (ev) =>
+    ev
+      .split('\n')
+      .map((line) => {
+        const t = line.trim();
+        if (!t.startsWith('data:')) return line;
+        const data = t.slice(5).trim();
+        if (!data || data === '[DONE]') return line;
+        try {
+          const o = JSON.parse(data);
+          if (o.error) return 'data: ' + JSON.stringify({ error: o.error.message || 'Gemini error' });
+          const parts = o.candidates?.[0]?.content?.parts || [];
+          const text = parts
+            .filter((p) => !p.thought && typeof p.text === 'string')
+            .map((p) => p.text)
+            .join('');
+          // Events without text (e.g. usageMetadata only) are simply skipped.
+          return text ? 'data: ' + JSON.stringify({ choices: [{ delta: { content: text } }] }) : '';
+        } catch { /* partial chunk: leave as is */ }
+        return line;
+      })
+      .filter(Boolean)
+      .join('\n');
+  return stream.pipeThrough(
+    new TransformStream({
+      transform(chunk, ctl) {
+        buf += dec.decode(chunk, { stream: true }).replace(/\r\n/g, '\n');
+        const events = buf.split('\n\n');
+        buf = events.pop() || '';
+        for (const ev of events) {
+          const fixed = fix(ev);
+          if (fixed.trim()) ctl.enqueue(enc.encode(fixed + '\n\n'));
+        }
+      },
+      flush(ctl) {
+        buf += dec.decode().replace(/\r\n/g, '\n');
+        if (buf.trim()) {
+          const fixed = fix(buf);
+          if (fixed.trim()) ctl.enqueue(enc.encode(fixed + '\n\n'));
+        }
+      },
+    }),
+  );
+}
+
+async function geminiStream(env, model, messages, signal) {
+  const systemIndex = messages.findIndex((m) => m.role === 'system');
+  const system = systemIndex >= 0 ? messages[systemIndex].content : '';
+  const contents = messages
+    .filter((_, i) => i !== systemIndex)
+    .map((m) => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] }));
+  try {
+    const res = await fetch(
+      `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model.id)}:streamGenerateContent?alt=sse`,
+      {
+        method: 'POST',
+        headers: { 'x-goog-api-key': env.GEMINI_API_KEY, 'content-type': 'application/json' },
+        body: JSON.stringify({
+          system_instruction: { parts: [{ text: system }] },
+          contents,
+          generationConfig: { maxOutputTokens: MAX_OUTPUT_TOKENS },
+        }),
+        signal,
+      },
+    );
+    if (!res.ok || !res.body) {
+      try { await res.body?.cancel(); } catch { /* ignore */ }
+      return { ok: false, status: res.status };
+    }
+    return { ok: true, body: geminiShape(res.body) };
+  } catch (err) {
+    const msg = String((err && err.message) || err);
+    const status = /rate|limit|quota|429/i.test(msg) ? 429 : /invalid|not found|404|model/i.test(msg) ? 404 : 502;
+    console.error('[api/chat] gemini error', model.id, msg.slice(0, 200));
+    return { ok: false, status };
+  }
+}
+
 async function tryModel(env, model, messages, signal) {
   let res;
   if (model.provider === 'workers-ai') {
     const w = await workersAiStream(env, model, messages);
     if (!w.ok) return w;
     res = { ok: true, status: 200, body: w.body };
+  } else if (model.provider === 'gemini') {
+    const g = await geminiStream(env, model, messages, signal);
+    if (!g.ok) return g;
+    res = { ok: true, status: 200, body: g.body };
   } else {
     const p = PROVIDERS[model.provider];
     try {
