@@ -7,6 +7,17 @@ body.light-mode {
 	background: var(--hs-white);
 	color: var(--hs-theme-accent-2);
 }
+
+/* Blockquotes: keep them light in light mode (base rule uses the dark accent). */
+body.light-mode .wp-block-quote,
+body.light-mode blockquote {
+	background-color: var(--hs-off-white);
+	color: var(--hs-theme-accent-2);
+}
+body.light-mode .wp-block-quote cite,
+body.light-mode blockquote cite {
+	color: var(--hs-theme-secondary);
+}
 body.light-mode .preloader .preloader-heading .load-text {
 	color: var(--hs-white);
 }

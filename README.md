@@ -50,6 +50,8 @@ A modern, fast, and SEO-friendly personal portfolio website showcasing my work, 
 │   ├── header.html
 │   └── footer.html
 ├── knowledge/          (what the chat assistant knows; not public)
+├── reviews/
+│   └── reviews.json    (edit this to change the Google reviews section)
 ├── index.html
 ├── sitemap.xml
 ├── robots.txt
@@ -114,6 +116,29 @@ node tools/critical-css.mjs
 ```
 
 Commit the updated pages and `css/bundles/`.
+
+### Editing the Google reviews
+
+The reviews section is generated as plain HTML from `reviews/reviews.json` — no
+JavaScript runs on the live site, so it stays fast and readable by search engines
+and AI tools. To change a review, edit `reviews/reviews.json`, then run:
+
+```bash
+python3 tools/build-reviews.py
+```
+
+On Windows use `python` instead of `python3`. This rewrites the review cards, the
+summary/stars/button and the small Google rating badge; commit the updated pages
+along with your JSON change. Only the **first 6 reviews** in the JSON are displayed
+(the section is a 3-per-row grid of 6 cards). The rating, review count and "view
+all" link come from `meta` in the same file.
+
+The full 6-review section appears only on the **home, About, Services, FAQ and
+Contact** pages. All other pages (blog listing, Apps, Creations, Lab, free website
+check, privacy policy, terms) show just the small Google rating badge, not the
+review cards. **Single blog post pages show no reviews and no rating badge.**
+Search engines and AI tools read the reviews from the homepage's JSON-LD, so the
+other pages do not duplicate that markup.
 
 ---
 

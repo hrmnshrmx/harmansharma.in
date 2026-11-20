@@ -13,6 +13,10 @@
 -->
 
 
+## Google reviews (added November 2026)
+
+The reviews shown on the website are genuine Google reviews from Harman's Google Business Profile: https://share.google/ZwFsh8AMewmUJPfhs
+
 ## Lab project: ImgFlow (added November 2026)
 
 ImgFlow (https://img.harmansharma.in/) is a free side project Harman built and runs himself. It is the first project on the Lab page (https://harmansharma.in/lab/).

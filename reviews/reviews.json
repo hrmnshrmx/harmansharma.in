@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "heading": "Google 5-star reviews",
+    "subheading": "Real feedback from clients I've built for — find me on Google.",
+    "rating": 5.0,
+    "reviewCount": 9,
+    "profileUrl": "https://share.google/ZwFsh8AMewmUJPfhs",
+    "businessName": "Harman Sharma - Web Development"
+  },
+  "reviews": [
+    {
+      "name": "SEO Marketing",
+      "initials": "SM",
+      "rating": 5,
+      "date": "2026-11-19",
+      "dateLabel": "19 Nov 2026",
+      "text": "Mere paas idea tha, Harman ne usko website bana diya! 😄 Kaam smooth raha aur final result bhi mast tha. Definitely recommended!"
+    },
+    {
+      "name": "Pratap Singh",
+      "initials": "PS",
+      "rating": 5,
+      "date": "2026-11-19",
+      "dateLabel": "19 Nov 2026",
+      "text": "Really happy with the work Harman delivered. He is responsive, patient, and knows his way around web development. Everything was handled professionally, and the final outcome was exactly what I was looking for. Great experience overall!"
+    },
+    {
+      "name": "Adarsh Gautam",
+      "initials": "AG",
+      "rating": 5,
+	  "date": "2026-11-18",
+      "dateLabel": "18 Nov 2026",
+      "text": "Harman did a wonderful job with my website. He was easy to work with, understood what I needed, and came up with practical solutions. The overall experience was smooth, and I'm happy with the results. Would definitely recommend him for web development projects!"
+    },
+    {
+      "name": "Jaanoaur Socho",
+      "initials": "JS",
+      "rating": 5,
+      "date": "2026-11-18",
+      "dateLabel": "18 Nov 2026",
+      "text": "I had a great experience working with Harman. He is highly professional, knowledgeable, and skilled in web development. He understood my requirements perfectly, communicated clearly, and delivered quality work within the expected timeframe. His attention to detail and problem-solving skills really stood out. I would definitely recommend Harman to anyone looking for a reliable and talented web developer!"
+    },
+    {
+      "name": "Sachin Katoch",
+      "initials": "SK",
+      "rating": 5,
+      "date": "2026-11-16",
+      "dateLabel": "16 Nov 2026",
+      "text": "Great Work Keep It Up"
+    },
+    {
+      "name": "King Priyam",
+      "initials": "KP",
+      "rating": 5,
+      "date": "2026-11-15",
+      "dateLabel": "15 Nov 2026",
+      "text": "Great developer, Good Website design tectics especially mobile friendly website"
+    }
+  ]
+}
