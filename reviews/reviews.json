@@ -3,11 +3,19 @@
     "heading": "Google 5-star reviews",
     "subheading": "Real feedback from clients I've built for — find me on Google.",
     "rating": 5.0,
-    "reviewCount": 10,
+    "reviewCount": 11,
     "profileUrl": "https://share.google/ZwFsh8AMewmUJPfhs",
     "businessName": "Harman Sharma - Web Development"
   },
   "reviews": [
+	{
+      "name": "Nitin Singh",
+      "initials": "NS",
+      "rating": 5,
+      "date": "2026-11-20",
+      "dateLabel": "20 Nov 2026",
+      "text": "Great experience working with Harman! He did an amazing job on my website. Professional, helpful, and easy to work with. Highly recommended!"
+    },
     {
       "name": "SEO Marketing",
       "initials": "SM",
@@ -39,14 +47,6 @@
       "date": "2026-11-18",
       "dateLabel": "18 Nov 2026",
       "text": "I had a great experience working with Harman. He is highly professional, knowledgeable, and skilled in web development. He understood my requirements perfectly, communicated clearly, and delivered quality work within the expected timeframe. His attention to detail and problem-solving skills really stood out. I would definitely recommend Harman to anyone looking for a reliable and talented web developer!"
-    },
-    {
-      "name": "Sachin Katoch",
-      "initials": "SK",
-      "rating": 5,
-      "date": "2026-11-16",
-      "dateLabel": "16 Nov 2026",
-      "text": "Great Work Keep It Up"
     },
     {
       "name": "King Priyam",

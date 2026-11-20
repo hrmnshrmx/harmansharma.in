@@ -23,10 +23,10 @@ B1 = "<!-- GREVIEWS-BADGE:END -->"
 
 data = json.loads(DATA.read_text(encoding="utf-8"))
 meta = data["meta"]
-reviews = data["reviews"][:6]
+reviews = data["reviews"]
 PROFILE = meta["profileUrl"]
 
-# Only these pages show the full 6-review section.
+# Only these pages show the full reviews section.
 # Other pages get the small Google rating badge + its CSS (CSS lives in the
 # same generated section block). Single blog post pages get neither.
 SECTION_PAGES = {
@@ -194,7 +194,7 @@ def section(is_home, with_cards=True):
     if not with_cards:
         return style
     # Staggered native WOW reveals, matching the fade used across the site.
-    delays = [".%ds" % (2 + i) for i in range(6)]  # .2s .. .7s
+    delays = [".%ds" % (2 + (i % 6)) for i in range(len(reviews))]  # cycles .2s .. .7s
     cards = "\n".join("               " + card(r, delays[i]) for i, r in enumerate(reviews))
     ld = "\n" + structured_data() if is_home else ""
     markup = (

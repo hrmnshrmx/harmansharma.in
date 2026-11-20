@@ -129,11 +129,11 @@ python3 tools/build-reviews.py
 
 On Windows use `python` instead of `python3`. This rewrites the review cards, the
 summary/stars/button and the small Google rating badge; commit the updated pages
-along with your JSON change. Only the **first 6 reviews** in the JSON are displayed
-(the section is a 3-per-row grid of 6 cards). The rating, review count and "view
-all" link come from `meta` in the same file.
+along with your JSON change. All reviews in the JSON are displayed in the section
+(3 cards per row). The rating, review count and "view all" link come from `meta`
+in the same file.
 
-The full 6-review section appears only on the **home, About, Services, FAQ and
+The full reviews section appears only on the **home, About, Services, FAQ and
 Contact** pages. All other pages (blog listing, Apps, Creations, Lab, free website
 check, privacy policy, terms) show just the small Google rating badge, not the
 review cards. **Single blog post pages show no reviews and no rating badge.**
