@@ -1927,6 +1927,9 @@ body{--hsrv-card:rgba(255,255,255,.035);--hsrv-card-hover:rgba(255,255,255,.06);
 .hsrv-badge-text strong{font-weight:800}
 .hsrv-badge-count{color:var(--hsrv-muted);font-weight:400}
 .hsrv-badge-hero{margin:0 0 22px}
+/* Tighter vertical rhythm for small laptops (e.g. 1366x768) so long reviews
+   don't make the section feel overly tall, while larger desktops stay unchanged. */
+@media(min-width:992px) and (max-width:1440px){.hsrv-section{padding:80px 0 85px}.hsrv-head{margin-bottom:36px}.hsrv-summary{margin-top:16px}.hsrv-grid{gap:20px}.hsrv-card{padding:22px 20px 18px}.hsrv-quote{margin:0 0 18px;line-height:1.65}.hsrv-actions{margin-top:34px}}
 @media(max-width:991px){.hsrv-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.hsrv-section{padding:75px 0 80px}.hsrv-grid{grid-template-columns:1fr}.hsrv-head{margin-bottom:38px}.hsrv-card{padding:24px 22px 20px}}
 body.light-mode{--hsrv-card:#fff;--hsrv-card-hover:#fff;--hsrv-border:rgba(20,12,28,.10);--hsrv-border-hover:rgba(135,80,247,.5);--hsrv-title:#1b1426;--hsrv-text:#4a4357;--hsrv-muted:#736c80;--hsrv-chip:rgba(135,80,247,.09)}
