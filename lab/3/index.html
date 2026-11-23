@@ -572,7 +572,7 @@ body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--h
 		css.href = '/css/chat-widget.css?v=0f2b984c';
 		document.head.appendChild(css);
 		var js = document.createElement('script');
-		js.src = '/js/chat-widget.js?v=b9f13dc5';
+		js.src = '/js/chat-widget.js?v=f1a2b3c7';
 		js.onload = function () {
 			fab.classList.remove('is-loading');
 			if (window.hsChat) window.hsChat.init({ open: wantOpen });
@@ -604,6 +604,8 @@ body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--h
 	});
 	try {
 		var saved = JSON.parse(localStorage.getItem('hs-chat') || 'null');
+		var welcomeSeen = true;
+		try { welcomeSeen = localStorage.getItem('hs-chat-welcome-seen') === '1'; } catch (e) {}
 		// Unread replies from an earlier page: show the count on the button right away.
 		if (saved && saved.unread > 0) {
 			fab.classList.add('has-unread');
@@ -612,13 +614,15 @@ body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--h
 		// Reopen the chat if it was open; otherwise, if there are unread replies,
 		// Harman is replying personally, or the visitor chatted in the last hour,
 		// load it quietly so new replies still show up (badge + preview).
-		if (saved && (saved.open || saved.unread > 0 || (saved.id && (saved.mode === 'human' || Date.now() - (saved.active || 0) < 3600000)))) {
+		// Also load quietly once on a first-ever visit to show the welcome preview.
+		var shouldLoad = saved && (saved.open || saved.unread > 0 || (saved.id && (saved.mode === 'human' || Date.now() - (saved.active || 0) < 3600000)));
+		if (shouldLoad || !welcomeSeen) {
 			// Reopening: right after load, but only on computers. On phones the chat fills
 			// the screen, so it never opens by itself on a new page or after a refresh: it
 			// loads quietly instead (unread badge + preview still work) and the page stays visible.
 			// Quiet background load: only once the page is idle (and a few seconds in),
 			// so it never competes with the page itself.
-			var reopen = saved.open && !window.matchMedia('(max-width: 575px)').matches;
+			var reopen = shouldLoad && saved.open && !window.matchMedia('(max-width: 575px)').matches;
 			var go = reopen ? function () { load(true); } : function () {
 				setTimeout(function () {
 					(window.requestIdleCallback || function (f) { f(); })(function () { load(false); }, { timeout: 5000 });

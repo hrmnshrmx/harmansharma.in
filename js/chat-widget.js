@@ -15,6 +15,8 @@
 	var AVATAR = '/images/chat-avatar.webp?v=a551debc';
 	var NAME = "Harman's Assistant";
 	var GREETING = "Hello! I am Harman Sharma's personal assistant. How can I help you today?";
+	var WELCOME_SEEN = 'hs-chat-welcome-seen';
+	var WELCOME_PREVIEW = 'Hi, How can I help you?';
 	// Suggested questions (short, complete questions). Three random ones are shown
 	// each time a new chat starts; short ones share a line.
 	var SUGGESTIONS = [
@@ -76,8 +78,11 @@
 	}
 	function save() {
 		try {
+			var welcomePreview = state.preview && state.preview.welcome ? state.preview : null;
+			if (welcomePreview) state.preview = null;
 			state.messages = state.messages.slice(-40);
 			localStorage.setItem(STORE, JSON.stringify(state));
+			if (welcomePreview) state.preview = welcomePreview;
 		} catch (e) { /* ignore */ }
 	}
 	function touch() { state.active = Date.now(); }
@@ -502,9 +507,16 @@
 			else if (window.hsHaptic) window.hsHaptic();
 		} catch (e) { /* no haptics: fine */ }
 	}
+	function welcomeSeen() {
+		try { return localStorage.getItem(WELCOME_SEEN) === '1'; } catch (e) { return false; }
+	}
+	function markWelcomeSeen() {
+		try { localStorage.setItem(WELCOME_SEEN, '1'); } catch (e) { /* ignore */ }
+	}
 	function markRead() {
 		state.unread = 0;
 		state.preview = null;
+		markWelcomeSeen();
 		showUnread(false);
 	}
 	function showUnread(isNew) {
@@ -519,7 +531,8 @@
 			if (isNew && n > 0) { fab.classList.remove('is-bump'); void fab.offsetWidth; fab.classList.add('is-bump'); }
 		}
 		setTitle();
-		if (n > 0 && state.preview && (!root || root.hidden)) showPreview(isNew);
+		var welcome = !n && state.preview && state.preview.welcome;
+		if ((n > 0 || welcome) && state.preview && (!root || root.hidden)) showPreview(isNew);
 		else hidePreview();
 	}
 	function setTitle() {
@@ -539,6 +552,7 @@
 				'<button type="button" class="hs-chat-preview__x" aria-label="Dismiss">' + ICON.close + '</button>';
 			previewEl.querySelector('.hs-chat-preview__open').addEventListener('click', function () { if (window.hsHaptic) window.hsHaptic(); open(); });
 			previewEl.querySelector('.hs-chat-preview__x').addEventListener('click', function () {
+				if (state.preview && state.preview.welcome) markWelcomeSeen();
 				state.preview = null; // the count on the button stays until the chat is opened
 				save();
 				hidePreview();
@@ -550,6 +564,7 @@
 		previewEl.hidden = false;
 		if (isNew) { previewEl.classList.remove('is-in'); void previewEl.offsetWidth; }
 		previewEl.classList.add('is-in');
+		if (state.preview.welcome) markWelcomeSeen();
 		// Tuck the card away after a while; the count on the button stays.
 		clearTimeout(previewTimer);
 		previewTimer = setTimeout(hidePreview, 15000);
@@ -557,6 +572,7 @@
 	function hidePreview() {
 		clearTimeout(previewTimer);
 		if (previewEl) { previewEl.hidden = true; previewEl.classList.remove('is-in'); }
+		if (state.preview && state.preview.welcome) state.preview = null;
 	}
 	// Modern notification sound: a soft two-note "ding" (bell-like tone with a
 	// quick pop at the start and a smooth fade), made with Web Audio, no file.
@@ -685,13 +701,22 @@
 		if (sync()) schedulePoll();
 	});
 
+	function maybeShowWelcome() {
+		if (welcomeSeen() || state.unread) return;
+		if (root && !root.hidden) return;
+		state.preview = { from: 'Harman’s Assistant', text: WELCOME_PREVIEW, welcome: true };
+		showPreview(true);
+	}
+
 	window.hsChat = {
 		open: open,
 		close: close,
 		toggle: function () { (root && !root.hidden) ? close() : open(); },
 		init: function (opts) {
-			if (opts && opts.open) open();
-			else { showUnread(false); schedulePoll(true); }
+			if (opts && opts.open) { open(); return; }
+			showUnread(false);
+			schedulePoll(true);
+			setTimeout(maybeShowWelcome, 800);
 		}
 	};
 })();

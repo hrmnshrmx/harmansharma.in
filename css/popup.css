@@ -14,8 +14,7 @@
 /* keep the music player, chat button and back-to-top out of the way */
 html:has(.mfp-wrap) .music-widget,
 html:has(.mfp-wrap) #hs-chat-fab,
-html:has(.mfp-wrap) .progress-wrap,
-html:has(.mfp-wrap) .hs-toast { opacity: 0 !important; visibility: hidden !important; pointer-events: none !important; transition: opacity .2s; }
+html:has(.mfp-wrap) .progress-wrap { opacity: 0 !important; visibility: hidden !important; pointer-events: none !important; transition: opacity .2s; }
 
 /* the card */
 .mfp-wrap .popup_content_area {
