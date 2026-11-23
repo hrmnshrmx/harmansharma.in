@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 20 Nov 2026 10:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 10:00:00 +0530</lastBuildDate>
+    <item>
+      <title>How Much Does It Cost to Fix a Slow WooCommerce Store?</title>
+      <link>https://harmansharma.in/blog/slow-woocommerce-store-fix-cost/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/slow-woocommerce-store-fix-cost/</guid>
+      <pubDate>Mon, 23 Nov 2026 10:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Slow WooCommerce store losing sales? Real cost ranges in India for fixing speed issues, what affects the price, and what a proper speed fix actually includes.</description>
+    </item>
     <item>
       <title>When Should You Hire a Developer Instead of Installing Another WordPress Plugin?</title>
       <link>https://harmansharma.in/blog/developer-vs-wordpress-plugin/</link>
