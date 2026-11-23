@@ -1,3 +1,4 @@
+# Pages (HTML): browsers check for a new version on every visit.
 /*
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
@@ -5,9 +6,6 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   Cross-Origin-Opener-Policy: same-origin-allow-popups
-
-# Pages (HTML): browsers check for a new version on every visit.
-/*
   Cache-Control: public, max-age=0, must-revalidate
 
 # Files: "! Cache-Control" drops the HTML value above first, otherwise Cloudflare Pages
