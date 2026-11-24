@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 24 Nov 2026 11:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 12:00:00 +0530</lastBuildDate>
+    <item>
+      <title>What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)</title>
+      <link>https://harmansharma.in/blog/what-you-get-in-12000-website/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/what-you-get-in-12000-website/</guid>
+      <pubDate>Tue, 24 Nov 2026 12:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>A plain-English look at my ₹12,000 website package in India: what's included, what costs extra, the timeline, and how to get a fixed quote.</description>
+    </item>
     <item>
       <title>5 AI Features That Actually Bring Enquiries (and 5 That Waste Money)</title>
       <link>https://harmansharma.in/blog/ai-features-that-bring-enquiries/</link>

@@ -675,15 +675,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
+Guide What You Actually Get in a ₹12,000 Website (and What I Charge Extra For) Nov 24, 2026 · 7 min read
 Guide Website Redesign vs Fix: When a Redesign Is a Waste of Money Nov 22, 2026 · 6 min read
 Guide How Much Does It Cost to Fix a Slow WooCommerce Store? Nov 21, 2026 · 5 min read
 Guide When Should You Hire a Developer Instead of Installing Another WordPress Plugin? Nov 20, 2026 · 4 min read
 Guide Need to Connect Two Platforms? A Guide to Custom API Integrations Nov 19, 2026 · 4 min read
-Guide WooCommerce Customization: Features Your Online Store Might Be Missing Nov 18, 2026 · 4 min read
 View all articles
 
 ##### Topics
@@ -762,7 +762,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -853,7 +853,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -936,7 +936,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -1008,7 +1008,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -1093,7 +1093,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -1170,7 +1170,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -1191,6 +1191,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Nov 24, 2026
+7 min read
+
+##### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
+A plain-English breakdown of my ₹12,000 Starter Website: what's included, what costs extra, the timeline, and how to get a fixed quote.
+Read More
 Guide
 Nov 23, 2026
 7 min read
@@ -1419,7 +1426,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -1483,7 +1490,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -1543,7 +1550,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -1618,7 +1625,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -1701,7 +1708,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -1769,7 +1776,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -1849,7 +1856,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -1924,7 +1931,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -2067,7 +2074,116 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide17
+Guide18
+Case Study6
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: What You Actually Get in a ₹12,000 Website (and What I Charge Extra For) (https://harmansharma.in/blog/what-you-get-in-12000-website/)
+
+### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
+Home Blog
+Guide By Harman Sharma Nov 24, 2026 7 min read
+If you are comparing a website package in India, here's my honest answer up front. My ₹12,000 Starter Website gives you up to 5 pages, a mobile-friendly design, a contact form with a WhatsApp button, basic SEO setup, 30 days of free support, and delivery in 7–10 days. Domain and hosting are billed separately to the provider and stay in your name. A logo, extra pages, booking systems, a store, custom copy and paid plugins aren't part of that price.
+I'm putting this in writing because website cost in India quotes are all over the place. Someone quotes ₹5,000 and vanishes. Someone else quotes ₹1,00,000 for a five-page brochure site. Neither helps you. I'd rather tell you exactly what my ₹12,000 website includes before you message me. Then when you ask for a website quote in India, you know what you're actually comparing.
+If I had 60 seconds: ₹12,000 gets you a clean 5-page site that works on phones, a form and WhatsApp button for enquiries, basic SEO setup, 3 revision rounds, 30 days of support, and delivery in 7–10 days. It doesn't include domain, hosting, logo, extra pages, booking, payments, a store, custom copy or paid plugins. Those are listed separately below so there are no surprises later.
+
+###### What is included in a website: the full ₹12,000 list
+Here's what you get when we agree on the Starter Website package. No fine print.
+Up to 5 pages. Usually Home, About, Services, Portfolio or Work, and Contact. If you already have the words and photos, this is a smooth job.
+Mobile-friendly design. I build so the site works on a phone first, then check it on a laptop. Most enquiries in India come from phones, so that part isn't optional.
+Contact form plus WhatsApp button. The form sends enquiries to your email, and the WhatsApp button gives people a second way to reach you. I've written about why a form alone can fail in 5 mistakes that make a website lose customers.
+Basic SEO setup. Clean page structure, one clear title and description per page, a sitemap, and sensible headings. This is the foundation, not a promise of page one on Google.
+3 revision rounds. You get three rounds within the agreed scope. Small wording and layout changes are fine. A whole new design is a new scope.
+30 days of free support. Bug fixes and small tweaks after launch. Longer-term cover is optional — I explain it in what happens after launch.
+Speed-minded build. Compressed images, tidy code and no needless plugins. I don't bolt on a page builder and call it finished.
+You own everything. You get the files, admin access and full control. If we stop working together, your site stays yours.
+That's the whole package. If someone offers the same thing for ₹3,000, ask what's missing. Usually it's the testing, the support and the ownership.
+
+###### What costs extra (and why)
+This is the part people wish they'd read before paying. These are my starting add-on prices in India, not scare numbers.
+Extra page: from ₹1,500. A new service page, a proper About page, a location page — anything beyond the first five.
+Logo: from ₹3,000. If you need a fresh identity, that's a separate design job. You can also send me your existing logo.
+Hindi or Punjabi version: from ₹5,000. A real translation pass, not a machine jammed into the layout.
+Domain and hosting setup: from ₹2,000. The domain and hosting fees go to the provider, not me. I help set it up and keep it in your name.
+WhatsApp chat or booking: from ₹2,500. Useful if you take appointments or get repeat questions. I've built this kind of thing on live stores; the WhatsApp order update case study shows how it works.
+Extra revision round: from ₹1,000. Four rounds after you've already approved the third means the scope changed.
+Speed & SEO fix-up: from ₹8,000. For an existing site that's slow or broken. I measure first, then fix the cause.
+Redesign: from ₹18,000. When three or more things are structurally wrong, a patch is false economy. I wrote about that in website redesign vs fix.
+New store: from ₹40,000. WooCommerce or Shopify with products, payments, shipping and testing. A brochure site with a Buy button isn't a store.
+None of this is a trick to inflate the ₹12,000 number. It's just the honest boundary of the package. The full list lives on my services page too.
+
+###### The 7–10 day timeline, in plain words
+People ask how long a "simple" website takes. Here's what usually happens on a Starter build:
+Day 1: requirements and free quote. You tell me what you do, who you serve and what you want people to do on the site. I send a fixed quote.
+Days 2–3: structure and first design. I map the pages and show you a first version. We agree on layout before I build everything.
+Days 4–7: build. Pages go together, images get compressed, the form and WhatsApp button are wired up, and the site gets checked on a phone.
+Days 8–9: revisions. You send your three rounds of changes. I fix them and test again.
+Day 10: launch. Domain points to the new site, redirects are checked, and you get the login details and files.
+If your content isn't ready, the clock pauses. I can't write your services, choose your photos or guess your prices. That's the one thing that delays more projects than code does.
+
+###### How payment works
+There's no mystery here. A 30% advance starts the project. The remaining 70% is due at completion, or in milestones for bigger jobs. In India I take UPI or bank transfer. For clients outside India, PayPal or Wise. Prices on the services page switch to USD for international clients.
+Domain and hosting are paid separately to the provider. That's deliberate — I've seen too many business owners locked out of their own domain by a developer who "managed" it for them. Your domain, hosting and files stay in your name. Always.
+
+###### What "basic SEO setup" really means
+This phrase gets abused, so let me be precise. Basic SEO on the ₹12,000 site means the pages are structured properly, each page has a clear title and description, headings follow a sensible order, images have alt text, a sitemap exists, and the site loads fast on a phone. Google's own guidance on title links and snippets explains why those basics matter.
+It doesn't mean keyword stuffing, buying links, or writing fifty thin pages. If the site is already established and slow, I'd rather spend the budget on a proper speed fix than on an SEO plugin. Speed and clarity usually beat clever tricks. Core Web Vitals thresholds are published by web.dev, and I measure mobile before and after.
+Hosting matters too. Simple static sites can even be hosted free on Cloudflare Pages. I'll tell you which option fits instead of pushing you into a plan you don't need.
+
+###### Questions I'd ask before accepting any website quote
+Whether you hire me or somebody else, ask these before you transfer money.
+Exactly how many pages, and can you name them?
+Who writes the content, and what happens if it's late?
+Is the domain in my name, and who holds the hosting login?
+What does support mean after launch — and for how long?
+What's the first thing that would cost extra?
+Can I see the site on a phone before you call it done?
+Do I get the files if we stop working together?
+If the answer to question 7 is no, walk away. You aren't buying a website. You're renting one.
+
+###### Frequently asked questions
+
+###### Is ₹12,000 a real price or just a starting teaser?
+It's a real starting price for the scope listed above. If your project needs 5 pages, a form, a WhatsApp button and basic SEO, ₹12,000 is the number. It stops being ₹12,000 when you add a store, booking, custom design work or a lot of copy. I'll tell you that in the quote, not after you've paid.
+
+###### Can you build a store or booking system for ₹12,000?
+No. A store needs product pages, payments, shipping rules, tax settings and testing with real orders. Booking needs calendars, reminders and conflict handling. That's a different package. My online store guide explains what goes into a store and why it starts around ₹40,000.
+
+###### Do I need to write all the content myself?
+You know your business better than I do, so yes, the words should come from you. I'll guide you on what each page needs and fix weak copy where I can. If you want full copywriting, that's a separate add-on with its own quote.
+
+###### What happens after the 30 days of support end?
+Nothing dramatic. The site keeps running. You can pay as needed, or move to a Care Plan from ₹2,500 a month if you want updates, backups and small changes handled. Details are in the maintenance cost post.
+
+###### Why not just use an AI website builder?
+For a placeholder or a quick test, a builder is fine. For a business that needs to own its site, load fast and add real features later, custom code wins. I compared the two properly in AI website builders vs a developer. Builders rent you a template. I build you an asset.
+
+###### The honest verdict
+A ₹12,000 website is a good fit if you need a clean, fast, five-page site that turns visitors into enquiries. It's the wrong fit if you need a store, bookings, heavy custom features or a full content rewrite. I'd rather say that now than take your money and disappoint you later.
+Not sure which bucket you're in? Run your site through my free website check. I'll tell you what you already have, what's worth fixing first, and whether the Starter package is enough. If it isn't, I'll say so. You can also send me your requirements and I'll reply with a fixed quote.
+Sources: Google Search Central, "Title links and snippets in Search results"; web.dev, "The research behind the Core Web Vitals thresholds"; Cloudflare, "Cloudflare Pages" (all accessed 24 Nov 2026).
+
+###### Tags:
+Website Package Website Cost Small Business India
+
+###### Harman Sharma
+Previous
+
+###### 5 AI Features That Actually Bring Enquiries (and 5 That Waste Money)
+Next
+
+###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
+
+##### Categories
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -2121,7 +2237,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -2194,7 +2310,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -2277,7 +2393,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -2340,7 +2456,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -2407,7 +2523,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -2488,7 +2604,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
@@ -2567,7 +2683,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide17
+Guide18
 Case Study6
 
 ##### Latest articles
