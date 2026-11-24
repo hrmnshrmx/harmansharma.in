@@ -33,7 +33,9 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 const PAGES = [
   'index.html', 'about/index.html', 'apps/index.html', 'blog/index.html',
+  'blog/ai-features-that-bring-enquiries/index.html',
   'blog/website-redesign-vs-fix/index.html',
+  'blog/slow-woocommerce-store-fix-cost/index.html',
   'blog/how-i-built-my-contact-form-without-a-backend/index.html',
   'blog/why-i-built-harmansharma-in/index.html',
   'blog/live-photo-frame-preview-woocommerce-html2canvas/index.html', 'blog/website-cost-in-india/index.html',

@@ -550,6 +550,150 @@ Android v1.0.0
 Personal note-saving app to keep your thoughts secure and organized.
 Download App
 
+## Page: 5 AI Features That Actually Bring Enquiries (and 5 That Waste Money) (https://harmansharma.in/blog/ai-features-that-bring-enquiries/)
+
+### 5 AI Features That Actually Bring Enquiries (and 5 That Waste Money)
+Home Blog
+Guide By Harman Sharma Nov 23, 2026 7 min read
+Everyone wants AI on their website now. I get the pitch: add a chatbot, get more leads, look modern. Then I see the same thing happen. A business spends ₹15,000 on a bot that says “Hi, how can I help?” and then sends everyone to a contact page they were already on.
+Here's the short version. AI features that bring enquiries do one of three jobs: answer a real question, capture a qualified lead, or stop a repetitive task from eating your day. Everything else is decoration. I've built my own chat assistant with model fallbacks, added Groq-powered WhatsApp replies to a WooCommerce store, and wired order updates through Shiprocket. The useful bits were boring. They answered something, then handed the visitor to a human.
+If I had 60 seconds: Pay for AI when it qualifies a visitor, follows up on WhatsApp or email, updates an order, routes a form, or helps your team answer from your own prices and notes. Skip generic chat, AI-written filler, heavy plugins, fake personalisation, and anything with no human handover. In India, my AI Chatbot & AI Features start from ₹15,000 ($499). Small fixes start from ₹800 ($35) an hour. A Starter website is ₹12,000 ($399) and a Business site is ₹25,000 ($799). Model and API usage is billed separately.
+
+###### The 60-second answer: what pays and what doesn't
+I use this table before anyone opens a quote. It isn't clever, but it saves a lot of money.
+AI feature
+Brings enquiries when...
+Waste of money when...
+Lead-qualifying chat
+It asks 2-3 useful questions and sends you the answers
+It only greets people and links to the contact page
+WhatsApp / email follow-up
+It confirms an order, sends a reminder, or replies to an opted-in question
+It messages people who never opted in, or there's no way to stop it
+Smarter forms
+They route by intent, block spam and notify you in seconds
+They write a lovely thank-you while the lead sits in an inbox
+Order / shipping updates
+They answer “where is my order?” before the Phone rings
+The customer still can't reach a person when delivery goes wrong
+Internal AI helper
+It answers from your own prices, policies and notes
+It guesses from random web pages and sounds confident
+
+###### 5 AI features that actually bring enquiries
+
+###### 1. A lead-qualifying chat, not a talking welcome mat
+This is the one I'd build first for most service businesses. The bot asks what the visitor needs, their budget range and their timeline, then sends that answer to you by email or WhatsApp. Three questions are enough. Any more and people leave.
+My own assistant reads this site's sitemap and llms.txt, then falls back through a few models if one is busy. That's not magic. It just means the answer about my services comes from my words, not a made-up summary. I wrote about the whole build in why I replaced Botpress with my own AI chatbot. If the chat is tied to other tools, the same API rules apply: keys on the server, retries, logs and a clear handover.
+
+###### 2. WhatsApp and email replies that run while you're busy
+For a shop or a service with repeat questions, this pays fast. An order confirmed on WhatsApp. A delivery reminder the day before. A reply to “do you deliver to Mohali?” when you're driving. Meta's own docs list order confirmations and shipping updates as everyday Cloud API uses, and they're clear that templates usually need approval and you need customer opt-in (Meta WhatsApp Business Platform docs). That detail matters. “We'll just message everyone” is how accounts get blocked.
+I built this kind of thing for a WooCommerce store using Meta's API without a monthly chatbot subscription. The write-up is here: WooCommerce WhatsApp order updates.
+
+###### 3. Forms that do more than say “Thanks”
+A good form already does half the job of AI if it's built properly. It asks only what you need, checks the phone number, blocks bots, and sends the enquiry to the right place straight away. Add a bit of intelligence and it can spot whether someone wants a quote, a speed fix or a store, then route the message accordingly.
+I wrote about the plain version in how I built a contact form without a backend. The AI layer comes after that, not before. If the form is slow, confusing, or sends mail to an address nobody checks, no model will save it. That's the same ground I cover in 5 mistakes that make a website lose customers.
+
+###### 4. Order and delivery updates that stop the same phone call
+If you ship orders, you know the call: “Where is my parcel?” A customer doesn't want a clever conversation. They want a tracking link. Connect the store to your courier, push the update to WhatsApp or email, and the phone stops ringing. I've done this with Shiprocket on a live WooCommerce store; the details are in the Shiprocket integration case study.
+Keep a human path open. AI is great at the first 80% of that question. The last 20% — a delayed shipment, a wrong address, an angry customer — needs a person.
+
+###### 5. An internal helper trained on your business, not the whole internet
+This one doesn't talk to customers, so people forget it. Your team can ask it things like “what's our warranty?”, “which plan includes revisions?” or “what did we promise this client?” using only your own documents. It saves you repeating yourself and it keeps answers consistent.
+You don't need a huge setup. I run model calls on Cloudflare Workers AI, which is serverless and pay-for-what-you-use (Cloudflare Workers AI). Put API keys on the server, cap the spend, log what was asked, and let a human correct the answer. If you're still deciding between a builder and a real developer, this is one of the places the difference shows: AI website builders vs a developer.
+
+###### 5 AI features that waste money
+I'm not against AI. I use it every day. I am against paying for a feature that nobody can explain.
+A chatbot with no job. If it can't name your service, give a price range, book a call or pass the lead to you, it's a toy. Write down the one job before you buy it.
+AI-written service pages. Fifty pages of the same paragraph don't help a customer or Google. Three clear pages that answer real questions beat a content factory every time.
+Heavy plugins that slow the site. One chat widget I measured added 609 KB to every page. That's before anyone typed a word. If the site is already slow, fix that first — here's why WordPress sites get slow.
+Fake personalisation. “Hi, Ramesh” on a banner isn't personal. Knowing he came from a Google search for “WooCommerce speed fix in India” and showing the right case study is.
+No human fallback. The moment the bot gets stuck, the visitor should reach you. If the only instruction is “ask again”, you've built a dead end.
+
+###### What AI website features cost in India
+These are my starting prices, not industry averages. They're here so you can tell whether a quote is in the right universe.
+Work
+Starting cost
+What it covers
+AI Chatbot & AI Features
+From ₹15,000 / $499
+A scoped assistant, handover, routing and testing
+Starter website
+From ₹12,000 / $399
+A simple site with one clear enquiry path
+Business website
+From ₹25,000 / $799
+More pages, bookings, integrations, proper content
+Speed & SEO fix-up
+From ₹8,000 / $299
+Make the site fast before adding a heavy feature
+Small changes / bug fixes
+From ₹800 / $35 per hour
+Form edits, small routing changes, patches
+Model calls are usually billed separately. Cloudflare Workers AI is pay-for-what-you-use. Google's Gemini paid tier lists prices per 1 million tokens — for example, Gemini 3.5 Flash-Lite was listed at $0.30 input and $2.50 output when I checked (Gemini API pricing). Prices change. Ask for a monthly cap and who owns the account. Full details are on my services page.
+
+###### Before you pay anyone: 7 questions
+Ask these and you'll spot most bad AI projects in five minutes.
+What exact enquiry is this meant to create — a call, a quote, a booking, a sale?
+What three pieces of information must it collect before it hands over?
+Where does that information go, and who reads it?
+What happens when the AI doesn't know the answer?
+How much extra weight does the widget add to the page?
+Who pays the model bill, and is there a monthly cap?
+Do we own the code, the prompts and the data — or rent them from a vendor?
+If someone can't answer question 4, walk away. A human handover is the difference between a lead and a dead end.
+
+###### Frequently asked questions
+
+###### Which AI feature gives the quickest return for a small business?
+Usually a lead-qualifying chat or smarter form routing. Neither needs a big model or a long project. They just need the right questions and somewhere reliable to send the answers. Order and delivery updates are a close second if you run a store.
+
+###### Will a chatbot hurt my website speed or SEO?
+It can hurt speed if it's a heavy third-party widget loading on every page. Load it late, keep the script small and measure before and after. SEO is fine when the useful content stays in normal HTML. Don't hide your service pages behind a chat window and expect Google to read them.
+
+###### Do I need AI if I only get 10 enquiries a month?
+Maybe not. If you can answer ten messages personally in ten minutes, keep doing that. Spend the money on clearer words, a faster site and a visible phone number first. AI starts to pay when the questions repeat, the hours add up, or replies go out after office hours.
+
+###### How much does an AI chatbot cost in India?
+My AI Chatbot & AI Features start from ₹15,000 ($499) for a scoped build with handover. A small change to an existing setup starts from ₹800 ($35) an hour. Model usage is separate and should have a cap. Anyone quoting a mysterious low number without saying what happens after the bot fails is quoting half a project.
+
+###### The honest verdict
+The AI features that bring enquiries are boring on purpose. They answer a real question, capture a lead with context, follow up, or hand over cleanly. If a feature doesn't do one of those, I wouldn't put it on your site. And if your site is slow or your offer is unclear, fix that before you add anything clever.
+Want a second opinion? Put your site through my free website check. I'll tell you which AI feature, if any, earns its place, what to fix first, and roughly what it should cost. No sales script.
+Sources: Meta, "About the WhatsApp Business Platform"; Cloudflare, "Cloudflare Workers AI"; Google, "Gemini Developer API pricing" (all accessed 24 Nov 2026).
+
+###### Tags:
+AI Features Chatbot WhatsApp Small Business
+
+###### Harman Sharma
+Web developer working across WordPress, WooCommerce, and Cloudflare's ecosystem. Writes about performance, hosting, and the practical side of freelance dev work.
+Previous
+
+###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
+Next
+
+###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
+
+##### Categories
+Guide17
+Case Study6
+
+##### Latest articles
+Guide Website Redesign vs Fix: When a Redesign Is a Waste of Money Nov 22, 2026 · 6 min read
+Guide How Much Does It Cost to Fix a Slow WooCommerce Store? Nov 21, 2026 · 5 min read
+Guide When Should You Hire a Developer Instead of Installing Another WordPress Plugin? Nov 20, 2026 · 4 min read
+Guide Need to Connect Two Platforms? A Guide to Custom API Integrations Nov 19, 2026 · 4 min read
+Guide WooCommerce Customization: Features Your Online Store Might Be Missing Nov 18, 2026 · 4 min read
+View all articles
+
+##### Topics
+#WooCommerce #WordPress #Shopify #WhatsApp #Shiprocket #Chatbot #Portfolio
+Available for projects
+
+##### Need a website or online store?
+I build fast WordPress, WooCommerce and custom sites for businesses in India. Tell me what you need.
+Let's talk
+
 ## Page: AI Website Builders vs Professional Web Developers: Which Is Better in 2026? (https://harmansharma.in/blog/ai-website-builder-vs-web-developer/)
 
 ### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
@@ -610,7 +754,6 @@ If your site is on an AI builder and it's not bringing in enquiries, run it thro
 AI Web Development Small Business Pricing
 
 ###### Harman Sharma
-Web developer working across WordPress, WooCommerce, and Cloudflare's ecosystem. Writes about performance, hosting, and the practical side of freelance dev work.
 Previous
 
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
@@ -619,23 +762,17 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
-Guide Website Redesign vs Fix: When a Redesign Is a Waste of Money Nov 24, 2026 · 6 min read
-Guide How Much Does It Cost to Fix a Slow WooCommerce Store? Nov 23, 2026 · 5 min read
-Guide When Should You Hire a Developer Instead of Installing Another WordPress Plugin? Nov 20, 2026 · 4 min read
-Guide Need to Connect Two Platforms? A Guide to Custom API Integrations Nov 19, 2026 · 4 min read
-Guide WooCommerce Customization: Features Your Online Store Might Be Missing Nov 18, 2026 · 4 min read
+Guide 5 AI Features That Actually Bring Enquiries (and 5 That Waste Money) Nov 23, 2026 · 7 min read
 View all articles
 
 ##### Topics
-#WooCommerce #WordPress #Shopify #WhatsApp #Shiprocket #Chatbot #Portfolio
 Available for projects
 
 ##### Need a website or online store?
-I build fast WordPress, WooCommerce and custom sites for businesses in India. Tell me what you need.
 Let's talk
 
 ## Page: Website Not Working Properly? Common WordPress Problems I Can Fix (https://harmansharma.in/blog/common-wordpress-problems-fixed/)
@@ -716,7 +853,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -799,11 +936,10 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
-Guide Website Not Working Properly? Common WordPress Problems I Can Fix Nov 17, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -872,7 +1008,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -957,7 +1093,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -1034,7 +1170,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -1056,14 +1192,21 @@ Home Blog
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
 Guide
-Nov 24, 2026
+Nov 23, 2026
+7 min read
+
+##### 5 AI Features That Actually Bring Enquiries (and 5 That Waste Money)
+A lead-qualifying bot, WhatsApp follow-ups and smarter forms can earn their keep. Here are 5 AI features that bring enquiries, 5 that waste money, and real India costs.
+Read More
+Guide
+Nov 22, 2026
 6 min read
 
 ##### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 One broken form is not a rebuild. Use the 7-point test to see when a redesign earns its cost, and when a few focused fixes are the smarter spend.
 Read More
 Guide
-Nov 23, 2026
+Nov 21, 2026
 5 min read
 
 ##### How Much Does It Cost to Fix a Slow WooCommerce Store?
@@ -1276,7 +1419,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -1340,7 +1483,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -1400,7 +1543,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -1416,7 +1559,7 @@ Let's talk
 
 ### How Much Does It Cost to Fix a Slow WooCommerce Store?
 Home Blog
-Guide By Harman Sharma Nov 23, 2026 5 min read
+Guide By Harman Sharma Nov 21, 2026 5 min read
 If your WooCommerce store feels slow, you already know it's annoying. The harder part is figuring out what fixing it should cost.
 Some people will quote you ₹2,000 and install a caching plugin. Someone else will say ₹50,000 without even opening your site. Both can be wrong.
 I work on WordPress and WooCommerce sites, so I've seen both ends of this. Here's what the cost usually looks like in India, what changes the price, and what you should actually get for the money.
@@ -1475,7 +1618,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -1558,7 +1701,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -1626,7 +1769,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -1706,7 +1849,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -1781,7 +1924,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -1797,7 +1940,7 @@ Let's talk
 
 ### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 Home Blog
-Guide By Harman Sharma Nov 24, 2026 6 min read
+Guide By Harman Sharma Nov 22, 2026 6 min read
 If your website looks tired, the first thought is usually "we need a new one." Sometimes that's right. I have also watched people spend ₹18,000 on a shiny new site when an ₹800 fix would have done the job. If you are a small business owner in India staring at a redesign quote, this one is for you.
 Here is the short version. A website redesign vs fix call comes down to one question: is the problem structural, or is it just one or two broken things? If your pages, rankings and content are healthy, fix what is broken. If the foundation is holding the business back, rebuild it.
 If I had 60 seconds with you: Fix first when you can point to one or two things that are actually broken — a form, a slow homepage, a phone layout — and your content and rankings are fine. Redesign when three or more structural problems are stacked up: an unsupported theme, abandoned plugins, mobile navigation that doesn't work, pages you can't edit, or a business that has outgrown its own site. Still unsure? Fix what you can measure, then measure again.
@@ -1924,7 +2067,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -1978,7 +2121,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -2051,7 +2194,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -2134,7 +2277,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -2197,7 +2340,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -2264,7 +2407,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -2345,7 +2488,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles
@@ -2424,7 +2567,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide16
+Guide17
 Case Study6
 
 ##### Latest articles

@@ -60,14 +60,20 @@
 
 
     <url>
+        <loc>https://harmansharma.in/blog/ai-features-that-bring-enquiries/</loc>
+        <lastmod>2026-11-23</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://harmansharma.in/blog/website-redesign-vs-fix/</loc>
-        <lastmod>2026-11-24</lastmod>
+        <lastmod>2026-11-22</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://harmansharma.in/blog/slow-woocommerce-store-fix-cost/</loc>
-        <lastmod>2026-11-23</lastmod>
+        <lastmod>2026-11-21</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
