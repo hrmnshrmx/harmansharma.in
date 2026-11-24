@@ -5,6 +5,7 @@
 
 ### I am Harman Sharma Web Developer + Full Stack Web Developer
 I’m Harman Sharma, a Full Stack Web Developer based in Mohali, Punjab, India, specializing in PHP, WordPress, Laravel, Shopify, React and AI. I build fast, user-friendly websites, e-commerce platforms, web applications and custom digital solutions for real business needs.
+★★★★★5.0 on Google (11 reviews)
 Download CV
 4.7+
 Years of Experience
@@ -316,6 +317,30 @@ Expert
 Shopify
 Expert
 AI Development
+Google reviews
+
+#### Google 5-star reviews
+Real feedback from clients I've built for — find me on Google.
+5.0 ★★★★★Based on 11 Google reviews
+★★★★★20 Nov 2026
+Great experience working with Harman! He did an amazing job on my website. Professional, helpful, and easy to work with. Highly recommended!
+Nitin Singh Verified Google review
+★★★★★19 Nov 2026
+Mere paas idea tha, Harman ne usko website bana diya! 😄 Kaam smooth raha aur final result bhi mast tha. Definitely recommended!
+SEO Marketing Verified Google review
+★★★★★19 Nov 2026
+Really happy with the work Harman delivered. He is responsive, patient, and knows his way around web development. Everything was handled professionally, and the final outcome was exactly what I was looking for. Great experience overall!
+Pratap Singh Verified Google review
+★★★★★18 Nov 2026
+Harman did a wonderful job with my website. He was easy to work with, understood what I needed, and came up with practical solutions. The overall experience was smooth, and I'm happy with the results. Would definitely recommend him for web development projects!
+Adarsh Gautam Verified Google review
+★★★★★18 Nov 2026
+I had a great experience working with Harman. He is highly professional, knowledgeable, and skilled in web development. He understood my requirements perfectly, communicated clearly, and delivered quality work within the expected timeframe. His attention to detail and problem-solving skills really stood out. I would definitely recommend Harman to anyone looking for a reliable and talented web developer!
+Jaanoaur Socho Verified Google review
+★★★★★15 Nov 2026
+Great developer, Good Website design tectics especially mobile friendly website
+King Priyam Verified Google review
+See all reviews on Google
 
 #### How I Work
 A simple, transparent process that turns your idea into a fast, reliable website.
@@ -366,10 +391,13 @@ Email
 contact@harmansharma.in
 Address
 Sector 58 Mohali Phase 5 160059 Punjab - India
+Google Reviews
+Leave a review on Google
 
 ## Page: About Harman Sharma | Full Stack Web Developer (https://harmansharma.in/about/)
 
 ### About Harman Sharma
+★★★★★5.0 on Google (11 reviews)
 Home About
 
 #### Who is Harman Sharma?
@@ -440,6 +468,23 @@ Projects Completed
 Code Commits
 11+
 Technologies Explored
+Google reviews
+
+#### Google 5-star reviews
+5.0 ★★★★★Based on 11 Google reviews
+★★★★★20 Nov 2026
+Nitin Singh Verified Google review
+★★★★★19 Nov 2026
+SEO Marketing Verified Google review
+★★★★★19 Nov 2026
+Pratap Singh Verified Google review
+★★★★★18 Nov 2026
+Adarsh Gautam Verified Google review
+★★★★★18 Nov 2026
+Jaanoaur Socho Verified Google review
+★★★★★15 Nov 2026
+King Priyam Verified Google review
+See all reviews on Google
 Want to start a project?
 
 #### Let’s have a chat
@@ -448,6 +493,7 @@ contact@harmansharma.in
 ## Page: Apps | Harman Sharma - Android & Mobile Apps (https://harmansharma.in/apps/)
 
 ### Apps
+★★★★★5.0 on Google (11 reviews)
 Home Apps
 
 #### My Apps
@@ -573,15 +619,15 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide14
+Guide16
 Case Study6
 
 ##### Latest articles
+Guide Website Redesign vs Fix: When a Redesign Is a Waste of Money Nov 24, 2026 · 6 min read
+Guide How Much Does It Cost to Fix a Slow WooCommerce Store? Nov 23, 2026 · 5 min read
 Guide When Should You Hire a Developer Instead of Installing Another WordPress Plugin? Nov 20, 2026 · 4 min read
 Guide Need to Connect Two Platforms? A Guide to Custom API Integrations Nov 19, 2026 · 4 min read
 Guide WooCommerce Customization: Features Your Online Store Might Be Missing Nov 18, 2026 · 4 min read
-Guide Website Not Working Properly? Common WordPress Problems I Can Fix Nov 17, 2026 · 5 min read
-Guide WordPress Website Redesign: 7 Signs Your Business Needs One Nov 16, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -670,11 +716,10 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide14
+Guide16
 Case Study6
 
 ##### Latest articles
-Guide Need a Custom Shopify Feature? When to Hire a Shopify Developer Nov 15, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -754,10 +799,11 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide14
+Guide16
 Case Study6
 
 ##### Latest articles
+Guide Website Not Working Properly? Common WordPress Problems I Can Fix Nov 17, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -821,9 +867,12 @@ WordPress Plugins Performance Security
 Previous
 
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
+Next
+
+###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide14
+Guide16
 Case Study6
 
 ##### Latest articles
@@ -908,7 +957,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide14
+Guide16
 Case Study6
 
 ##### Latest articles
@@ -985,7 +1034,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide14
+Guide16
 Case Study6
 
 ##### Latest articles
@@ -1000,11 +1049,26 @@ Let's talk
 ## Page: Blog | Web Development Articles by Harman Sharma (https://harmansharma.in/blog/)
 
 ### Blog
+★★★★★5.0 on Google (11 reviews)
 Home Blog
 
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Nov 24, 2026
+6 min read
+
+##### Website Redesign vs Fix: When a Redesign Is a Waste of Money
+One broken form is not a rebuild. Use the 7-point test to see when a redesign earns its cost, and when a few focused fixes are the smarter spend.
+Read More
+Guide
+Nov 23, 2026
+5 min read
+
+##### How Much Does It Cost to Fix a Slow WooCommerce Store?
+Slow store, lost sales, and no clear idea what the fix should cost. Real price ranges in India, what changes the quote, and what a proper WooCommerce speed fix should include.
+Read More
 Guide
 Nov 20, 2026
 4 min read
@@ -1212,7 +1276,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide14
+Guide16
 Case Study6
 
 ##### Latest articles
@@ -1276,7 +1340,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide14
+Guide16
 Case Study6
 
 ##### Latest articles
@@ -1336,7 +1400,82 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide14
+Guide16
+Case Study6
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: How Much Does It Cost to Fix a Slow WooCommerce Store? (https://harmansharma.in/blog/slow-woocommerce-store-fix-cost/)
+
+### How Much Does It Cost to Fix a Slow WooCommerce Store?
+Home Blog
+Guide By Harman Sharma Nov 23, 2026 5 min read
+If your WooCommerce store feels slow, you already know it's annoying. The harder part is figuring out what fixing it should cost.
+Some people will quote you ₹2,000 and install a caching plugin. Someone else will say ₹50,000 without even opening your site. Both can be wrong.
+I work on WordPress and WooCommerce sites, so I've seen both ends of this. Here's what the cost usually looks like in India, what changes the price, and what you should actually get for the money.
+
+###### The short answer
+For most small to mid-size WooCommerce stores in India, a proper speed fix usually falls somewhere in these ranges:
+₹5,000 - ₹12,000: Basic cleanup. Good when the site is generally okay but has obvious problems like heavy images, too many plugins, or no caching.
+₹12,000 - ₹25,000: Proper WooCommerce performance work. This is where most stores land. It includes frontend fixes, plugin audit, database cleanup, caching setup, and checkout checks.
+₹25,000 - ₹50,000+: Bigger jobs. Usually stores with lots of products, a heavy theme/page builder, bad hosting, custom code issues, or third-party scripts slowing everything down.
+Those are rough ranges, not a price list. Two stores can both be "slow" for completely different reasons.
+
+###### What actually makes a WooCommerce store slow
+WooCommerce is heavier than a normal WordPress site. It has cart fragments, checkout scripts, product queries, payment gateways, shipping calculators, and usually a bunch of plugins on top. So the usual WordPress speed advice only covers part of the problem.
+These are the issues I run into most often:
+Huge product images. Store owners upload 2-5 MB images straight from the phone or photographer. Multiply that by a category page and it gets ugly fast.
+Too many plugins doing small things. One for discounts, one for popups, one for reviews, one for shipping rules, one for WhatsApp, one for sliders. Each one can add scripts and database queries.
+Heavy theme or page builder. Some themes look nice in the demo but load a mountain of CSS and JS on every page, including checkout.
+Bad hosting. Cheap shared hosting is fine for a small brochure site. A WooCommerce store with traffic, filters, and checkout requests is a different thing.
+Checkout problems. Payment gateways, tracking scripts, and extra checkout fields can make the most important page on the site the slowest one.
+Database bloat. Old orders, sessions, transients, revisions, and leftover plugin tables can slow down admin and backend queries.
+
+###### What affects the cost
+When I quote a speed job, I'm not pricing "make it fast". I'm pricing the time and risk involved. These are the things that move the number up or down:
+Size of the store. A 20-product store is not the same as a 2,000-product store with filters, variations, and custom attributes.
+Where the slowness is. Homepage speed is one thing. Slow add-to-cart, checkout, or admin panel is usually more work.
+Theme and plugin setup. A clean setup is quicker to fix. A site with 45 plugins, a page builder, and custom patches from three old developers takes longer to untangle.
+Hosting. Sometimes the code is fine and the server is the bottleneck. If moving hosts is needed, that's a separate job.
+How careful the fix needs to be. WooCommerce stores can't just be "optimized" blindly. Checkout, payments, shipping, taxes, coupons, and tracking need to work after every change.
+The cheap quote is often for installing a plugin. The useful quote is for fixing the actual bottleneck without breaking sales.
+
+###### What a proper speed fix should include
+If someone is charging you for WooCommerce speed optimization, at minimum I'd expect this:
+Before/after measurement. Mobile tests on key pages: homepage, category, product, cart, checkout. Not just a desktop score screenshot.
+Image optimization. Proper sizing, WebP where possible, lazy loading below the fold.
+Plugin and script cleanup. Remove or replace heavy plugins, and stop unnecessary scripts from loading where they don't belong.
+Caching and CDN setup. Page caching, browser caching, object caching where useful, and a CDN if it makes sense.
+Database cleanup. Safe cleanup of junk data, not random "optimize DB" button clicking.
+Checkout testing. After changes, someone should test add to cart, coupons, shipping, payment, and order confirmation.
+If the quote doesn't mention checkout testing, ask about it. I've seen "speed fixes" that made a store look faster and quietly broke the payment flow.
+
+###### When a cheap fix is enough
+Not every store needs a big project. If your store is small, on decent hosting, and the main issue is uncompressed images or a missing cache setup, a basic cleanup may be enough.
+But if your store is slow because of a heavy theme, bad hosting, bloated plugins, or messy custom code, a ₹3,000 plugin install won't solve it. It'll just hide the problem for a bit.
+
+###### How to get a realistic quote
+The easiest way is to test the site first. Run your key pages through PageSpeed Insights on mobile, and also just use the store on your phone like a customer would. If the product page takes ages, filters feel laggy, or checkout hesitates, those are useful details.
+If you want me to take a look, send your store URL through the contact page. I'll check what's actually slowing it down and tell you whether it's a small cleanup or a bigger job. No mystery pricing, no "we'll see after we start".
+You can also check the services page for my usual fix-up work. And if speed is part of a bigger store problem, my post on WooCommerce customization features might give you some ideas on what else is worth improving while you're at it.
+
+###### Tags:
+WooCommerce Performance E-commerce Pricing
+
+###### Harman Sharma
+Previous
+
+###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
+
+##### Categories
+Guide16
 Case Study6
 
 ##### Latest articles
@@ -1419,7 +1558,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide14
+Guide16
 Case Study6
 
 ##### Latest articles
@@ -1487,7 +1626,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide14
+Guide16
 Case Study6
 
 ##### Latest articles
@@ -1567,7 +1706,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide14
+Guide16
 Case Study6
 
 ##### Latest articles
@@ -1642,7 +1781,150 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide14
+Guide16
+Case Study6
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Website Redesign vs Fix: When a Redesign Is a Waste of Money (https://harmansharma.in/blog/website-redesign-vs-fix/)
+
+### Website Redesign vs Fix: When a Redesign Is a Waste of Money
+Home Blog
+Guide By Harman Sharma Nov 24, 2026 6 min read
+If your website looks tired, the first thought is usually "we need a new one." Sometimes that's right. I have also watched people spend ₹18,000 on a shiny new site when an ₹800 fix would have done the job. If you are a small business owner in India staring at a redesign quote, this one is for you.
+Here is the short version. A website redesign vs fix call comes down to one question: is the problem structural, or is it just one or two broken things? If your pages, rankings and content are healthy, fix what is broken. If the foundation is holding the business back, rebuild it.
+If I had 60 seconds with you: Fix first when you can point to one or two things that are actually broken — a form, a slow homepage, a phone layout — and your content and rankings are fine. Redesign when three or more structural problems are stacked up: an unsupported theme, abandoned plugins, mobile navigation that doesn't work, pages you can't edit, or a business that has outgrown its own site. Still unsure? Fix what you can measure, then measure again.
+
+###### Website redesign vs fix: the quick decision table
+Treat this as a first filter, not the final quote. It's the same conversation I have with clients before I open the site and start poking around.
+What you are seeing
+A fix is enough
+Redesign makes sense
+Number of problems
+1-2 isolated issues
+3+ connected issues
+Google traffic
+Pages still rank and get visits
+Important pages are missing, thin or impossible to navigate
+Mobile
+Spacing, text size or tap targets need work
+The whole layout has to be rebuilt around small screens
+Foundation
+Theme and plugins are supported and updated
+Abandoned theme, old PHP, no one wants to touch it
+Business
+Same services, same customers
+New store, bookings, logins or a completely changed offer
+
+###### 7 signs a redesign would be a waste of money
+
+###### 1. Website fixes are enough: one or two things are broken
+A contact form that fails silently. A gallery that won't open. One slow page. Those are repair jobs, not rebuild projects. I have listed the ones I run into most in common WordPress problems and what causes them. Paying for a whole new site to skip a two-hour repair is about the most expensive shortcut I know.
+
+###### 2. Your Google traffic is healthy
+If people are already finding you on Google, that's worth keeping. I have seen redesigns wipe that out by changing page addresses (URLs), titles and content in one go. Keep the addresses that work, or map the old ones properly. If the site is bringing in visits and the only complaint is that it looks old, refresh the look. You don't need to move the foundations.
+
+###### 3. The real problem is speed
+Speed is something you measure, not something you redraw. Google's "good" numbers are a Largest Contentful Paint of 2,500 ms or less, an Interaction to Next Paint of 200 ms or less and a Cumulative Layout Shift of 0.1 or less (web.dev, updated May 2025). If your site is nowhere near those, start with image compression, unused scripts and plugin cleanup. More often than not, that's a speed fix-up, not a rebuild.
+
+###### 4. It's dated, but the structure works
+Old colours, an old logo, a hero section that screams 2018 — that can usually be handled with a design refresh: new fonts, better spacing, current photos, a tighter homepage. You don't have to rebuild the CMS, rewrite every page and move every URL just to make the site look like your business today.
+
+###### 5. You can't say what the new site should do differently
+"Make it modern" isn't a brief. If you can't name three concrete jobs for the new site — more phone calls, an online store, a booking form, prices you can edit yourself — a redesign will just give you a prettier version of the same problems. Write the brief before you start collecting quotes.
+
+###### 6. Enquiries are low, but the offer is unclear
+If someone lands on your site and can't work out what you do, where you work or what it costs, a new layout won't fix it. Clearer words, a visible phone number and an easier way to contact you usually will. That's the same ground I cover in 5 mistakes that make your website lose customers.
+
+###### 7. Your platform still fits
+WordPress with a supported theme, WooCommerce with plugins that are still maintained, Shopify with a clean theme — all fine. A redesign won't fix bad hosting, an abandoned plugin or weak product photos. Fix the cause first. If you're not sure where the cause is, that's what a short audit is for.
+
+###### When to redesign a website (and when not to)
+Now the other side of the coin. A redesign earns its keep when several structural problems are tangled together — not because one page looks tired. Usually I'm looking for three or more of these:
+The mobile layout has to be rebuilt, not tweaked: menus won't open, buttons are too small, content runs off screen.
+The theme hasn't had an update in years, plugins are abandoned, or you're stuck on an old PHP version.
+You can't change your own text, prices or photos without calling a developer.
+Your business has changed: new services, a new location, a rebrand, or you now sell online.
+You need something the current site can't do: bookings, customer logins, a store or a proper quote form.
+That's the same territory I cover in 7 signs your WordPress site needs a redesign. If the site needs to do genuinely new things, we're talking about a rebuild rather than a redesign — and that needs planning: scope, staging copy, launch checklist. All of it.
+
+###### Website redesign cost vs the cost of website fixes
+These are my starting prices in India, not industry averages. They're here so you can sanity-check a quote:
+Option
+Starting cost
+Best for
+Small, defined fix
+From ₹800/hour
+One form, one bug, one set of edits
+Speed fix-up
+From ₹8,000
+Images, scripts, caching and a before/after report
+Redesign
+From ₹18,000
+A modern version of the same site, with content and rankings kept
+New online store
+From ₹40,000
+WooCommerce or Shopify, payments, shipping and testing
+The trouble with a cheap redesign is all the work that quietly isn't included: moving content across, mapping old URLs to new ones, checking forms and analytics, testing on real phones. Ask what's actually in the quote. If those jobs are missing, it isn't cheaper — it's unfinished. More detail on the services page.
+
+###### The 7-point test I use before quoting either
+Answer yes or no to each one. Score a point for every yes.
+Three or more important pages are broken or awkward on a phone.
+The theme, plugins or PHP version are unsupported or abandoned.
+You can't edit text, prices or photos without a developer.
+Your services or products have changed and the site describes the old business.
+You need a new function: store, bookings, logins or a proper quote form.
+Important pages have no useful content, or are missing from the navigation.
+You have a written brief of what the new site must do better.
+0-2 points: fix the specific problems, then measure again. 3-4 points: handle the measurable items now and plan a redesign in phases. 5-7 points: put the money into a redesign. Treat this as a decision aid, not a quote — a short audit will always beat a checklist.
+
+###### If you do redesign, protect these five things
+The risky part of a redesign isn't the colour palette. It's losing what the old site already earned.
+URLs that already rank. Keep them where you can. If you have to change an address, use a permanent server-side redirect (HTTP 301 or 308). Google reads that as a signal that the new page is the one to rank (Google Search Central, Redirects and Google Search).
+Content worth keeping. Every useful page, post and image comes across with you, including the text search engines already understand.
+Titles and descriptions that are already pulling people in from search.
+Forms, email and tracking. Test them on the new build before you launch — not after a visitor emails you to say the form stopped working.
+Your live site. Build on a staging copy and switch over once everything's tested. Read Google's guidance on moves with URL changes before anyone deletes an old page.
+
+###### Frequently asked questions
+
+###### Is it cheaper to fix or redesign a website?
+Fixing is cheaper when the problem is isolated. Small changes start from ₹800/hour; a speed fix-up starts from ₹8,000. A redesign starts from ₹18,000 and earns its price when three or more structural problems are connected. Ask for both quotes against the same brief, then decide.
+
+###### How do I know if my website needs a redesign?
+Look for three or more structural signs: a broken mobile layout, unsupported software, pages you can't edit, a business description that's years out of date, or something the site simply can't do. One or two cosmetic complaints? That's a refresh. The seven-point test above turns that gut feel into a score.
+
+###### Will a redesign hurt my Google rankings?
+It shouldn't, as long as the move is handled properly. Keep the addresses that already rank, carry the content across and map any changed addresses with permanent 301 redirects. Rankings tend to drop when old pages get deleted, URLs change with no redirects, or titles and descriptions that were working get rewritten.
+
+###### How long does a redesign take?
+It depends on how many pages there are, how quickly you can supply content, and how fast feedback comes back. A small brochure site moves a lot faster than a store with payments and shipping. Ask for a written schedule with fixed milestones — and make sure testing on real phones is one of them.
+
+###### The honest answer
+So, website redesign vs fix: if one or two measurable problems are dragging your site down, fix them and measure again. If three or more structural signs are stacked up, put the money into a proper redesign. I'll tell you which one you're looking at, even when the honest answer is "spend less".
+Not sure which side of the line your site sits on? Put it through my free website check and I'll tell you what needs fixing, what can wait, and whether a redesign is actually worth the money.
+Sources: web.dev, "The research behind the Core Web Vitals thresholds" (updated 7 May 2025); Google Search Central, "Redirects and Google Search" and "Site moves with URL changes" (accessed 24 Nov 2026).
+
+###### Tags:
+Website Redesign WordPress SEO Small Business
+
+###### Harman Sharma
+Previous
+
+###### How Much Does It Cost to Fix a Slow WooCommerce Store?
+Next
+
+###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
+
+##### Categories
+Guide16
 Case Study6
 
 ##### Latest articles
@@ -1696,7 +1978,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide14
+Guide16
 Case Study6
 
 ##### Latest articles
@@ -1769,7 +2051,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide14
+Guide16
 Case Study6
 
 ##### Latest articles
@@ -1852,7 +2134,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide14
+Guide16
 Case Study6
 
 ##### Latest articles
@@ -1915,7 +2197,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide14
+Guide16
 Case Study6
 
 ##### Latest articles
@@ -1982,7 +2264,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide14
+Guide16
 Case Study6
 
 ##### Latest articles
@@ -2063,7 +2345,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide14
+Guide16
 Case Study6
 
 ##### Latest articles
@@ -2142,7 +2424,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide14
+Guide16
 Case Study6
 
 ##### Latest articles
@@ -2157,6 +2439,7 @@ Let's talk
 ## Page: Contact Harman Sharma | Hire a Full Stack Web Developer (https://harmansharma.in/contact/)
 
 ### Contact
+★★★★★5.0 on Google (11 reviews)
 Home Contact
 Phone
 +91 86*** ***73
@@ -2167,10 +2450,28 @@ Google Reviews
 Leave a review on Google
 
 #### Let’s work together!
+Google reviews
+
+#### Google 5-star reviews
+5.0 ★★★★★Based on 11 Google reviews
+★★★★★20 Nov 2026
+Nitin Singh Verified Google review
+★★★★★19 Nov 2026
+SEO Marketing Verified Google review
+★★★★★19 Nov 2026
+Pratap Singh Verified Google review
+★★★★★18 Nov 2026
+Adarsh Gautam Verified Google review
+★★★★★18 Nov 2026
+Jaanoaur Socho Verified Google review
+★★★★★15 Nov 2026
+King Priyam Verified Google review
+See all reviews on Google
 
 ## Page: Portfolio | Harman Sharma - Web Development Projects (https://harmansharma.in/creations/)
 
 ### Creations
+★★★★★5.0 on Google (11 reviews)
 Home Creations
 
 #### My Recent Works
@@ -2326,6 +2627,7 @@ Download App
 ## Page: FAQ | Harman Sharma - Pricing, Process & Support (https://harmansharma.in/faq/)
 
 ### FAQ
+★★★★★5.0 on Google (11 reviews)
 Home FAQ
 17 answers · updated November 2026
 
@@ -2390,10 +2692,28 @@ No questions match your search.Try another word, or ask me directly.
 #### Still have a question?
 Tell me about your project and I’ll reply within a few hours with answers or a free quote.
 Start a project contact@harmansharma.in
+Google reviews
+
+#### Google 5-star reviews
+5.0 ★★★★★Based on 11 Google reviews
+★★★★★20 Nov 2026
+Nitin Singh Verified Google review
+★★★★★19 Nov 2026
+SEO Marketing Verified Google review
+★★★★★19 Nov 2026
+Pratap Singh Verified Google review
+★★★★★18 Nov 2026
+Adarsh Gautam Verified Google review
+★★★★★18 Nov 2026
+Jaanoaur Socho Verified Google review
+★★★★★15 Nov 2026
+King Priyam Verified Google review
+See all reviews on Google
 
 ## Page: Free Website Speed Check (Mobile & Desktop) | Harman Sharma (https://harmansharma.in/free-website-check/)
 
 ### Free Website Check
+★★★★★5.0 on Google (11 reviews)
 Home Free Website Check
 
 #### How does your website do on a phone?
@@ -2434,6 +2754,7 @@ Not when you only run the check. If you ask for suggestions, I save your name, c
 ## Page: Lab - Page 2 | Harman Sharma - Web Experiments & Side Projects (https://harmansharma.in/lab/2/)
 
 ### Lab
+★★★★★5.0 on Google (11 reviews)
 Home Lab Page 2
 
 #### Lab
@@ -2491,6 +2812,7 @@ Visit Live
 ## Page: Lab - Page 3 | Harman Sharma - Web Experiments & Side Projects (https://harmansharma.in/lab/3/)
 
 ### Lab
+★★★★★5.0 on Google (11 reviews)
 Home Lab Page 3
 
 #### Lab
@@ -2507,6 +2829,7 @@ Visit Live
 ## Page: Lab | Harman Sharma - Web Experiments & Side Projects (https://harmansharma.in/lab/)
 
 ### Lab
+★★★★★5.0 on Google (11 reviews)
 Home Lab
 
 #### Lab
@@ -2563,6 +2886,7 @@ Visit Live
 ## Page: Privacy Policy | Harman Sharma (https://harmansharma.in/privacy-policy/)
 
 ### Privacy Policy
+★★★★★5.0 on Google (11 reviews)
 Home Privacy Policy
 Last updated: 17 November 2026
 This Privacy Policy explains how Harman Sharma ("I", "me" or "my") collects, uses and protects your information when you visit harmansharma.in (the "Website"). By using the Website, you agree to the practices described below.
@@ -2626,6 +2950,7 @@ If you have any questions about this Privacy Policy, please contact me at contac
 ## Page: Services & Pricing | Harman Sharma - Websites, Shopify, Laravel & AI (https://harmansharma.in/services/)
 
 ### Services & Pricing
+★★★★★5.0 on Google (11 reviews)
 Home Services & Pricing
 Available for new projects
 
@@ -2795,10 +3120,28 @@ See all FAQs
 #### Not sure which fits?
 Tell me about your project and I will suggest the right package with a free, fixed quote, usually within a few hours. Torn between platforms? Read WordPress vs Shopify vs custom code.
 Get a free quote See my work
+Google reviews
+
+#### Google 5-star reviews
+5.0 ★★★★★Based on 11 Google reviews
+★★★★★20 Nov 2026
+Nitin Singh Verified Google review
+★★★★★19 Nov 2026
+SEO Marketing Verified Google review
+★★★★★19 Nov 2026
+Pratap Singh Verified Google review
+★★★★★18 Nov 2026
+Adarsh Gautam Verified Google review
+★★★★★18 Nov 2026
+Jaanoaur Socho Verified Google review
+★★★★★15 Nov 2026
+King Priyam Verified Google review
+See all reviews on Google
 
 ## Page: Terms & Conditions | Harman Sharma (https://harmansharma.in/terms-conditions/)
 
 ### Terms & Conditions
+★★★★★5.0 on Google (11 reviews)
 Home Terms & Conditions
 Last updated: 1 August 2026
 Welcome to harmansharma.in (the "Website"), operated by Harman Sharma ("I", "me" or "my"). By accessing or using this Website, you agree to be bound by these Terms & Conditions. If you do not agree, please do not use the Website.

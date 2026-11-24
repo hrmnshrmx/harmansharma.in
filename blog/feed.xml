@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 23 Nov 2026 10:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 24 Nov 2026 10:00:00 +0530</lastBuildDate>
+    <item>
+      <title>Website Redesign vs Fix: When a Redesign Is a Waste of Money</title>
+      <link>https://harmansharma.in/blog/website-redesign-vs-fix/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/website-redesign-vs-fix/</guid>
+      <pubDate>Tue, 24 Nov 2026 10:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Seven signs a redesign would be a waste of money, when a rebuild is worth paying for, and a 7-point test to decide before you spend.</description>
+    </item>
     <item>
       <title>How Much Does It Cost to Fix a Slow WooCommerce Store?</title>
       <link>https://harmansharma.in/blog/slow-woocommerce-store-fix-cost/</link>
