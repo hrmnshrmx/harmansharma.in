@@ -26,12 +26,22 @@ The reviews shown on the website are genuine Google reviews from Harman's Google
 
 ## Lab project: ImgFlow (added November 2026)
 
-ImgFlow (https://img.harmansharma.in/) is a free side project Harman built and runs himself. It is the first project on the Lab page (https://harmansharma.in/lab/).
+ImgFlow (https://img.harmansharma.in/) is a free side project Harman built and runs himself. It is listed on the Lab page (https://harmansharma.in/lab/).
 - A free, private, all-in-one image toolkit: convert, compress, resize, crop, rotate, flip, combine images into a PDF, image-to-Base64, Base64-to-image and a favicon generator.
 - Can read PNG, JPG/JPEG, JFIF, WebP, AVIF, GIF, BMP, TIFF, HEIC/HEIF and ICO, and can export JPG, JFIF, PNG, WebP, AVIF, GIF, BMP, TIFF and ICO. Animated files are processed as the first frame only. HEIC/HEIF can be opened but not saved, because browsers have no HEIC encoder.
 - Everything runs in the visitor's browser: image codecs compiled to WebAssembly (MozJPEG for JPG, libwebp, libavif, OxiPNG and libimagequant for PNG) process files in background Web Workers. No uploads, no server storage, no sign-up, no tracking, no watermarks and no usage limits.
 - After the first visit the app is cached by a service worker and works offline; each format's codec is cached the first time that format is used, so try a tool once online before relying on it offline.
 - Up to 100 images can be processed at once and downloaded individually or as a ZIP. It works on phones and tablets, though very large images may be slower on older devices.
+
+## Lab project: ScreenRec (added November 2026)
+
+ScreenRec (https://screenrec.harmansharma.in/) is a free side project Harman built and runs himself. It appears at the top of the Lab page (https://harmansharma.in/lab/).
+- Built in React and deployed on Cloudflare; source code: https://github.com/hrmnshrmx/screenrec.
+- Free, privacy-first browser screen recorder: capture the whole desktop, an application window or a browser tab using the browser's native picker.
+- Can include microphone audio and browser-provided system audio where available, plus an optional webcam picture-in-picture overlay.
+- Default capture settings are 1440p QHD, 60 FPS and high bitrate.
+- Recordings can be previewed locally, given a custom filename, downloaded as WebM, and there is a local recent-recording history and screenshots.
+- No accounts and no upload service: capture and microphone access need explicit browser permission, and recording data stays on the device unless the visitor chooses to share the downloaded file.
 
 ## Lab project: PasswordGen (added November 2026)
 

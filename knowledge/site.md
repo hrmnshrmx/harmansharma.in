@@ -675,15 +675,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
+Guide How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch Nov 25, 2026 · 8 min read
 Guide What You Actually Get in a ₹12,000 Website (and What I Charge Extra For) Nov 24, 2026 · 7 min read
 Guide Website Redesign vs Fix: When a Redesign Is a Waste of Money Nov 22, 2026 · 6 min read
 Guide How Much Does It Cost to Fix a Slow WooCommerce Store? Nov 21, 2026 · 5 min read
 Guide When Should You Hire a Developer Instead of Installing Another WordPress Plugin? Nov 20, 2026 · 4 min read
-Guide Need to Connect Two Platforms? A Guide to Custom API Integrations Nov 19, 2026 · 4 min read
 View all articles
 
 ##### Topics
@@ -762,7 +762,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -853,7 +853,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -936,7 +936,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -1008,7 +1008,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -1093,7 +1093,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -1170,7 +1170,147 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide18
+Guide19
+Case Study6
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch (https://harmansharma.in/blog/how-to-hire-web-developer-india/)
+
+### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
+Home Blog
+Guide By Harman Sharma Nov 25, 2026 8 min read
+If you are about to hire a web developer in India, you've probably already got a quote on WhatsApp and a friend saying "they're good, they built my cousin's site." That's a start. It isn't enough to send money.
+I'm a freelance developer in Mohali. I build WordPress sites, WooCommerce stores, custom Shopify features and the odd Laravel app, so I'm asking you to judge me with the same questions I'd ask in your position. I've seen what happens when people skip them: a site that looks finished but the contact form quietly drops messages, a domain stuck in someone else's account, a "done" project that goes silent three weeks later.
+None of this is a trick to catch me out. These are the 12 questions I'd ask before paying anyone, and the answers that should make you pause.
+If I had 60 seconds: Ask what they've built before and open it on your phone. Ask who owns the domain and hosting, what is written in the quote, how changes are handled, and what happens after launch. Good answers are specific: named projects, a fixed price with a written scope, a staging copy, tests on real phones, your logins in your name. Red flags are vague answers, "I'll explain later", no written scope, a cheap quote with no support, and pressure to pay everything upfront.
+
+###### Questions 1-4: start with the work, not the price
+The first few questions are cheap to ask and save the most grief. If someone gets defensive here, you have your answer.
+
+###### 1. What have you built that is similar, and can I open it on my phone?
+A portfolio with screenshots is nice. A live link you can tap through is better. Ask for one project close to what you want: a store if you're selling, a booking or enquiry site if you're not.
+Good answer: "Here are two live sites, and here's the part I built." Red flag: only mockups, a Behance link, or "I can't share client sites" with nothing else to show.
+
+###### 2. Who will actually do the work?
+Someone may sell the project and hand it to a junior, a freelancer in another city, or a team you never meet. That can work fine. You just need to know who you're talking to when something breaks.
+Good answer: a clear name and a direct way to reach them. Red flag: "I'll handle it" followed by slow, vague replies from a different person every time.
+
+###### 3. What exactly is in this quote?
+"Website: ₹15,000" is not a scope. Ask how many pages, whether the text and photos are written by you or them, whether the contact form and WhatsApp button are included, what basic SEO means, how many revision rounds you get, and what support you get after launch. I wrote down exactly what my own ₹12,000 website includes for this reason.
+Good answer: a short written list with prices and exclusions. Red flag: "everything is included" — nothing is everything.
+
+###### 4. Can I see the scope and timeline before I pay?
+You should be able to read the plan before the first payment. It doesn't have to be a 40-page contract. A one-page scope with milestones and dates is enough for a small site. I put real price ranges for Indian websites in another post if you want to sanity-check a number first.
+Good answer: "Here's the scope, here are three payment stages, here's the delivery date." Red flag: "Send the money and I'll start, we'll decide details later."
+
+###### Questions 5-8: how they work is how your project goes
+This is where a good developer separates from a fast talker. You're not being difficult. You're checking whether there is a process at all.
+
+###### 5. How do changes and revisions work?
+Everyone wants changes. The question is whether they're expected and priced, or treated as a favour. My own packages include three revision rounds, and an extra round is a small fixed add-on.
+Good answer: "Two or three rounds are included; after that it's ₹X per hour or a fixed quote." Red flag: "Just tell me whenever" — that sounds generous until you're too polite to ask for fixes.
+
+###### 6. Where will the site be built? Can I see a staging copy?
+A staging copy is a private version of your site. Work happens there, and the live site keeps running until everything is tested. No staging usually means changes are made live, in front of customers, at 11 at night.
+Good answer: "You'll get a link to a copy, and we switch over when it's ready." Red flag: "I'll just edit the live site, it's faster." I've written about why that's risky on a redesign.
+
+###### 7. How will you test it — on a real phone, or just on your laptop?
+Ask which phone, which pages, and what they check. Forms, payments, WhatsApp buttons and menus are the things that break most often on mobile. If they mention page speed, ask for a before-and-after number, not a promise. Google's "good" thresholds are a Largest Contentful Paint of 2,500 ms or less, Interaction to Next Paint of 200 ms or less and Cumulative Layout Shift of 0.1 or less (web.dev, updated May 2025).
+Good answer: "I test the key pages on a phone before launch and send you the results." Red flag: "It looks fine on my screen."
+
+###### 8. What happens if you disappear, or I want to move on?
+Unpleasant question, important answer. Can you log in? Do you get the code? Is there any documentation? A developer who plans to hand over cleanly is a developer who plans to be around.
+Good answer: "Everything is yours — files, code, logins, and a short handover note." Red flag: "You don't need to worry about that."
+
+###### Questions 9-12: money, ownership and after launch
+These are the questions people ask me most often, usually after a bad experience. Ask them at the start instead.
+
+###### 9. Who owns the domain, hosting and accounts?
+This one is non-negotiable. The domain, hosting, Google account, social pixels and email should be in your name, on your login. If a developer registers everything on their account "for convenience", leaving them means losing your site.
+Good answer: "You create the accounts, I get access as a collaborator." Red flag: "I'll register it for you and transfer it later." Later often never comes. It's also covered in my post on costs after launch.
+
+###### 10. How does payment work?
+A normal pattern for a small project is an advance to book the work, a payment at an agreed milestone, and the final payment after testing and handover. On smaller sites I use 30/70. Full payment before a single line of work exists is a bet, not a project plan.
+Good answer: "30% to start, 70% on delivery, with the scope in writing." Red flag: "Pay all of it now, I'll give you a discount."
+
+###### 11. What happens after launch, and what costs extra?
+Sites need updates, backups and small changes. Ask what's covered for the first month and what happens after that. My smaller sites get 30 days of free support, and there are optional care plans after. Fixes are billed from ₹800/hour with an estimate first. There's no shame in paying for support; the surprise is the problem.
+Good answer: a clear support window and a clear hourly or monthly rate. Red flag: "Call me if anything happens" with no promise of a response time.
+
+###### 12. When should I use a plugin, and when should you write code?
+This tells you whether someone thinks about your site as a long-term thing. A good plugin for forms or SEO is fine. Ten overlapping plugins, each with a monthly bill, is a slow site waiting to happen. Sometimes a short piece of custom code is cheaper and lighter. Here's how I decide between WordPress, Shopify and custom code, and when I'd skip a plugin and write the feature.
+Good answer: "Use a maintained plugin where it fits, custom code where it doesn't." Red flag: "I use the same 30-plugin stack on every site."
+
+###### The short version in a table
+Keep this next to your quote. It's the same conversation, condensed.
+You ask about
+Good answer
+Red flag
+Past work
+Live sites you can open on your phone
+Screenshots only, or no examples
+Quote
+Written scope, price, dates, exclusions
+One line on WhatsApp, "everything included"
+Ownership
+Domain and hosting in your name
+"I'll transfer it later"
+Testing
+Forms and checkout tested on a real phone
+"Looks fine on my laptop"
+Payment
+Stages, final payment after handover
+Full amount upfront, no scope
+After launch
+Support window and clear rates
+"Call me if anything happens"
+
+###### Frequently asked questions
+
+###### How much should I pay for a website in India?
+For a small business site, ₹12,000 is a reasonable starting point for up to five pages with a form and basic SEO. A larger custom-designed site starts around ₹25,000, a store around ₹40,000, and a custom web app around ₹60,000. Domain and hosting are billed separately and stay in your name. The full breakdown is in my website cost post.
+
+###### Should I pay the full amount upfront?
+No. For a small project, an advance to book the work and the balance on delivery is normal. Ask for the scope in writing before the first payment. If someone offers a discount for full payment now, that's pressure, not generosity.
+
+###### Is the cheapest developer worth it?
+Sometimes, if the scope is clear and the exclusions are listed. Usually a very cheap quote means the form, the mobile testing, the redirects or the support quietly aren't included. Ask what's missing, then compare like for like. A finished cheap site beats an expensive one that isn't finished.
+
+###### Freelancer or agency — which is better?
+Both can do good work. A freelancer is usually cheaper and you talk to the person building it. An agency can handle bigger teams and more moving parts. The question to ask either one is the same: who will actually do the work, and who answers when something breaks?
+
+###### What should I ask about SEO before hiring?
+Ask whether page titles and descriptions are written, whether URLs that already rank are kept, and whether old addresses get proper 301 redirects. If they are replacing an existing site, those three things matter more than a "SEO package". Google's own guidance on redirects is worth five minutes of your time.
+
+###### How long should a small website take?
+My five-page starter site takes 7-10 days once content and feedback are ready. Bigger sites and stores take longer, mostly because of content, product photos and approvals. Ask for a written schedule with milestones, and check that testing on real phones is one of them.
+
+###### The honest answer
+How to hire a web developer in India comes down to this: don't shop for the lowest number, shop for the clearest answers. A developer who can name past work, write down the scope, keep your accounts in your name, test on a phone and explain what happens after launch is usually the one who'll still pick up the phone six months later.
+Not sure what your project should cost, or whether you need a developer at all? Send the brief through my contact page and I'll tell you what I'd build, what I'd charge, and whether you even need me. If the honest answer is "a plugin and a weekend will do", I'll say that too. You can also put your current site through the free website check first.
+Sources: web.dev, "Defining Core Web Vitals thresholds" (updated May 2025); Google Search Central, "Redirects and Google Search" (accessed 25 Nov 2026).
+
+###### Tags:
+Hiring a Developer Freelance Website Cost Small Business
+
+###### Harman Sharma
+Previous
+
+###### 5 AI Features That Actually Bring Enquiries (and 5 That Waste Money)
+Next
+
+###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
+
+##### Categories
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -1191,6 +1331,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Nov 25, 2026
+8 min read
+
+##### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
+12 questions to ask before paying a developer in India, with the answers that should worry you, real prices and how to keep ownership of your site.
+Read More
 Guide
 Nov 24, 2026
 7 min read
@@ -1426,7 +1573,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -1490,7 +1637,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -1550,7 +1697,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -1625,7 +1772,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -1708,7 +1855,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -1776,7 +1923,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -1856,7 +2003,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -1931,7 +2078,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -2074,7 +2221,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -2183,7 +2330,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -2237,7 +2384,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -2310,7 +2457,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -2393,7 +2540,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -2456,7 +2603,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -2523,7 +2670,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -2604,7 +2751,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -2683,7 +2830,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide18
+Guide19
 Case Study6
 
 ##### Latest articles
@@ -3018,6 +3165,14 @@ Home Lab Page 2
 
 #### Lab
 Web experiments and side projects I build for fun - each one previewed live below. Click any preview to open the real site.
+ai.harmansharma.in
+Loading live preview…
+Open live site
+
+##### Harman AI
+AI Chat Web App Vercel
+A modern AI chat interface for fast, conversational answers in a clean, responsive UI.
+Visit Live
 play.harmansharma.in
 Loading live preview…
 Open live site
@@ -3058,14 +3213,6 @@ Open live site
 Ecommerce Web Store Cloudflare Pages
 An online store for handmade crochet flowers, bouquets, keychains and plushies — with cart, coupon checkout and a D1-backed order pipeline.
 Visit Live
-musik.harmansharma.in
-Loading live preview…
-Open live site
-
-##### Musik
-Android App Music Streaming Cloudflare Pages
-An Android Punjabi music app — free and offline streaming with synced lyrics, charts, listening stats and crossfade. No account, no ads.
-Visit Live
 1 2 3
 
 ## Page: Lab - Page 3 | Harman Sharma - Web Experiments & Side Projects (https://harmansharma.in/lab/3/)
@@ -3075,6 +3222,14 @@ Visit Live
 Home Lab Page 3
 
 #### Lab
+musik.harmansharma.in
+Loading live preview…
+Open live site
+
+##### Musik
+Android App Music Streaming Cloudflare Pages
+An Android Punjabi music app — free and offline streaming with synced lyrics, charts, listening stats and crossfade. No account, no ads.
+Visit Live
 weather.harmansharma.in
 Loading live preview…
 Open live site
@@ -3092,6 +3247,14 @@ Visit Live
 Home Lab
 
 #### Lab
+screenrec.harmansharma.in
+Loading live preview…
+Open live site
+
+##### ScreenRec
+Screen Recording React Cloudflare
+A free, privacy-first screen recorder that captures your desktop, a window or a browser tab with optional microphone audio and a webcam overlay. Preview and download the WebM locally — no account, no uploads.
+Visit Live
 img.harmansharma.in
 Loading live preview…
 Open live site
@@ -3131,14 +3294,6 @@ Open live site
 ##### HarmanFlix
 Movies & Series Web App Vercel
 A movie and web-series discovery app with a clean, fast streaming-style interface for browsing titles, trailers and details.
-Visit Live
-ai.harmansharma.in
-Loading live preview…
-Open live site
-
-##### Harman AI
-AI Chat Web App Vercel
-A modern AI chat interface for fast, conversational answers in a clean, responsive UI.
 Visit Live
 1 2 3
 

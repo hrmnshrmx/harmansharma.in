@@ -43,7 +43,7 @@
    <meta name="viewport" content="width=device-width, initial-scale=1">
    <title>Lab | Harman Sharma - Web Experiments & Side Projects</title>
       <!-- Meta Description -->
-   <meta name="description" content="Live side projects by Harman Sharma: ImgFlow free image converter and compressor, PasswordGen password generator, DropKey encrypted secret sharing, HarmanLinks URL shortener, movies and AI chat.">
+   <meta name="description" content="Live side projects by Harman Sharma: ScreenRec browser screen recorder, ImgFlow image tools, PasswordGen, DropKey encrypted links, HarmanLinks and AI chat.">
 
    <!-- Place favicon.ico in the root directory -->
    <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
@@ -137,30 +137,129 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
    <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@graph":[
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@type":"CollectionPage",
-      "@id":"https://harmansharma.in/lab/#page",
-      "url":"https://harmansharma.in/lab/",
-      "name":"Lab | Harman Sharma",
-      "description":"Live web experiments and side projects by Harman Sharma, including ImgFlow, a free browser-based image converter and compressor, the PasswordGen free password generator, DropKey self-destructing encrypted links, the HarmanLinks URL shortener, AI projects and a movie discovery app.",
-      "isPartOf":{"@type":"WebSite","@id":"https://harmansharma.in/#website"},
-      "about":{"@type":"Person","@id":"https://harmansharma.in/#person"},
-      "mainEntity":{"@id":"https://harmansharma.in/lab/#projects"}
+      "@type": "CollectionPage",
+      "@id": "https://harmansharma.in/lab/#page",
+      "url": "https://harmansharma.in/lab/",
+      "name": "Lab | Harman Sharma",
+      "description": "Live web experiments and side projects by Harman Sharma, including ScreenRec, a free privacy-first browser screen recorder, ImgFlow browser-based image tools, PasswordGen, DropKey encrypted links, HarmanLinks, movies and AI chat.",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://harmansharma.in/#website"
+      },
+      "about": {
+        "@type": "Person",
+        "@id": "https://harmansharma.in/#person"
+      },
+      "mainEntity": {
+        "@id": "https://harmansharma.in/lab/#projects"
+      }
     },
     {
-      "@type":"ItemList",
-      "@id":"https://harmansharma.in/lab/#projects",
-      "name":"Harman Sharma Lab Projects","description":"Live web experiments and side projects built by Harman Sharma across image processing, security, utilities, React, AI, data and interactive web experiences.",
-      "numberOfItems":6,
-      "itemListElement":[
-        {"@type":"ListItem","position":1,"item":{"@type":"WebApplication","name":"ImgFlow","url":"https://img.harmansharma.in/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","description":"A free, private image toolkit that converts, compresses, resizes, crops, rotates and flips images entirely in the browser using WebAssembly. No uploads, no sign-up and no tracking.","isAccessibleForFree":true,"creator":{"@id":"https://harmansharma.in/#person"}}},
-        {"@type":"ListItem","position":2,"item":{"@type":"WebApplication","name":"PasswordGen","url":"https://passgen.harmansharma.in/","applicationCategory":"SecurityApplication","operatingSystem":"Any (web browser)","description":"A free, privacy-first toolkit to generate strong passwords, PINs, passphrases and random strings, and check password strength. Runs entirely in the browser with the Web Crypto API; nothing is stored or sent.","isAccessibleForFree":true,"creator":{"@id":"https://harmansharma.in/#person"}}},
-        {"@type":"ListItem","position":3,"item":{"@type":"WebApplication","name":"DropKey","url":"https://dropkey.harmansharma.in/","applicationCategory":"SecurityApplication","operatingSystem":"Any (web browser)","description":"Share passwords, API keys and private notes through end-to-end encrypted links that self-destruct after they are viewed. No account required.","isAccessibleForFree":true,"creator":{"@id":"https://harmansharma.in/#person"}}},
-        {"@type":"ListItem","position":4,"item":{"@type":"WebApplication","name":"HarmanLinks","url":"https://links.harmansharma.in/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","description":"A free URL shortener with custom aliases, expiring links, QR codes and privacy-friendly click tracking.","isAccessibleForFree":true,"creator":{"@id":"https://harmansharma.in/#person"}}},
-        {"@type":"ListItem","position":5,"name":"HarmanFlix","url":"https://movies.harmansharma.in/"},
-        {"@type":"ListItem","position":6,"name":"Harman AI","url":"https://ai.harmansharma.in/"}
+      "@type": "ItemList",
+      "@id": "https://harmansharma.in/lab/#projects",
+      "name": "Harman Sharma Lab Projects",
+      "description": "Live web experiments and side projects built by Harman Sharma across browser utilities, security, AI, games, data, music and interactive web experiences.",
+      "numberOfItems": 6,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "WebApplication",
+            "name": "ScreenRec",
+            "url": "https://screenrec.harmansharma.in/",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Any (web browser)",
+            "description": "A free, privacy-first browser screen recorder: capture the desktop, an application window or a browser tab, add microphone audio and a webcam overlay, then preview and download a WebM locally. No account and no uploads.",
+            "isAccessibleForFree": true,
+            "creator": {
+              "@id": "https://harmansharma.in/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "WebApplication",
+            "name": "ImgFlow",
+            "url": "https://img.harmansharma.in/",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Any (web browser)",
+            "description": "A free, private image toolkit that converts, compresses, resizes, crops, rotates and flips images entirely in the browser using WebAssembly. No uploads, no sign-up and no tracking.",
+            "isAccessibleForFree": true,
+            "creator": {
+              "@id": "https://harmansharma.in/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "WebApplication",
+            "name": "PasswordGen",
+            "url": "https://passgen.harmansharma.in/",
+            "applicationCategory": "SecurityApplication",
+            "operatingSystem": "Any (web browser)",
+            "description": "A free, privacy-first toolkit to generate strong passwords, PINs, passphrases and random strings, and check password strength. Runs entirely in the browser with the Web Crypto API; nothing is stored or sent.",
+            "isAccessibleForFree": true,
+            "creator": {
+              "@id": "https://harmansharma.in/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "WebApplication",
+            "name": "DropKey",
+            "url": "https://dropkey.harmansharma.in/",
+            "applicationCategory": "SecurityApplication",
+            "operatingSystem": "Any (web browser)",
+            "description": "Share passwords, API keys and private notes through end-to-end encrypted links that self-destruct after they are viewed. No account required.",
+            "isAccessibleForFree": true,
+            "creator": {
+              "@id": "https://harmansharma.in/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "WebApplication",
+            "name": "HarmanLinks",
+            "url": "https://links.harmansharma.in/",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Any (web browser)",
+            "description": "A free URL shortener with custom aliases, expiring links, QR codes and privacy-friendly click tracking.",
+            "isAccessibleForFree": true,
+            "creator": {
+              "@id": "https://harmansharma.in/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "WebApplication",
+            "name": "HarmanFlix",
+            "url": "https://movies.harmansharma.in/",
+            "applicationCategory": "EntertainmentApplication",
+            "operatingSystem": "Any (web browser)",
+            "description": "A movie discovery app for browsing films and finding something to watch.",
+            "isAccessibleForFree": true,
+            "creator": {
+              "@id": "https://harmansharma.in/#person"
+            }
+          }
+        }
       ]
     }
   ]
@@ -392,6 +491,38 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 	 <div class="row labs-grid mt-4">
 
+	   <!-- ScreenRec -->
+	   <div class="col-lg-6">
+		  <div class="lab-card wow fadeInUp" data-wow-delay=".3s">
+			 <a class="lab-browser" href="https://screenrec.harmansharma.in" target="_blank" rel="noopener" aria-label="Open ScreenRec live site in a new tab">
+				<div class="lab-browser__bar">
+				   <div class="lab-browser__dots"><span></span><span></span><span></span></div>
+				   <div class="lab-browser__url"><i class="fas fa-lock" aria-hidden="true"></i> screenrec.harmansharma.in</div>
+				</div>
+				<div class="lab-viewport">
+				   <div class="lab-viewport__poster">
+					  <div class="lab-spinner" aria-hidden="true"></div>
+					  <span>Loading live preview…</span>
+				   </div>
+				   <iframe data-src="https://screenrec.harmansharma.in" title="Live preview of ScreenRec" loading="lazy" tabindex="-1" aria-hidden="true" scrolling="no"></iframe>
+				</div>
+				<div class="lab-browser__hint">Open live site <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></div>
+			 </a>
+			 <div class="lab-card__body">
+				<h3 class="lab-card__title">ScreenRec</h3>
+				<div class="lab-card__tags">
+				   <span class="lab-tag"><i class="fas fa-video" aria-hidden="true"></i> Screen Recording</span>
+				   <span class="lab-tag">React</span>
+				   <span class="lab-tag">Cloudflare</span>
+				</div>
+				<p class="lab-card__desc">A free, privacy-first screen recorder that captures your desktop, a window or a browser tab with optional microphone audio and a webcam overlay. Preview and download the WebM locally — no account, no uploads.</p>
+				<a href="https://screenrec.harmansharma.in" target="_blank" rel="noopener" class="lab-card__btn">
+				   <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Visit Live
+				</a>
+			 </div>
+		  </div>
+	   </div>
+
 	   <!-- ImgFlow -->
 	   <div class="col-lg-6">
 		  <div class="lab-card wow fadeInUp" data-wow-delay=".3s">
@@ -551,39 +682,6 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 			 </div>
 		  </div>
 	   </div>
-
-	   <!-- Harman AI -->
-	   <div class="col-lg-6">
-		  <div class="lab-card wow fadeInUp" data-wow-delay=".3s">
-			 <a class="lab-browser" href="https://ai.harmansharma.in" target="_blank" rel="noopener" aria-label="Open Harman AI live site in a new tab">
-				<div class="lab-browser__bar">
-				   <div class="lab-browser__dots"><span></span><span></span><span></span></div>
-				   <div class="lab-browser__url"><i class="fas fa-lock" aria-hidden="true"></i> ai.harmansharma.in</div>
-				</div>
-				<div class="lab-viewport">
-				   <div class="lab-viewport__poster">
-					  <div class="lab-spinner" aria-hidden="true"></div>
-					  <span>Loading live preview…</span>
-				   </div>
-				   <iframe data-src="https://ai.harmansharma.in" title="Live preview of Harman AI" loading="lazy" tabindex="-1" aria-hidden="true" scrolling="no"></iframe>
-				</div>
-				<div class="lab-browser__hint">Open live site <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></div>
-			 </a>
-			 <div class="lab-card__body">
-				<h3 class="lab-card__title">Harman AI</h3>
-				<div class="lab-card__tags">
-				   <span class="lab-tag"><i class="fas fa-robot" aria-hidden="true"></i> AI Chat</span>
-				   <span class="lab-tag">Web App</span>
-				   <span class="lab-tag">Vercel</span>
-				</div>
-				<p class="lab-card__desc">A modern AI chat interface for fast, conversational answers in a clean, responsive UI.</p>
-				<a href="https://ai.harmansharma.in" target="_blank" rel="noopener" class="lab-card__btn">
-				   <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Visit Live
-				</a>
-			 </div>
-		  </div>
-	   </div>
-
 
 
 
