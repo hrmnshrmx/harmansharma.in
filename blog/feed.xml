@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 24 Nov 2026 12:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Wed, 25 Nov 2026 10:00:00 +0530</lastBuildDate>
+    <item>
+      <title>How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch</title>
+      <link>https://harmansharma.in/blog/how-to-hire-web-developer-india/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/how-to-hire-web-developer-india/</guid>
+      <pubDate>Wed, 25 Nov 2026 10:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>12 questions to ask before paying a developer in India, with the answers that should worry you, real prices and how to keep ownership of your site.</description>
+    </item>
     <item>
       <title>What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)</title>
       <link>https://harmansharma.in/blog/what-you-get-in-12000-website/</link>
