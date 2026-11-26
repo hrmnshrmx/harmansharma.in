@@ -43,7 +43,7 @@
    <meta name="viewport" content="width=device-width, initial-scale=1">
    <title>Lab - Page 3 | Harman Sharma - Web Experiments & Side Projects</title>
       <!-- Meta Description -->
-   <meta name="description" content="Page 3 of Harman Sharma's lab: Musik, a free offline Punjabi music app, and Weather Now, a real-time weather app with location search and a multi-day forecast.">
+   <meta name="description" content="Page 3 of Harman Sharma's lab: HarNavCrafts crochet store, Musik, a free offline Punjabi music app, and Weather Now, a real-time weather app with location search and a multi-day forecast.">
 
    <!-- Place favicon.ico in the root directory -->
    <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
@@ -57,7 +57,7 @@
 	<link rel="canonical" href="https://harmansharma.in/lab/3/">
 	<link rel="prev" href="https://harmansharma.in/lab/2/">
     <meta property="og:title" content="Lab - Page 3 | Harman Sharma - Web Experiments &amp; Side Projects">
-	<meta property="og:description" content="Page 3 of Harman Sharma's lab - Musik, a free offline Punjabi music app for Android, and Weather Now, a real-time weather app with location search and a multi-day forecast built in React.">
+	<meta property="og:description" content="Page 3 of Harman Sharma's lab - HarNavCrafts crochet store, Musik offline Punjabi music app, and Weather Now weather app with location search and a multi-day forecast.">
 	<meta property="og:image" content="https://harmansharma.in/images/harman.jpg">
 	<meta property="og:image:width" content="1178">
 	<meta property="og:image:height" content="1280">
@@ -145,7 +145,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
       "@id": "https://harmansharma.in/lab/3/#page",
       "url": "https://harmansharma.in/lab/3/",
       "name": "Lab - Page 3 | Harman Sharma",
-      "description": "Page 3 of Harman Sharma's live web experiments and side projects, featuring Musik, a free offline Punjabi music app for Android, and Weather Now, a real-time weather app with location search and a multi-day forecast.",
+      "description": "Page 3 of Harman Sharma's live web experiments and side projects, featuring the HarNavCrafts crochet store, Musik offline Punjabi music app and Weather Now real-time weather app.",
       "isPartOf": {
         "@type": "WebSite",
         "@id": "https://harmansharma.in/#website"
@@ -163,11 +163,27 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
       "@id": "https://harmansharma.in/lab/3/#projects",
       "name": "Harman Sharma Lab Projects",
       "description": "Live web experiments and side projects built by Harman Sharma across browser utilities, security, AI, games, data, music and interactive web experiences.",
-      "numberOfItems": 2,
+      "numberOfItems": 3,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
+          "item": {
+            "@type": "WebApplication",
+            "name": "HarNavCrafts",
+            "url": "https://harnavcrafts.com/",
+            "applicationCategory": "ShoppingApplication",
+            "operatingSystem": "Any (web browser)",
+            "description": "An online store for handmade crochet flowers, bouquets, keychains and plushies.",
+            "isAccessibleForFree": true,
+            "creator": {
+              "@id": "https://harmansharma.in/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
           "item": {
             "@type": "WebApplication",
             "name": "Musik",
@@ -183,7 +199,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 3,
           "item": {
             "@type": "WebApplication",
             "name": "Weather Now",
@@ -436,6 +452,38 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 	 <div class="row labs-grid mt-4">
 
+	   <!-- HarNavCrafts -->
+	   <div class="col-lg-6">
+		  <div class="lab-card wow fadeInUp" data-wow-delay=".3s">
+			 <a class="lab-browser" href="https://harnavcrafts.com" target="_blank" rel="noopener" aria-label="Open HarNavCrafts live site in a new tab">
+				<div class="lab-browser__bar">
+				   <div class="lab-browser__dots"><span></span><span></span><span></span></div>
+				   <div class="lab-browser__url"><i class="fas fa-lock" aria-hidden="true"></i> harnavcrafts.com</div>
+				</div>
+				<div class="lab-viewport">
+				   <div class="lab-viewport__poster">
+					  <div class="lab-spinner" aria-hidden="true"></div>
+					  <span>Loading live preview…</span>
+				   </div>
+				   <iframe data-src="https://harnavcrafts.com" title="Live preview of HarNavCrafts" loading="lazy" tabindex="-1" aria-hidden="true" scrolling="no"></iframe>
+				</div>
+				<div class="lab-browser__hint">Open live site <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></div>
+			 </a>
+			 <div class="lab-card__body">
+				<h3 class="lab-card__title">HarNavCrafts</h3>
+				<div class="lab-card__tags">
+				   <span class="lab-tag"><i class="fas fa-store" aria-hidden="true"></i> Ecommerce</span>
+				   <span class="lab-tag">Web Store</span>
+				   <span class="lab-tag">Cloudflare Pages</span>
+				</div>
+				<p class="lab-card__desc">An online store for handmade crochet flowers, bouquets, keychains and plushies — with cart, coupon checkout and a D1-backed order pipeline.</p>
+				<a href="https://harnavcrafts.com" target="_blank" rel="noopener" class="lab-card__btn">
+				   <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Visit Live
+				</a>
+			 </div>
+		  </div>
+	   </div>
+
 	   <!-- Musik -->
 	   <div class="col-lg-6">
 		  <div class="lab-card wow fadeInUp" data-wow-delay=".4s">
@@ -500,9 +548,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 		  </div>
 	   </div>
 
-
-
-	 </div>
+</div>
 
 	 <!-- start: Lab Pagination -->
 	 <div class="lab-pagination-wrap wow fadeInUp" data-wow-delay=".2s">

@@ -43,7 +43,7 @@
    <meta name="viewport" content="width=device-width, initial-scale=1">
    <title>Lab | Harman Sharma - Web Experiments & Side Projects</title>
       <!-- Meta Description -->
-   <meta name="description" content="Live side projects by Harman Sharma: ScreenRec browser screen recorder, ImgFlow image tools, PasswordGen, DropKey encrypted links, HarmanLinks and AI chat.">
+   <meta name="description" content="Live side projects by Harman Sharma: QRStudio QR code generator, ScreenRec browser screen recorder, ImgFlow image tools, PasswordGen, DropKey encrypted links and HarmanLinks.">
 
    <!-- Place favicon.ico in the root directory -->
    <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
@@ -57,7 +57,7 @@
 	<link rel="canonical" href="https://harmansharma.in/lab/">
 	<link rel="next" href="https://harmansharma.in/lab/2/">
     <meta property="og:title" content="Lab | Harman Sharma - Web Experiments &amp; Side Projects">
-	<meta property="og:description" content="Explore live web experiments and side projects built by Harman Sharma, including security, utility, React, AI, data and interactive web applications.">
+	<meta property="og:description" content="Explore live web experiments and side projects built by Harman Sharma, including QRStudio QR codes, ScreenRec, ImgFlow, PasswordGen, DropKey and HarmanLinks.">
 	<meta property="og:image" content="https://harmansharma.in/images/harman.jpg">
 	<meta property="og:image:width" content="1178">
 	<meta property="og:image:height" content="1280">
@@ -145,7 +145,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
       "@id": "https://harmansharma.in/lab/#page",
       "url": "https://harmansharma.in/lab/",
       "name": "Lab | Harman Sharma",
-      "description": "Live web experiments and side projects by Harman Sharma, including ScreenRec, a free privacy-first browser screen recorder, ImgFlow browser-based image tools, PasswordGen, DropKey encrypted links, HarmanLinks, movies and AI chat.",
+      "description": "Live web experiments and side projects by Harman Sharma, including QRStudio, a free customizable QR code generator, ScreenRec browser screen recorder, ImgFlow image tools, PasswordGen, DropKey encrypted links and HarmanLinks.",
       "isPartOf": {
         "@type": "WebSite",
         "@id": "https://harmansharma.in/#website"
@@ -170,6 +170,22 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
           "position": 1,
           "item": {
             "@type": "WebApplication",
+            "name": "QRStudio",
+            "url": "https://qrstudio.harmansharma.in/",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Any (web browser)",
+            "description": "A free QR code studio to design, generate and customize QR codes for URLs, Wi-Fi, contacts, payments and more, with logo and design options, bulk generation, a scanner and instant high-quality downloads. No account required.",
+            "isAccessibleForFree": true,
+            "creator": {
+              "@id": "https://harmansharma.in/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "WebApplication",
             "name": "ScreenRec",
             "url": "https://screenrec.harmansharma.in/",
             "applicationCategory": "UtilitiesApplication",
@@ -183,7 +199,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 3,
           "item": {
             "@type": "WebApplication",
             "name": "ImgFlow",
@@ -199,7 +215,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 4,
           "item": {
             "@type": "WebApplication",
             "name": "PasswordGen",
@@ -215,7 +231,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 5,
           "item": {
             "@type": "WebApplication",
             "name": "DropKey",
@@ -231,7 +247,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 6,
           "item": {
             "@type": "WebApplication",
             "name": "HarmanLinks",
@@ -239,22 +255,6 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
             "applicationCategory": "UtilitiesApplication",
             "operatingSystem": "Any (web browser)",
             "description": "A free URL shortener with custom aliases, expiring links, QR codes and privacy-friendly click tracking.",
-            "isAccessibleForFree": true,
-            "creator": {
-              "@id": "https://harmansharma.in/#person"
-            }
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 6,
-          "item": {
-            "@type": "WebApplication",
-            "name": "HarmanFlix",
-            "url": "https://movies.harmansharma.in/",
-            "applicationCategory": "EntertainmentApplication",
-            "operatingSystem": "Any (web browser)",
-            "description": "A movie discovery app for browsing films and finding something to watch.",
             "isAccessibleForFree": true,
             "creator": {
               "@id": "https://harmansharma.in/#person"
@@ -492,6 +492,38 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 	 <div class="row labs-grid mt-4">
 
+	   <!-- QRStudio -->
+	   <div class="col-lg-6">
+		  <div class="lab-card wow fadeInUp" data-wow-delay=".3s">
+			 <a class="lab-browser" href="https://qrstudio.harmansharma.in" target="_blank" rel="noopener" aria-label="Open QRStudio live site in a new tab">
+				<div class="lab-browser__bar">
+				   <div class="lab-browser__dots"><span></span><span></span><span></span></div>
+				   <div class="lab-browser__url"><i class="fas fa-lock" aria-hidden="true"></i> qrstudio.harmansharma.in</div>
+				</div>
+				<div class="lab-viewport">
+				   <div class="lab-viewport__poster">
+					  <div class="lab-spinner" aria-hidden="true"></div>
+					  <span>Loading live preview…</span>
+				   </div>
+				   <iframe data-src="https://qrstudio.harmansharma.in" title="Live preview of QRStudio" loading="lazy" tabindex="-1" aria-hidden="true" scrolling="no"></iframe>
+				</div>
+				<div class="lab-browser__hint">Open live site <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></div>
+			 </a>
+			 <div class="lab-card__body">
+				<h3 class="lab-card__title">QRStudio</h3>
+				<div class="lab-card__tags">
+				   <span class="lab-tag"><i class="fas fa-qrcode" aria-hidden="true"></i> QR Codes</span>
+				   <span class="lab-tag">Bulk + Scanner</span>
+				   <span class="lab-tag">No Account</span>
+				</div>
+				<p class="lab-card__desc">A free QR code studio to design, generate and customize QR codes for URLs, Wi-Fi, contacts, payments and more. Add a logo, generate in bulk, scan codes and download in high quality — no account required.</p>
+				<a href="https://qrstudio.harmansharma.in" target="_blank" rel="noopener" class="lab-card__btn">
+				   <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Visit Live
+				</a>
+			 </div>
+		  </div>
+	   </div>
+
 	   <!-- ScreenRec -->
 	   <div class="col-lg-6">
 		  <div class="lab-card wow fadeInUp" data-wow-delay=".3s">
@@ -652,41 +684,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 		  </div>
 	   </div>
 
-	   <!-- Movies -->
-	   <div class="col-lg-6">
-		  <div class="lab-card wow fadeInUp" data-wow-delay=".3s">
-			 <a class="lab-browser" href="https://movies.harmansharma.in" target="_blank" rel="noopener" aria-label="Open HarmanFlix live site in a new tab">
-				<div class="lab-browser__bar">
-				   <div class="lab-browser__dots"><span></span><span></span><span></span></div>
-				   <div class="lab-browser__url"><i class="fas fa-lock" aria-hidden="true"></i> movies.harmansharma.in</div>
-				</div>
-				<div class="lab-viewport">
-				   <div class="lab-viewport__poster">
-					  <div class="lab-spinner" aria-hidden="true"></div>
-					  <span>Loading live preview…</span>
-				   </div>
-				   <iframe data-src="https://movies.harmansharma.in" title="Live preview of HarmanFlix" loading="lazy" tabindex="-1" aria-hidden="true" scrolling="no"></iframe>
-				</div>
-				<div class="lab-browser__hint">Open live site <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></div>
-			 </a>
-			 <div class="lab-card__body">
-				<h3 class="lab-card__title">HarmanFlix</h3>
-				<div class="lab-card__tags">
-				   <span class="lab-tag"><i class="fas fa-clapperboard" aria-hidden="true"></i> Movies &amp; Series</span>
-				   <span class="lab-tag">Web App</span>
-				   <span class="lab-tag">Vercel</span>
-				</div>
-				<p class="lab-card__desc">A movie and web-series discovery app with a clean, fast streaming-style interface for browsing titles, trailers and details.</p>
-				<a href="https://movies.harmansharma.in" target="_blank" rel="noopener" class="lab-card__btn">
-				   <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Visit Live
-				</a>
-			 </div>
-		  </div>
-	   </div>
-
-
-
-	 </div>
+</div>
 
 	 <!-- start: Lab Pagination -->
 	 <div class="lab-pagination-wrap wow fadeInUp" data-wow-delay=".2s">

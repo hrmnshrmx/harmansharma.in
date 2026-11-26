@@ -3282,6 +3282,14 @@ Home Lab Page 2
 
 #### Lab
 Web experiments and side projects I build for fun - each one previewed live below. Click any preview to open the real site.
+movies.harmansharma.in
+Loading live preview…
+Open live site
+
+##### HarmanFlix
+Movies & Series Web App Vercel
+A movie and web-series discovery app with a clean, fast streaming-style interface for browsing titles, trailers and details.
+Visit Live
 ai.harmansharma.in
 Loading live preview…
 Open live site
@@ -3322,14 +3330,6 @@ Open live site
 Recipes Next.js Netlify
 A fast, searchable recipe discovery website for exploring dishes and cooking ideas through a clean, responsive web experience.
 Visit Live
-harnavcrafts.com
-Loading live preview…
-Open live site
-
-##### HarNavCrafts
-Ecommerce Web Store Cloudflare Pages
-An online store for handmade crochet flowers, bouquets, keychains and plushies — with cart, coupon checkout and a D1-backed order pipeline.
-Visit Live
 1 2 3
 
 ## Page: Lab - Page 3 | Harman Sharma - Web Experiments & Side Projects (https://harmansharma.in/lab/3/)
@@ -3339,6 +3339,14 @@ Visit Live
 Home Lab Page 3
 
 #### Lab
+harnavcrafts.com
+Loading live preview…
+Open live site
+
+##### HarNavCrafts
+Ecommerce Web Store Cloudflare Pages
+An online store for handmade crochet flowers, bouquets, keychains and plushies — with cart, coupon checkout and a D1-backed order pipeline.
+Visit Live
 musik.harmansharma.in
 Loading live preview…
 Open live site
@@ -3364,6 +3372,14 @@ Visit Live
 Home Lab
 
 #### Lab
+qrstudio.harmansharma.in
+Loading live preview…
+Open live site
+
+##### QRStudio
+QR Codes Bulk + Scanner No Account
+A free QR code studio to design, generate and customize QR codes for URLs, Wi-Fi, contacts, payments and more. Add a logo, generate in bulk, scan codes and download in high quality — no account required.
+Visit Live
 screenrec.harmansharma.in
 Loading live preview…
 Open live site
@@ -3403,14 +3419,6 @@ Open live site
 ##### HarmanLinks
 URL Shortener Web App Cloudflare
 A free URL shortener that turns long links into clean, shareable ones, with custom aliases, expiring links, QR codes and privacy-friendly click tracking.
-Visit Live
-movies.harmansharma.in
-Loading live preview…
-Open live site
-
-##### HarmanFlix
-Movies & Series Web App Vercel
-A movie and web-series discovery app with a clean, fast streaming-style interface for browsing titles, trailers and details.
 Visit Live
 1 2 3
 
