@@ -675,15 +675,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
+Guide Local SEO for Small Businesses in India: What Google Needs From Your Website Nov 26, 2026 · 7 min read
 Guide How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch Nov 25, 2026 · 8 min read
 Guide What You Actually Get in a ₹12,000 Website (and What I Charge Extra For) Nov 24, 2026 · 7 min read
 Guide Website Redesign vs Fix: When a Redesign Is a Waste of Money Nov 22, 2026 · 6 min read
 Guide How Much Does It Cost to Fix a Slow WooCommerce Store? Nov 21, 2026 · 5 min read
-Guide When Should You Hire a Developer Instead of Installing Another WordPress Plugin? Nov 20, 2026 · 4 min read
 View all articles
 
 ##### Topics
@@ -762,7 +762,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -853,7 +853,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -936,7 +936,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -1008,7 +1008,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -1093,7 +1093,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -1170,7 +1170,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -1310,7 +1310,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -1331,6 +1331,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Nov 26, 2026
+7 min read
+
+##### Local SEO for Small Businesses in India: What Google Needs From Your Website
+A plain-English local SEO checklist for Indian shops, clinics and studios: Google Business Profile fixes, location pages, NAP consistency and review habits.
+Read More
 Guide
 Nov 25, 2026
 8 min read
@@ -1573,7 +1580,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -1637,7 +1644,117 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide19
+Guide20
+Case Study6
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Local SEO for Small Businesses in India: What Google Needs From Your Website (https://harmansharma.in/blog/local-seo-for-small-business-india/)
+
+### Local SEO for Small Businesses in India: What Google Needs From Your Website
+Home Blog
+Guide By Harman Sharma Nov 26, 2026 7 min read
+If you run a shop, clinic, studio or small store in India, local SEO is not about beating a national brand for "best services". It is about being the obvious answer when someone nearby pulls out their phone and searches "dentist near me" or "web developer in Mohali". I build websites for small businesses, and I still see the same thing: a decent business with a Google listing that is half-finished and a website that never says where it actually works.
+So here is the short version of what I tell clients. Local SEO for small businesses in India is mostly not clever code. It is proof that you are real, clear words about what you do and where you do it, and a website that works on the phone the customer is holding. Get those right before you pay anyone for "SEO packages".
+If I had 60 seconds: Verify and complete your Google Business Profile, use the right category, add real photos and current hours. Then make sure your website names your service and your area, has one honest contact page, loads fast on a phone, and uses the same name, address and phone number everywhere. Ask happy customers for reviews and reply to them. That is 80% of the work. The other 20% is checking it every month instead of once a year.
+
+###### The five things Google checks first
+Google does not publish a neat scorecard for local results, but its own guidance is fairly plain. When someone searches for a business or place near them, Google tries to show nearby results that are relevant and trustworthy. I explain it to clients as five questions.
+Is this a real, verified business? A verified Google Business Profile tells Google you are allowed to represent the business. An unverified or abandoned listing is a bad start.
+Does the search match what you offer? If someone searches "ladder safety door engineer in Chandigarh" and your listing says only "constructor", you are not relevant enough. Categories, services and page words matter.
+Are your details the same everywhere? Your business name, address and phone number — often called NAP — should match on your website, Google listing, maps and directories. Conflicting numbers make you look less reliable.
+Do real people vouch for you? Reviews, photos and replies are signals that a business exists and serves customers. Buying reviews is not a shortcut; it is a risk.
+Can Google and customers actually use your site? A slow, broken, phone-hostile site makes every other effort harder. Google's published "good" thresholds are a Largest Contentful Paint of 2,500 ms or less, Interaction to Next Paint of 200 ms or less and Cumulative Layout Shift of 0.1 or less (web.dev, updated May 2025). I check those on a real phone, not just a laptop.
+Google's help page on how to improve local ranking on Google says the same thing in fewer words: verify, keep information complete and current, respond to reviews, and add useful photos. Boring advice, but it beats buying 500 backlinks.
+
+###### Google Business Profile mistakes I see most
+Treating Google Business Profile for small business as a one-time signup is the biggest mistake. It is more like a shop window. You would not leave your shop window with last year's posters and a dead bulb, would you?
+Wrong primary category. People pick something broad because it sounds impressive. Pick the category that matches the search you want. If you are a physiotherapist, say physiotherapist, not "health consultant".
+No service area or wrong address. If you visit customers instead of running a storefront, set your service areas honestly. If you do have a counter customers can walk into, show it clearly.
+Thin or old photos. One blurry logo is not enough. Add the front of the place, the team, the work, and the interior or van. Real photos beat stock images.
+Hours that lie. Nothing annoys a customer like arriving to a closed shop that Google said was open. Update holidays and changed timings.
+No review replies. You do not need an essay. A short thank-you shows a human is reading. Answer the complaints calmly and offer a way to fix it offline.
+Duplicate listings. Two profiles for one shop split your signals and confuse customers. Merge duplicates instead of starting a third one.
+I wrote about the wider problem in 5 mistakes that make a website lose customers. Most of them are not dramatic. They are small gaps between what a business does and what a customer can see.
+
+###### What your website must say for local SEO India
+Local SEO India is not one single national game. A customer in Mohali and a customer in Mumbai search differently, and your site should reflect the place you actually serve. You do not need fifty thin city pages. You need a few honest pages that answer the question.
+Home page: Say what you do, who you help and where, in the first screen. Add a phone or WhatsApp button a thumb can actually reach.
+Service pages: One page per real service, with the area mentioned naturally in the copy and title. "AC repair in Mohali" is fine. "AC repair in Mohali Chandigarh Panchkula Zirakpur Kharar..." repeated twenty times is not.
+Location page: One page for each real place you serve, only if you can write something useful about it: address, directions, landmarks, parking, timings and local examples.
+Contact page: Full address, phone, email, a map, directions and a working form. If the form silently drops messages, your local ranking is irrelevant. I explain why in my post on AI features that actually bring enquiries; a fancy bot cannot rescue a broken form.
+Speed and structure: Compress images, keep headings in order, write a clear title and description per page, and keep a sitemap. Google may use your meta description when it describes the page better (Google Search Central). That is one reason I do not leave descriptions blank.
+If your current site is slow, start there. A WordPress speed fix is often worth more than another round of keyword tweaks. Google's own snippet guidance also says it mostly builds snippets from page content, so clear words beat hidden tricks.
+
+###### Reviews and NAP: the boring bits that work
+Ask for a review when the job is done and the customer is happy, not three weeks later when they have forgotten your name. A WhatsApp message with a direct link to your profile is enough. "If you are happy with the work, a short Google review helps a lot" gets more replies than a long email template.
+Reply to every review, including the awkward ones. Thank the person, keep it short, and never argue in public. For a negative review, give a phone number or email and move the conversation offline. Future customers are reading your response as much as the complaint.
+Then check NAP. Your name, address and phone number should be written the same way on your website, Google profile, social pages and any local directory you care about. Use the same "Dr. Sharma" or "Sharma Dental Clinic", not four versions. One wrong digit in a phone number can cost you the call. This is also why I keep domain and listing access in the client's name — you should be able to fix your own details without asking a developer.
+
+###### My 10-minute phone check for any local business
+Before you spend money on ads or a new website, do this on your phone. It is the same check I do on a free website check.
+Search your main service plus your city, for example "studio apartment designer Mohali".
+Look at the map results. Are you there? If not, is your Google profile verified and complete?
+Open your profile. Check category, hours, phone, photos and the last review reply.
+Tap your website. Does it load quickly on mobile data, not just office Wi-Fi?
+Find your phone and WhatsApp buttons without scrolling through a wall of text.
+Open one service page. Does it say what you do and where you do it?
+Open the contact page. Send a test enquiry. Did it arrive?
+Compare your name, address and phone number with the Google profile.
+Check one page title and description in the browser tab and search preview.
+Ask a friend to do the same search from their phone and tell you what they see.
+Ten minutes, no dashboard, no jargon. You will usually find two or three fixes that matter more than whatever an SEO salesperson is pitching.
+
+###### What wastes money in local SEO
+Fifty city pages. Thin pages with swapped place names are a mess for readers and a risk for rankings.
+Keyword stuffing. Writing "best dentist Mohali dentist in Mohali dentist near Mohali" in the footer does not make you more local.
+Bought reviews or cheap links. They look like a shortcut until the profile is flagged or the links turn into spam.
+Ignoring the Google profile while rebuilding the website. Both need attention. A nice site with a dead listing is still invisible on maps.
+Copying a competitor's wording. Their page describes their work, not yours. Say what you actually do.
+Never updating anything. Local SEO is a habit, not a one-time project. I treat it like basic website maintenance: small checks on a schedule.
+
+###### Frequently asked questions
+
+###### How long does local SEO take to work?
+Profile fixes and website clarity can help within weeks, but reviews and trust take longer. If your Google Business Profile is unverified or your website is a year old with no local signals, give it two to three months of steady work before judging the result. Anyone promising page one in a week is selling a feeling, not a service.
+
+###### Do I need a separate page for every city?
+No. Make a location page only for a place you genuinely serve and can write about honestly. Three useful location pages beat thirty copy-paste pages. If you serve ten areas from one shop, a clear service area on your Google profile and a good contact page may be enough.
+
+###### Can I do local SEO without a Google Business Profile?
+You can have a website, but you will struggle to appear in map results. For a shop or a service business serving a local area, the profile is the first thing to fix. Google's own guidance starts with verifying your business and keeping its information complete. Set it up before paying for anything else.
+
+###### Does a local SEO checklist India approach work for service businesses with no shop?
+Yes, but be honest about service areas and hide your home address if customers do not visit you. Focus on the areas you cover, real photos of your work, review replies and service pages that name the problem you solve. Do not claim a physical address you do not have.
+
+###### Will running ads improve my local ranking?
+Ads can bring quick enquiries, but they do not fix a weak profile or a confusing website. Often they just send more people to the same broken page. Fix the basics first, then use ads if the numbers make sense. If you need help judging the numbers, my website cost breakdown and a quick phone check are better starting points.
+
+###### Do this before you spend more
+Local SEO for small businesses in India is not a secret. Verify the Google profile. Say what you do and where on the website. Keep NAP consistent. Ask for reviews and reply to them. Make the site fast enough for a phone on 4G. That is the work.
+If you want a second pair of eyes, send your site through my free website check. I will tell you what is already working, what to fix first, and whether you need a new site at all. You can also contact me with your service and city, and I will give you a plain answer with a fixed quote if a build is really needed. I would rather fix three small things than sell you a package you do not need.
+Sources: Google Business Profile Help, "Tips to improve your local ranking on Google"; Google Search Central, "Control your snippets in search results"; web.dev, "The research behind the Core Web Vitals thresholds" (updated 7 May 2025; all accessed 26 Nov 2026).
+
+###### Tags:
+Local SEO Google Business Profile Small Business India
+
+###### Harman Sharma
+Previous
+
+###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
+Next
+
+###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
+
+##### Categories
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -1697,7 +1814,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -1772,7 +1889,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -1855,7 +1972,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -1923,7 +2040,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -2003,7 +2120,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -2078,7 +2195,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -2221,7 +2338,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -2330,7 +2447,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -2384,7 +2501,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -2457,7 +2574,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -2540,7 +2657,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -2603,7 +2720,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -2670,7 +2787,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -2751,7 +2868,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
@@ -2830,7 +2947,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide19
+Guide20
 Case Study6
 
 ##### Latest articles
