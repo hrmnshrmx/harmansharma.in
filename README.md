@@ -140,6 +140,17 @@ review cards. **Single blog post pages show no reviews and no rating badge.**
 Search engines and AI tools read the reviews from the homepage's JSON-LD, so the
 other pages do not duplicate that markup.
 
+### Editing the CV (Download CV button)
+
+The CV PDF (`assets/files/resume.pdf`) is generated from `docs/resume/resume.html`.
+Edit the HTML, then rebuild the PDF (needs Node and Playwright with Chromium):
+
+```bash
+node tools/build-resume.js
+```
+
+Check it is still 2 pages, then commit both files.
+
 ---
 
 ## 💬 Chat assistant ("Harman's Assistant")

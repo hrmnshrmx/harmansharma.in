@@ -39,7 +39,7 @@ Govt. School Dulehar
 ##### Work Experience
 2026 - working
 
-###### Web Developer
+###### Senior Web Developer & Team Lead
 Perfect Web Services
 2023 - 2026
 
@@ -401,7 +401,7 @@ Leave a review on Google
 Home About
 
 #### Who is Harman Sharma?
-Harman Sharma is a full stack web developer based in Mohali, Punjab, India. He has been building websites and web applications professionally since 2022, working mainly with PHP, WordPress, Laravel, Shopify, React and AI integrations. He builds business websites, WooCommerce and Shopify stores, custom PHP and Laravel applications and Android apps, and works remotely with clients in India and worldwide. He is currently a Web Developer at Perfect Web Services.
+Harman Sharma is a full stack web developer based in Mohali, Punjab, India. He has been building websites and web applications professionally since 2022, working mainly with PHP, WordPress, Laravel, Shopify, React and AI integrations. He builds business websites, WooCommerce and Shopify stores, custom PHP and Laravel applications and Android apps, and works remotely with clients in India and worldwide. He is currently a Senior Web Developer and Team Lead at Perfect Web Services.
 Find Harman on LinkedIn and GitHub, see his projects and services, or get in touch.
 
 #### My Resume
@@ -427,7 +427,7 @@ Govt. School Dulehar
 ##### Work Experience
 2026 - working
 
-###### Web Developer
+###### Senior Web Developer & Team Lead
 Perfect Web Services
 2023 - 2026
 

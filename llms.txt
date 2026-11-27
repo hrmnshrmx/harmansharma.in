@@ -7,7 +7,7 @@ This is the official website of Harman Sharma (harmansharma.in). The links below
 ## About
 
 - [About Harman Sharma](https://harmansharma.in/about/): Education, work experience and skills.
-- Current role: Web Developer at Perfect Web Services (2026 - present).
+- Current role: Senior Web Developer & Team Lead at Perfect Web Services (March 2026 - present), leading a team of junior developers and designers, handling client calls and development meetings.
 - Previous roles: Web Developer at Softerector's (2023 - 2026), Web Designer & Developer at Triade Solution's (2022 - 2023), PHP intern at Excellence Technology (2022).
 - Education: BCA degree (2018 - 2021); programming course in Mohali (2021 - 2022).
 - Core skills: PHP, WordPress, Laravel, CodeIgniter, OpenCart, Shopify (including custom Shopify apps), React, JavaScript, HTML/CSS, MySQL, WooCommerce, AI integration, Adobe XD.

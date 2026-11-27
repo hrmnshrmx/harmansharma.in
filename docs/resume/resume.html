@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Harman Sharma – Resume (Full Stack Web Developer, Mohali, India)</title>
+<meta name="author" content="Harman Sharma">
+<meta name="description" content="Resume of Harman Sharma, Full Stack Web Developer">
+<meta name="keywords" content="Harman Sharma, Full Stack Web Developer, PHP, WordPress, Laravel, Shopify, React, Mohali">
+<style>
+  @page { size: A4; margin: 11mm 0 9mm; }
+  @page :first { margin: 0 0 9mm; }
+  :root {
+    --ink: #0f172a;
+    --body: #334155;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --accent: #1d4ed8;
+    --accent-soft: #eff4ff;
+    --head: #0b1324;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+    color: var(--body);
+    font-size: 8.75pt;
+    line-height: 1.45;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    font-feature-settings: "cv11", "ss01";
+  }
+  .page {
+    width: 210mm; min-height: 297mm;
+    position: relative;
+    page-break-after: always;
+    overflow: hidden;
+  }
+  .page:last-child { page-break-after: auto; }
+
+  /* ---------- Header ---------- */
+  header {
+    background: var(--head);
+    color: #fff;
+    padding: 11mm 14mm 7.5mm;
+    position: relative;
+  }
+  header::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2.2pt;
+    background: linear-gradient(90deg, #3b82f6, #6366f1 55%, #a855f7);
+  }
+  .h-top { display: flex; justify-content: space-between; align-items: flex-end; gap: 10mm; }
+  h1 {
+    font-family: "Inter Display", "Inter", sans-serif;
+    font-size: 27pt; font-weight: 700; letter-spacing: -0.6pt; line-height: 1;
+  }
+  .role {
+    margin-top: 2.6mm; font-size: 10.5pt; font-weight: 500; color: #c7d2fe; letter-spacing: 0.2pt;
+  }
+  .role b { color: #fff; font-weight: 600; }
+  .badge {
+    text-align: right; font-size: 7.6pt; color: #cbd5e1; line-height: 1.35; white-space: nowrap;
+  }
+  .badge .stars { color: #fbbf24; font-size: 9pt; letter-spacing: 1pt; }
+  .badge strong { color: #fff; font-size: 11pt; font-weight: 700; }
+
+  .contact {
+    margin-top: 5mm;
+    display: flex; flex-wrap: wrap; gap: 2.2mm 6.5mm;
+    font-size: 8.2pt; color: #e2e8f0;
+  }
+  .contact a { color: inherit; text-decoration: none; }
+  .contact span { display: inline-flex; align-items: center; gap: 1.6mm; }
+  .contact svg { width: 9pt; height: 9pt; stroke: #93c5fd; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+
+  /* ---------- Body ---------- */
+  main { padding: 6mm 14mm 0; }
+  h2 { break-after: avoid; }
+  section { margin-top: 4.2mm; }
+  section:first-child { margin-top: 0; }
+  h2 {
+    display: flex; align-items: center; gap: 3mm;
+    font-size: 8pt; font-weight: 700; letter-spacing: 1.6pt; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 3mm;
+  }
+  h2::after { content: ""; flex: 1; height: 0.75pt; background: var(--line); }
+
+  .summary { font-size: 9pt; color: var(--body); line-height: 1.55; }
+  .summary b { color: var(--ink); font-weight: 600; }
+
+  .stats {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    margin-top: 3.4mm; border: 0.75pt solid var(--line); border-radius: 2.2mm; overflow: hidden;
+  }
+  .stat { padding: 2.6mm 3.5mm; border-left: 0.75pt solid var(--line); }
+  .stat:first-child { border-left: 0; }
+  .stat .n { font-size: 14pt; font-weight: 700; color: var(--ink); letter-spacing: -0.3pt; line-height: 1.1; }
+  .stat .n i { font-style: normal; color: var(--accent); }
+  .stat .l { font-size: 7.3pt; color: var(--muted); margin-top: 0.6mm; }
+
+  /* Experience timeline */
+  .job { display: grid; grid-template-columns: 30mm 1fr; gap: 0 4mm; margin-bottom: 3.4mm; break-inside: avoid; }
+  .job:last-child { margin-bottom: 0; }
+  .when { font-size: 7.7pt; color: var(--muted); padding-top: 0.6mm; line-height: 1.4; }
+  .when b { display: block; white-space: nowrap; color: var(--ink); font-weight: 600; font-size: 8.1pt; }
+  .current { display: inline-block; margin-top: 1.2mm; font-size: 6.6pt; font-weight: 600; letter-spacing: 0.5pt; text-transform: uppercase;
+    color: var(--accent); background: var(--accent-soft); padding: 0.4mm 1.8mm; border-radius: 4mm; }
+  .what { border-left: 0.75pt solid var(--line); padding-left: 5mm; position: relative; }
+  .what::before { content: ""; position: absolute; left: -2.1pt; top: 1.6mm; width: 3.5pt; height: 3.5pt; border-radius: 50%; background: var(--accent); }
+  .title { font-size: 10.2pt; font-weight: 650; color: var(--ink); font-weight: 600; }
+  .org { font-size: 8.6pt; color: var(--muted); margin-top: 0.3mm; }
+  .org b { color: var(--body); font-weight: 600; }
+  ul { list-style: none; margin-top: 1.3mm; }
+  li { position: relative; padding-left: 3.6mm; margin-top: 0.55mm; }
+  li::before { content: ""; position: absolute; left: 0.4mm; top: 2.05mm; width: 3pt; height: 0.9pt; background: #94a3b8; }
+  li b { color: var(--ink); font-weight: 600; }
+
+  /* Skills */
+  .skills { display: grid; grid-template-columns: 32mm 1fr; gap: 1.3mm 4mm; }
+  .skills dt { font-size: 8.1pt; font-weight: 600; color: var(--ink); padding-top: 0.8mm; }
+  .skills dd { display: flex; flex-wrap: wrap; gap: 1.4mm; }
+  .chip { font-size: 7.6pt; padding: 0.5mm 2.1mm; border-radius: 1.2mm; background: #f1f5f9; color: #1e293b; border: 0.6pt solid #e2e8f0; }
+  .chip.k { background: var(--accent-soft); color: #1e3a8a; border-color: #dbe5ff; font-weight: 600; }
+
+  /* Projects */
+  .projects { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2.6mm; }
+  .proj { border: 0.75pt solid var(--line); border-radius: 2.2mm; padding: 2.6mm 3mm; display:flex; flex-direction:column; break-inside: avoid; }
+  .proj-h { display: flex; flex-direction: column; gap: 0.2mm; }
+  .proj-h b { font-size: 9.4pt; color: var(--ink); font-weight: 600; }
+  .proj-h a { font-size: 7.4pt; color: var(--accent); text-decoration: none; white-space: nowrap; }
+  .proj p { margin-top: 0.6mm; font-size: 7.8pt; line-height: 1.42; flex:1; }
+  .stack { margin-top: 1.2mm; font-size: 7.3pt; color: var(--muted); letter-spacing: 0.1pt; }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 9mm; }
+  .edu { margin-bottom: 2mm; break-inside: avoid; }
+  .edu .title { font-size: 9.4pt; }
+  .edu .org { font-size: 8.2pt; }
+
+  .lab { font-size: 8.4pt; line-height: 1.6; }
+  .lab b { color: var(--ink); font-weight: 600; }
+
+  footer {
+    position: absolute; left: 15mm; right: 15mm; bottom: 7mm;
+    display: flex; justify-content: space-between;
+    font-size: 7pt; color: #94a3b8; border-top: 0.75pt solid var(--line); padding-top: 2mm;
+  }
+  footer a { color: inherit; text-decoration: none; }
+
+  .p2 main { padding-top: 12mm; }
+  .h2-note { font-size: 7pt; font-weight: 500; letter-spacing: 0.3pt; text-transform: none; color: var(--muted); }
+  .apps { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4mm 7mm; }
+  .app { font-size: 8.1pt; line-height: 1.4; padding-left: 3.6mm; position: relative; break-inside: avoid; }
+  .app::before { content: ""; position: absolute; left: 0.4mm; top: 1.45mm; width: 3pt; height: 3pt; border-radius: 50%; background: var(--accent); }
+  .app b { color: var(--ink); font-weight: 600; margin-right: 1.4mm; }
+</style>
+</head>
+<body>
+
+
+  <header>
+    <div class="h-top">
+      <div>
+        <h1>Harman Sharma</h1>
+        <div class="role"><b>Full Stack Web Developer</b> &nbsp;·&nbsp; PHP · WordPress · Laravel · Shopify · React · AI</div>
+      </div>
+      <div class="badge">
+        <div class="stars">★★★★★</div>
+        <div><strong>5.0</strong> on Google</div>
+        <div>11 client reviews</div>
+      </div>
+    </div>
+    <div class="contact">
+      <span><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+918629061873">+91 86290 61873</a></span>
+      <span><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><a href="mailto:harmansharma2110@gmail.com">harmansharma2110@gmail.com</a></span>
+      <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><a href="https://harmansharma.in">harmansharma.in</a></span>
+      <span><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg><a href="https://www.linkedin.com/in/harman-sharma-334304222/">linkedin.com/in/harman-sharma-334304222</a></span>
+      <span><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.4 6.4-1.5 6.4-7A5.4 5.4 0 0 0 20 4.8 5 5 0 0 0 19.9 1S18.7.7 16 2.5a13.4 13.4 0 0 0-7 0C6.3.7 5.1 1 5.1 1A5 5 0 0 0 5 4.8a5.4 5.4 0 0 0-1.5 3.7c0 5.4 3.3 6.6 6.4 7a3.4 3.4 0 0 0-.9 2.6V22"/></svg><a href="https://github.com/hrmnshrmx">github.com/hrmnshrmx</a></span>
+      <span><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Mohali, Punjab, India</span>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Profile</h2>
+      <p class="summary">
+        Full Stack Web Developer with <b>4.5+ years</b> of professional experience building e-commerce stores,
+        web applications and API-driven backends with <b>PHP, WordPress / WooCommerce, Laravel, Shopify (Plus &amp; Hydrogen)</b> and <b>React</b>.
+        Strong in custom plugin and theme development, third-party integrations (payments, shipping, WhatsApp, Meta, HubSpot)
+        and performance-focused builds on <b>Cloudflare Pages, Workers &amp; D1</b>. Also ships AI features and Android apps, and currently <b>leads a team</b> of developers and designers.
+      </p>
+      <div class="stats">
+        <div class="stat"><div class="n">4.5<i>+</i></div><div class="l">Years of experience</div></div>
+        <div class="stat"><div class="n">80<i>+</i></div><div class="l">Projects delivered</div></div>
+        <div class="stat"><div class="n">25<i>+</i></div><div class="l">Live web tools &amp; apps</div></div>
+        <div class="stat"><div class="n">5.0<i>★</i></div><div class="l">Google rating · 11 reviews</div></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <div class="job">
+        <div class="when"><b>Mar 2026 – Present</b>Mohali<br><span class="current">Current</span></div>
+        <div class="what">
+          <div class="title">Senior Web Developer &amp; Team Lead</div>
+          <div class="org"><b>Perfect Web Services</b></div>
+          <ul>
+            <li><b>Lead a team of junior developers and designers</b> — planning and assigning tasks, reviewing code and guiding them through delivery.</li>
+            <li>Handle <b>client calls and requirement meetings</b>, turning business needs into technical scope, estimates and timelines.</li>
+            <li>Act as the <b>senior developer</b> on core builds across WordPress / WooCommerce, Shopify and Laravel, owning architecture and quality.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when"><b>Dec 2023 – Feb 2026</b>Phase 8, Mohali</div>
+        <div class="what">
+          <div class="title">Web Developer</div>
+          <div class="org"><b>Softerectors</b></div>
+          <ul>
+            <li>Developed and maintained applications on <b>WordPress, Shopify, Laravel, CodeIgniter and OpenCart</b>.</li>
+            <li>Customised WooCommerce end-to-end: cart &amp; checkout changes, custom fields, dynamic pricing, payment gateways and custom shipping methods.</li>
+            <li>Integrated the <b>Shiprocket API</b> for automated shipping and <b>Meta / WhatsApp APIs</b> for order updates using WordPress and core PHP.</li>
+            <li>Customised Shopify stores — product filtering, Kickflip product customiser, schema-based templates and HubSpot forms.</li>
+            <li>Built <b>Laravel REST APIs</b>, a multi-store OpenCart setup on one database, and features using DOMPDF, jsPDF, html2canvas, Konva and Google Sheets API.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when"><b>Jul 2022 – Nov 2023</b>Hoshiarpur, Punjab</div>
+        <div class="what">
+          <div class="title">Web Designer &amp; Developer</div>
+          <div class="org"><b>Triade Solutions</b></div>
+          <ul>
+            <li>Developed custom <b>WordPress plugins</b> and themes; extended WooCommerce with subscriptions and digital products.</li>
+            <li>Built a subscription-based plugin system where users pick packages and property listings enable/disable automatically by active plan.</li>
+            <li>Handled full site migrations — files, databases, domain transfers and server setup — and worked with Elementor, Divi, Avada, Beaver Builder and WPBakery.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when"><b>Jan 2022 – Jun 2022</b>Phase 8, Mohali</div>
+        <div class="what">
+          <div class="title">PHP / Web Developer Intern</div>
+          <div class="org"><b>Excellence Technology</b></div>
+          <ul>
+            <li>Built features with HTML, CSS, JavaScript and jQuery; customised WordPress themes via hooks, filters and shortcodes; wrote MySQL queries.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>Technical Skills</h2>
+      <dl class="skills">
+        <dt>Languages</dt>
+        <dd><span class="chip k">PHP</span><span class="chip k">JavaScript</span><span class="chip">TypeScript</span><span class="chip">SQL / MySQL</span><span class="chip">HTML5</span><span class="chip">CSS3</span></dd>
+        <dt>CMS &amp; E-commerce</dt>
+        <dd><span class="chip k">WordPress</span><span class="chip k">WooCommerce</span><span class="chip k">Shopify / Shopify Plus</span><span class="chip">Hydrogen</span><span class="chip">OpenCart</span><span class="chip">Elementor</span></dd>
+        <dt>Frameworks</dt>
+        <dd><span class="chip k">Laravel</span><span class="chip k">React</span><span class="chip">CodeIgniter</span><span class="chip">jQuery</span></dd>
+        <dt>Cloud &amp; Backend</dt>
+        <dd><span class="chip">REST APIs</span><span class="chip">Cloudflare Pages / Workers / D1</span><span class="chip">Supabase</span><span class="chip">Razorpay</span><span class="chip">Shiprocket</span><span class="chip">WhatsApp / Meta API</span><span class="chip">Recharge</span></dd>
+        <dt>AI</dt>
+        <dd><span class="chip k">LLM API integration</span><span class="chip">AI chatbots</span><span class="chip">Gemini · Workers AI · OpenAI</span><span class="chip">Automation</span></dd>
+        <dt>Tools &amp; Design</dt>
+        <dd><span class="chip">Git &amp; GitHub</span><span class="chip">Figma</span><span class="chip">Adobe XD</span><span class="chip">Responsive / mobile-first</span><span class="chip">Technical SEO</span><span class="chip">Core Web Vitals</span></dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Client Projects</h2>
+      <div class="projects">
+        <div class="proj">
+          <div class="proj-h"><b>Personally</b><a href="https://personallyhealth.com">personallyhealth.com ↗</a></div>
+          <p>Adaptive nutrition platform: personalised supplement formulas from health quizzes, wearable data and blood markers, rebuilt monthly via subscription.</p>
+          <div class="stack">Shopify Plus · Hydrogen · React · TypeScript · Supabase · Terra API · Recharge</div>
+        </div>
+        <div class="proj">
+          <div class="proj-h"><b>HarNavCrafts</b><a href="https://harnavcrafts.com">harnavcrafts.com ↗</a></div>
+          <p>Custom e-commerce for a handmade crochet brand — shop filters, cart drawer, coupons cached against D1 and secure checkout, no WooCommerce/Shopify.</p>
+          <div class="stack">Cloudflare Pages · Workers · D1 · Razorpay</div>
+        </div>
+        <div class="proj">
+          <div class="proj-h"><b>Lovecraftbyse</b><a href="https://lovecraftbyse.com">lovecraftbyse.com ↗</a></div>
+          <p>Personalised photo-frame store with a live in-browser design preview, automated shipping and WhatsApp order notifications.</p>
+          <div class="stack">WordPress · WooCommerce · html2canvas · Shiprocket · WhatsApp API</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Personal Projects <span class="h2-note">harmansharma.in/lab</span></h2>
+      <div class="projects">
+        <div class="proj">
+          <div class="proj-h"><b>PDFFix</b><a href="https://pdffix.harmansharma.in">pdffix.harmansharma.in ↗</a></div>
+          <p>In-browser PDF editor that edits existing text while keeping the original fonts. No uploads.</p>
+          <div class="stack">JavaScript · PDF processing · Client-side</div>
+        </div>
+        <div class="proj">
+          <div class="proj-h"><b>QRStudio</b><a href="https://qrstudio.harmansharma.in">qrstudio.harmansharma.in ↗</a></div>
+          <p>QR studio for URLs, Wi-Fi, contacts and payments — logos, bulk generation and a scanner.</p>
+          <div class="stack">JavaScript · Canvas · Bulk export</div>
+        </div>
+        <div class="proj">
+          <div class="proj-h"><b>ScreenRec</b><a href="https://screenrec.harmansharma.in">screenrec.harmansharma.in ↗</a></div>
+          <p>Screen recorder with mic audio and webcam overlay; records and saves locally.</p>
+          <div class="stack">React · MediaRecorder API · Cloudflare</div>
+        </div>
+        <div class="proj">
+          <div class="proj-h"><b>ImgFlow</b><a href="https://img.harmansharma.in">img.harmansharma.in ↗</a></div>
+          <p>Convert, compress, resize, crop and merge images to PDF — fully in-browser.</p>
+          <div class="stack">WebAssembly · JavaScript · Cloudflare</div>
+        </div>
+        <div class="proj">
+          <div class="proj-h"><b>PasswordGen</b><a href="https://passgen.harmansharma.in">passgen.harmansharma.in ↗</a></div>
+          <p>Strong passwords, PINs and passphrases with a strength checker; nothing stored or sent.</p>
+          <div class="stack">Web Crypto API · Cloudflare</div>
+        </div>
+        <div class="proj">
+          <div class="proj-h"><b>DropKey</b><a href="https://dropkey.harmansharma.in">dropkey.harmansharma.in ↗</a></div>
+          <p>End-to-end encrypted links for secrets that self-destruct after viewing.</p>
+          <div class="stack">Encryption · Cloudflare Workers</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Mobile Apps <span class="h2-note">Android · 10 apps</span></h2>
+      <div class="apps">
+        <div class="app"><b>Pingly</b><span>Encrypted peer-to-peer walkie-talkie — voice, chat and voice notes, no server storing chats.</span></div>
+        <div class="app"><b>Musik</b><span>Music streaming with playlists, lyrics, queue and background playback.</span></div>
+        <div class="app"><b>HarmanFlix</b><span>Movie &amp; series streaming with Google Sign-In and cloud-synced watch history.</span></div>
+        <div class="app"><b>MovieWatch</b><span>Movie discovery with watchlists, ratings, trailers and region-aware streaming info.</span></div>
+        <div class="app"><b>ClipVault</b><span>Clipboard history manager with search and Supabase cloud sync.</span></div>
+        <div class="app"><b>Harman Expense</b><span>Expense tracker with Google Sign-In and monthly spending comparisons.</span></div>
+      </div>
+    </section>
+
+    <section class="two">
+      <div>
+        <h2>Education</h2>
+        <div class="edu">
+          <div class="title">Bachelor of Computer Applications (BCA)</div>
+          <div class="org">Govt. PG College Una · HPU · 2018 – 2021</div>
+        </div>
+        <div class="edu">
+          <div class="title">Senior Secondary (PCM) — 87%</div>
+          <div class="org">Govt. Sr. Sec. School Dulehar, Una (HP) · 2018</div>
+        </div>
+      </div>
+      <div>
+        <h2>Languages</h2>
+        <div class="edu">
+          <div class="title">English</div><div class="org">Professional working proficiency</div>
+        </div>
+        <div class="edu">
+          <div class="title">Hindi · Punjabi</div><div class="org">Native / fluent</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
