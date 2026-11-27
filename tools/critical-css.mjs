@@ -36,6 +36,7 @@ const PAGES = [
   'blog/ai-features-that-bring-enquiries/index.html',
   'blog/how-to-hire-web-developer-india/index.html',
   'blog/local-seo-for-small-business-india/index.html',
+  'blog/how-to-get-google-reviews-india/index.html',
   'blog/what-you-get-in-12000-website/index.html',
   'blog/website-redesign-vs-fix/index.html',
   'blog/slow-woocommerce-store-fix-cost/index.html',
