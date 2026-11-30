@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Sat, 28 Nov 2026 12:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:00:00 +0530</lastBuildDate>
+    <item>
+       <title>Freelance Web Developer vs Agency in India: Which Should You Hire?</title>
+       <link>https://harmansharma.in/blog/freelance-web-developer-vs-agency-india/</link>
+       <guid isPermaLink="true">https://harmansharma.in/blog/freelance-web-developer-vs-agency-india/</guid>
+       <pubDate>Sun, 29 Nov 2026 12:00:00 +0530</pubDate>
+       <dc:creator>Harman Sharma</dc:creator>
+       <description>Freelance web developer vs agency in India: which fits your budget, timeline and growth plans? Real costs, risks and questions to ask before you hire.</description>
+     </item>
     <item>
        <title>How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough</title>
        <link>https://harmansharma.in/blog/how-to-hire-senior-web-developer-india/</link>
