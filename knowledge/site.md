@@ -675,15 +675,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
+Guide What I Check Before Launching a Website: A Senior Developer’s Pre-Launch Checklist Nov 30, 2026 · 6 min read
 Guide Freelance Web Developer vs Agency in India: Which Should You Hire? Nov 29, 2026 · 6 min read
 Guide How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough Nov 28, 2026 · 6 min read
 Guide How to Get More Google Reviews for a Small Business in India (Without Buying Them) Nov 27, 2026 · 8 min read
 Guide Local SEO for Small Businesses in India: What Google Needs From Your Website Nov 26, 2026 · 7 min read
-Guide How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch Nov 25, 2026 · 8 min read
 View all articles
 
 ##### Topics
@@ -762,7 +762,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -852,7 +852,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -935,7 +935,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -1007,7 +1007,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -1105,11 +1105,11 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
-Guide What You Actually Get in a ₹12,000 Website (and What I Charge Extra For) Nov 24, 2026 · 7 min read
+Guide How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch Nov 25, 2026 · 8 min read
 View all articles
 
 ##### Topics
@@ -1191,7 +1191,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -1268,7 +1268,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -1388,7 +1388,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -1492,7 +1492,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -1632,7 +1632,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -1653,6 +1653,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Nov 30, 2026
+6 min read
+
+##### What I Check Before Launching a Website: A Senior Developer’s Pre-Launch Checklist
+The checks I run before a site goes live: forms, phones, speed, accessibility, security, redirects and handover.
+Read More
 Guide
 Nov 29, 2026
 6 min read
@@ -1923,7 +1930,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -1987,7 +1994,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -2097,7 +2104,97 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide23
+Guide24
+Case Study6
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: What I Check Before Launching a Website: A Senior Developer’s Pre-Launch Checklist (https://harmansharma.in/blog/pre-launch-website-checklist/)
+
+### What I Check Before Launching a Website: A Senior Developer’s Pre-Launch Checklist
+Home Blog
+Guide By Harman Sharma Nov 30, 2026 6 min read
+A website launch is not finished when the files are uploaded. I have seen good builds go live with a form that never sends, a phone layout that hides the contact button, or analytics that count nobody. A pre-launch website checklist is not glamorous, but it is the difference between a site that works and a site that looks finished. This guide is for founders and small business owners in India who are about to go live and want to know what a senior developer actually checks.
+I am Harman Sharma, a Senior Web Developer & Team Lead. I build and hand over sites for clients in Mohali and beyond. Before every launch I run the same short pass: content, forms, phones, speed, accessibility, security, redirects and ownership. It takes a few hours on a small site and saves weeks of awkward emails afterwards.
+If I had 60 seconds: Open the site on your own phone, submit every form, check that emails arrive, confirm the domain and hosting are in your name, and make sure analytics and backups are running. If those five pass, the launch is usually safe.
+
+###### What my pre-launch website checklist covers
+I keep the checklist boring on purpose. Each item has a yes or no answer, so there is no arguing about whether it is done.
+Content. Every page says what the business does, where it works and how to contact it.
+Forms and buying paths. They work with real data, not just a test on my laptop.
+Real phones. The layout, text and tap targets are readable in the hand.
+Speed. The first screen loads fast on a normal mobile connection.
+Accessibility and security. The basics are in place before anyone is asked to trust the site.
+Redirects, analytics and handover. Old links still work, visits are counted, and the owner has the keys.
+Most launch problems are not clever. They are the small things nobody assigned to a person. That is why I wrote this down.
+
+###### Read the words on every page
+Before touching code, I read the site like a customer. I check the phone number, address, opening hours and service area. I look for placeholder text, old prices and a missing privacy or refund page if the site takes money. I click every internal link and open every PDF.
+The first line on the home page should say what you do and where you do it. If a visitor has to scroll to find that, no amount of design will save the enquiry. I cover the same mistakes in my website mistakes that lose customers guide.
+
+###### Submit every form and follow the money
+A form that shows a green tick but sends nothing is worse than no form. I submit each form with a real email and phone number, then check the inbox, spam folder and any WhatsApp or CRM route. I test the autoresponder too, because a customer should get confirmation even when the owner is busy.
+On a store I place a test order, check the payment confirmation, the courier update and the cancellation rule. If the site uses a serverless form, I confirm the database entry as well. I wrote about that setup in how I built my contact form without a backend.
+
+###### Use a real phone, not a resized browser
+A browser window shrunk to phone width hides real problems. I open the site on an actual phone and try to do one useful thing: call, message, buy or book. Text must be readable without pinching. Buttons need space around them. Nothing should scroll sideways.
+I also check the images. Large photos are the usual reason a page feels slow on mobile. They should be resized, converted to WebP and loaded only when needed. This is where Core Web Vitals come in: I aim for LCP under 2.5 seconds, INP under 200 ms and CLS under 0.1.
+
+###### Measure speed, then protect it
+I measure before and after launch so there is a number to compare. A site that feels fine on office Wi-Fi can be slow on a phone at a shop. I remove unused scripts, keep third-party widgets to a minimum and delay anything that does not need to load with the first screen.
+I have written about the usual causes in why WordPress websites are slow. The same rule applies everywhere: add one heavy widget and you can lose the speed you just paid for. A launch check is not a one-time favour; it is a baseline.
+
+###### Check accessibility and security basics
+Accessibility is not a special feature. I check that text has decent contrast, images have useful alt text, and a keyboard can reach the menu, forms and buttons. The W3C WCAG guidance is the reference I use, and the basic checks take minutes.
+On security I confirm HTTPS is active, plugins and packages are updated, default passwords are gone, and backups are running somewhere I can reach. I look at the OWASP Top 10 for the common risks. None of this is exciting, but a hacked site costs far more than a careful morning.
+
+###### Sort redirects, search and analytics
+If the site replaced an older one, I check that old URLs redirect to the right new pages. A 404 on a page that used to rank is a quiet way to lose traffic. I check page titles and descriptions, the sitemap, the favicon and the robots file. My local SEO guide covers the wider picture.
+Then I make sure analytics and Search Console see the site. I run a test visit and confirm it appears in the report. If tracking is broken at launch, nobody notices for a month, and by then the data is gone.
+
+###### Finish with ownership and the first 30 days
+The last part of my pre-launch website checklist is the boring paperwork. The client gets the repository or files, the domain and hosting logins in their own name, admin access, backup access and a short note on how to edit common things. If they stop paying me, the site still belongs to them.
+I also agree what happens in the first 30 days: who reports a bug, how quickly I reply, and what counts as a change versus a fix. That conversation is easier before launch than after it. It sits alongside the handover advice in my freelance developer vs agency guide.
+
+###### Frequently asked questions
+
+###### How long does a pre-launch check take?
+On a small five-page site, about two to four hours if the content is ready. A store or a site with logins and integrations takes longer because there are more paths to test. The time is small compared with fixing a broken form after launch.
+
+###### What is the problem you catch most often?
+Forms that do not deliver. The message looks sent, but the email lands in spam or never leaves the server. The second most common is a phone layout that looks fine in a screenshot but is awkward to use with a thumb.
+
+###### Can I do this myself without a developer?
+Yes for the content, links, phone test and form submission. Speed, redirects, security settings and backups are easier with someone who has done them before. Even doing half of this list will catch most launch surprises.
+
+###### What should I do if something breaks after launch?
+Note what you did, take a screenshot and tell the person who built the site. Do not delete plugins or change code at random. If you have a staging copy, compare the two so the cause is easier to find.
+
+###### Do the boring checks
+A pre-launch website checklist is not a exam of skill. It is a habit. Read the pages, send the forms, use a real phone, measure speed, check the basics, and make sure the owner has the keys. Do that and launch day becomes a normal day.
+If you want a second pair of eyes, send your site through my free website check. I will tell you what I would fix before you go live. You can also contact me with your launch date and I will give you a plain answer.
+Sources: web.dev, "Core Web Vitals"; W3C, "Web Content Accessibility Guidelines (WCAG)"; OWASP, "OWASP Top 10" (all accessed 30 Nov 2026).
+
+###### Tags:
+Pre-Launch Website Launch Senior Developer Checklist
+
+###### Harman Sharma
+Previous
+
+###### Freelance Web Developer vs Agency in India: Which Should You Hire?
+Next
+
+###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
+
+##### Categories
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -2157,7 +2254,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -2232,7 +2329,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -2315,7 +2412,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -2383,7 +2480,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -2463,7 +2560,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -2538,7 +2635,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -2681,7 +2778,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -2790,7 +2887,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -2844,7 +2941,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -2917,7 +3014,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -3000,7 +3097,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -3063,7 +3160,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -3130,7 +3227,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -3211,7 +3308,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles
@@ -3290,7 +3387,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide23
+Guide24
 Case Study6
 
 ##### Latest articles

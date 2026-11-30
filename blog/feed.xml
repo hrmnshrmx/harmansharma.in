@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 +0530</lastBuildDate>
+    <item>
+       <title>What I Check Before Launching a Website: A Senior Developer’s Pre-Launch Checklist</title>
+       <link>https://harmansharma.in/blog/pre-launch-website-checklist/</link>
+       <guid isPermaLink="true">https://harmansharma.in/blog/pre-launch-website-checklist/</guid>
+       <pubDate>Mon, 30 Nov 2026 12:00:00 +0530</pubDate>
+       <dc:creator>Harman Sharma</dc:creator>
+       <description>Pre-launch website checklist from a senior developer: test forms, mobile, speed, accessibility, security, redirects and analytics before go-live.</description>
+     </item>
     <item>
        <title>Freelance Web Developer vs Agency in India: Which Should You Hire?</title>
        <link>https://harmansharma.in/blog/freelance-web-developer-vs-agency-india/</link>

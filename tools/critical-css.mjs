@@ -39,6 +39,7 @@ const PAGES = [
   'blog/how-to-get-google-reviews-india/index.html',
   'blog/how-to-hire-senior-web-developer-india/index.html',
   'blog/freelance-web-developer-vs-agency-india/index.html',
+  'blog/pre-launch-website-checklist/index.html',
   'blog/what-you-get-in-12000-website/index.html',
   'blog/website-redesign-vs-fix/index.html',
   'blog/slow-woocommerce-store-fix-cost/index.html',
