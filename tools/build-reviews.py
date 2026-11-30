@@ -128,8 +128,10 @@ def stars(rating):
 def badge(extra_class=""):
     # Native WOW fade so the badge reveals like every other element on the site.
     cls = "hsrv-badge wow fadeInUp" + (" " + extra_class if extra_class else "")
-    label = "%s out of 5 on Google, based on %s reviews" % (
-        esc(meta["rating"]), esc(meta["reviewCount"]))
+    # Starts with the visible text ("5.0 on Google (11 reviews)") so voice-control
+    # users can say what they see (WCAG 2.5.3 Label in Name).
+    label = "%s on Google (%s reviews), rated %s out of 5. Opens Google reviews" % (
+        esc(meta["rating"]), esc(meta["reviewCount"]), esc(meta["rating"]))
     return (
         '<a class="%s" data-wow-delay=".1s" href="%s" target="_blank" '
         'rel="noopener noreferrer" aria-label="%s">'
