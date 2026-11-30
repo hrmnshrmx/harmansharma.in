@@ -1,4 +1,14 @@
+# harmansharma.in - official website of Harman Sharma, full stack web developer in Mohali, Punjab, India.
+# All public pages are open to search engines and AI search crawlers.
+# The paths below are API endpoints and internal build/notes folders, not pages
+# (most already answer 404). robots.txt is not access control.
+
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /includes/
+Disallow: /tools/
+Disallow: /knowledge/
+Disallow: /docs/
 
 Sitemap: https://harmansharma.in/sitemap.xml

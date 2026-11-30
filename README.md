@@ -20,6 +20,17 @@ A modern, fast, and SEO-friendly personal portfolio website showcasing my work, 
 - Optimized images
 - Social meta tags
 - Sitemap & Robots.txt
+- Local service page for Mohali, Chandigarh and the Tricity (`/web-developer-mohali/`)
+- One connected JSON-LD entity graph: `https://harmansharma.in/#person` (Person),
+  `#website` (WebSite) and `#service` (ProfessionalService) are defined on the homepage
+  and referenced by `@id` everywhere else
+- Blog articles use H2 for sections and H3 for sub-questions (sized like the old h4/h5
+  in `css/blog-sidebar.css`); keep that pattern in new posts
+- `llms.txt` with key facts and a page guide for AI search tools
+
+New public page? Add it to `sitemap.xml` (keep the main pages above the blog posts:
+the chat assistant reads only the first 40 URLs), to `PAGES` in `tools/critical-css.mjs`,
+and to `llms.txt`.
 
 ---
 
@@ -133,8 +144,8 @@ along with your JSON change. All reviews in the JSON are displayed in the sectio
 (3 cards per row). The rating, review count and "view all" link come from `meta`
 in the same file.
 
-The full reviews section appears only on the **home, About, Services, FAQ and
-Contact** pages. All other pages (blog listing, Apps, Creations, Lab, free website
+The full reviews section appears only on the **home, About, Services, FAQ,
+Contact and Web Developer in Mohali** pages. All other pages (blog listing, Apps, Creations, Lab, free website
 check, privacy policy, terms) show just the small Google rating badge, not the
 review cards. **Single blog post pages show no reviews and no rating badge.**
 Search engines and AI tools read the reviews from the homepage's JSON-LD, so the

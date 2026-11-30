@@ -473,3 +473,16 @@ body.light-mode .hs-post-details__container .single-post__navigation .hs-navigat
 	.hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner .navigation-post_img { flex-basis: 104px; max-width: 104px; }
 	.hs-post-details__container .single-post__navigation .hs-navigation_post .hs-navigation-post_inner .hs-content .post_pagination_title .title { font-size: 15px; }
 }
+
+/* Article section headings are h2 (sections) and h3 (sub-questions) so the page
+   outline runs H1 > H2 > H3. They keep the size the old h4/h5 headings had. */
+.hs-single__post .hs-post__content h2 { font-size: var(--hs-fz-h4); }
+.hs-single__post .hs-post__content h3 { font-size: var(--hs-fz-h5); }
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+	.hs-single__post .hs-post__content h2 { font-size: 22px; }
+	.hs-single__post .hs-post__content h3 { font-size: 20px; }
+}
+@media only screen and (max-width: 767px) {
+	.hs-single__post .hs-post__content h2 { font-size: 20px; }
+	.hs-single__post .hs-post__content h3 { font-size: 18px; }
+}
