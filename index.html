@@ -83,9 +83,12 @@
 	<link rel="preload" href="/fonts/google/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 	<link rel="preload" href="/fonts/google/russoone-latin.woff2" as="font" type="font/woff2" crossorigin>
 	<style id="hero-h1">.hero-h1{margin:0;font:inherit;color:inherit;letter-spacing:inherit}span:where(.hero-h1>.hero-title){display:block;margin:0 0 15px;font-family:var(--hs-ff-heading);font-weight:var(--hs-fw-bold);line-height:1.2}</style>
-	<style id="home-footer-contrast">
-		body[data-page="home"] .hs-footer-area .copy-text p,
-		body[data-page="home"] .hs-footer-area .copy-text p > a { color: #c9b2ff; }
+	<style id="home-faq-links">
+		/* Links inside homepage FAQ answers: same look as on the FAQ page. */
+		.hs-faq-body a { color: #c3a6ff; text-decoration: underline; text-decoration-color: rgba(195, 166, 255, .4); text-underline-offset: 3px; }
+		.hs-faq-body a:hover { color: #fff; }
+		.light-mode .hs-faq-body a { color: #6b35e0; text-decoration-color: rgba(107, 53, 224, .35); }
+		.light-mode .hs-faq-body a:hover { color: #4a1fb8; }
 	</style>
 	<style id="site-fonts">
 /* cyrillic */ @font-face {font-family:'Russo One';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/google/russoone-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
@@ -2489,6 +2492,9 @@ body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--h
   <svg class="hs-chat-fab__close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
 </button>
 <style>
+/* Footer copyright text: lighter purple for readable contrast on the dark footer (both themes). */
+.hs-footer-area .copy-text p,.hs-footer-area .copy-text p>a{color:#c9b2ff}
+.hs-footer-area .copy-text p>a:hover{color:#fff}
 .hs-chat-fab{position:fixed;right:24px;bottom:24px;z-index:9990;width:58px;height:58px;border:0;border-radius:50%;display:grid;place-items:center;color:#fff;cursor:pointer;background:linear-gradient(135deg,#8750f7,#6334d6);box-shadow:0 6px 18px rgba(0,0,0,.35),0 2px 10px rgba(135,80,247,.4),0 0 0 1px rgba(255,255,255,.1) inset;transition:transform .2s ease,box-shadow .2s ease;-webkit-tap-highlight-color:transparent}
 .hs-chat-fab:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.4),0 4px 16px rgba(135,80,247,.5)}
 .hs-chat-fab:focus-visible{outline:3px solid #c7bfff;outline-offset:3px}
