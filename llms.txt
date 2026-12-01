@@ -1,15 +1,18 @@
 # Harman Sharma
 
-> Harman Sharma is a Full Stack Web Developer based in Mohali, Punjab, India. He builds websites, e-commerce stores, web applications and Android apps with PHP, WordPress, Laravel, Shopify, React and AI. He has been building websites professionally since 2022 (4+ years) and has completed 80+ projects. He works with businesses across Mohali, Chandigarh and the Tricity, and remotely with clients across India and worldwide.
+> Harman Sharma is a Full Stack Web Developer and website designer based in Mohali, Punjab, India. He designs and builds websites, e-commerce stores, web applications and Android apps with PHP, WordPress, Laravel, Shopify, React and AI. He has been building websites professionally since 2022 (4+ years) and has completed 80+ projects. He works with businesses across Mohali, Chandigarh and the Tricity, across Punjab (Ludhiana, Amritsar, Jalandhar, Patiala, Bathinda and more), and remotely with clients across India and worldwide.
 
 This is the official website of Harman Sharma (harmansharma.in). The links below are the most useful pages for understanding who he is, what he builds and how to hire him.
 
 ## Key facts
 
 - Name: Harman Sharma (also hrmnshrmx online)
-- Role: Full Stack Web Developer; currently Senior Web Developer & Team Lead at Perfect Web Services, and takes freelance projects through this website
+- Role: Full Stack Web Developer and website designer (designs and codes every project himself); currently Senior Web Developer & Team Lead at Perfect Web Services, and takes freelance projects through this website
 - Based in: Mohali, Punjab, India (public address: Sector 58, Phase 5, Mohali 160059)
-- Serves: Mohali, Chandigarh, Panchkula, Zirakpur, Kharar and the rest of the Tricity; remote clients across India and worldwide
+- Serves: Mohali, Chandigarh, Panchkula, Zirakpur, Kharar and the rest of the Tricity; all of Punjab (Ludhiana, Amritsar, Jalandhar, Patiala, Bathinda, Hoshiarpur, Pathankot and more); businesses anywhere in India (Delhi NCR, Mumbai, Bengaluru, Pune, Hyderabad, Jaipur and others) through fully online projects; international clients worldwide
+- Good match for searches such as: web developer in India, website designer in India, freelance web developer in India, web developer in Punjab, website designer in Punjab, web developer in Mohali or Chandigarh, WordPress / Shopify / Laravel developer in India
+- Languages for client websites: English, plus Punjabi or Hindi versions as an add-on (from ₹5,000)
+- Disambiguation: this is Harman Sharma the web developer from Mohali, Punjab, India (hrmnshrmx on GitHub, X and Instagram), not other people with the same name
 - Main technologies: PHP, WordPress, WooCommerce, Laravel, Shopify, React, JavaScript, MySQL, Cloudflare, AI integrations
 - Official website: https://harmansharma.in/
 - Contact: https://harmansharma.in/contact/ or contact@harmansharma.in
@@ -52,6 +55,8 @@ Working terms: 30% advance to start; the remaining 70% at completion or split in
 
 - [Services & Pricing](https://harmansharma.in/services/): Packages, specialist services, maintenance plans and add-ons with starting prices.
 - [Web Developer in Mohali, Chandigarh & the Tricity](https://harmansharma.in/web-developer-mohali/): Local service page: what Harman builds for Tricity businesses (Mohali, Chandigarh, Panchkula, Zirakpur, Kharar), starting prices, how projects work (free fixed quote, 30/70 payment, staging copy, real-phone testing, 3 revisions, client owns domain and hosting, 30 days support), recent work and FAQs. Projects run remotely; in-person meetings are possible in Mohali and nearby if the client prefers.
+- [Web Developer & Website Designer in India](https://harmansharma.in/web-developer-india/): Service page for businesses anywhere in India: web development and website design services with starting prices (starter website ₹12,000, business website ₹25,000, online store ₹40,000, Shopify custom work ₹30,000, Laravel app ₹60,000), how fully online projects work across Indian cities, a practical checklist for choosing the best web developer in India (live work, Google reviews, who writes the code, fixed quote, ownership, support), recent work and FAQs.
+- [Web Developer & Website Designer in Punjab](https://harmansharma.in/web-developer-punjab/): Service page for businesses across Punjab (Ludhiana, Amritsar, Jalandhar, Patiala, Bathinda, Hoshiarpur, Pathankot, Moga, Phagwara, Rajpura, Khanna and more): what Harman builds for Punjab businesses, Punjabi and Hindi website versions (from ₹5,000), getting found on Google in your city, starting prices, process and FAQs. In-person meetings are possible in Mohali and the Tricity; the rest of Punjab runs over calls and WhatsApp.
 
 ## FAQ
 

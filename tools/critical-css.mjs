@@ -52,6 +52,7 @@ const PAGES = [
   'creations/index.html', 'faq/index.html', 'lab/index.html', 'lab/2/index.html', 'lab/3/index.html',
   'privacy-policy/index.html', 'free-website-check/index.html', 'services/index.html', 'terms-conditions/index.html',
   'web-developer-mohali/index.html',
+  'web-developer-punjab/index.html', 'web-developer-india/index.html',
 ];
 const VIEWPORTS = [[360, 740], [390, 844], [412, 915], [768, 1024], [1024, 768], [1366, 768], [1536, 864], [1920, 1080]];
 // Icon font CSS keeps loading in the background as before (icons fill in when it arrives).

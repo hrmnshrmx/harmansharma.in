@@ -36,6 +36,8 @@ SECTION_PAGES = {
     "faq/index.html",
     "contact/index.html",
     "web-developer-mohali/index.html",  # local service page
+    "web-developer-punjab/index.html",  # local service page
+    "web-developer-india/index.html",   # India service page
 }
 
 

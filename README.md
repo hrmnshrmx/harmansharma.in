@@ -21,6 +21,8 @@ A modern, fast, and SEO-friendly personal portfolio website showcasing my work, 
 - Social meta tags
 - Sitemap & Robots.txt
 - Local service page for Mohali, Chandigarh and the Tricity (`/web-developer-mohali/`)
+- Service pages for Punjab (`/web-developer-punjab/`) and the whole of India (`/web-developer-india/`),
+  targeting searches like "web developer in India", "website designer in Punjab"
 - One connected JSON-LD entity graph: `https://harmansharma.in/#person` (Person),
   `#website` (WebSite) and `#service` (ProfessionalService) are defined on the homepage
   and referenced by `@id` everywhere else
@@ -145,7 +147,7 @@ along with your JSON change. All reviews in the JSON are displayed in the sectio
 in the same file.
 
 The full reviews section appears only on the **home, About, Services, FAQ,
-Contact and Web Developer in Mohali** pages. All other pages (blog listing, Apps, Creations, Lab, free website
+Contact and Web Developer in Mohali / Punjab / India** pages. All other pages (blog listing, Apps, Creations, Lab, free website
 check, privacy policy, terms) show just the small Google rating badge, not the
 review cards. **Single blog post pages show no reviews and no rating badge.**
 Search engines and AI tools read the reviews from the homepage's JSON-LD, so the
