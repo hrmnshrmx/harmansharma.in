@@ -158,7 +158,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 	  "description":"My static portfolio had no backend, no database, and no PHP -- so how did the contact form actually send emails? Here's how I pulled it off with Cloudflare Workers and D1.",
 	  "image":"https://harmansharma.in/images/contact-form.webp",
 	  "datePublished":"2026-08-04",
-	  "dateModified":"2026-08-04",
+	  "dateModified":"2026-12-01",
 	  "author":{
 		"@type":"Person",
 		"@id":"https://harmansharma.in/#person",
@@ -406,14 +406,14 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
                         <div class="hs-post__content">
 
                            <div class="hs-post__content">
-                              <p>My portfolio is a completely static site. No database, no login system, no dynamic anything  -  just HTML, CSS, and JS doing their job quietly. Everything about it worked exactly the way I wanted. Except one tiny, extremely obvious thing: the <a href="/contact/">contact form</a>.</p>
+                              <p>When I <a href="/blog/why-i-built-harmansharma-in/">rebuilt my portfolio as a static site</a>, the pages were plain HTML, CSS and JavaScript with no login system or database. Everything about it worked exactly the way I wanted. Except one tiny, extremely obvious thing: the <a href="/contact/">contact form</a>.</p>
 
                               <p>You know, the thing whose entire job is to let a human being send me a message. Turns out that's the one feature a static site can't just... do. HTML can build you a beautiful form. It cannot, under any circumstances, send an email. It will just sit there, looking pretty, collecting nothing, going nowhere. A form with nowhere to submit to is basically a very polite piece of decoration.</p>
 
                               <h2>Why not just use PHP?</h2>
                               <p>The obvious old-school answer is "just throw a PHP script at it." And sure, that works. But my whole site had zero backend by design  -  no database, no login, no dynamic content anywhere. Bringing PHP back into the picture just to handle one form felt like buying a whole delivery truck because you need to send one letter. It also meant a PHP-capable host again, which is the exact thing I'd already escaped when I moved to Cloudflare in the first place (long story, that's a different post).</p>
 
-                              <p>Static sites deploy faster, load faster, and have a much smaller attack surface since there's genuinely nothing for anyone to hack  -  no server-side code running, no database to leak. I wasn't about to break all of that for a contact form.</p>
+                              <p>Static pages were easy to deploy and had fewer moving parts. I wanted the contact form to have its own endpoint so I could add submission handling without changing how the rest of the site was hosted.</p>
 
                               <h2>The actual problem</h2>
                               <p>So here's what I actually needed: something to accept whatever a visitor types, check that it's not garbage, make sure it's not a bot, and then get it into my inbox. Four small asks. Somehow still a whole afternoon of research.</p>

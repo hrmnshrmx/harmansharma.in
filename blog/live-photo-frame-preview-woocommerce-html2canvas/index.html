@@ -159,7 +159,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 	  "description":"How I built a live photo frame preview for a WooCommerce store with html2canvas, fixed slow phone photo uploads, and sent order updates on WhatsApp.",
 	  "image":"https://harmansharma.in/images/lovecraftbyse.webp",
 	  "datePublished":"2026-11-04",
-	  "dateModified":"2026-11-04",
+	  "dateModified":"2026-12-01",
 	  "author":{
 		"@type":"Person",
 		"@id":"https://harmansharma.in/#person",
@@ -458,7 +458,7 @@ html2canvas(document.querySelector('#frame-preview')).then(function (canvas) {
                               <h2>Then WhatsApp, because nobody reads order emails</h2>
                               <p>The other half of this store is what happens after someone orders. Order confirmation emails get ignored, land in Promotions, or never get opened at all. Customers here live on WhatsApp. So I connected the store straight to Meta's WhatsApp API - no third-party WhatsApp plugin, everything custom.</p>
 
-                              <p>When an order comes in, the customer gets a WhatsApp message with their order details right away. If they reply, an auto-reply picks it up, so nobody's message disappears into silence while the store owner is asleep or busy. Going direct with Meta's API means more setup at the start (for one, the messages you send first need templates that Meta approves before you can use them), but there's no middleman sitting between the store and its customers, and I get full control over what gets sent and when.</p>
+                              <p>When an order comes in, the customer gets a WhatsApp message with their order details right away. If they reply, an auto-reply picks it up, so nobody's message disappears into silence while the store owner is asleep or busy. I wrote separately about <a href="/blog/woocommerce-whatsapp-notifications/">how those WooCommerce WhatsApp updates work</a> and <a href="/blog/woocommerce-shiprocket-integration/">how orders get synced to Shiprocket</a>. Going direct with Meta's API means more setup at the start (for one, the messages you send first need templates that Meta approves before you can use them), but there's no middleman sitting between the store and its customers, and I get full control over what gets sent and when.</p>
 
                               <blockquote class="wp-block-quote">
                                  <p>The customer isn't buying a frame. They're buying their photo in a frame. On a store like this, the preview basically is the product page.</p>

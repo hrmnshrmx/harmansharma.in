@@ -158,7 +158,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 	  "description":"Learn why I created HarmanSharma.in, the technologies behind it, and the journey of building a fast, modern developer portfolio.",
 	  "image":"https://harmansharma.in/images/harmansharma-in.webp",
 	  "datePublished":"2026-08-02",
-	  "dateModified":"2026-08-02",
+	  "dateModified":"2026-12-01",
 	  "author":{
 		"@type":"Person",
 		"@id":"https://harmansharma.in/#person",
@@ -435,7 +435,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
                               <p>That's when I discovered InfinityFree could host my site for free. I was genuinely amazed  -  my first real find of a decent free hosting provider. I moved my files over, tweaked a few settings, and got it running. But the static site was noticeably slow even there, and worse, the API endpoint I was relying on straight up stopped working, because InfinityFree blocks outbound API requests on the free tier. Free, yes. But with limits I didn't love.</p>
 
                               <h2>And then, Cloudflare</h2>
-                              <p>So I went looking again, and found what I can only call the actual saviour of this whole story: Cloudflare. I started digging into it and realized it could host my site with no PHP involved  -  using Workers for backend logic, D1 for a database, and Workers again to tie it all together. On top of that, I could connect it directly to my GitHub repo.</p>
+                              <p>So I went looking again, and found what I can only call the actual saviour of this whole story: Cloudflare. I started digging into it and realized it could host my site with no PHP involved  -  using Workers for backend logic, D1 for a database, and Workers again to tie it all together. On top of that, I could connect it directly to my GitHub repo. The site still needed a way to handle enquiries, which led to my <a href="/blog/how-i-built-my-contact-form-without-a-backend/">serverless contact form</a>.</p>
 
                               <p>After a good bit of research, I figured out the right setup, stripped out every last PHP remnant from the codebase, and moved everything over. Honestly, it was a genuinely fun journey getting the site properly hosted on Cloudflare. And I'm still on it, still discovering more  -  turns out I can even set up a professional email through them, all under the free plan. The caching is excellent, and speed was the whole reason I picked Cloudflare in the first place. Whoever built this thing, hats off. Seriously.</p>
 
