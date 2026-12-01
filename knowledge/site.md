@@ -675,15 +675,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
+Guide Your Customers Are Asking AI Instead of Google - Is Your Website Ready? Dec 1, 2026 · 9 min read
 Guide What I Check Before Launching a Website: A Senior Developer’s Pre-Launch Checklist Nov 30, 2026 · 6 min read
 Guide Freelance Web Developer vs Agency in India: Which Should You Hire? Nov 29, 2026 · 6 min read
 Guide How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough Nov 28, 2026 · 6 min read
 Guide How to Get More Google Reviews for a Small Business in India (Without Buying Them) Nov 27, 2026 · 8 min read
-Guide Local SEO for Small Businesses in India: What Google Needs From Your Website Nov 26, 2026 · 7 min read
 View all articles
 
 ##### Topics
@@ -692,6 +692,161 @@ Available for projects
 
 ##### Need a website or online store?
 I build fast WordPress, WooCommerce and custom sites for businesses in India. Tell me what you need.
+Let's talk
+
+## Page: Your Customers Are Asking AI Instead of Google - Is Your Website Ready? (https://harmansharma.in/blog/ai-search-website-ready-india/)
+
+### Your Customers Are Asking AI Instead of Google - Is Your Website Ready?
+Home Blog
+Guide By Harman Sharma Dec 1, 2026 9 min read
+Last week a business owner in Chandigarh told me he had stopped typing “best web designer in Mohali” into Google. He opens ChatGPT, asks the question in one sentence, and calls the first business that looks real. He is not alone. That small habit change is already affecting how Indian businesses get found.
+AI search is when someone asks a question in ChatGPT, Google AI Overviews, Gemini, Perplexity or Copilot and gets a written answer instead of ten blue links. The answer is built from pages those systems trust. Your website still matters. It just has to be easy to find, easy to quote and easy to verify.
+I am Harman Sharma, a senior web developer and team lead in Mohali. I build and fix websites for Indian businesses. This is the plain version of what I check when someone asks me if their site is ready for AI search.
+If I had 60 seconds: Open your home page on a phone. Can a stranger tell what you do, where you work and how to contact you in the first screen? If not, fix that before you worry about AI. Then check your Google Business Profile, reviews, page speed and service pages. AI systems pull from the same signals.
+
+#### What AI search actually changes
+Google still sends most of the traffic. I am not telling you to abandon it. But AI answers change the first impression. A customer can get a summary, a shortlist and a reason to choose before they click anything.
+People ask AI in full sentences. They add a city, a budget, a problem and a timeline. They expect one clear answer. They do not want to compare ten tabs on a phone.
+AI answer engines also cite sources. Sometimes they link. Sometimes they mention a business by name. Either way, the system needs to understand who you are and what you sell. That work starts on your website, not in a magic AI file.
+What a customer types into Google
+What they ask an AI tool
+web developer in Mohali
+I need a WordPress site for my clinic in Mohali. Who can build it under ₹30,000?
+WooCommerce speed fix
+My WooCommerce store takes 8 seconds to load. What should I fix first?
+best SEO company in Chandigarh
+Which local SEO person actually replies and has recent reviews?
+That second column is the important one. The customer is not searching for a keyword. They are describing a situation. Your page has to answer the situation in words a person would use.
+
+#### Make your site easy to quote
+AI systems do not read your site like a human. They pull clear sentences, headings and facts. If your home page says “We provide innovative digital solutions”, there is nothing to quote. If it says “I build WordPress and WooCommerce websites for small businesses in Mohali, Chandigarh and across India”, the system has something to work with.
+These seven things should be easy to find on your site:
+Who you help. A shop, a clinic, a manufacturer, a founder or a team.
+What you do. The actual service, not a slogan.
+Where you work. Your city and the areas you serve remotely.
+What it costs. A starting price or a honest range.
+How the process works. The first call, the quote, the build and the handover.
+Proof. Reviews, live work and names you can check.
+How to contact you. Phone, email, form and WhatsApp if you use it.
+Those seven things are also what a human wants. That is the point. AI search does not need a separate website. It needs a clearer one.
+
+#### 1. Put the service and the place in plain words
+Your home page is the first page most AI systems and people see. The first screen should say what you do and where you do it. Not in a slogan. In a sentence.
+For example: “I build fast WordPress, WooCommerce and custom websites for businesses in Mohali, Chandigarh and across India.” That one line does more for AI search than a page of adjectives.
+Then use service pages. A page called web developer in Mohali can answer local questions. A page called web developer in India can cover remote work. The pages should not be copies of each other. They should answer different questions.
+Keep your name, address and phone number the same everywhere. AI systems and Google both use those details to connect your website, your Google Business Profile and your reviews. A different address on Justdial and your contact page creates doubt. Doubt is expensive.
+
+#### 2. Answer the questions people actually type
+AI answers are built from passages that answer a question. If your page never asks and answers the question, you are asking the system to guess.
+Each service page should include who it is for, what is included, a starting price or range, how long it takes, what you need from the client, and what happens after launch. Each blog post should answer one question well. A post called “website cost in India” should say what changes the price. A post called “local SEO for small business” should list the checks. Do not write ten posts that all say you are the best.
+A simple FAQ at the bottom helps too. Use the questions your customers ask on WhatsApp. Answer in 40 to 60 words. That is short enough to quote and long enough to be useful. My local SEO guide and Google reviews guide are built the same way. For pricing, website cost in India breaks down what moves the number.
+Google’s own guidance on AI features says the same thing in different words: helpful, people-first content is still the goal. There is no secret file that fixes thin pages (Google Search Central: AI features and your website).
+
+#### 3. Make your business easy to verify
+AI systems are careful about recommending a business they cannot verify. So are customers. A polished website with no address, no reviews and no name is a risk.
+Check these first:
+Google Business Profile. Correct name, category, address, hours, phone, website, photos and services.
+Reviews. Ask real customers, reply to them, and do not buy them.
+About page. Your name, role, experience, city and a real photo.
+Live work. Links to real sites you built, not only screenshots.
+Social profiles. Same business name and a link back to your site.
+Contact page. Phone, email, form and service area.
+Structured data helps. Use LocalBusiness, Person, Service and FAQPage markup where they fit. Do not stuff every schema type on every page. Make the markup match what a visitor can see. A fake rating in schema is worse than no schema.
+Google’s local ranking guidance is clear that complete, accurate business information and reviews matter (Google Business Profile Help: improve your local ranking). That is not an AI trick. It is the same trust work that helps you in normal search.
+
+#### 4. Check the technical basics
+AI crawlers need to reach the page. If your content only appears after a click, a login or a JavaScript error, it may not be seen. The same goes for pages blocked in robots.txt.
+The page loads on a phone in a few seconds.
+The main content is in HTML, not only in an image or video.
+Headings are in order.
+Images have useful alt text.
+The sitemap is current.
+Robots.txt does not block the main search crawler.
+No popup covers the content on mobile.
+Do not block every AI crawler by default. Some businesses do it for privacy. That is a valid choice, but it has a cost. If you want to appear in AI answers, the systems need permission to read your pages. OpenAI publishes its GPTBot rules (OpenAI: GPTBot). Ask your developer which crawler you are blocking and why.
+A fast, clean site also helps humans. That is not a coincidence. If you are adding a chatbot, read 5 AI features that actually bring enquiries before you buy one. A chat widget is not an AI search strategy.
+
+#### 5. Build trust outside your website
+AI answers often use sources beyond your site: Google Business Profile, review sites, directories, news, forums and social profiles. If those sources disagree, the system has a reason to skip you.
+Start with the basics: Google Business Profile, Bing Places, Justdial, your industry directory, LinkedIn and any local association. Use the same name, address and phone number. Link to your site. Add real photos. Do not create five profiles with different spellings.
+Then earn reviews. A business with 20 recent reviews is easier to recommend than one with two reviews from 2021. You do not need to chase hundreds. You need a steady habit.
+Off-page work is slow. It is also one of the few things your competitor cannot copy in a week. The local SEO checklist covers the profile details, and the review guide has the ask scripts.
+
+#### 6. Measure AI traffic without guessing
+AI referrals are still small for most Indian small businesses. Do not panic. Also do not pretend they do not exist.
+Open your analytics and look for referrals from chatgpt.com, perplexity.ai, gemini.google.com, copilot.microsoft.com and other AI tools. The list changes. A direct visit after an AI answer often shows as direct or organic, so the numbers are never perfect.
+Add one simple question to your enquiry form: “How did you find us?” Keep it optional. You will learn more from ten answers than from a dashboard full of assumptions.
+Track the quality of the enquiry, not just the count. A good AI answer can send one ready-to-buy customer. A bad one can send ten people who only wanted a free template.
+
+#### What I would fix first
+If you have one afternoon, do these in order:
+Rewrite the first screen of your home page with your service, city and who you help.
+Add or fix one service page with a city and a starting price range.
+Make sure your Google Business Profile matches your website.
+Add five real FAQs to the service page.
+Test the site on a phone and fix the slowest image.
+Add a “How did you find us?” field to the form.
+Ask five happy customers for a review this week.
+None of this needs a new website. If your site is already decent, these changes can be made in a few days. If the site is broken on mobile, start there. AI cannot quote a page that nobody can use.
+
+#### Common mistakes that keep you out of AI answers
+A home page with no service or city.
+Service pages that list features but not outcomes.
+Blog posts written for keywords, not questions.
+Fake reviews or review gates.
+Blocking AI crawlers and then wondering why AI does not mention you.
+A contact form that does not send.
+A slow mobile site.
+Different addresses on different profiles.
+No author, no business details and no proof.
+AI search punishes vague. It rewards clear. That is the whole trend in one line.
+
+#### Frequently asked questions
+
+##### What is AI search?
+AI search is when someone asks a question in a tool like ChatGPT, Google AI Overviews, Gemini or Perplexity and gets a written answer instead of a list of links. The answer is built from pages and profiles the tool trusts. Your website, reviews and business details all feed that answer.
+
+##### Do I need a separate AI SEO strategy?
+Not a separate website or a secret file. You need the same basics done well: clear service and location pages, real answers to real questions, accurate business details, reviews and a fast mobile site. AI search rewards the same trust signals as normal search, often with more emphasis on clear writing.
+
+##### Will AI search replace Google?
+No, not in the way most people mean. Google still sends the largest share of search traffic for Indian businesses, and its AI Overviews are part of Google itself. ChatGPT and other tools are adding another front door. Treat AI search as an extra channel, not a replacement for search or your Google Business Profile.
+
+##### Should I block AI crawlers?
+Only if you have a clear reason, such as private content or a licensing policy. Blocking GPTBot and similar crawlers can keep your pages out of AI answers. If your goal is to be found, allow the crawlers you trust, keep your robots.txt current and review the decision as the tools change.
+
+##### How do I know if my website is ready?
+Open your home page on a phone. Can a stranger tell what you do, where you work and how to contact you in the first screen? Then check one service page, your Google Business Profile, five FAQs and your form. If those are clear and working, you are ahead of most local competitors.
+
+#### The businesses that win will be the easy ones to trust
+AI search is not a new internet. It is a new front door. The customer still wants to know who you are, what you do, what it costs and whether you will reply. Your website still has to answer those questions.
+I have seen businesses spend lakhs on ads while their contact form went to an old email. I have seen a simple five-page site win work because the owner answered questions clearly and asked for reviews. AI did not change that. It made the difference easier to see.
+If you want a second pair of eyes, run your site through my free website check. I will tell you the three things I would fix first. If you want help with the content, the service pages or the technical setup, contact me with your website and city.
+Sources: Google Search Central, “AI features and your website”; Google Business Profile Help, “Improve your local ranking on Google”; OpenAI, “GPTBot” (all accessed 1 Dec 2026).
+
+###### Tags:
+AI Search SEO Small Business India Website
+
+###### Harman Sharma
+Previous
+
+###### What I Check Before Launching a Website: A Senior Developer’s Pre-Launch Checklist
+Next
+
+###### Freelance Web Developer vs Agency in India: Which Should You Hire?
+
+##### Categories
+Guide25
+Case Study6
+
+##### Latest articles
+Guide Local SEO for Small Businesses in India: What Google Needs From Your Website Nov 26, 2026 · 7 min read
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
 Let's talk
 
 ## Page: AI Website Builders vs Professional Web Developers: Which Is Better in 2026? (https://harmansharma.in/blog/ai-website-builder-vs-web-developer/)
@@ -762,7 +917,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -852,7 +1007,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -935,7 +1090,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -1007,7 +1162,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -1105,11 +1260,10 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
-Guide How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch Nov 25, 2026 · 8 min read
 View all articles
 
 ##### Topics
@@ -1191,7 +1345,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -1268,7 +1422,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -1388,7 +1542,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -1492,7 +1646,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -1632,7 +1786,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -1653,6 +1807,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 1, 2026
+9 min read
+
+##### Your Customers Are Asking AI Instead of Google - Is Your Website Ready?
+A plain-English checklist for Indian businesses that want to be found when customers ask AI instead of Google.
+Read More
 Guide
 Nov 30, 2026
 6 min read
@@ -1930,7 +2091,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -1994,7 +2155,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -2104,7 +2265,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -2194,7 +2355,7 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -2254,7 +2415,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -2329,7 +2490,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -2412,7 +2573,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -2480,7 +2641,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -2560,7 +2721,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -2635,7 +2796,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -2778,7 +2939,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -2887,7 +3048,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -2941,7 +3102,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -3014,7 +3175,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -3097,7 +3258,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -3160,7 +3321,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -3227,7 +3388,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -3308,7 +3469,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles
@@ -3387,7 +3548,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide24
+Guide25
 Case Study6
 
 ##### Latest articles

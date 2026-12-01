@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0530</lastBuildDate>
+    <item>
+       <title>Your Customers Are Asking AI Instead of Google - Is Your Website Ready?</title>
+       <link>https://harmansharma.in/blog/ai-search-website-ready-india/</link>
+       <guid isPermaLink="true">https://harmansharma.in/blog/ai-search-website-ready-india/</guid>
+       <pubDate>Tue, 01 Dec 2026 12:00:00 +0530</pubDate>
+       <dc:creator>Harman Sharma</dc:creator>
+       <description>AI search is changing how customers find Indian businesses. A practical checklist for your website, content, reviews and technical setup.</description>
+     </item>
     <item>
        <title>What I Check Before Launching a Website: A Senior Developer’s Pre-Launch Checklist</title>
        <link>https://harmansharma.in/blog/pre-launch-website-checklist/</link>

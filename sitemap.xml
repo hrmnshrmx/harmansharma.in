@@ -49,16 +49,16 @@
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://harmansharma.in/free-website-check/</loc>
-        <lastmod>2026-11-17</lastmod>
-        <changefreq>monthly</changefreq>
+        <loc>https://harmansharma.in/blog/</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://harmansharma.in/blog/</loc>
-        <lastmod>2026-11-20</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.7</priority>
+        <loc>https://harmansharma.in/blog/ai-search-website-ready-india/</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
     </url>
     <url>
         <loc>https://harmansharma.in/blog/pre-launch-website-checklist/</loc>
@@ -239,6 +239,12 @@
         <lastmod>2026-11-14</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://harmansharma.in/free-website-check/</loc>
+        <lastmod>2026-11-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
     </url>
     <url>
         <loc>https://harmansharma.in/web-developer-india/</loc>
