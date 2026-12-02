@@ -675,15 +675,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
-Guide Your Customers Are Asking AI Instead of Google - Is Your Website Ready? Dec 1, 2026 · 9 min read
+Guide Why Your Website Gets Traffic but No Enquiries (And How to Fix It) Dec 02, 2026 · 8 min read
+Guide Your Customers Are Asking AI Instead of Google - Is Your Website Ready? Dec 01, 2026 · 9 min read
 Guide What I Check Before Launching a Website: A Senior Developer’s Pre-Launch Checklist Nov 30, 2026 · 6 min read
 Guide Freelance Web Developer vs Agency in India: Which Should You Hire? Nov 29, 2026 · 6 min read
 Guide How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough Nov 28, 2026 · 6 min read
-Guide How to Get More Google Reviews for a Small Business in India (Without Buying Them) Nov 27, 2026 · 8 min read
 View all articles
 
 ##### Topics
@@ -698,7 +698,7 @@ Let's talk
 
 ### Your Customers Are Asking AI Instead of Google - Is Your Website Ready?
 Home Blog
-Guide By Harman Sharma Dec 1, 2026 9 min read
+Guide By Harman Sharma Dec 01, 2026 9 min read
 Last week a business owner in Chandigarh told me he had stopped typing “best web designer in Mohali” into Google. He opens ChatGPT, asks the question in one sentence, and calls the first business that looks real. He is not alone. That small habit change is already affecting how Indian businesses get found.
 AI search is when someone asks a question in ChatGPT, Google AI Overviews, Gemini, Perplexity or Copilot and gets a written answer instead of ten blue links. The answer is built from pages those systems trust. Your website still matters. It just has to be easy to find, easy to quote and easy to verify.
 I am Harman Sharma, a senior web developer and team lead in Mohali. I build and fix websites for Indian businesses. This is the plain version of what I check when someone asks me if their site is ready for AI search.
@@ -724,7 +724,7 @@ These seven things should be easy to find on your site:
 Who you help. A shop, a clinic, a manufacturer, a founder or a team.
 What you do. The actual service, not a slogan.
 Where you work. Your city and the areas you serve remotely.
-What it costs. A starting price or a honest range.
+What it costs. A starting price or an honest range.
 How the process works. The first call, the quote, the build and the handover.
 Proof. Reviews, live work and names you can check.
 How to contact you. Phone, email, form and WhatsApp if you use it.
@@ -763,7 +763,7 @@ Images have useful alt text.
 The sitemap is current.
 Robots.txt does not block the main search crawler.
 No popup covers the content on mobile.
-Do not block every AI crawler by default. Some businesses do it for privacy. That is a valid choice, but it has a cost. If you want to appear in AI answers, the systems need permission to read your pages. OpenAI publishes its GPTBot rules (OpenAI: GPTBot). Ask your developer which crawler you are blocking and why.
+For ChatGPT Search, let OAI-SearchBot read the public pages you want people to find. GPTBot is for model training, and you can set its access separately. For Google Search and its AI features, check that Googlebot can crawl the page and that it is eligible to appear in Search with a snippet. See OpenAI’s crawler documentation and Google’s AI search guidance.
 A fast, clean site also helps humans. That is not a coincidence. If you are adding a chatbot, read 5 AI features that actually bring enquiries before you buy one. A chat widget is not an AI search strategy.
 
 #### 5. Build trust outside your website
@@ -813,7 +813,7 @@ Not a separate website or a secret file. You need the same basics done well: cle
 No, not in the way most people mean. Google still sends the largest share of search traffic for Indian businesses, and its AI Overviews are part of Google itself. ChatGPT and other tools are adding another front door. Treat AI search as an extra channel, not a replacement for search or your Google Business Profile.
 
 ##### Should I block AI crawlers?
-Only if you have a clear reason, such as private content or a licensing policy. Blocking GPTBot and similar crawlers can keep your pages out of AI answers. If your goal is to be found, allow the crawlers you trust, keep your robots.txt current and review the decision as the tools change.
+Decide which crawlers to allow based on what they do. You can allow OAI-SearchBot for ChatGPT Search and block GPTBot for model training. Keep private pages behind a login. The robots.txt file only asks crawlers to stay away.
 
 ##### How do I know if my website is ready?
 Open your home page on a phone. Can a stranger tell what you do, where you work and how to contact you in the first screen? Then check one service page, your Google Business Profile, five FAQs and your form. If those are clear and working, you are ahead of most local competitors.
@@ -821,8 +821,8 @@ Open your home page on a phone. Can a stranger tell what you do, where you work 
 #### The businesses that win will be the easy ones to trust
 AI search is not a new internet. It is a new front door. The customer still wants to know who you are, what you do, what it costs and whether you will reply. Your website still has to answer those questions.
 I have seen businesses spend lakhs on ads while their contact form went to an old email. I have seen a simple five-page site win work because the owner answered questions clearly and asked for reviews. AI did not change that. It made the difference easier to see.
-If you want a second pair of eyes, run your site through my free website check. I will tell you the three things I would fix first. If you want help with the content, the service pages or the technical setup, contact me with your website and city.
-Sources: Google Search Central, “AI features and your website”; Google Business Profile Help, “Improve your local ranking on Google”; OpenAI, “GPTBot” (all accessed 1 Dec 2026).
+If you want a second pair of eyes, run your site through my free website check. I will tell you the three things I would fix first. If you want help with the content, the service pages or the technical setup, see my web development services for businesses in India or send me your website and city.
+Sources: Google Search Central, “AI features and your website”; Google Business Profile Help, “Improve your local ranking on Google”; OpenAI, “Overview of OpenAI Crawlers” (all accessed 1 Dec 2026).
 
 ###### Tags:
 AI Search SEO Small Business India Website
@@ -836,11 +836,11 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
-Guide Local SEO for Small Businesses in India: What Google Needs From Your Website Nov 26, 2026 · 7 min read
+Guide How to Get More Google Reviews for a Small Business in India (Without Buying Them) Nov 27, 2026 · 8 min read
 View all articles
 
 ##### Topics
@@ -917,7 +917,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -1007,7 +1007,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -1090,7 +1090,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -1162,7 +1162,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -1260,7 +1260,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -1305,7 +1305,7 @@ An app is renting a feature. Custom code is owning it.
 It usually falls into one of three buckets:
 Custom theme sections. New sections built into your theme, so you can add them, move them and edit them yourself from the normal theme editor. No code needed on your side once they're built.
 Theme changes. Adjusting how product pages, collections or the cart look and behave, done properly so it survives future theme updates.
-Private apps and integrations. A small app built only for your store that connects Shopify to something else. For example: an order gets paid, the courier gets the shipment, and the customer gets a WhatsApp message. No one touches it.
+Custom apps and integrations. A custom app built for your store can connect Shopify to another tool. Shopify explains the options for custom app distribution. For example: an order gets paid, the courier gets the shipment, and the customer gets a WhatsApp message. No one touches it.
 I've built exactly that order flow on WooCommerce, sending orders to Shiprocket and sending WhatsApp updates automatically. The idea is the same on Shopify: listen for the order, send it where it needs to go.
 
 #### What a good Shopify developer does (that a quick fix doesn't)
@@ -1318,7 +1318,7 @@ Tests on a phone. Most of your customers shop on mobile. If it hasn't been teste
 
 #### What it costs
 Small changes and fixes: from ₹800 an hour. A tweak to a section, fixing something that broke, a small layout change.
-Custom Shopify features: from ₹30,000. Custom sections, theme work and private apps for features your store needs.
+Custom Shopify features: from ₹30,000. Custom sections, theme work and custom apps for features your store needs.
 A new Shopify store: from ₹40,000, ready to take orders and payments.
 Before deciding, add up what your apps cost you in a year. If you're replacing two or three of them with one custom feature, it often pays for itself. More on choosing between platforms in WordPress vs Shopify vs custom code.
 
@@ -1345,7 +1345,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -1362,12 +1362,12 @@ Let's talk
 ### How I Built My Contact Form Without a Backend
 Home Blog
 Case Study By Harman Sharma Aug 04, 2026 8 min read
-My portfolio is a completely static site. No database, no login system, no dynamic anything - just HTML, CSS, and JS doing their job quietly. Everything about it worked exactly the way I wanted. Except one tiny, extremely obvious thing: the contact form.
+When I rebuilt my portfolio as a static site, the pages were plain HTML, CSS and JavaScript with no login system or database. Everything about it worked exactly the way I wanted. Except one tiny, extremely obvious thing: the contact form.
 You know, the thing whose entire job is to let a human being send me a message. Turns out that's the one feature a static site can't just... do. HTML can build you a beautiful form. It cannot, under any circumstances, send an email. It will just sit there, looking pretty, collecting nothing, going nowhere. A form with nowhere to submit to is basically a very polite piece of decoration.
 
 #### Why not just use PHP?
 The obvious old-school answer is "just throw a PHP script at it." And sure, that works. But my whole site had zero backend by design - no database, no login, no dynamic content anywhere. Bringing PHP back into the picture just to handle one form felt like buying a whole delivery truck because you need to send one letter. It also meant a PHP-capable host again, which is the exact thing I'd already escaped when I moved to Cloudflare in the first place (long story, that's a different post).
-Static sites deploy faster, load faster, and have a much smaller attack surface since there's genuinely nothing for anyone to hack - no server-side code running, no database to leak. I wasn't about to break all of that for a contact form.
+Static pages were easy to deploy and had fewer moving parts. I wanted the contact form to have its own endpoint so I could add submission handling without changing how the rest of the site was hosted.
 
 #### The actual problem
 So here's what I actually needed: something to accept whatever a visitor types, check that it's not garbage, make sure it's not a bot, and then get it into my inbox. Four small asks. Somehow still a whole afternoon of research.
@@ -1422,7 +1422,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -1542,7 +1542,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -1646,7 +1646,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -1700,7 +1700,7 @@ Good answer: "You'll get a link to a copy, and we switch over when it's ready." 
 
 ##### 7. How will you test it — on a real phone, or just on your laptop?
 Ask which phone, which pages, and what they check. Forms, payments, WhatsApp buttons and menus are the things that break most often on mobile. If they mention page speed, ask for a before-and-after number, not a promise. Google's "good" thresholds are a Largest Contentful Paint of 2,500 ms or less, Interaction to Next Paint of 200 ms or less and Cumulative Layout Shift of 0.1 or less (web.dev, updated May 2025).
-Good answer: "I test the key pages on a phone before launch and send you the results." Red flag: "It looks fine on my screen."
+Good answer: "I test the key pages on a phone before launch and send you the results." Red flag: "It looks fine on my screen." My pre-launch website checklist shows what I test before a site goes live.
 
 ##### 8. What happens if you disappear, or I want to move on?
 Unpleasant question, important answer. Can you log in? Do you get the code? Is there any documentation? A developer who plans to hand over cleanly is a developer who plans to be around.
@@ -1786,7 +1786,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -1808,7 +1808,14 @@ Home Blog
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
 Guide
-Dec 1, 2026
+Dec 02, 2026
+8 min read
+
+##### Why Your Website Gets Traffic but No Enquiries (And How to Fix It)
+Traffic is only useful when it turns into enquiries. Here is how I find the real cause and fix the page that is holding leads back.
+Read More
+Guide
+Dec 01, 2026
 9 min read
 
 ##### Your Customers Are Asking AI Instead of Google - Is Your Website Ready?
@@ -2091,7 +2098,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -2134,7 +2141,7 @@ And test this on an actual cheap phone. Chrome's device mode makes your screen s
 
 #### Then WhatsApp, because nobody reads order emails
 The other half of this store is what happens after someone orders. Order confirmation emails get ignored, land in Promotions, or never get opened at all. Customers here live on WhatsApp. So I connected the store straight to Meta's WhatsApp API - no third-party WhatsApp plugin, everything custom.
-When an order comes in, the customer gets a WhatsApp message with their order details right away. If they reply, an auto-reply picks it up, so nobody's message disappears into silence while the store owner is asleep or busy. Going direct with Meta's API means more setup at the start (for one, the messages you send first need templates that Meta approves before you can use them), but there's no middleman sitting between the store and its customers, and I get full control over what gets sent and when.
+When an order comes in, the customer gets a WhatsApp message with their order details right away. If they reply, an auto-reply picks it up, so nobody's message disappears into silence while the store owner is asleep or busy. I wrote separately about how those WooCommerce WhatsApp updates work and how orders get synced to Shiprocket. Going direct with Meta's API means more setup at the start (for one, the messages you send first need templates that Meta approves before you can use them), but there's no middleman sitting between the store and its customers, and I get full control over what gets sent and when.
 The customer isn't buying a frame. They're buying their photo in a frame. On a store like this, the preview basically is the product page.
 
 #### If you're building something like this
@@ -2155,7 +2162,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -2195,11 +2202,11 @@ No review replies. You do not need an essay. A short thank-you shows a human is 
 Duplicate listings. Two profiles for one shop split your signals and confuse customers. Merge duplicates instead of starting a third one.
 I wrote about the wider problem in 5 mistakes that make a website lose customers. Most of them are not dramatic. They are small gaps between what a business does and what a customer can see.
 
-#### What your website must say for local SEO India
+#### What local customers need to find on your website
 Local SEO India is not one single national game. A customer in Mohali and a customer in Mumbai search differently, and your site should reflect the place you actually serve. You do not need fifty thin city pages. You need a few honest pages that answer the question.
 Home page: Say what you do, who you help and where, in the first screen. Add a phone or WhatsApp button a thumb can actually reach.
 Service pages: One page per real service, with the area mentioned naturally in the copy and title. "AC repair in Mohali" is fine. "AC repair in Mohali Chandigarh Panchkula Zirakpur Kharar..." repeated twenty times is not.
-Location page: One page for each real place you serve, only if you can write something useful about it: address, directions, landmarks, parking, timings and local examples. My own Mohali and Tricity page shows how I describe the areas I serve.
+Location page: One page for each real place you serve, only if you can write something useful about it: address, directions, landmarks, parking, timings and local examples. My own Mohali and Tricity page shows how I describe the areas I serve. The same details help customers who ask AI tools for local recommendations. See my guide to getting your website ready for AI search.
 Contact page: Full address, phone, email, a map, directions and a working form. If the form silently drops messages, your local ranking is irrelevant. I explain why in my post on AI features that actually bring enquiries; a fancy bot cannot rescue a broken form.
 Speed and structure: Compress images, keep headings in order, write a clear title and description per page, and keep a sitemap. Google may use your meta description when it describes the page better (Google Search Central). That is one reason I do not leave descriptions blank.
 If your current site is slow, start there. A WordPress speed fix is often worth more than another round of keyword tweaks. Google's own snippet guidance also says it mostly builds snippets from page content, so clear words beat hidden tricks.
@@ -2242,7 +2249,7 @@ No. Make a location page only for a place you genuinely serve and can write abou
 ##### Can I do local SEO without a Google Business Profile?
 You can have a website, but you will struggle to appear in map results. For a shop or a service business serving a local area, the profile is the first thing to fix. Google's own guidance starts with verifying your business and keeping its information complete. Set it up before paying for anything else.
 
-##### Does a local SEO checklist India approach work for service businesses with no shop?
+##### Does local SEO work for a service business without a storefront?
 Yes, but be honest about service areas and hide your home address if customers do not visit you. Focus on the areas you cover, real photos of your work, review replies and service pages that name the problem you solve. Do not claim a physical address you do not have.
 
 ##### Will running ads improve my local ranking?
@@ -2265,7 +2272,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -2355,7 +2362,7 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -2415,7 +2422,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -2490,7 +2497,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -2537,7 +2544,7 @@ Don't promise the courier's delivery date. I add 2 days to whatever Shiprocket s
 
 #### 6. Decide about COD before you launch
 Cash on delivery will get you more orders. Some of those orders are returns that just haven't happened yet. People order on a whim, then refuse the parcel at the door, and you pay shipping both ways.
-On Lovecraftbyse we first asked COD customers to pay 5% upfront, then turned COD off completely. By then there were 2,000+ products sitting in the warehouse that had come back as returns. Most of them were personalised, so they couldn't just be sold again.
+During that phase of the Lovecraftbyse project, the store first asked COD customers to pay 5% upfront and later switched COD off. I cover the workflow in my Shiprocket case study. By then there were 2,000+ products sitting in the warehouse that had come back as returns. Most of them were personalised, so they couldn't just be sold again.
 COD looks like more sales. Count the returns before you believe it.
 You don't have to skip COD. Just decide your rule before launch: no COD, a small advance, or a quick WhatsApp confirmation before any COD order ships. And watch your returns from day one.
 
@@ -2573,7 +2580,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -2591,7 +2598,7 @@ Let's talk
 Home Blog
 Guide By Harman Sharma Nov 03, 2026 4 min read
 "How much for a website?" is easily the message I get the most. And my first answer is always the same annoying one: depends what you need. I know. Nobody likes that answer. So here's the long version, with actual numbers, so you have a rough idea before you message anyone - me or someone else.
-These are my prices as a freelance web developer in Mohali, for clients across India. Some developers will charge more, some a lot less. But at least you'll know what goes into the number.
+These are my prices as a freelance web developer in Mohali, for clients across India. If you are comparing quotes for a small site, see what my starter website includes so you can compare the scope. Some developers will charge more, some a lot less. But at least you'll know what goes into the number.
 
 #### The short answer
 For most freelancers and small businesses in India, a proper website lands somewhere between ₹5,000 and ₹40,000. A one-page portfolio sits at the bottom of that. An online store with payments sits at the top. Anything with custom features - logins, dashboards, bookings - goes past it.
@@ -2641,7 +2648,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -2721,7 +2728,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -2796,7 +2803,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -2939,7 +2946,145 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide25
+Guide26
+Case Study6
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Why Your Website Gets Traffic but No Enquiries (And How to Fix It) (https://harmansharma.in/blog/website-traffic-but-no-enquiries/)
+
+### Why Your Website Gets Traffic but No Enquiries (And How to Fix It)
+Home Blog
+Guide By Harman Sharma Dec 02, 2026 8 min read
+Your analytics says people are landing on your site. The phone is quiet. The form inbox is empty. If your website gets traffic but no enquiries, the problem is usually not the traffic. It is what happens after the visit.
+This is one of the most common calls I get from business owners in Mohali, Chandigarh and across India. They have spent money on SEO, ads or social posts. The numbers go up. The enquiries do not. We then find a handful of small things on the page that quietly push people away.
+I am Harman Sharma, a senior web developer and team lead. I audit and fix websites for Indian businesses. In this guide I will walk through the reasons I see most often, in the order I check them.
+One thing I check first: Open your own site on a phone and try to become a customer in under a minute. If you cannot find a call button, a short form and one good reason to trust you, the problem is on the page, not in the traffic.
+In this guide: why visits do not convert, the first screen problem, how I audit and fix a site, and quick answers.
+
+#### Why your website gets traffic but no enquiries
+A visit is not an enquiry. A visitor has to understand your offer, believe you can help, and know exactly what to do next. If any one of those steps is weak, they leave. Most of the time you can see the problem in a two minute test on a phone.
+I use this simple table when I start an audit. It is not fancy, but it cuts straight to the likely cause.
+What you see
+What is often wrong
+First check
+Good traffic, no calls
+Phone number is hard to find or not clickable
+Open on a phone, look for the call button
+Form fills, no replies
+Email is not delivered or nobody checks it
+Submit a test form and check the inbox
+People leave in a few seconds
+Slow page or an unclear first screen
+Run PageSpeed Insights and read the headline
+They scroll and leave
+No proof, no price idea, no clear next step
+Look for reviews, work samples and a CTA
+Wrong kind of enquiries
+Page attracts the wrong search intent
+Check which keywords brought the visits
+
+#### 1. Your headline does not say what you do
+I still see home pages that open with “We provide innovative digital solutions.” A customer cannot quote that, repeat it to a friend, or decide if it fits their problem. It sounds like every other site.
+Write the first screen in plain words. Say what you build, who you build it for and where you work. A better line for a developer would be: “I build WordPress and WooCommerce websites for small businesses in Mohali and across India.” Same page, but now a stranger knows what to do with it.
+Your local page needs the same clarity. If you serve a city, say the city. My own web developer page for Mohali exists because people search with a place in mind. A generic “About Us” page cannot do that job.
+
+#### 2. The next step is too hard to find
+Many sites hide the contact link in the footer or behind a menu. On a phone, that might mean three taps before a visitor can call. You will lose people at that point, especially if they came from a local search while driving or between meetings.
+Put a call or WhatsApp button where people can see it. Keep the contact link in the header. If your business is built on enquiries, the contact page should be one tap away from every page.
+I wrote about the mechanics in how I built a contact form without a backend. The form only does half the job. It also needs to send a notification straight away, not sit in a database waiting for someone to log in.
+
+#### 3. You ask for too much too soon
+A form with twelve fields feels like homework. People who are ready to call do not want to explain their whole project before they have spoken to you. Ask for the smallest useful set of details and start the conversation.
+For most service businesses, three fields are enough: name, phone or email, and one line about the job. You can ask for budget and timeline in the first reply. If you need more detail later, ask after you have answered them.
+Also check the basics. Phone validation should accept Indian numbers with and without the country code. Success messages should say what happens next. If someone fills the form and hears nothing, they assume you are not interested. Nielsen Norman Group has a useful breakdown of web form design that backs up the short form approach.
+
+#### 4. Speed and mobile break the journey
+A slow site does not feel slow to you because you have seen it a hundred times. It feels slow to a first time visitor on a mid range phone with patchy data. If the first screen takes more than a few seconds, many people simply go back.
+Start with Google PageSpeed Insights. It gives you a score for mobile and desktop and points to the files that are slowing the page. Google's Core Web Vitals guidance explains what those numbers mean in plain language.
+In my experience the usual culprits are huge hero images, sliders, popup scripts and plugins that load on every page even when nobody uses them. If you are on WordPress, I have a longer post on why WordPress sites get slow. You can also run my free website check to see the mobile and desktop picture before you spend on fixes.
+
+#### 5. There is no proof at the moment of decision
+Enquiries happen when a visitor feels safe. A clean design helps, but it is not proof. People want to see that you have done this work before, that real customers are happy, and that a person will reply after they contact you.
+Add a few things that a customer can check: real project links, before and after notes, a short about page with your name and role, recent reviews, and a photo that is actually yours. If you claim you work in a city, show that you know the area and the local problems.
+Reviews deserve special attention. A page with six recent Google reviews is more convincing than a paragraph that says “trusted by hundreds.” I explained the habit in how to get Google reviews without buying them. Ask after a completed job, make it easy, and reply when people write.
+
+#### 6. You are getting the wrong traffic
+Sometimes the site is fine and the visitors are wrong. A blog post about free templates can bring thousands of people who will never pay for a custom site. A page ranked for a broad information query brings readers, not buyers.
+Check your analytics for landing pages and search terms. If a page gets visits but no enquiries, ask what promise brought them there and what the page asks them to do. The fix is often to rewrite the intro, add a commercial next step, or point the page at a more useful service.
+This is why I care about local SEO for small businesses and clear service pages. Local intent and a clear offer tend to produce better enquiries than a large number of random visits.
+
+#### How I audit and fix a site with traffic but no enquiries
+This is the part where I would step in if you hired me. I do not start by rebuilding the site. I start by finding where the journey breaks, then I fix the smallest set of things that will move the needle.
+Record the journey. I open the site on a phone and desktop, then try to enquire exactly as a customer would. I note every point where I have to think.
+Check the numbers. I look at landing pages, bounce rates and form events in analytics. I want to know which pages get visits and which ones fail to produce action.
+Test speed and mobile. I run the free website check and PageSpeed Insights, then fix the heavy files that slow the first screen.
+Rewrite the first screen. I replace vague lines with a clear offer, a place where relevant, and one obvious next step.
+Fix the form. I shorten it, test notifications, add spam protection and write a clear confirmation message.
+Add proof. I place reviews, real work and business details near the decision point, not only on an about page.
+Re-test for two weeks. After the fixes, I watch the enquiries and adjust. A site audit is not a one time report you file away.
+If you want me to do this for your business, start with the free website check or send your URL through the contact page. I will tell you the three things I would fix first and what I can take off your plate. The full list of work is on my services page.
+
+#### A checklist you can run today
+You do not need a developer for every check. Give yourself ten quiet minutes and go through this list on your phone.
+Can you say what the business does after reading the first screen?
+Is there a click to call button or a visible contact link?
+Does the form have three fields or fewer?
+Did a test form reach the inbox within 24 hours?
+Does the page load without a long blank screen on mobile?
+Are there real photos, reviews or project links near the CTA?
+Is the name, address and phone number the same as on Google?
+Do the visitors match the service you want to sell?
+
+#### Mistakes I see again and again
+The fastest fixes are usually the ones people skip. Here are the ones I would correct before talking about redesign or ads.
+Buying traffic before fixing the page. More visitors to a broken journey costs more and teaches you nothing.
+Adding a chatbot before fixing the form. A bot cannot save a contact path that does not deliver messages.
+Hiding all prices. You do not need a full price list, but a starting range saves everyone time.
+Using stock photos for your team. They make a real business look fake at the point of trust.
+No follow up. An enquiry that sits in an inbox for two days is already cold.
+Different details on every profile. Phone and address mismatches make both people and search engines unsure.
+
+#### Frequently asked questions
+
+##### Why does my website get traffic but no enquiries?
+Most sites lose the visitor after the click. The page loads slowly, the offer is unclear, the contact form asks for too much, or there is no proof that the business is real. Check those four things before buying more traffic.
+
+##### What is a good enquiry rate for a small business website?
+A steady small business site often converts a small slice of visitors, usually between 1 and 5 percent, but the right number depends on your service and traffic source. Track your own baseline and improve it over time.
+
+##### Should I run ads before fixing my website?
+No. Ads send more people to the same page. If the page does not explain the offer, load fast and make contact easy, you pay twice: once for the click and again in lost enquiries. Fix the page first, then test ads.
+
+##### How long does it take to fix a website that does not convert?
+Small fixes such as a clearer headline, shorter form and working notifications can be done in a few days. Bigger issues like speed, structure and content need a couple of weeks. I give a clear timeline after the audit.
+
+##### Can you audit and fix my website?
+Yes. I review the page on mobile, check speed and analytics, test the contact journey, then fix the items holding you back. Start with my free website check or send your URL through the contact page and I will tell you what I would change first.
+
+#### Traffic is only half the job
+If your website gets traffic but no enquiries, you do not need more visitors first. You need a clearer offer, a faster page, a short contact path and proof that you are the right person to call. Those changes are small, but they change what the visit is worth.
+Run the free website check now and fix what it finds. If you would rather have it done for you, contact me with your website and I will tell you exactly what I would audit and fix first.
+Sources: Google PageSpeed Insights, Google Search Central, Core Web Vitals, Nielsen Norman Group, Web Form Design. Accessed 2 Dec 2026.
+Tags: Conversion Website Audit Leads Small Business India
+
+###### Harman Sharma
+Previous
+
+###### Your Customers Are Asking AI Instead of Google - Is Your Website Ready?
+Next
+
+###### What I Check Before Launching a Website: A Senior Developer's Pre-Launch Checklist
+
+##### Categories
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -3048,7 +3193,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -3087,7 +3232,7 @@ Which left me thinking about myself. By then I'd also built a small app and stuc
 That's when I discovered InfinityFree could host my site for free. I was genuinely amazed - my first real find of a decent free hosting provider. I moved my files over, tweaked a few settings, and got it running. But the static site was noticeably slow even there, and worse, the API endpoint I was relying on straight up stopped working, because InfinityFree blocks outbound API requests on the free tier. Free, yes. But with limits I didn't love.
 
 #### And then, Cloudflare
-So I went looking again, and found what I can only call the actual saviour of this whole story: Cloudflare. I started digging into it and realized it could host my site with no PHP involved - using Workers for backend logic, D1 for a database, and Workers again to tie it all together. On top of that, I could connect it directly to my GitHub repo.
+So I went looking again, and found what I can only call the actual saviour of this whole story: Cloudflare. I started digging into it and realized it could host my site with no PHP involved - using Workers for backend logic, D1 for a database, and Workers again to tie it all together. On top of that, I could connect it directly to my GitHub repo. The site still needed a way to handle enquiries, which led to my serverless contact form.
 After a good bit of research, I figured out the right setup, stripped out every last PHP remnant from the codebase, and moved everything over. Honestly, it was a genuinely fun journey getting the site properly hosted on Cloudflare. And I'm still on it, still discovering more - turns out I can even set up a professional email through them, all under the free plan. The caching is excellent, and speed was the whole reason I picked Cloudflare in the first place. Whoever built this thing, hats off. Seriously.
 And that's my journey. Domain drama, a generous neighbour, a WordPress phase, a free-hosting detour, and finally landing somewhere that just works.
 Even with talent, you can't do everything on your own - but with the right amount of money and patience, there's not much you can't eventually figure out.
@@ -3102,7 +3247,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -3175,7 +3320,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -3258,7 +3403,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -3300,7 +3445,7 @@ On a gifting store this matters more than usual. A frame that shows up a day ear
 
 #### The COD lesson (2,000+ products of it)
 Now the expensive part. COD feels customer-friendly, and for the customer, it is. For the store, every COD order is a bet. If the customer refuses it at the door, the product comes back and the shipping is wasted both ways.
-First change: COD customers had to pay 5% upfront to place the order. Later, COD was removed completely. By then, the client had 2,000+ products sitting in their warehouse that had come back as returns. And most of what this store sells is personalised, so a returned order isn't something you can just put back on the shelf.
+First change: COD customers had to pay 5% upfront to place the order. During that phase of the project, the store later switched COD off. This case study covers the workflow from that period. By then, the client had 2,000+ products sitting in their warehouse that had come back as returns. And most of what this store sells is personalised, so a returned order isn't something you can just put back on the shelf.
 COD looks like it brings you more orders. Some of those orders are just returns that haven't happened yet.
 
 #### If you're doing this for your own store
@@ -3321,7 +3466,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -3388,7 +3533,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -3430,7 +3575,7 @@ WordPress also needs updates every few weeks. You can click the update button yo
 #### Shopify: for stores you want to run yourself
 If you're selling products and you want the store to just work, Shopify is hard to beat. Hosting, security, checkout and payments are all handled for you. Adding products and processing orders is simple enough that most owners pick it up in a day.
 The catch is that you're renting. You pay Shopify a monthly plan, and a lot of useful features are paid apps that each add their own monthly fee. Those add up quietly. Shopify also doesn't like unusual requirements: if you need something its themes and apps can't do, it needs custom Shopify development, and that costs more than the same feature would on WooCommerce.
-Shopify's fees change, so check their current India pricing before you decide. Don't go by a number someone quoted you two years ago.
+Check Shopify's current India pricing before you decide. If a specific feature is driving the choice, my guide to when to hire a Shopify developer explains what to try in the theme or with an app first.
 
 #### WooCommerce: the store you fully own
 WooCommerce turns a WordPress site into a store. There's no monthly platform fee, and you can change literally anything. For Lovecraftbyse, customers upload their own photo and see it inside the frame before paying. I built that live photo preview on WooCommerce, and doing the same on Shopify would have been a lot harder.
@@ -3469,7 +3614,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles
@@ -3548,7 +3693,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide25
+Guide26
 Case Study6
 
 ##### Latest articles

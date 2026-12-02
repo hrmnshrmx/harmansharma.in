@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0530</lastBuildDate>
+    <item>
+       <title>Why Your Website Gets Traffic but No Enquiries (And How to Fix It)</title>
+       <link>https://harmansharma.in/blog/website-traffic-but-no-enquiries/</link>
+       <guid isPermaLink="true">https://harmansharma.in/blog/website-traffic-but-no-enquiries/</guid>
+       <pubDate>Wed, 02 Dec 2026 12:00:00 +0530</pubDate>
+       <dc:creator>Harman Sharma</dc:creator>
+       <description>Getting website traffic but no enquiries? Here is how I find the real cause, fix the page, and help Indian businesses turn visits into leads.</description>
+     </item>
     <item>
        <title>Your Customers Are Asking AI Instead of Google - Is Your Website Ready?</title>
        <link>https://harmansharma.in/blog/ai-search-website-ready-india/</link>
