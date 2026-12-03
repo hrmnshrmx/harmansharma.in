@@ -70,7 +70,7 @@ Working terms: 30% advance to start; the remaining 70% at completion or split in
 
 ## Reviews
 
-- Harman is rated 5.0 out of 5 on Google, based on 11 client reviews. Real client reviews are shown under "Google 5-star reviews" on the homepage, About, Services, FAQ and Contact pages, and are marked up with schema.org Review / AggregateRating structured data on the homepage. Other pages (e.g. blog listing, apps, lab) show only the small Google rating badge. Single blog post pages show no reviews and no rating badge.
+- Harman is rated 5.0 out of 5 on Google, based on 12 client reviews. Real client reviews are shown under "Google 5-star reviews" on the homepage, About, Services, FAQ and Contact pages, and are marked up with schema.org Review / AggregateRating structured data on the homepage. Other pages (e.g. blog listing, apps, lab) show only the small Google rating badge. Single blog post pages show no reviews and no rating badge.
 - See and add reviews on his Google Business Profile: https://share.google/ZwFsh8AMewmUJPfhs
 
 ## Portfolio
