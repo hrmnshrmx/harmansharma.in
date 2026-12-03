@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>How I Built a Crochet Store for Ready-Made Gifts and Custom Orders</title>
+      <link>https://harmansharma.in/blog/harnavcrafts-crochet-store/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/harnavcrafts-crochet-store/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Inside HarNavCrafts, the crochet store I built with a cart for ready-made gifts, WhatsApp for custom orders, and Razorpay checkout for shoppers in India.</description>
+    </item>
     <item>
        <title>Why Your Website Gets Traffic but No Enquiries (And How to Fix It)</title>
        <link>https://harmansharma.in/blog/website-traffic-but-no-enquiries/</link>
