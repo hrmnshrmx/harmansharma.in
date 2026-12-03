@@ -485,6 +485,9 @@ Jaanoaur Socho Verified Google review
 ★★★★★15 Nov 2026
 King Priyam Verified Google review
 See all reviews on Google
+
+#### Latest Vlog
+Exploring Jaipur - My First Vlog
 Want to start a project?
 
 #### Let’s have a chat

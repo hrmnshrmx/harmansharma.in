@@ -248,6 +248,15 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
   ]
 }
 </script>
+<style>
+      .about-vlog { padding: clamp(36px, 5vw, 64px) 0; text-align: center; }
+      .about-vlog .section-header { margin-bottom: 24px; }
+      .about-vlog figure { max-width: 800px; margin: 0 auto; }
+      .about-vlog__screen { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 18px; box-shadow: 0 12px 36px rgba(135,80,247,.22); }
+      .about-vlog__screen a, .about-vlog__screen img, .about-vlog__screen iframe { display: block; width: 100%; height: 100%; object-fit: cover; border: 0; }
+      .about-vlog__play { position: absolute; inset: 50% auto auto 50%; transform: translate(-50%,-50%); width: 64px; height: 64px; display: grid; place-items: center; border-radius: 50%; background: var(--hs-theme-primary); color: white; }
+      .about-vlog figcaption { margin-top: 16px; }
+   </style>
 </head>
 <body class="dark-mode" data-page="about">
    <!-- Preloader Area Start -->
@@ -848,6 +857,23 @@ body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--h
                   </div>
                </section>
 <!-- GREVIEWS:END -->
+  <section class="about-vlog" aria-labelledby="about-vlog-title">
+     <div class="container">
+        <div class="section-header">
+           <h2 class="section-title" id="about-vlog-title">Latest Vlog</h2>
+        </div>
+        <figure>
+           <div class="about-vlog__screen">
+              <a id="jaipur-vlog" href="https://www.youtube.com/watch?v=VBk5mmzYRkU" aria-label="Play Exploring Jaipur - My First Vlog">
+                 <img loading="lazy" src="https://i.ytimg.com/vi/VBk5mmzYRkU/hqdefault.jpg" width="480" height="360" alt="">
+                 <span class="about-vlog__play" aria-hidden="true">&#9654;</span>
+              </a>
+           </div>
+           <figcaption>Exploring Jaipur - My First Vlog</figcaption>
+        </figure>
+     </div>
+  </section>
+
   <!-- start: Text Area -->
   <section class="text-section">
 	 <div class="container">
@@ -1136,4 +1162,17 @@ fetch("/api/commits")
 </script>
 	
 
+<script>
+document.getElementById('jaipur-vlog').addEventListener('click', function (event) {
+   if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+   event.preventDefault();
+   const player = document.createElement('iframe');
+   player.src = 'https://www.youtube-nocookie.com/embed/VBk5mmzYRkU?autoplay=1&rel=0';
+   player.title = 'Exploring Jaipur - My First Vlog';
+   player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+   player.allowFullscreen = true;
+   this.replaceWith(player);
+   player.focus();
+});
+</script>
 </body></html>
