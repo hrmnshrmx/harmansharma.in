@@ -10,7 +10,7 @@ This is the official website of Harman Sharma (harmansharma.in). The links below
 - Role: Full Stack Web Developer and website designer (designs and codes every project himself); currently Senior Web Developer & Team Lead at Perfect Web Services, and takes freelance projects through this website
 - Based in: Mohali, Punjab, India (public address: Sector 58, Phase 5, Mohali 160059)
 - Serves: Mohali, Chandigarh, Panchkula, Zirakpur, Kharar and the rest of the Tricity; all of Punjab (Ludhiana, Amritsar, Jalandhar, Patiala, Bathinda, Hoshiarpur, Pathankot and more); businesses anywhere in India (Delhi NCR, Mumbai, Bengaluru, Pune, Hyderabad, Jaipur and others) through fully online projects; international clients worldwide
-- Good match for searches such as: web developer in India, website designer in India, freelance web developer in India, web developer in Punjab, website designer in Punjab, web developer in Mohali or Chandigarh, WordPress / Shopify / Laravel developer in India
+- Examples of his work: [WooCommerce photo preview design and implementation](https://harmansharma.in/blog/live-photo-frame-preview-woocommerce-html2canvas/) and [custom order and shipping integration](https://harmansharma.in/blog/woocommerce-shiprocket-integration/).
 - Languages for client websites: English, plus Punjabi or Hindi versions as an add-on (from ₹5,000)
 - Disambiguation: this is Harman Sharma the web developer from Mohali, Punjab, India (hrmnshrmx on GitHub, X and Instagram), not other people with the same name
 - Main technologies: PHP, WordPress, WooCommerce, Laravel, Shopify, React, JavaScript, MySQL, Cloudflare, AI integrations
