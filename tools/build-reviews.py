@@ -105,6 +105,11 @@ body[data-page="home"] .hsrv-badge{margin-top:24px}
 body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--hsrv-border-hover:rgba(135,80,247,.55);--hsrv-title:#f4f1fb;--hsrv-card-hover:rgba(255,255,255,.06);--hsrv-muted:#8f8aa3;background:rgba(255,255,255,.045);margin-top:10px}
 """
 
+# The badge is above the fold. Emit its layout before the browser encounters
+# the SVG, even when the review cards and their CSS are much farther down.
+BADGE_STYLE = '<style id="review-badge-layout">\n' + "\n".join(
+    rule for rule in CSS.splitlines() if ".hsrv-badge" in rule and "{" in rule
+) + "\n</style>"
 GOOGLE_G = ('<svg class="hsrv-g" viewBox="0 0 48 48" role="img" aria-label="Google">'
             '<path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>'
             '<path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>'
@@ -139,7 +144,7 @@ def badge(extra_class=""):
         'rel="noopener noreferrer" aria-label="%s">'
         '%s%s<span class="hsrv-badge-text"><strong>%s</strong> on Google '
         '<span class="hsrv-badge-count">(%s reviews)</span></span></a>'
-    ) % (cls, esc(PROFILE), label, GOOGLE_G, stars(meta["rating"]),
+    ) % (cls, esc(PROFILE), label, GOOGLE_G.replace('<svg ', '<svg width="18" height="18" ', 1), stars(meta["rating"]),
          esc(meta["rating"]), esc(meta["reviewCount"]))
 
 
@@ -263,7 +268,7 @@ def after_skills(text, block):
     return text[:eol + 1] + block + "\n" + text[eol + 1:]
 
 
-ABOUT_CTA_ANCHOR = "<!-- start: Text Area -->"
+ABOUT_CTA_ANCHOR = '<section class="about-vlog"'
 
 
 def before_about_cta(text, block):
@@ -340,7 +345,9 @@ for page in sorted(ROOT.rglob("index.html")):
         out = strip_block(text, B0, B1)
         out = strip_block(out, S0, S1)
     else:
-        out = put(text, B0, B1, badge(), first_badge)
+        out = re.sub(r'<style id="review-badge-layout">.*?</style>\n?', '', text, flags=re.S)
+        out = out.replace('</head>', BADGE_STYLE + '\n</head>', 1)
+        out = put(out, B0, B1, badge(), first_badge)
         if has_section:
             if is_home:
                 out = move_section(out, S0, S1)

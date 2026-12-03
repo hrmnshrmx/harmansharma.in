@@ -83,7 +83,9 @@
 	<meta name="twitter:description" content="Slow on phones, no prices, hard to contact: the 5 mistakes that quietly cost small businesses customers, and a 10-minute check you can do today.">
 	<meta name="twitter:image" content="https://harmansharma.in/images/website-mistakes-losing-customers.webp">
 
-	<!-- CSS -->	<link rel="preload" as="image" href="/images/breadcrumb-bg.webp" fetchpriority="high">
+	<!-- CSS -->	<link rel="preload" as="image" media="(max-width: 767px)" href="/images/breadcrumb-bg-800.webp" fetchpriority="high">
+	<link rel="preload" as="image" media="not all and (max-width: 767px)" href="/images/breadcrumb-bg.webp" fetchpriority="high">
+	<style>.breadcrumb_area{background-image:url(/images/breadcrumb-bg.webp)}@media(max-width:767px){.breadcrumb_area{background-image:url(/images/breadcrumb-bg-800.webp)}}</style>
 	<link rel="preload" href="/fonts/google/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 	<style id="site-fonts">
 /* cyrillic */ @font-face {font-family:'Russo One';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/google/russoone-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
@@ -375,7 +377,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
  
    <main class="site-content" id="content">
       <!-- START: Breadcrumb Area -->
-        <section class="breadcrumb_area" data-bg-image="/images/breadcrumb-bg.webp" data-bg-color="#140C1C" style="background-image:url(/images/breadcrumb-bg.webp);background-color:#140C1C">
+        <section class="breadcrumb_area" data-bg-color="#140C1C" style="background-color:#140C1C">
             <div class="container">
                 <div class="row">
                     <div class="col">
@@ -403,7 +405,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
                         <div class="hs-post__meta entry-meta hs-post__meta--top"><a href="/blog/" class="hs-post__cat">Guide</a><span><i class="fa-light fa-user"></i> <a href="/about/">By Harman Sharma</a></span>
                               <span><i class="fa-light fa-calendar-days"></i> Nov 11, 2026</span>
                               <span><i class="fa-light fa-clock"></i> 4 min read</span></div>
-                        <div class="hs-post__thumb"><img src="/images/website-mistakes-losing-customers.webp" width="1338" height="726" style="height:auto" alt="5 mistakes that make your business website lose customers - guide by Harman Sharma"></div>
+                        <div class="hs-post__thumb"><img srcset="/images/website-mistakes-losing-customers-480.webp 480w, /images/website-mistakes-losing-customers-800.webp 800w, /images/website-mistakes-losing-customers.webp 1338w" sizes="(min-width: 1400px) 856px, (min-width: 992px) 65vw, calc(100vw - 24px)" src="/images/website-mistakes-losing-customers.webp" width="1338" height="726" style="height:auto" alt="5 mistakes that make your business website lose customers - guide by Harman Sharma"></div>
 
                         <div class="hs-post__content">
 
@@ -487,7 +489,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
                      <!-- START: Author Box (kept as-is per request) -->
                      <div class="post-author">
-                        <img src="/images/harman.png" alt="Harman Sharma">
+                        <img src="/images/harman-author192.webp" width="192" height="209" loading="lazy" decoding="async" alt="Harman Sharma">
                         <div>
                            <h5 class="post-author__name"><a href="/about/" rel="author" style="color:inherit">Harman Sharma</a></h5>
                            <p class="post-author__bio">Web developer working across WordPress, WooCommerce, and Cloudflare's ecosystem. Writes about performance, hosting, and the practical side of freelance dev work.</p>
@@ -500,7 +502,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
                         <div class="hs-navigation_post previous">
                            <div class="hs-navigation-post_inner prev_post">
                               <div class="navigation-post_img">
-                                 <a href="/blog/instagram-vs-website/"><img src="/images/instagram-vs-website.webp" alt="Instagram or a website - 2026 small business guide by Harman Sharma"></a>
+                                 <a href="/blog/instagram-vs-website/"><img loading="lazy" decoding="async" width="192" height="104" src="/images/instagram-vs-website-thumb192.webp" alt="Instagram or a website - 2026 small business guide by Harman Sharma"></a>
                               </div>
                               <div class="hs-content">
                                  <div class="post_pagination_nav"><i class="fa-regular fa-angle-double-left"></i> Previous</div>
@@ -520,7 +522,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
                                  </div>
                               </div>
                               <div class="navigation-post_img">
-                                 <a href="/blog/website-maintenance-cost-india/"><img src="/images/website-maintenance-cost-india.webp" alt="Website maintenance cost in India 2026 - pricing guide by Harman Sharma"></a>
+                                 <a href="/blog/website-maintenance-cost-india/"><img loading="lazy" decoding="async" width="192" height="104" src="/images/website-maintenance-cost-india-thumb192.webp" alt="Website maintenance cost in India 2026 - pricing guide by Harman Sharma"></a>
                               </div>
                            </div>
                         </div>
@@ -557,7 +559,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
          <ul class="hs-sb-recent__list">
             <li>
                <a class="hs-sb-post" href="/blog/harnavcrafts-crochet-store/">
-                  <span class="hs-sb-post__thumb"><img loading="lazy" src="/images/harnavcrafts-crochet-store.webp" alt="" width="96" height="64"></span>
+                  <span class="hs-sb-post__thumb"><img loading="lazy" src="/images/harnavcrafts-crochet-store-thumb192.webp" alt="" width="96" height="64"></span>
                   <span class="hs-sb-post__body">
                      <span class="hs-sb-post__cat">Case Study</span>
                      <span class="hs-sb-post__title">How I Built a Crochet Store for Ready-Made Gifts and Custom Orders</span>
@@ -567,7 +569,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
             </li>
             <li>
                <a class="hs-sb-post" href="/blog/website-traffic-but-no-enquiries/">
-                  <span class="hs-sb-post__thumb"><img loading="lazy" src="/images/website-traffic-no-enquiries.webp" alt="" width="96" height="64"></span>
+                  <span class="hs-sb-post__thumb"><img loading="lazy" src="/images/website-traffic-no-enquiries-thumb192.webp" alt="" width="96" height="64"></span>
                   <span class="hs-sb-post__body">
                      <span class="hs-sb-post__cat">Guide</span>
                      <span class="hs-sb-post__title">Why Your Website Gets Traffic but No Enquiries (And How to Fix It)</span>
@@ -577,7 +579,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
             </li>
             <li>
                <a class="hs-sb-post" href="/blog/ai-search-website-ready-india/">
-                  <span class="hs-sb-post__thumb"><img loading="lazy" src="/images/ai-search-website-ready-india.webp" alt="" width="96" height="64"></span>
+                  <span class="hs-sb-post__thumb"><img loading="lazy" src="/images/ai-search-website-ready-india-thumb192.webp" alt="" width="96" height="64"></span>
                   <span class="hs-sb-post__body">
                      <span class="hs-sb-post__cat">Guide</span>
                      <span class="hs-sb-post__title">Your Customers Are Asking AI Instead of Google - Is Your Website Ready?</span>
@@ -587,7 +589,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
             </li>
             <li>
                <a class="hs-sb-post" href="/blog/pre-launch-website-checklist/">
-                  <span class="hs-sb-post__thumb"><img loading="lazy" src="/images/pre-launch-website-checklist.webp" alt="" width="96" height="64"></span>
+                  <span class="hs-sb-post__thumb"><img loading="lazy" src="/images/pre-launch-website-checklist-thumb192.webp" alt="" width="96" height="64"></span>
                   <span class="hs-sb-post__body">
                      <span class="hs-sb-post__cat">Guide</span>
                      <span class="hs-sb-post__title">What I Check Before Launching a Website: A Senior Developer’s Pre-Launch Checklist</span>
@@ -597,7 +599,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
             </li>
             <li>
                <a class="hs-sb-post" href="/blog/freelance-web-developer-vs-agency-india/">
-                  <span class="hs-sb-post__thumb"><img loading="lazy" src="/images/freelance-web-developer-vs-agency-india.webp" alt="" width="96" height="64"></span>
+                  <span class="hs-sb-post__thumb"><img loading="lazy" src="/images/freelance-web-developer-vs-agency-india-thumb192.webp" alt="" width="96" height="64"></span>
                   <span class="hs-sb-post__body">
                      <span class="hs-sb-post__cat">Guide</span>
                      <span class="hs-sb-post__title">Freelance Web Developer vs Agency in India: Which Should You Hire?</span>

@@ -95,11 +95,14 @@ def sidebar(cards, current):
         '         <ul class="hs-sb-recent__list">',
     ]
     for c in recent:
+        source, ext = os.path.splitext(c['img'])
+        small = source + '-thumb192' + ext
+        thumb = small if os.path.isfile(os.path.join(ROOT, small.lstrip('/'))) else c['img']
         meta = e(c['date']) + (f' &middot; {e(c["mins"])}' if c['mins'] else '')
         out += [
             '            <li>',
             f'               <a class="hs-sb-post" href="{e(c["href"])}">',
-            f'                  <span class="hs-sb-post__thumb"><img loading="lazy" src="{e(c["img"])}" alt="" width="96" height="64"></span>',
+            f'                  <span class="hs-sb-post__thumb"><img loading="lazy" src="{e(thumb)}" alt="" width="96" height="64"></span>',
             '                  <span class="hs-sb-post__body">',
             f'                     <span class="hs-sb-post__cat">{e(c["cat"])}</span>',
             f'                     <span class="hs-sb-post__title">{e(c["title"])}</span>',
