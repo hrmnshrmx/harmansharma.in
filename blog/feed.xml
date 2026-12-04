@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>How I Built a Shopify Subscription Store Where the Product Changes Every Month.</title>
+      <link>https://harmansharma.in/blog/shopify-subscription-store-changing-products/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/shopify-subscription-store-changing-products/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Inside Personally, a Shopify Plus store I built for personalised subscriptions. See how a monthly check-in connects to the next formula and the next order.</description>
+    </item>
     <item>
       <title>How I Built a Crochet Store for Ready-Made Gifts and Custom Orders</title>
       <link>https://harmansharma.in/blog/harnavcrafts-crochet-store/</link>

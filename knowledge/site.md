@@ -296,7 +296,7 @@ Shopify Hydrogen (React + TypeScript)
 Personally is an adaptive nutrition platform that builds personalized supplement formulas from a health quiz, connected wearable data, and uploaded blood markers, then rebuilds the formula every month as the customer's body changes. Built on Shopify Plus using the Hydrogen framework with React and TypeScript, the storefront delivers a fully custom experience beyond standard Shopify themes. Supabase powers the backend logic behind the Check-In and Formula rebuild system, Terra API integrates wearable data from devices for sleep, recovery and activity tracking, and Recharge handles the monthly subscription and rebuild billing cycle. Together these pieces support a product that adjusts to each customer's changing biology rather than shipping the same formula every month.
 
 ###### HOW IT WAS BUILT
-Personally is a fully custom storefront on Shopify Plus, built with the Hydrogen framework, React and TypeScript instead of a standard Shopify theme, with version control on GitHub. Supabase handles the custom backend logic behind the health quiz, the check-in flow and the monthly formula rebuild, while the Terra API brings in sleep, recovery and activity data from wearable devices. Recharge manages the subscriptions that drive the monthly rebuild-and-reship cycle, so the platform combines e-commerce, health data and subscription logic in one experience.
+Personally is a fully custom storefront on Shopify Plus, built with the Hydrogen framework, React and TypeScript instead of a standard Shopify theme, with version control on GitHub. Supabase handles the custom backend logic behind the health quiz, the check-in flow and the monthly formula rebuild, while the Terra API brings in sleep, recovery and activity data from wearable devices. Recharge manages the subscriptions that drive the monthly rebuild-and-reship cycle, so the platform combines e-commerce, health data and subscription logic in one experience. Read the Shopify subscription case study.
 
 #### My Skills
 Expert in PHP, WordPress, and Laravel, delivering dynamic, scalable web solutions with advanced functionality.
@@ -678,15 +678,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
+Case Study How I Built a Shopify Subscription Store Where the Product Changes Every Month. Dec 04, 2026 · 3 min read
 Case Study How I Built a Crochet Store for Ready-Made Gifts and Custom Orders Dec 03, 2026 · 3 min read
 Guide Why Your Website Gets Traffic but No Enquiries (And How to Fix It) Dec 02, 2026 · 8 min read
 Guide Your Customers Are Asking AI Instead of Google - Is Your Website Ready? Dec 01, 2026 · 9 min read
 Guide What I Check Before Launching a Website: A Senior Developer’s Pre-Launch Checklist Nov 30, 2026 · 6 min read
-Guide Freelance Web Developer vs Agency in India: Which Should You Hire? Nov 29, 2026 · 6 min read
 View all articles
 
 ##### Topics
@@ -839,11 +839,11 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
-Guide How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough Nov 28, 2026 · 6 min read
+Guide Freelance Web Developer vs Agency in India: Which Should You Hire? Nov 29, 2026 · 6 min read
 View all articles
 
 ##### Topics
@@ -920,7 +920,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -1010,7 +1010,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -1093,7 +1093,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -1165,7 +1165,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -1263,7 +1263,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -1310,9 +1310,12 @@ Crochet WhatsApp Razorpay
 Previous
 
 ###### Why Your Website Gets Traffic but No Enquiries (And How to Fix It)
+Next
+
+###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -1354,6 +1357,7 @@ Showing a product size guide, calculator or comparison that's specific to what y
 An app is renting a feature. Custom code is owning it.
 
 #### What custom Shopify development actually looks like
+For a working example, see how I built Personally’s Shopify subscription storefront, where a customer’s formula can change between orders.
 It usually falls into one of three buckets:
 Custom theme sections. New sections built into your theme, so you can add them, move them and edit them yourself from the normal theme editor. No code needed on your side once they're built.
 Theme changes. Adjusting how product pages, collections or the cart look and behave, done properly so it survives future theme updates.
@@ -1397,7 +1401,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -1474,7 +1478,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -1594,7 +1598,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -1698,7 +1702,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -1838,7 +1842,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -1859,6 +1863,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Case Study
+Dec 04, 2026
+3 min read
+
+##### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
+Inside Personally, a Shopify Plus store I built for personalised subscriptions. See how a monthly check-in connects to the next formula and the next order.
+Read More
 Case Study
 Dec 03, 2026
 3 min read
@@ -2157,7 +2168,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -2221,7 +2232,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -2331,7 +2342,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -2421,7 +2432,7 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -2481,7 +2492,54 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Case Study7
+Case Study8
+Guide26
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: How I Built a Shopify Subscription Store Where the Product Changes Every Month. (https://harmansharma.in/blog/shopify-subscription-store-changing-products/)
+
+### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
+Home Blog
+Case Study By Harman Sharma Dec 04, 2026 3 min read
+With a coffee subscription, you can usually describe the second order in four words: same beans, next month. On Personally, a personalised nutrition store I worked on, that answer would miss half the job. The customer signs up for a monthly supplement formula. The formula itself can change between deliveries.
+That sounds like a small distinction until you sit down to build the store. A successful renewal tells you someone has paid. What do you put in their parcel?
+
+#### The quiz was part of the order
+On a typical Shopify product page, choosing a size or a colour gives the store enough information to fill the order. Personally starts with a health quiz. The platform can also take in readings from a connected wearable and blood markers the customer uploads. Those inputs help shape the individual formula. Two people signing up for the same subscription can end up with different contents in the box.
+I built the storefront on Shopify Plus using Hydrogen, React and TypeScript. The bit that made a custom storefront worth the work here was the journey from that first quiz to the next check-in. The same person who comes in as a new shopper this month comes back as an existing subscriber next month. Asking them to shop for their own formula all over again would be a strange experience.
+
+#### What happens when month two comes around?
+Take a returning subscriber. There's already a subscription in place, so the interesting question is what has changed since the first order. Personally has a check-in for that. Supabase powers the backend logic for the quiz, the check-in and the monthly formula rebuild. Terra brings in wearable data such as sleep and activity. Recharge handles the recurring subscription and billing cycle.
+Here's how I explain the split to a store owner. If you're asking when the next charge is due, that's a subscription question. If you're asking which formula belongs in the next shipment, you need the check-in and rebuild logic. Combining those questions into one “renew” button on a mockup makes for a tidy screen. Somebody still has to answer both of them behind it.
+You can see the storefront screens in my Personally portfolio entry. The two packages on this article's cover illustrate the monthly change. The portfolio has screenshots from the actual build.
+
+#### Would I build this for a regular refill store?
+For a coffee roaster sending the same bag every four weeks, I'd start with the subscription options that already fit the shop. Even letting customers pick next month's roast from a list is a fairly specific thing to ask an app vendor to demonstrate. Give them two products and ask them to show you the second order.
+Personally had a different requirement. The customer could provide new information, and the service had to use it to work out what came next. That's a much better reason to budget for custom development than wanting a different-looking checkout button. I've written more about when a Shopify store needs a developer if you're weighing up a similar decision.
+
+#### What I'd want to see before quoting a subscription build
+Send me two sample orders for the same imaginary customer, a month apart. Change one thing in the second order. Then tell me who made that choice: the customer, someone on your team, or a rule in your system. A quick sketch or a spreadsheet is plenty.
+I'd also ask what you want packed if the customer skips their check-in, and what happens if they change their choice after the next parcel is already being prepared. Those answers can change the scope more than the number of products in your catalogue. They're worth working out before anyone prices the build.
+If this sounds like your store, send me your Shopify URL and that second-order example. It gives us something concrete to look at on the first call.
+
+###### Tags:
+Shopify Subscriptions Hydrogen
+
+###### Harman Sharma
+Previous
+
+###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
+
+##### Categories
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -2556,7 +2614,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -2639,7 +2697,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -2707,7 +2765,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -2787,7 +2845,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -2862,7 +2920,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -3005,7 +3063,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -3145,7 +3203,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -3254,7 +3312,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -3308,7 +3366,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -3381,7 +3439,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -3464,7 +3522,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -3527,7 +3585,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -3594,7 +3652,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -3675,7 +3733,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
@@ -3754,7 +3812,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Case Study7
+Case Study8
 Guide26
 
 ##### Latest articles
