@@ -83,6 +83,7 @@ Working terms: 30% advance to start; the remaining 70% at completion or split in
   - KhelCinema: Live cricket scores and cricket news.
   - HarNavCrafts: E-commerce store for handmade crochet flowers, bouquets and gifts.
   - Personally: Personalized supplement formulas, rebuilt monthly.
+  - Maximm Cable (March 2026): Harman contributed to the Shopify redesign, integrating the SparkLayer API with Liquid and JavaScript to display dashboard-managed wholesale prices only to B2B customers on product pages.
 
 ## Apps
 

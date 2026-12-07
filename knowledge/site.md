@@ -4033,6 +4033,9 @@ WordPress platform for online courses and tutoring
 
 ##### Personally
 
+##### Maximm Cable
+Shopify product pages with SparkLayer pricing for B2B customers
+
 #### LovecraftBYSE
 live preview
 Category
@@ -4126,6 +4129,23 @@ Shopify Hydrogen (React + TypeScript)
 #### Project Description
 
 ###### HOW IT WAS BUILT
+
+#### Maximm Cable
+Our team redesigned the entire Maximm Cable Shopify store. I focused on integrating SparkLayer and customising how the product pages show prices to wholesale buyers.
+Live preview
+Category
+Shopify redesign and B2B development
+Project Date
+March 2026
+Technology
+Shopify Liquid, JavaScript and SparkLayer API
+
+#### Wholesale pricing on Shopify product pages
+Someone buying a single extension cord for their desk and a business ordering cables for an office can open the same product link. The first shopper sees the retail price. When a customer signs in with a B2B role, the page shows their wholesale price from SparkLayer.
+
+###### HOW IT WAS BUILT
+I customised the price display in Shopify Liquid and used JavaScript to fetch pricing through the SparkLayer API. I made the wholesale display conditional on the customer's B2B role. When the Maximm team changes a price in the SparkLayer dashboard, the product page picks it up automatically. They only have to update it in one place.
+Selling to retail and wholesale customers on Shopify? Tell me how your pricing works.
 
 #### My Apps
 Explore the mobile and web apps I’ve developed to enhance user experience and functionality.
