@@ -63,9 +63,6 @@ WooCommerce store for personalised photo frames, with a live preview
 ##### Ansh Himachali
 WordPress blog for well-researched history articles
 
-##### Experts Outcome Tutoring
-WordPress platform for online courses and tutoring
-
 ##### TippedYou
 Laravel platform where creators share videos and earn tips
 
@@ -77,6 +74,7 @@ Handmade Crochet Flowers, Bouquets & Gifts E-commerce.
 
 ##### Personally
 Shopify Plus store for personalised supplements, rebuilt monthly
+View all projects
 
 #### My Specialities
 I turn your ideas into fast, dependable websites and web apps that work for you and your customers.
@@ -217,22 +215,6 @@ TippedYou enables users to create and post videos easily, showcasing everything 
 
 ###### HOW IT WAS BUILT
 TippedYou is built with Laravel. It includes user registration, video uploads and a tipping system that lets viewers reward creators directly, so sharing and earning from videos happen in one place.
-
-#### Experts Outcome Tutoring
-Experts Outcome Tutoring (TutoringHub) is a platform for educators to create courses, enabling students to learn and grow by accessing quality education through affordable fees.
-live preview
-Category
-Web Development And Designing
-Project Date
-March 19, 2024
-Framework
-WordPress
-
-#### Project Description
-The goal of the project was to create a Saudi Arabia-centric platform that connects educators with students. It aims to facilitate course creation and management for teachers while providing students with easy access to learning opportunities. The platform includes secure user authentication, payment integration, and a mobile-responsive design.
-
-###### HOW IT WAS BUILT
-The platform runs on WordPress with an education theme customised for the project. Plugins handle course management, payments and user accounts, and the theme and plugins were adjusted so that teachers can publish courses easily and students can sign up and pay on any device.
 
 #### Ansh Himachali blogs
 Developed a historical blog platform, delivering well-researched articles on significant events, figures, and cultural transformations.
@@ -4041,6 +4023,7 @@ Home Creations
 ##### Ansh Himachali
 
 ##### Experts Outcome Tutoring
+WordPress platform for online courses and tutoring
 
 ##### TippedYou
 
@@ -4077,6 +4060,7 @@ Laravel
 ###### HOW IT WAS BUILT
 
 #### Experts Outcome Tutoring
+Experts Outcome Tutoring (TutoringHub) is a platform for educators to create courses, enabling students to learn and grow by accessing quality education through affordable fees.
 live preview
 Category
 Web Development And Designing
@@ -4086,8 +4070,10 @@ Framework
 WordPress
 
 #### Project Description
+The goal of the project was to create a Saudi Arabia-centric platform that connects educators with students. It aims to facilitate course creation and management for teachers while providing students with easy access to learning opportunities. The platform includes secure user authentication, payment integration, and a mobile-responsive design.
 
 ###### HOW IT WAS BUILT
+The platform runs on WordPress with an education theme customised for the project. Plugins handle course management, payments and user accounts, and the theme and plugins were adjusted so that teachers can publish courses easily and students can sign up and pay on any device.
 
 #### Ansh Himachali blogs
 live preview
