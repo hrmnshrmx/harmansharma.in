@@ -160,7 +160,16 @@ html:has(.mfp-wrap) .progress-wrap { opacity: 0 !important; visibility: hidden !
 .mfp-wrap .portfolio_info .portfolio_info_text .btn { margin-top: 24px; }
 .mfp-wrap .popup_modal_content .portfolio_gallery { margin-top: 36px; padding: 0 20px; }
 .mfp-wrap .portfolio_gallery .gallery_item { max-width: none; }
-.mfp-wrap .portfolio_gallery .gallery_item img { border-radius: 16px; border: 1px solid rgba(255, 255, 255, .08); }
+.mfp-wrap .portfolio_gallery .gallery_item img {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 940 / 520;
+	object-fit: cover;
+	object-position: center top;
+	border-radius: 16px;
+	border: 1px solid rgba(255, 255, 255, .08);
+}
 .mfp-wrap .popup_modal_content .portfolio_story_approach,
 .mfp-wrap .popup_modal_content .portfolio_description { padding: 0 32px; margin-top: 40px; }
 .mfp-wrap .portfolio_story_approach .portfolio_approach,
