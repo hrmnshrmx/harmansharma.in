@@ -164,40 +164,7 @@ def card(review, delay=".2s"):
          CHECK, GOOGLE_G)
 
 
-def structured_data():
-    """Homepage only: one Review entity, rich-result friendly, no duplicates."""
-    items = []
-    for r in reviews:
-        items.append({
-            "@type": "Review",
-            "author": {"@type": "Person", "name": r.get("name", "")},
-            "datePublished": r.get("date", ""),
-            "reviewRating": {"@type": "Rating", "ratingValue": r.get("rating", 5), "bestRating": 5},
-            "reviewBody": r.get("text", ""),
-        })
-    graph = {
-        # Reuse the SAME @id as the business entity in the homepage @graph so
-        # search engines merge the rating/reviews into the one real business,
-        # instead of seeing a duplicate second "Harman Sharma" company.
-        "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "@id": "https://harmansharma.in/#service",
-        "name": meta.get("businessName", "Harman Sharma"),
-        "url": "https://harmansharma.in/",
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": meta["rating"],
-            "reviewCount": meta["reviewCount"],
-            "bestRating": 5,
-            "worstRating": 1,
-        },
-        "review": items,
-    }
-    return ('<script type="application/ld+json">\n%s\n</script>' %
-            json.dumps(graph, ensure_ascii=False, indent=2))
-
-
-def section(is_home, with_cards=True):
+def section(with_cards=True):
     # The badge is injected outside this block, so pages without the review
     # cards still need this exact CSS to keep the badge looking identical.
     style = '<style>\n%s</style>' % CSS.strip()
@@ -206,7 +173,6 @@ def section(is_home, with_cards=True):
     # Staggered native WOW reveals, matching the fade used across the site.
     delays = [".%ds" % (2 + (i % 6)) for i in range(len(reviews))]  # cycles .2s .. .7s
     cards = "\n".join("               " + card(r, delays[i]) for i, r in enumerate(reviews))
-    ld = "\n" + structured_data() if is_home else ""
     markup = (
         '               <section class="hsrv-section" id="google-reviews" aria-labelledby="hsrv-title">\n'
         '                  <div class="container">\n'
@@ -226,10 +192,10 @@ def section(is_home, with_cards=True):
         'aria-label="See all reviews on Google">See all reviews on Google %s</a>\n'
         '                     </div>\n'
         '                  </div>\n'
-        '               </section>%s'
+        '               </section>'
     ) % (GOOGLE_G, esc(meta["heading"]), esc(meta["subheading"]),
          esc(meta["rating"]), stars(meta["rating"]), esc(meta["reviewCount"]),
-         cards, esc(PROFILE), EXT, ld)
+         cards, esc(PROFILE), EXT)
     return style + '\n' + markup
 
 
@@ -353,11 +319,11 @@ for page in sorted(ROOT.rglob("index.html")):
                 out = move_section(out, S0, S1)
             elif is_about:
                 out = move_about_section(out, S0, S1)
-            out = put(out, S0, S1, section(is_home),
+            out = put(out, S0, S1, section(),
                       lambda t, n: first_section(t, n, is_home, is_about))
         else:
             # Strip the visible review cards but keep the styles for the badge.
-            out = put(out, S0, S1, section(False, with_cards=False),
+            out = put(out, S0, S1, section(with_cards=False),
                       lambda t, n: first_section(t, n))
     if out != text:
         page.write_text(out, encoding="utf-8")
