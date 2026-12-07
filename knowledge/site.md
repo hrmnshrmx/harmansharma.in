@@ -1109,25 +1109,26 @@ Let's talk
 ### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 Home Blog
 Guide By Harman Sharma Dec 05, 2026 3 min read
-“I need logins, a dashboard and payments” sounds like a tidy brief. Then I ask what happens after a customer pays. One founder says, “Show their receipt”. Another says, “Let the provider accept the booking, move it to a different day, and refund the customer if nobody can take it”. On a screen, both might look like a bell icon and a green button. They're very different jobs to build.
-My custom Laravel web apps start at ₹60,000 for clients in India. That's the starting price on my services page. Where your quote lands depends on who uses the app and what they need it to do after they sign in.
+My custom Laravel web apps start at ₹60,000 in India. If you've asked a few developers for a quote for “a login, a dashboard and payments”, you've probably got some very different numbers back.
+Here's one question that can change my quote quite a bit. Who needs the login?
 
-#### Start with the working day you want to replace
-Imagine you run a small training business. A student pays, your team checks a bank message, then someone marks the seat as booked in a spreadsheet. For an initial web app, I'd ask whether students need a login at all. If they only need a receipt and a booking confirmation, staff can have the dashboard and students can get an email. That could cover the whole first version.
-Now add teachers with their own schedules, students who can rebook, and a manager who approves refunds. You have three kinds of account and three views of the same booking. Each person should see the right details and be able to take only the actions that make sense for their role. Those rules take time to design and test, even if the dashboard still fits on one page.
+#### Would your students ever log in a second time?
+Say you run weekend workshops. At the moment, a student pays you, sends a screenshot on WhatsApp and waits for someone to confirm their seat. Your team checks the payment and adds a row to a spreadsheet.
+I'd be tempted to leave student accounts out of the first version. Let people pick a date, pay and get a confirmation by email. Give your staff a page where they can see who's coming on Saturday and how many seats are left.
+Now suppose a student rings on Friday evening. They can't make it tomorrow. Can they come next week instead?
+If that happens twice a month, it may be enough to let someone in the office move the booking. If your team spends every Friday doing this, it starts to make sense to let students move their own bookings.
+That's when I need to know how late they can cancel, what happens if next week's class is full and whether the old seat goes back on sale. We could spend more time getting those rules right than building the original booking page.
 
-#### The parts that move a web app quote
-Accounts and permissions. A staff login is a smaller job than an app where several businesses each manage a team and see only their own records.
-What happens after a payment. A one-off payment and receipt is one flow. Deposits, cancellations, partial refunds and recurring billing each add cases your team has to handle.
-Data and integrations. A fresh app can start with an empty database. Taking over a spreadsheet used by five people may also mean cleaning it up, resolving duplicates and making sure everyone agrees which column counts as the source of truth.
-The admin work. Someone will need to correct a phone number, find a failed order or check who changed a booking. I'd include the actions staff actually need in the quote.
-My TippedYou project is a good example of why I ask about roles early. A creator needs to upload a video. A viewer needs to watch it and be able to tip the creator. “Users can sign in” is true for both people and tells you very little about what has to happen next.
+#### What I'd look for in two quotes sitting side by side
+Payments. Does the price cover taking the full fee upfront? What if you take a deposit now and collect the balance on the day?
+Existing bookings. Who's moving next month's students out of the spreadsheet? If a name appears twice, is that a duplicate or did someone book two seats?
+Staff access. Can a visiting teacher see every student's phone number, or just the attendance list for their own class?
+Corrections. If someone types their email address wrong, can your receptionist fix it and resend the confirmation without calling a developer?
+Take the login on TippedYou. A creator could upload a video. A viewer could watch it and tip the creator. If I'd just written “user login” in a quote, you'd have no idea how much of that I'd included.
 
-#### What your budget needs to cover after launch
-Ask what's included in the build and what you'll pay for as the owner. Hosting, third-party subscriptions, payment fees and ongoing maintenance are worth spelling out separately. If customer records or money are involved, ask who's responsible for backups and who gets called when something stops working. I cover the recurring side in my website maintenance cost guide.
-
-#### Send me one example and I'll help scope it
-Show me who signs in, one thing they do, and what should happen when it succeeds or goes wrong. A sketch of the current process or a spreadsheet with dummy data is fine. If you're looking for a quote on a custom web app, send me that example and tell me when your team needs to start using it. That's enough for a first conversation.
+#### And what will you pay every month?
+Ask for hosting, paid services and maintenance to be listed separately from the build. Payment gateway fees are worth working out against the number of bookings you expect in a month. You can use my website maintenance cost guide to check what ongoing support covers, including who's looking after backups.
+If you'd like a quote for your web app, a copy of the spreadsheet you use now, with made-up names and numbers, is a good place to start. Show me the column your team keeps having to go back and correct. I'd like to know what happens there before we decide how many screens you need.
 
 ###### Tags:
 Laravel Pricing Web apps
@@ -2256,24 +2257,24 @@ Let's talk
 ### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 Home Blog
 Guide By Harman Sharma Dec 07, 2026 3 min read
-The app still opens. Your team can log in. What you can't do is ship the fix you've been promising for two weeks, because the person who used to deploy it has left. Someone has a ZIP file called “final”. Nobody is sure it matches the site customers are using.
-If you're hiring a Laravel developer in India to take over an existing app, send them the problem you need solved first. An old codebase might have one straightforward bug. The hard part might be getting a safe way to release the fix.
+“We've got the code. It's in a ZIP file called final.”
+That's a start. The bit I'd want to know before I put any of it on your server is how many changes the previous developer made after they sent you that file.
+Say your staff have been getting an error when they try to download an invoice. I could fix that in the copy you sent me and, in the process of putting it live, undo last month's changes to your billing page. That's why, when I take over a Laravel app, I spend a bit of time working out which copy I'm looking at.
 
-#### Find out what is actually running
-I'd start with the company repository and the live site. Can we match the deployed release to a commit? If a developer says a bug is already fixed but customers still see it, that one check can save everyone a morning. I'd also check the PHP and Laravel versions against Laravel's support schedule. That tells me what needs attention while we plan the first change.
-Then I'd ask who controls hosting, the database, and the services the app depends on. If it sends invoices or reminders, there's probably a scheduled task or a queue worker somewhere. If those jobs stopped when someone moved servers, a perfectly healthy dashboard can make the app look fine right up until a customer asks where their invoice is.
+#### Can we trace the live app back to the code?
+If your company keeps the code on GitHub, you can invite me to the repository. I'll check the deployment history against what's running on the server. Sometimes the change we're after is already in GitHub and never made it to the live site.
+If all you have is hosting access, tell me that. We can start there. I also want to know where the database backups are kept and how to restore one before we make any changes.
+One thing that's easy to miss during a handover is the work Laravel does in the background. You can log in, raise an invoice and download it yourself without ever finding out that the job that emails it to the customer has stopped running. So I ask which emails and reports your team usually expects, and when.
 
-#### Give the next developer a way to test the fix
-Before touching production, I want to know where the latest backup is and how we'd restore it. I'd set up a separate place to reproduce the issue with test or sanitised data. If it involves email or payments, I'd use test credentials there. Testing a reminder should reach my inbox. It shouldn't wake up a hundred customers.
-Give the incoming developer access through accounts your business controls. Send invitations and share credentials through your password manager. A useful first email contains the symptom and a screenshot with sensitive details covered. It can leave the database export and passwords out entirely.
+#### What I'd put in the first quote
+For that invoice problem, I want to see the error on a separate copy of the app, using test data. Emails go to a test inbox and payments stay in test mode. Then I can fix it and give your team something specific to try before we release it.
+Can the staff member who reported it download the PDF now? Does it open with the right customer's details? If I sign in as someone from another company and paste in the same download link, can I get their invoice too?
+That last check matters to me. On TippedYou, I built the creator profiles, uploads and tipping flow in Laravel. Being able to view someone's profile is one thing. Being allowed to edit it is quite another. Invoice links deserve the same care.
+I'll also check the PHP version and see where your app sits on Laravel's support schedule. If it needs an upgrade, I'll explain how urgent it is and whether the invoice fix depends on it. You should know that before agreeing to pay for both.
 
-#### Separate the first repair from the work that can wait
-Say staff can create invoices but the PDF download fails. A good first job is to reproduce that failure, fix it, and confirm that several invoices still download correctly for the right staff roles. That's something the team can accept or reject on its own. A framework upgrade, a redesigned dashboard and a new billing flow can each get their own scope.
-I've built account and payment workflows in Laravel, including the creator profiles, uploads and tipping flow on TippedYou. On an existing app, I'd bring the same attention to what each person is allowed to do, starting with the part the business is waiting on.
-
-#### What to send when you ask for a quote
-I'd start with four things. The live URL, the action that's failing, when it last worked, and whether you can access the repo and hosting. “Staff can create an invoice, but Download PDF gives them an error” gives me a much better starting point than “we need Laravel maintenance”. If you're comparing developers, my guide to hiring for an existing system has questions worth asking on the first call.
-If you're in that position now, send me your app URL and the first thing you need fixed. I'll tell you what I'd need to look at before quoting.
+#### What if you're still trying to get access?
+You can send me your app URL and the first thing you need fixed while you're sorting that out. A screenshot with customer details covered helps. Mention when it last worked and which accounts your company can get into. Please leave passwords and database exports out of the email.
+If you're speaking to a few developers, ask each of them how your team will put the next fix live if they're unavailable. I've included a few more questions in my guide to hiring for an existing system.
 
 ###### Tags:
 Laravel Handover Bug fixes
@@ -3576,24 +3577,25 @@ Let's talk
 ### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 Home Blog
 Guide By Harman Sharma Dec 06, 2026 3 min read
-A customer sends you a screenshot from their bank or UPI app. The money has gone through, they say. But the WooCommerce order still reads “Pending payment”. Do you ship it?
-I'd check the payment record with the gateway before promising anything. That screenshot tells you what the customer saw. WooCommerce tells you what the store recorded. When those two disagree, the job is to find the step between them that failed.
+A customer sends you a UPI screenshot. They've paid, but the order in WooCommerce still says “Pending payment”. Do you ship it?
+I'd hold the parcel for a minute. Open your payment gateway dashboard and look up the transaction using the order reference or UPI reference number. Did the gateway confirm the payment for this order?
+That last bit is worth checking. If the customer went back to checkout and tried again, you could be looking at the first order in WooCommerce and the second attempt on their phone.
 
-#### The gateway shows a payment and WooCommerce still says pending
-Start with one order number and the payment ID in your gateway dashboard. Compare the amount, time and payment status with the WooCommerce order notes. If the gateway confirms payment, I'd check whether its notification reached the store and whether the payment plugin handled it. The shopper might close the tab after paying. When the integration supports server-side notifications, the store should be able to hear about the payment even then.
-I'd also check whether the problem started after a gateway plugin update, a domain move or a checkout change. Keep the evidence from that first order handy. If three people retry the same payment while we investigate, we'll have a much harder time telling which attempt to follow. WooCommerce's order status guide is a useful reference when you're looking at the admin screen.
+#### Payment went through, order still pending
+Match the order reference, amount and time. Then open the order notes in WooCommerce. If the gateway has a confirmed payment and the notes stop at “Awaiting payment”, I want to see what the gateway sent back to the store.
+For gateways that use a webhook, there's often a delivery log. A webhook is just a message the gateway sends directly to your site. It can arrive even if the customer pays, closes the tab and goes off to work.
+Did that message go to your old domain? Did the store return an error? Or did the message arrive and the plugin fail to update the order? A timestamp and one payment ID give me somewhere to look in both sets of logs. There's no need to ask the customer to pay again to show me the problem.
+If you're unsure what the label on the order means, here's WooCommerce's guide to order statuses.
 
-#### Cash on delivery disappears for one PIN code
-Try the same cart with a PIN code you know works. If COD comes back, you've narrowed the problem without changing the store. I'd compare the shipping method selected for each address and check whether the COD settings permit it. Then I'd see whether a courier integration or custom rule applies another restriction.
-On Lovecraftbyse, I built a Shiprocket integration with a PIN-code check at checkout. Prepaid orders could sync automatically, while COD orders waited for confirmation before being sent to Shiprocket. Those are two separate decisions. A courier can deliver to an address even when you choose to ask for prepayment on that order.
+#### Why does cash on delivery disappear when I enter my PIN code?
+Leave everything in the cart and try a PIN code where you know COD works. Watch the shipping method as you change the address. If checkout switches from local delivery to a courier, check which of those methods you've enabled for cash on delivery.
+On Lovecraftbyse, I built a Shiprocket integration that checked the PIN code at checkout. A prepaid order could go straight to Shiprocket. For COD, the store waited until someone confirmed the order. If you were looking for a new COD order in Shiprocket a minute after placing it, you wouldn't see it yet. That's how the store was set up.
 
-#### Shipping fails even though the product can ship
-Save the exact cart and address that triggered it. Then try one product at a time. If a mug ships on its own and a gift box ships on its own but the two together get no options, I'd investigate how that combination is packed and rated. If every cart fails for the same address, I'd start with the shipping zone and courier serviceability for that postcode.
-While diagnosing it, I'd leave the store's delivery rules in place. Turning on a catch-all shipping rate might get a test order through. It could also let a real customer buy something you can't deliver at the quoted price.
-
-#### What makes a checkout fix ready to ship?
-I'd repeat the original failure on a staging copy or through the available test mode. Then I'd try a successful payment, a cancelled one, an eligible COD address and an ineligible one. The work is done when the customer sees the right result and the store owner can tell what happened from the order record.
-If you need a WooCommerce developer to investigate your checkout, send me the store URL, the step where it fails, and one example with customer details covered. If you have a payment reference, mention that you can share it privately.
+#### Why can I ship these items separately but not together?
+Say a mug ships on its own and so does a gift box. Add both to the cart and suddenly there are no shipping options. I'd ask for a screenshot of that cart, quantities included. I want to see what weight and parcel dimensions the store sends to the courier when both items are in there. Does the combined parcel still qualify for a rate?
+If even a single mug fails for that address, I'd check the shipping zone and whether the courier serves that PIN code. Adding a flat rate for every address just to get past checkout can leave you paying the difference on real orders.
+When I test a fix, I go back to the exact cart and address that failed. For a payment issue, I run a successful payment and a cancellation in test mode, then check what the buyer sees and what ends up in the order notes.
+Want me to take a look at your WooCommerce checkout? Send the store link and tell me what you clicked just before it went wrong. Cover any customer details in screenshots and keep payment references for a private conversation.
 
 ###### Tags:
 WooCommerce Checkout Shiprocket

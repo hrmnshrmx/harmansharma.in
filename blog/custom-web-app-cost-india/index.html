@@ -193,7 +193,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
     "Pricing",
     "Web apps"
   ],
-  "wordCount": 586,
+  "wordCount": 495,
   "articleSection": "Guide"
 }
 </script>
@@ -426,27 +426,29 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
                         <div class="hs-post__thumb"><img decoding="async" srcset="/images/custom-web-app-cost-india-480.webp 480w, /images/custom-web-app-cost-india-800.webp 800w, /images/custom-web-app-cost-india.webp 1672w" sizes="(min-width: 1400px) 856px, (min-width: 992px) 65vw, calc(100vw - 24px)" src="/images/custom-web-app-cost-india.webp" width="1672" height="941" style="height:auto" alt="Layered paper cards labelled Login, Dashboard and Payments"></div>
 
                         <div class="hs-post__content">
-<p>“I need logins, a dashboard and payments” sounds like a tidy brief. Then I ask what happens after a customer pays. One founder says, “Show their receipt”. Another says, “Let the provider accept the booking, move it to a different day, and refund the customer if nobody can take it”. On a screen, both might look like a bell icon and a green button. They're very different jobs to build.</p>
-<p>My <a href="/services/">custom Laravel web apps start at ₹60,000</a> for clients in India. That's the starting price on my services page. Where your quote lands depends on who uses the app and what they need it to do after they sign in.</p>
+<p>My <a href="/services/">custom Laravel web apps start at ₹60,000</a> in India. If you've asked a few developers for a quote for “a login, a dashboard and payments”, you've probably got some very different numbers back.</p>
+<p>Here's one question that can change my quote quite a bit. Who needs the login?</p>
 
-<h2>Start with the working day you want to replace</h2>
-<p>Imagine you run a small training business. A student pays, your team checks a bank message, then someone marks the seat as booked in a spreadsheet. For an initial web app, I'd ask whether students need a login at all. If they only need a receipt and a booking confirmation, staff can have the dashboard and students can get an email. That could cover the whole first version.</p>
-<p>Now add teachers with their own schedules, students who can rebook, and a manager who approves refunds. You have three kinds of account and three views of the same booking. Each person should see the right details and be able to take only the actions that make sense for their role. Those rules take time to design and test, even if the dashboard still fits on one page.</p>
+<h2>Would your students ever log in a second time?</h2>
+<p>Say you run weekend workshops. At the moment, a student pays you, sends a screenshot on WhatsApp and waits for someone to confirm their seat. Your team checks the payment and adds a row to a spreadsheet.</p>
+<p>I'd be tempted to leave student accounts out of the first version. Let people pick a date, pay and get a confirmation by email. Give your staff a page where they can see who's coming on Saturday and how many seats are left.</p>
+<p>Now suppose a student rings on Friday evening. They can't make it tomorrow. Can they come next week instead?</p>
+<p>If that happens twice a month, it may be enough to let someone in the office move the booking. If your team spends every Friday doing this, it starts to make sense to let students move their own bookings.</p>
+<p>That's when I need to know how late they can cancel, what happens if next week's class is full and whether the old seat goes back on sale. We could spend more time getting those rules right than building the original booking page.</p>
 
-<h2>The parts that move a web app quote</h2>
+<h2>What I'd look for in two quotes sitting side by side</h2>
 <ul>
-  <li><strong>Accounts and permissions.</strong> A staff login is a smaller job than an app where several businesses each manage a team and see only their own records.</li>
-  <li><strong>What happens after a payment.</strong> A one-off payment and receipt is one flow. Deposits, cancellations, partial refunds and recurring billing each add cases your team has to handle.</li>
-  <li><strong>Data and integrations.</strong> A fresh app can start with an empty database. Taking over a spreadsheet used by five people may also mean cleaning it up, resolving duplicates and making sure everyone agrees which column counts as the source of truth.</li>
-  <li><strong>The admin work.</strong> Someone will need to correct a phone number, find a failed order or check who changed a booking. I'd include the actions staff actually need in the quote.</li>
+  <li><strong>Payments.</strong> Does the price cover taking the full fee upfront? What if you take a deposit now and collect the balance on the day?</li>
+  <li><strong>Existing bookings.</strong> Who's moving next month's students out of the spreadsheet? If a name appears twice, is that a duplicate or did someone book two seats?</li>
+  <li><strong>Staff access.</strong> Can a visiting teacher see every student's phone number, or just the attendance list for their own class?</li>
+  <li><strong>Corrections.</strong> If someone types their email address wrong, can your receptionist fix it and resend the confirmation without calling a developer?</li>
 </ul>
-<p>My <a href="/creations/">TippedYou project</a> is a good example of why I ask about roles early. A creator needs to upload a video. A viewer needs to watch it and be able to tip the creator. “Users can sign in” is true for both people and tells you very little about what has to happen next.</p>
+<p>Take the login on <a href="/creations/">TippedYou</a>. A creator could upload a video. A viewer could watch it and tip the creator. If I'd just written “user login” in a quote, you'd have no idea how much of that I'd included.</p>
 
-<h2>What your budget needs to cover after launch</h2>
-<p>Ask what's included in the build and what you'll pay for as the owner. Hosting, third-party subscriptions, payment fees and ongoing maintenance are worth spelling out separately. If customer records or money are involved, ask who's responsible for backups and who gets called when something stops working. I cover the recurring side in my <a href="/blog/website-maintenance-cost-india/">website maintenance cost guide</a>.</p>
+<h2>And what will you pay every month?</h2>
+<p>Ask for hosting, paid services and maintenance to be listed separately from the build. Payment gateway fees are worth working out against the number of bookings you expect in a month. You can use my <a href="/blog/website-maintenance-cost-india/">website maintenance cost guide</a> to check what ongoing support covers, including who's looking after backups.</p>
 
-<h2>Send me one example and I'll help scope it</h2>
-<p>Show me who signs in, one thing they do, and what should happen when it succeeds or goes wrong. A sketch of the current process or a spreadsheet with dummy data is fine. If you're <a href="/contact/?plan=laravel-web-app">looking for a quote on a custom web app</a>, send me that example and tell me when your team needs to start using it. That's enough for a first conversation.</p>
+<p>If you'd like a <a href="/contact/?plan=laravel-web-app">quote for your web app</a>, a copy of the spreadsheet you use now, with made-up names and numbers, is a good place to start. Show me the column your team keeps having to go back and correct. I'd like to know what happens there before we decide how many screens you need.</p>
                         </div>
                      </article>
 

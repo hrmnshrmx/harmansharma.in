@@ -193,7 +193,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
     "Checkout",
     "Shiprocket"
   ],
-  "wordCount": 547,
+  "wordCount": 569,
   "articleSection": "Guide"
 }
 </script>
@@ -426,24 +426,26 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
                         <div class="hs-post__thumb"><img decoding="async" srcset="/images/woocommerce-checkout-failing-480.webp 480w, /images/woocommerce-checkout-failing-800.webp 800w, /images/woocommerce-checkout-failing.webp 1672w" sizes="(min-width: 1400px) 856px, (min-width: 992px) 65vw, calc(100vw - 24px)" src="/images/woocommerce-checkout-failing.webp" width="1672" height="941" style="height:auto" alt="Phone showing a pending checkout beside a blue shopping basket and parcel"></div>
 
                         <div class="hs-post__content">
-<p>A customer sends you a screenshot from their bank or UPI app. The money has gone through, they say. But the WooCommerce order still reads “Pending payment”. Do you ship it?</p>
-<p>I'd check the payment record with the gateway before promising anything. That screenshot tells you what the customer saw. WooCommerce tells you what the store recorded. When those two disagree, the job is to find the step between them that failed.</p>
+<p>A customer sends you a UPI screenshot. They've paid, but the order in WooCommerce still says “Pending payment”. Do you ship it?</p>
+<p>I'd hold the parcel for a minute. Open your payment gateway dashboard and look up the transaction using the order reference or UPI reference number. Did the gateway confirm the payment for <em>this</em> order?</p>
+<p>That last bit is worth checking. If the customer went back to checkout and tried again, you could be looking at the first order in WooCommerce and the second attempt on their phone.</p>
 
-<h2>The gateway shows a payment and WooCommerce still says pending</h2>
-<p>Start with one order number and the payment ID in your gateway dashboard. Compare the amount, time and payment status with the WooCommerce order notes. If the gateway confirms payment, I'd check whether its notification reached the store and whether the payment plugin handled it. The shopper might close the tab after paying. When the integration supports server-side notifications, the store should be able to hear about the payment even then.</p>
-<p>I'd also check whether the problem started after a gateway plugin update, a domain move or a checkout change. Keep the evidence from that first order handy. If three people retry the same payment while we investigate, we'll have a much harder time telling which attempt to follow. WooCommerce's <a href="https://woocommerce.com/document/managing-orders/order-statuses/">order status guide</a> is a useful reference when you're looking at the admin screen.</p>
+<h2>Payment went through, order still pending</h2>
+<p>Match the order reference, amount and time. Then open the order notes in WooCommerce. If the gateway has a confirmed payment and the notes stop at “Awaiting payment”, I want to see what the gateway sent back to the store.</p>
+<p>For gateways that use a webhook, there's often a delivery log. A webhook is just a message the gateway sends directly to your site. It can arrive even if the customer pays, closes the tab and goes off to work.</p>
+<p>Did that message go to your old domain? Did the store return an error? Or did the message arrive and the plugin fail to update the order? A timestamp and one payment ID give me somewhere to look in both sets of logs. There's no need to ask the customer to pay again to show me the problem.</p>
+<p>If you're unsure what the label on the order means, here's <a href="https://woocommerce.com/document/managing-orders/order-statuses/">WooCommerce's guide to order statuses</a>.</p>
 
-<h2>Cash on delivery disappears for one PIN code</h2>
-<p>Try the same cart with a PIN code you know works. If COD comes back, you've narrowed the problem without changing the store. I'd compare the shipping method selected for each address and check whether the COD settings permit it. Then I'd see whether a courier integration or custom rule applies another restriction.</p>
-<p>On Lovecraftbyse, I built a <a href="/blog/woocommerce-shiprocket-integration/">Shiprocket integration</a> with a PIN-code check at checkout. Prepaid orders could sync automatically, while COD orders waited for confirmation before being sent to Shiprocket. Those are two separate decisions. A courier can deliver to an address even when you choose to ask for prepayment on that order.</p>
+<h2>Why does cash on delivery disappear when I enter my PIN code?</h2>
+<p>Leave everything in the cart and try a PIN code where you know COD works. Watch the shipping method as you change the address. If checkout switches from local delivery to a courier, check which of those methods you've enabled for cash on delivery.</p>
+<p>On Lovecraftbyse, I built a <a href="/blog/woocommerce-shiprocket-integration/">Shiprocket integration</a> that checked the PIN code at checkout. A prepaid order could go straight to Shiprocket. For COD, the store waited until someone confirmed the order. If you were looking for a new COD order in Shiprocket a minute after placing it, you wouldn't see it yet. That's how the store was set up.</p>
 
-<h2>Shipping fails even though the product can ship</h2>
-<p>Save the exact cart and address that triggered it. Then try one product at a time. If a mug ships on its own and a gift box ships on its own but the two together get no options, I'd investigate how that combination is packed and rated. If every cart fails for the same address, I'd start with the shipping zone and courier serviceability for that postcode.</p>
-<p>While diagnosing it, I'd leave the store's delivery rules in place. Turning on a catch-all shipping rate might get a test order through. It could also let a real customer buy something you can't deliver at the quoted price.</p>
+<h2>Why can I ship these items separately but not together?</h2>
+<p>Say a mug ships on its own and so does a gift box. Add both to the cart and suddenly there are no shipping options. I'd ask for a screenshot of that cart, quantities included. I want to see what weight and parcel dimensions the store sends to the courier when both items are in there. Does the combined parcel still qualify for a rate?</p>
+<p>If even a single mug fails for that address, I'd check the shipping zone and whether the courier serves that PIN code. Adding a flat rate for every address just to get past checkout can leave you paying the difference on real orders.</p>
 
-<h2>What makes a checkout fix ready to ship?</h2>
-<p>I'd repeat the original failure on a staging copy or through the available test mode. Then I'd try a successful payment, a cancelled one, an eligible COD address and an ineligible one. The work is done when the customer sees the right result and the store owner can tell what happened from the order record.</p>
-<p>If you need a <a href="/contact/?plan=bug-fixes">WooCommerce developer to investigate your checkout</a>, send me the store URL, the step where it fails, and one example with customer details covered. If you have a payment reference, mention that you can share it privately.</p>
+<p>When I test a fix, I go back to the exact cart and address that failed. For a payment issue, I run a successful payment and a cancellation in test mode, then check what the buyer sees and what ends up in the order notes.</p>
+<p>Want me to <a href="/contact/?plan=bug-fixes">take a look at your WooCommerce checkout</a>? Send the store link and tell me what you clicked just before it went wrong. Cover any customer details in screenshots and keep payment references for a private conversation.</p>
                         </div>
                      </article>
 

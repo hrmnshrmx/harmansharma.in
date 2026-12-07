@@ -193,7 +193,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
     "Handover",
     "Bug fixes"
   ],
-  "wordCount": 559,
+  "wordCount": 533,
   "articleSection": "Guide"
 }
 </script>
@@ -426,24 +426,24 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
                         <div class="hs-post__thumb"><img decoding="async" srcset="/images/laravel-app-takeover-480.webp 480w, /images/laravel-app-takeover-800.webp 800w, /images/laravel-app-takeover.webp 1672w" sizes="(min-width: 1400px) 856px, (min-width: 992px) 65vw, calc(100vw - 24px)" src="/images/laravel-app-takeover.webp" width="1672" height="941" style="height:auto" alt="Laptop with a Laravel project beside a handover checklist and a key"></div>
 
                         <div class="hs-post__content">
-<p>The app still opens. Your team can log in. What you can't do is ship the fix you've been promising for two weeks, because the person who used to deploy it has left. Someone has a ZIP file called “final”. Nobody is sure it matches the site customers are using.</p>
-<p>If you're hiring a Laravel developer in India to take over an existing app, send them the problem you need solved first. An old codebase might have one straightforward bug. The hard part might be getting a safe way to release the fix.</p>
+<p>“We've got the code. It's in a ZIP file called final.”</p>
+<p>That's a start. The bit I'd want to know before I put any of it on your server is how many changes the previous developer made <em>after</em> they sent you that file.</p>
+<p>Say your staff have been getting an error when they try to download an invoice. I could fix that in the copy you sent me and, in the process of putting it live, undo last month's changes to your billing page. That's why, when I take over a Laravel app, I spend a bit of time working out which copy I'm looking at.</p>
 
-<h2>Find out what is actually running</h2>
-<p>I'd start with the company repository and the live site. Can we match the deployed release to a commit? If a developer says a bug is already fixed but customers still see it, that one check can save everyone a morning. I'd also check the PHP and Laravel versions against <a href="https://laravel.com/docs/releases">Laravel's support schedule</a>. That tells me what needs attention while we plan the first change.</p>
-<p>Then I'd ask who controls hosting, the database, and the services the app depends on. If it sends invoices or reminders, there's probably a scheduled task or a queue worker somewhere. If those jobs stopped when someone moved servers, a perfectly healthy dashboard can make the app look fine right up until a customer asks where their invoice is.</p>
+<h2>Can we trace the live app back to the code?</h2>
+<p>If your company keeps the code on GitHub, you can invite me to the repository. I'll check the deployment history against what's running on the server. Sometimes the change we're after is already in GitHub and never made it to the live site.</p>
+<p>If all you have is hosting access, tell me that. We can start there. I also want to know where the database backups are kept and how to restore one before we make any changes.</p>
+<p>One thing that's easy to miss during a handover is the work Laravel does in the background. You can log in, raise an invoice and download it yourself without ever finding out that the job that emails it to the customer has stopped running. So I ask which emails and reports your team usually expects, and when.</p>
 
-<h2>Give the next developer a way to test the fix</h2>
-<p>Before touching production, I want to know where the latest backup is and how we'd restore it. I'd set up a separate place to reproduce the issue with test or sanitised data. If it involves email or payments, I'd use test credentials there. Testing a reminder should reach my inbox. It shouldn't wake up a hundred customers.</p>
-<p>Give the incoming developer access through accounts your business controls. Send invitations and share credentials through your password manager. A useful first email contains the symptom and a screenshot with sensitive details covered. It can leave the database export and passwords out entirely.</p>
+<h2>What I'd put in the first quote</h2>
+<p>For that invoice problem, I want to see the error on a separate copy of the app, using test data. Emails go to a test inbox and payments stay in test mode. Then I can fix it and give your team something specific to try before we release it.</p>
+<p>Can the staff member who reported it download the PDF now? Does it open with the right customer's details? If I sign in as someone from another company and paste in the same download link, can I get their invoice too?</p>
+<p>That last check matters to me. On <a href="/creations/">TippedYou</a>, I built the creator profiles, uploads and tipping flow in Laravel. Being able to view someone's profile is one thing. Being allowed to edit it is quite another. Invoice links deserve the same care.</p>
+<p>I'll also check the PHP version and see where your app sits on <a href="https://laravel.com/docs/releases">Laravel's support schedule</a>. If it needs an upgrade, I'll explain how urgent it is and whether the invoice fix depends on it. You should know that before agreeing to pay for both.</p>
 
-<h2>Separate the first repair from the work that can wait</h2>
-<p>Say staff can create invoices but the PDF download fails. A good first job is to reproduce that failure, fix it, and confirm that several invoices still download correctly for the right staff roles. That's something the team can accept or reject on its own. A framework upgrade, a redesigned dashboard and a new billing flow can each get their own scope.</p>
-<p>I've built account and payment workflows in Laravel, including the creator profiles, uploads and tipping flow on <a href="/creations/">TippedYou</a>. On an existing app, I'd bring the same attention to what each person is allowed to do, starting with the part the business is waiting on.</p>
-
-<h2>What to send when you ask for a quote</h2>
-<p>I'd start with four things. The live URL, the action that's failing, when it last worked, and whether you can access the repo and hosting. “Staff can create an invoice, but Download PDF gives them an error” gives me a much better starting point than “we need Laravel maintenance”. If you're comparing developers, my <a href="/blog/how-to-hire-senior-web-developer-india/">guide to hiring for an existing system</a> has questions worth asking on the first call.</p>
-<p>If you're in that position now, <a href="/contact/?plan=bug-fixes">send me your app URL and the first thing you need fixed</a>. I'll tell you what I'd need to look at before quoting.</p>
+<h2>What if you're still trying to get access?</h2>
+<p>You can <a href="/contact/?plan=bug-fixes">send me your app URL and the first thing you need fixed</a> while you're sorting that out. A screenshot with customer details covered helps. Mention when it last worked and which accounts your company can get into. Please leave passwords and database exports out of the email.</p>
+<p>If you're speaking to a few developers, ask each of them how your team will put the next fix live if they're unavailable. I've included a few more questions in my <a href="/blog/how-to-hire-senior-web-developer-india/">guide to hiring for an existing system</a>.</p>
                         </div>
                      </article>
 
