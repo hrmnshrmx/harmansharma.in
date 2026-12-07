@@ -6,7 +6,31 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>Your Laravel Developer Left. How Do You Get Your App Back on Track?</title>
+      <link>https://harmansharma.in/blog/laravel-app-takeover/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/laravel-app-takeover/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Need a developer to take over an existing Laravel app? Here is what I check first, from repo and hosting access to backups and a safe first release.</description>
+    </item>
+    <item>
+      <title>WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working</title>
+      <link>https://harmansharma.in/blog/woocommerce-checkout-failing/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/woocommerce-checkout-failing/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>WooCommerce payments stuck on pending, COD missing, or shipping rates gone? Learn how I trace checkout problems and what to send me for a fix.</description>
+    </item>
+    <item>
+      <title>How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?</title>
+      <link>https://harmansharma.in/blog/custom-web-app-cost-india/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/custom-web-app-cost-india/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Custom Laravel web apps start at ₹60,000. See how logins, dashboards, payments and integrations affect the cost of a web app in India.</description>
+    </item>
     <item>
       <title>How I Built a Shopify Subscription Store Where the Product Changes Every Month.</title>
       <link>https://harmansharma.in/blog/shopify-subscription-store-changing-products/</link>

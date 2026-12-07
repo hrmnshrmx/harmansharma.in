@@ -678,15 +678,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
+Guide Your Laravel Developer Left. How Do You Get Your App Back on Track? Dec 07, 2026 · 3 min read
+Guide WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working Dec 07, 2026 · 3 min read
+Guide How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments? Dec 07, 2026 · 3 min read
 Case Study How I Built a Shopify Subscription Store Where the Product Changes Every Month. Dec 04, 2026 · 3 min read
 Case Study How I Built a Crochet Store for Ready-Made Gifts and Custom Orders Dec 03, 2026 · 3 min read
-Guide Why Your Website Gets Traffic but No Enquiries (And How to Fix It) Dec 02, 2026 · 8 min read
-Guide Your Customers Are Asking AI Instead of Google - Is Your Website Ready? Dec 01, 2026 · 9 min read
-Guide What I Check Before Launching a Website: A Senior Developer’s Pre-Launch Checklist Nov 30, 2026 · 6 min read
 View all articles
 
 ##### Topics
@@ -839,11 +839,10 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
-Guide Freelance Web Developer vs Agency in India: Which Should You Hire? Nov 29, 2026 · 6 min read
 View all articles
 
 ##### Topics
@@ -920,8 +919,8 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -1010,8 +1009,8 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -1093,10 +1092,60 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments? (https://harmansharma.in/blog/custom-web-app-cost-india/)
+
+### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
+Home Blog
+Guide By Harman Sharma Dec 07, 2026 3 min read
+“I need logins, a dashboard and payments” sounds like a tidy brief. Then I ask what happens after a customer pays. One founder says, “Show their receipt”. Another says, “Let the provider accept the booking, move it to a different day, and refund the customer if nobody can take it”. On a screen, both might look like a bell icon and a green button. They're very different jobs to build.
+My custom Laravel web apps start at ₹60,000 for clients in India. That's the starting price on my services page. Where your quote lands depends on who uses the app and what they need it to do after they sign in.
+
+#### Start with the working day you want to replace
+Imagine you run a small training business. A student pays, your team checks a bank message, then someone marks the seat as booked in a spreadsheet. For an initial web app, I'd ask whether students need a login at all. If they only need a receipt and a booking confirmation, staff can have the dashboard and students can get an email. That could cover the whole first version.
+Now add teachers with their own schedules, students who can rebook, and a manager who approves refunds. You have three kinds of account and three views of the same booking. Each person should see the right details and be able to take only the actions that make sense for their role. Those rules take time to design and test, even if the dashboard still fits on one page.
+
+#### The parts that move a web app quote
+Accounts and permissions. A staff login is a smaller job than an app where several businesses each manage a team and see only their own records.
+What happens after a payment. A one-off payment and receipt is one flow. Deposits, cancellations, partial refunds and recurring billing each add cases your team has to handle.
+Data and integrations. A fresh app can start with an empty database. Taking over a spreadsheet used by five people may also mean cleaning it up, resolving duplicates and making sure everyone agrees which column counts as the source of truth.
+The admin work. Someone will need to correct a phone number, find a failed order or check who changed a booking. I'd include the actions staff actually need in the quote.
+My TippedYou project is a good example of why I ask about roles early. A creator needs to upload a video. A viewer needs to watch it and be able to tip the creator. “Users can sign in” is true for both people and tells you very little about what has to happen next.
+
+#### What your budget needs to cover after launch
+Ask what's included in the build and what you'll pay for as the owner. Hosting, third-party subscriptions, payment fees and ongoing maintenance are worth spelling out separately. If customer records or money are involved, ask who's responsible for backups and who gets called when something stops working. I cover the recurring side in my website maintenance cost guide.
+
+#### Send me one example and I'll help scope it
+Show me who signs in, one thing they do, and what should happen when it succeeds or goes wrong. A sketch of the current process or a spreadsheet with dummy data is fine. If you're looking for a quote on a custom web app, send me that example and tell me when your team needs to start using it. That's enough for a first conversation.
+
+###### Tags:
+Laravel Pricing Web apps
+
+###### Harman Sharma
+Previous
+
+###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
+Next
+
+###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
+
+##### Categories
+Guide29
+Case Study8
+
+##### Latest articles
+Guide Why Your Website Gets Traffic but No Enquiries (And How to Fix It) Dec 02, 2026 · 8 min read
 View all articles
 
 ##### Topics
@@ -1165,8 +1214,8 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -1263,8 +1312,8 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -1315,8 +1364,8 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -1401,8 +1450,8 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -1478,8 +1527,8 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -1598,8 +1647,8 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -1638,6 +1687,7 @@ You keep paying for the same fix. The same bug returns every month because no on
 I covered the trust problems that quietly push visitors away in 5 mistakes that make a website lose customers. A senior developer looks for those patterns before writing new code.
 
 #### What a senior web developer actually does
+If the previous developer has left, I also walk through what to check before taking over a Laravel app.
 A senior developer is not just faster at typing. They decide what not to build. They read the brief, spot the risky part early, split the work into clean steps and leave you with something another person can maintain.
 My current role is Senior Web Developer & Team Lead, and the lead part matters. On a small project that might mean reviewing two pull requests, setting naming rules and stopping a theme from turning into a mess. On a bigger one it means planning the build, mentoring a mid-level developer and being the person who says no to a feature that will slow the site.
 That is the real difference in the freelance vs senior developer conversation. A freelancer delivers tasks. A senior developer takes responsibility for the outcome and the team around it.
@@ -1702,8 +1752,8 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -1842,8 +1892,8 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -1863,6 +1913,27 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 07, 2026
+3 min read
+
+##### Your Laravel Developer Left. How Do You Get Your App Back on Track?
+Need a developer to take over an existing Laravel app? Here is what I check first, from repo and hosting access to backups and a safe first release.
+Read More
+Guide
+Dec 07, 2026
+3 min read
+
+##### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
+WooCommerce payments stuck on pending, COD missing, or shipping rates gone? Learn how I trace checkout problems and what to send me for a fix.
+Read More
+Guide
+Dec 07, 2026
+3 min read
+
+##### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
+Custom Laravel web apps start at ₹60,000. See how logins, dashboards, payments and integrations affect the cost of a web app in India.
+Read More
 Case Study
 Dec 04, 2026
 3 min read
@@ -2168,8 +2239,52 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Your Laravel Developer Left. How Do You Get Your App Back on Track? (https://harmansharma.in/blog/laravel-app-takeover/)
+
+### Your Laravel Developer Left. How Do You Get Your App Back on Track?
+Home Blog
+The app still opens. Your team can log in. What you can't do is ship the fix you've been promising for two weeks, because the person who used to deploy it has left. Someone has a ZIP file called “final”. Nobody is sure it matches the site customers are using.
+If you're hiring a Laravel developer in India to take over an existing app, send them the problem you need solved first. An old codebase might have one straightforward bug. The hard part might be getting a safe way to release the fix.
+
+#### Find out what is actually running
+I'd start with the company repository and the live site. Can we match the deployed release to a commit? If a developer says a bug is already fixed but customers still see it, that one check can save everyone a morning. I'd also check the PHP and Laravel versions against Laravel's support schedule. That tells me what needs attention while we plan the first change.
+Then I'd ask who controls hosting, the database, and the services the app depends on. If it sends invoices or reminders, there's probably a scheduled task or a queue worker somewhere. If those jobs stopped when someone moved servers, a perfectly healthy dashboard can make the app look fine right up until a customer asks where their invoice is.
+
+#### Give the next developer a way to test the fix
+Before touching production, I want to know where the latest backup is and how we'd restore it. I'd set up a separate place to reproduce the issue with test or sanitised data. If it involves email or payments, I'd use test credentials there. Testing a reminder should reach my inbox. It shouldn't wake up a hundred customers.
+Give the incoming developer access through accounts your business controls. Send invitations and share credentials through your password manager. A useful first email contains the symptom and a screenshot with sensitive details covered. It can leave the database export and passwords out entirely.
+
+#### Separate the first repair from the work that can wait
+Say staff can create invoices but the PDF download fails. A good first job is to reproduce that failure, fix it, and confirm that several invoices still download correctly for the right staff roles. That's something the team can accept or reject on its own. A framework upgrade, a redesigned dashboard and a new billing flow can each get their own scope.
+I've built account and payment workflows in Laravel, including the creator profiles, uploads and tipping flow on TippedYou. On an existing app, I'd bring the same attention to what each person is allowed to do, starting with the part the business is waiting on.
+
+#### What to send when you ask for a quote
+I'd start with four things. The live URL, the action that's failing, when it last worked, and whether you can access the repo and hosting. “Staff can create an invoice, but Download PDF gives them an error” gives me a much better starting point than “we need Laravel maintenance”. If you're comparing developers, my guide to hiring for an existing system has questions worth asking on the first call.
+If you're in that position now, send me your app URL and the first thing you need fixed. I'll tell you what I'd need to look at before quoting.
+
+###### Tags:
+Laravel Handover Bug fixes
+
+###### Harman Sharma
+Previous
+
+###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
+
+##### Categories
+Guide29
+Case Study8
 
 ##### Latest articles
 View all articles
@@ -2232,8 +2347,8 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -2342,8 +2457,8 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -2432,8 +2547,8 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -2492,8 +2607,8 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -2537,10 +2652,13 @@ Shopify Subscriptions Hydrogen
 Previous
 
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
+Next
+
+###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -2614,8 +2732,8 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -2697,8 +2815,8 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -2743,6 +2861,7 @@ Honestly, that's how you want it anyway. The domain gets registered in your name
 Hosting works the same way - paid to the provider, in your name. But if your site is a simple static portfolio, you might not need to pay for hosting at all. Static sites can run on Cloudflare Pages for free (this website does), and I'll guide you through setting it up.
 
 #### What if your budget is ₹5-10k?
+If customers need accounts, an admin dashboard or a custom payment workflow, see what goes into pricing a web app in India.
 Then just tell me, it's fine. With that budget, a clean single-page portfolio is what I can build properly. Your intro, your work, your services and a contact form. For a freelancer, a designer or someone just starting out, that's usually all you need anyway.
 What you won't get for ₹5,000 is an online store, a booking system, or anything with logins. If someone does promise you all of that at that price, it's worth asking what's being left out - support after launch, who owns the site, what happens when something breaks.
 
@@ -2765,8 +2884,8 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -2845,8 +2964,8 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -2920,8 +3039,8 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -3063,8 +3182,8 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -3203,8 +3322,8 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -3312,8 +3431,8 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -3366,8 +3485,8 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -3439,8 +3558,55 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working (https://harmansharma.in/blog/woocommerce-checkout-failing/)
+
+### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
+Home Blog
+A customer sends you a screenshot from their bank or UPI app. The money has gone through, they say. But the WooCommerce order still reads “Pending payment”. Do you ship it?
+I'd check the payment record with the gateway before promising anything. That screenshot tells you what the customer saw. WooCommerce tells you what the store recorded. When those two disagree, the job is to find the step between them that failed.
+
+#### The gateway shows a payment and WooCommerce still says pending
+Start with one order number and the payment ID in your gateway dashboard. Compare the amount, time and payment status with the WooCommerce order notes. If the gateway confirms payment, I'd check whether its notification reached the store and whether the payment plugin handled it. The shopper might close the tab after paying. When the integration supports server-side notifications, the store should be able to hear about the payment even then.
+I'd also check whether the problem started after a gateway plugin update, a domain move or a checkout change. Keep the evidence from that first order handy. If three people retry the same payment while we investigate, we'll have a much harder time telling which attempt to follow. WooCommerce's order status guide is a useful reference when you're looking at the admin screen.
+
+#### Cash on delivery disappears for one PIN code
+Try the same cart with a PIN code you know works. If COD comes back, you've narrowed the problem without changing the store. I'd compare the shipping method selected for each address and check whether the COD settings permit it. Then I'd see whether a courier integration or custom rule applies another restriction.
+On Lovecraftbyse, I built a Shiprocket integration with a PIN-code check at checkout. Prepaid orders could sync automatically, while COD orders waited for confirmation before being sent to Shiprocket. Those are two separate decisions. A courier can deliver to an address even when you choose to ask for prepayment on that order.
+
+#### Shipping fails even though the product can ship
+Save the exact cart and address that triggered it. Then try one product at a time. If a mug ships on its own and a gift box ships on its own but the two together get no options, I'd investigate how that combination is packed and rated. If every cart fails for the same address, I'd start with the shipping zone and courier serviceability for that postcode.
+While diagnosing it, I'd leave the store's delivery rules in place. Turning on a catch-all shipping rate might get a test order through. It could also let a real customer buy something you can't deliver at the quoted price.
+
+#### What makes a checkout fix ready to ship?
+I'd repeat the original failure on a staging copy or through the available test mode. Then I'd try a successful payment, a cancelled one, an eligible COD address and an ineligible one. The work is done when the customer sees the right result and the store owner can tell what happened from the order record.
+If you need a WooCommerce developer to investigate your checkout, send me the store URL, the step where it fails, and one example with customer details covered. If you have a payment reference, mention that you can share it privately.
+
+###### Tags:
+WooCommerce Checkout Shiprocket
+
+###### Harman Sharma
+Previous
+
+###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
+Next
+
+###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
+
+##### Categories
+Guide29
+Case Study8
 
 ##### Latest articles
 View all articles
@@ -3522,8 +3688,8 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -3568,6 +3734,7 @@ First change: COD customers had to pay 5% upfront to place the order. During tha
 COD looks like it brings you more orders. Some of those orders are just returns that haven't happened yet.
 
 #### If you're doing this for your own store
+If orders are getting stuck earlier in the buying process, see how I trace WooCommerce checkout failures.
 Automate what's already paid. Put a person in front of COD orders before they ship - even a single button and a quick confirmation saves a lot.
 Don't show Shiprocket's delivery date as-is. Pad it. Being early never upsets anyone.
 And keep an eye on COD returns from day one. If they start piling up, ask for a small amount upfront or switch COD off. Much easier to do at 20 returns than at 2,000.
@@ -3585,8 +3752,8 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -3652,8 +3819,8 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -3733,8 +3900,8 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
@@ -3812,8 +3979,8 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
+Guide29
 Case Study8
-Guide26
 
 ##### Latest articles
 View all articles
