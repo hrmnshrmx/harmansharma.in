@@ -683,8 +683,8 @@ Case Study8
 
 ##### Latest articles
 Guide Your Laravel Developer Left. How Do You Get Your App Back on Track? Dec 07, 2026 · 3 min read
-Guide WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working Dec 07, 2026 · 3 min read
-Guide How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments? Dec 07, 2026 · 3 min read
+Guide WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working Dec 06, 2026 · 3 min read
+Guide How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments? Dec 05, 2026 · 3 min read
 Case Study How I Built a Shopify Subscription Store Where the Product Changes Every Month. Dec 04, 2026 · 3 min read
 Case Study How I Built a Crochet Store for Ready-Made Gifts and Custom Orders Dec 03, 2026 · 3 min read
 View all articles
@@ -1108,7 +1108,7 @@ Let's talk
 
 ### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 Home Blog
-Guide By Harman Sharma Dec 07, 2026 3 min read
+Guide By Harman Sharma Dec 05, 2026 3 min read
 “I need logins, a dashboard and payments” sounds like a tidy brief. Then I ask what happens after a customer pays. One founder says, “Show their receipt”. Another says, “Let the provider accept the booking, move it to a different day, and refund the customer if nobody can take it”. On a screen, both might look like a bell icon and a green button. They're very different jobs to build.
 My custom Laravel web apps start at ₹60,000 for clients in India. That's the starting price on my services page. Where your quote lands depends on who uses the app and what they need it to do after they sign in.
 
@@ -1921,14 +1921,14 @@ Dec 07, 2026
 Need a developer to take over an existing Laravel app? Here is what I check first, from repo and hosting access to backups and a safe first release.
 Read More
 Guide
-Dec 07, 2026
+Dec 06, 2026
 3 min read
 
 ##### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 WooCommerce payments stuck on pending, COD missing, or shipping rates gone? Learn how I trace checkout problems and what to send me for a fix.
 Read More
 Guide
-Dec 07, 2026
+Dec 05, 2026
 3 min read
 
 ##### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
@@ -2255,6 +2255,7 @@ Let's talk
 
 ### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 Home Blog
+Guide By Harman Sharma Dec 07, 2026 3 min read
 The app still opens. Your team can log in. What you can't do is ship the fix you've been promising for two weeks, because the person who used to deploy it has left. Someone has a ZIP file called “final”. Nobody is sure it matches the site customers are using.
 If you're hiring a Laravel developer in India to take over an existing app, send them the problem you need solved first. An old codebase might have one straightforward bug. The hard part might be getting a safe way to release the fix.
 
@@ -3574,6 +3575,7 @@ Let's talk
 
 ### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 Home Blog
+Guide By Harman Sharma Dec 06, 2026 3 min read
 A customer sends you a screenshot from their bank or UPI app. The money has gone through, they say. But the WooCommerce order still reads “Pending payment”. Do you ship it?
 I'd check the payment record with the gateway before promising anything. That screenshot tells you what the customer saw. WooCommerce tells you what the store recorded. When those two disagree, the job is to find the step between them that failed.
 
