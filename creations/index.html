@@ -304,8 +304,8 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
           "@type": "CreativeWork",
           "name": "Roger Hannah",
           "url": "https://roger-hannah.co.uk/",
-          "image": "https://harmansharma.in/images/roger-hannah.webp",
-          "description": "Harman Sharma built the WordPress website for commercial property consultancy Roger Hannah, with a third-party property integration, daily scheduled updates, and a manual admin refresh for listings, prices, photos and status.",
+          "image": "https://harmansharma.in/images/roger-hannah.webp?v=5f8d8548",
+          "description": "Harman Sharma built Roger Hannah’s WordPress site and connected its commercial property directory to a third-party listing tool. A daily cron job imports properties and refreshes prices, photos and status, with a manual refresh in WordPress admin for same-day changes.",
           "keywords": "WordPress, commercial property, property listings, third-party property integration, cron, scheduled imports",
           "contributor": {
             "@id": "https://harmansharma.in/#person"
@@ -670,7 +670,7 @@ body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--h
                     </div>
                     <div class="portfolio-item uxui framework branding">
                        <div class="image-box">
-                          <img loading="lazy" decoding="async" src="/images/roger-hannah-480.webp" width="480" height="266" style="height:auto" alt="Roger Hannah commercial property consultancy homepage">
+                          <img loading="lazy" decoding="async" src="/images/roger-hannah-480.webp?v=5f8d8548" width="480" height="266" style="height:auto" alt="Roger Hannah property search with listing filters and commercial property photos">
                        </div>
                        <div class="content-box">
                           <h3 class="portfolio-title">Roger Hannah</h3>
@@ -1315,7 +1315,7 @@ Supabase handles the custom backend logic behind the health quiz, the check-in f
 </div>
 <div id="roger-hannah" class="popup_content_area zoom-anim-dialog mfp-hide" data-lenis-prevent="">
    <div class="popup_modal_img">
-      <img decoding="async" loading="lazy" src="/images/roger-hannah-480.webp" srcset="/images/roger-hannah-480.webp 480w, /images/roger-hannah-800.webp 800w, /images/roger-hannah.webp 1080w" sizes="(max-width: 1120px) 96vw, 1080px" width="1080" height="597" style="height:auto" alt="Roger Hannah WordPress homepage for chartered surveyors and commercial property managers">
+      <img decoding="async" loading="lazy" src="/images/roger-hannah-480.webp?v=5f8d8548" srcset="/images/roger-hannah-480.webp?v=5f8d8548 480w, /images/roger-hannah-800.webp?v=5f8d8548 800w, /images/roger-hannah.webp?v=5f8d8548 1080w" sizes="(max-width: 1120px) 96vw, 1080px" width="1080" height="597" style="height:auto" alt="Roger Hannah property search with grid and map controls and three commercial property listings">
    </div>
    <div class="popup_modal_content">
       <div class="portfolio_info">
@@ -1353,16 +1353,19 @@ Supabase handles the custom backend logic behind the health quiz, the check-in f
          </div>
       </div>
       <div class="portfolio_description">
-         <h2 class="title">Keeping commercial property listings up to date</h2>
+         <h2 class="title">From the property feed to the public directory</h2>
          <div class="desc">
-            <p>A listing can change price, get new photos, or go under offer between two visits. I connected the <a href="https://roger-hannah.co.uk/property-search/">WordPress property directory</a> to a third-party listing tool so the site could pull in properties and refresh their prices, images, and status.</p>
+            <p>Roger Hannah needed a WordPress site for its surveying and property management services, with a directory for properties available to buy or let. I built the full site and connected the directory to the third-party tool that held the property data.</p>
+            <p>The integration pulls in properties and refreshes the details buyers and tenants look for first: price, photographs, and listing status. If the agency changes a price or marks a property as under offer in its property tool, the next sync can bring that change into WordPress. The team can manage the listing in the system it already uses.</p>
+            <p>On the public <a href="https://roger-hannah.co.uk/property-search/">property search page</a>, visitors can filter by tenure, property type, region, and size. They can switch between the grid and the map while looking for a suitable property. Each listing has its own page with room for the photos and property details.</p>
          </div>
       </div>
       <div class="portfolio_story_approach">
          <div class="portfolio_approach">
-            <div class="approach_title"><h4 class="title">DAILY SYNC AND MANUAL REFRESH</h4></div>
+            <div class="approach_title"><h4 class="title">HOW THE LISTINGS STAY CURRENT</h4></div>
             <div class="approach_content">
-               <p>A daily cron job runs the scheduled sync. I also added a button in WordPress admin so staff can fetch the latest data straight away if a change needs to go live before the next run.</p>
+               <p>I set up a daily cron job to fetch properties and apply updates to existing listings. The routine refresh covers prices, photos, and status changes, so staff have fewer updates to copy across by hand.</p>
+               <p>Some changes need to go out sooner. If an agent updates a listing's price after the daily run, they can use the manual refresh button I added in WordPress admin. That gives staff a way to pull the latest version from the property tool when they need it.</p>
             </div>
          </div>
       </div>

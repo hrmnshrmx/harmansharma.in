@@ -4237,11 +4237,14 @@ January 2026
 Technology
 WordPress, third-party property integration and scheduled cron jobs
 
-#### Keeping commercial property listings up to date
-A listing can change price, get new photos, or go under offer between two visits. I connected the WordPress property directory to a third-party listing tool so the site could pull in properties and refresh their prices, images, and status.
+#### From the property feed to the public directory
+Roger Hannah needed a WordPress site for its surveying and property management services, with a directory for properties available to buy or let. I built the full site and connected the directory to the third-party tool that held the property data.
+The integration pulls in properties and refreshes the details buyers and tenants look for first: price, photographs, and listing status. If the agency changes a price or marks a property as under offer in its property tool, the next sync can bring that change into WordPress. The team can manage the listing in the system it already uses.
+On the public property search page, visitors can filter by tenure, property type, region, and size. They can switch between the grid and the map while looking for a suitable property. Each listing has its own page with room for the photos and property details.
 
-###### DAILY SYNC AND MANUAL REFRESH
-A daily cron job runs the scheduled sync. I also added a button in WordPress admin so staff can fetch the latest data straight away if a change needs to go live before the next run.
+###### HOW THE LISTINGS STAY CURRENT
+I set up a daily cron job to fetch properties and apply updates to existing listings. The routine refresh covers prices, photos, and status changes, so staff have fewer updates to copy across by hand.
+Some changes need to go out sooner. If an agent updates a listing's price after the daily run, they can use the manual refresh button I added in WordPress admin. That gives staff a way to pull the latest version from the property tool when they need it.
 Need WordPress to pull listings from another system? Tell me where your property data lives.
 
 #### My Apps
