@@ -160,7 +160,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
   "mainEntity": {
     "@type": "ItemList",
     "name": "Web projects by Harman Sharma",
-    "numberOfItems": 10,
+    "numberOfItems": 11,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -307,6 +307,21 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
           "image": "https://harmansharma.in/images/roger-hannah.webp?v=5f8d8548",
           "description": "Harman Sharma built Roger Hannah’s WordPress site and connected its commercial property directory to a third-party listing tool. A daily cron job imports properties and refreshes prices, photos and status, with a manual refresh in WordPress admin for same-day changes.",
           "keywords": "WordPress, commercial property, property listings, third-party property integration, cron, scheduled imports",
+          "contributor": {
+            "@id": "https://harmansharma.in/#person"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "item": {
+          "@type": "CreativeWork",
+          "name": "Leveraged Breakdowns",
+          "url": "https://www.leveragedbreakdowns.com/",
+          "image": "https://harmansharma.in/images/leveraged-breakdowns.webp",
+          "description": "Harman Sharma built the WordPress learning site for Leveraged Breakdowns using LearnDash, WooCommerce and WooCommerce Subscriptions. He integrated Bunny Stream for the student lesson videos.",
+          "keywords": "WordPress, LearnDash, WooCommerce, WooCommerce Subscriptions, Bunny Stream, online courses",
           "contributor": {
             "@id": "https://harmansharma.in/#person"
           }
@@ -677,6 +692,17 @@ body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--h
                           <p>WordPress website with automated commercial property listings</p>
                           <i class="flaticon-up-right-arrow" aria-hidden="true"></i>
                           <button data-mfp-src="#roger-hannah" class="portfolio-link modal-popup" aria-label="View project details: Roger Hannah"></button>
+                       </div>
+                    </div>
+                    <div class="portfolio-item uxui framework branding">
+                       <div class="image-box">
+                          <img loading="lazy" decoding="async" src="/images/leveraged-breakdowns-480.webp" width="480" height="266" style="height:auto" alt="New York skyline on the Leveraged Breakdowns real estate training homepage">
+                       </div>
+                       <div class="content-box">
+                          <h3 class="portfolio-title">Leveraged Breakdowns</h3>
+                          <p>WordPress course platform with paid memberships and streamed lessons</p>
+                          <i class="flaticon-up-right-arrow" aria-hidden="true"></i>
+                          <button data-mfp-src="#leveraged-breakdowns" class="portfolio-link modal-popup" aria-label="View project details: Leveraged Breakdowns"></button>
                        </div>
                     </div>
 			  </div>
@@ -1371,6 +1397,65 @@ Supabase handles the custom backend logic behind the health quiz, the check-in f
       </div>
       <div class="portfolio_navigation justify-content-center">
          <p class="text-white m-0">Need WordPress to pull listings from another system? <a class="text-white" href="/contact/">Tell me where your property data lives</a>.</p>
+      </div>
+   </div>
+</div>
+<div id="leveraged-breakdowns" class="popup_content_area zoom-anim-dialog mfp-hide" data-lenis-prevent="">
+   <div class="popup_modal_img">
+      <img decoding="async" loading="lazy" src="/images/leveraged-breakdowns-480.webp" srcset="/images/leveraged-breakdowns-480.webp 480w, /images/leveraged-breakdowns-800.webp 800w, /images/leveraged-breakdowns.webp 1080w" sizes="(max-width: 1120px) 96vw, 1080px" width="1080" height="597" style="height:auto" alt="Manhattan skyline on the Leveraged Breakdowns course platform homepage">
+   </div>
+   <div class="popup_modal_content">
+      <div class="portfolio_info">
+         <div class="portfolio_info_text">
+            <h2 class="title">Leveraged Breakdowns</h2>
+            <div class="desc">
+               <p>I built the full WordPress site for Leveraged Breakdowns, a training business that teaches real estate private equity and financial modelling. Students can browse the courses, buy access through the site, and work through video lessons and practice material from their accounts.</p>
+            </div>
+            <a href="https://www.leveragedbreakdowns.com/" class="btn hs-btn-primary" target="_blank" rel="noopener noreferrer">Live preview <i class="fal fa-arrow-right" aria-hidden="true"></i></a>
+         </div>
+         <div class="portfolio_info_items">
+            <div class="info_item">
+               <div class="key">Category</div>
+               <div class="value">WordPress learning platform and paid memberships</div>
+            </div>
+            <div class="info_item">
+               <div class="key">Project Date</div>
+               <div class="value">November 2024</div>
+            </div>
+            <div class="info_item">
+               <div class="key">Technology</div>
+               <div class="value">WordPress, LearnDash, WooCommerce, WooCommerce Subscriptions and Bunny Stream</div>
+            </div>
+         </div>
+      </div>
+      <div class="portfolio_gallery owl-carousel">
+         <div class="gallery_item">
+            <img decoding="async" loading="lazy" src="/images/leveraged-breakdowns-1.webp" width="940" height="520" alt="Leveraged Breakdowns public course page">
+         </div>
+         <div class="gallery_item">
+            <img decoding="async" loading="lazy" src="/images/leveraged-breakdowns-2.webp" width="940" height="520" alt="Leveraged Breakdowns paid course membership information">
+         </div>
+         <div class="gallery_item">
+            <img decoding="async" loading="lazy" src="/images/leveraged-breakdowns-3.webp" width="940" height="520" alt="LearnDash course outline showing real estate private equity modules">
+         </div>
+      </div>
+      <div class="portfolio_description">
+         <h2 class="title">From buying a course to working through it</h2>
+         <div class="desc">
+            <p>Someone who lands on the <a href="https://www.leveragedbreakdowns.com/course/">course page</a> can read the outline before signing up. Once they have access, the course gives them a sequence to follow, from introductory modelling lessons through longer case studies with downloadable Excel files. I used LearnDash to organise the modules, lessons, and quizzes.</p>
+            <p>WooCommerce handles purchases. I used WooCommerce Subscriptions for recurring billing on the <a href="https://www.leveragedbreakdowns.com/course-membership/">paid course membership</a>. That lets students shop for training and use the course area on the same website.</p>
+         </div>
+      </div>
+      <div class="portfolio_story_approach">
+         <div class="portfolio_approach">
+            <div class="approach_title"><h4 class="title">STREAMING VIDEO INSIDE THE LESSONS</h4></div>
+            <div class="approach_content">
+               <p>I integrated Bunny Stream for the student videos. LearnDash provides the lesson structure in WordPress, while Bunny Stream delivers the video. A student can watch the instruction on the lesson page and use the downloadable course files to follow along in Excel.</p>
+            </div>
+         </div>
+      </div>
+      <div class="portfolio_navigation justify-content-center">
+         <p class="text-white m-0">Building a course site with paid access and video lessons? <a class="text-white" href="/contact/">Tell me how you want students to learn and pay</a>.</p>
       </div>
    </div>
 </div>

@@ -86,6 +86,7 @@ Working terms: 30% advance to start; the remaining 70% at completion or split in
   - Maximm Cable (March 2026): Harman contributed to the Shopify redesign, integrating the SparkLayer API with Liquid and JavaScript to display dashboard-managed wholesale prices only to B2B customers on product pages.
   - Fonz Moto (April 2026): Harman redesigned and migrated the site from Squarespace to Shopify, connected saved Kickflip bike builds and custom quote enquiries to HubSpot, and built the Z Series colour selector in JavaScript.
   - Roger Hannah (January 2026): Harman built the full WordPress website for the Manchester property consultancy and connected its commercial property directory to a third-party listings tool. A daily cron job imports listing details, prices, photos and status. A manual WordPress admin refresh brings in time-sensitive updates. The public search includes filters and grid and map views.
+  - Leveraged Breakdowns (November 2024): Harman built the full WordPress site for real estate private equity training with LearnDash courses, WooCommerce purchases, WooCommerce Subscriptions for recurring memberships, and Bunny Stream for lesson videos.
 
 ## Apps
 

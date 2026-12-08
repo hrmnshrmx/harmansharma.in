@@ -4099,6 +4099,9 @@ Shopify redesign with a bike configurator and HubSpot integration
 ##### Roger Hannah
 WordPress website with automated commercial property listings
 
+##### Leveraged Breakdowns
+WordPress course platform with paid memberships and streamed lessons
+
 #### LovecraftBYSE
 live preview
 Category
@@ -4246,6 +4249,24 @@ On the public property search page, visitors can filter by tenure, property type
 I set up a daily cron job to fetch properties and apply updates to existing listings. The routine refresh covers prices, photos, and status changes, so staff have fewer updates to copy across by hand.
 Some changes need to go out sooner. If an agent updates a listing's price after the daily run, they can use the manual refresh button I added in WordPress admin. That gives staff a way to pull the latest version from the property tool when they need it.
 Need WordPress to pull listings from another system? Tell me where your property data lives.
+
+#### Leveraged Breakdowns
+I built the full WordPress site for Leveraged Breakdowns, a training business that teaches real estate private equity and financial modelling. Students can browse the courses, buy access through the site, and work through video lessons and practice material from their accounts.
+Live preview
+Category
+WordPress learning platform and paid memberships
+Project Date
+November 2024
+Technology
+WordPress, LearnDash, WooCommerce, WooCommerce Subscriptions and Bunny Stream
+
+#### From buying a course to working through it
+Someone who lands on the course page can read the outline before signing up. Once they have access, the course gives them a sequence to follow, from introductory modelling lessons through longer case studies with downloadable Excel files. I used LearnDash to organise the modules, lessons, and quizzes.
+WooCommerce handles purchases. I used WooCommerce Subscriptions for recurring billing on the paid course membership. That lets students shop for training and use the course area on the same website.
+
+###### STREAMING VIDEO INSIDE THE LESSONS
+I integrated Bunny Stream for the student videos. LearnDash provides the lesson structure in WordPress, while Bunny Stream delivers the video. A student can watch the instruction on the lesson page and use the downloadable course files to follow along in Excel.
+Building a course site with paid access and video lessons? Tell me how you want students to learn and pay.
 
 #### My Apps
 Explore the mobile and web apps I’ve developed to enhance user experience and functionality.
