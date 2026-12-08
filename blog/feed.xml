@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>Can a Web App Replace the Excel Sheet Your Business Runs On?</title>
+      <link>https://harmansharma.in/blog/replace-excel-with-a-web-app/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/replace-excel-with-a-web-app/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Find out when to replace Excel order tracking with a web app, what to build first, and how to test the switch without disrupting dispatch.</description>
+    </item>
     <item>
       <title>Your Laravel Developer Left. How Do You Get Your App Back on Track?</title>
       <link>https://harmansharma.in/blog/laravel-app-takeover/</link>

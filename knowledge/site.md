@@ -660,15 +660,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
+Guide Can a Web App Replace the Excel Sheet Your Business Runs On? Dec 08, 2026 · 3 min read
 Guide Your Laravel Developer Left. How Do You Get Your App Back on Track? Dec 07, 2026 · 3 min read
 Guide WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working Dec 06, 2026 · 3 min read
 Guide How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments? Dec 05, 2026 · 3 min read
 Case Study How I Built a Shopify Subscription Store Where the Product Changes Every Month. Dec 04, 2026 · 3 min read
-Case Study How I Built a Crochet Store for Ready-Made Gifts and Custom Orders Dec 03, 2026 · 3 min read
 View all articles
 
 ##### Topics
@@ -821,7 +821,7 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -901,7 +901,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -991,7 +991,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -1074,7 +1074,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -1111,6 +1111,7 @@ Take the login on TippedYou. A creator could upload a video. A viewer could watc
 #### And what will you pay every month?
 Ask for hosting, paid services and maintenance to be listed separately from the build. Payment gateway fees are worth working out against the number of bookings you expect in a month. You can use my website maintenance cost guide to check what ongoing support covers, including who's looking after backups.
 If you'd like a quote for your web app, a copy of the spreadsheet you use now, with made-up names and numbers, is a good place to start. Show me the column your team keeps having to go back and correct. I'd like to know what happens there before we decide how many screens you need.
+Still deciding whether to build? My guide on when to replace Excel with a web app walks through a practical order-tracking example.
 
 ###### Tags:
 Laravel Pricing Web apps
@@ -1124,11 +1125,11 @@ Next
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
-Guide Why Your Website Gets Traffic but No Enquiries (And How to Fix It) Dec 02, 2026 · 8 min read
+Case Study How I Built a Crochet Store for Ready-Made Gifts and Custom Orders Dec 03, 2026 · 3 min read
 View all articles
 
 ##### Topics
@@ -1197,7 +1198,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -1295,7 +1296,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -1347,7 +1348,7 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -1433,7 +1434,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -1510,7 +1511,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -1630,7 +1631,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -1735,7 +1736,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -1875,7 +1876,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -1896,6 +1897,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 08, 2026
+3 min read
+
+##### Can a Web App Replace the Excel Sheet Your Business Runs On?
+Find out when to replace Excel order tracking with a web app, what to build first, and how to test the switch without disrupting dispatch.
+Read More
 Guide
 Dec 07, 2026
 3 min read
@@ -2222,7 +2230,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -2265,9 +2273,12 @@ Laravel Handover Bug fixes
 Previous
 
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
+Next
+
+###### Can a Web App Replace the Excel Sheet Your Business Runs On?
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -2331,7 +2342,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -2441,7 +2452,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -2531,7 +2542,53 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide29
+Guide30
+Case Study8
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Can a Web App Replace the Excel Sheet Your Business Runs On? (https://harmansharma.in/blog/replace-excel-with-a-web-app/)
+
+### Can a Web App Replace the Excel Sheet Your Business Runs On?
+Home Blog
+Guide By Harman Sharma Dec 08, 2026 3 min read
+At 4:30 pm, a customer asks whether their order will go out today. The Excel sheet says “Paid”. Someone in the WhatsApp group says “packed”, but there are two orders under the same name. The courier is due in twenty minutes. Now three people are looking for the same parcel.
+I'd start there if you asked me to replace your Excel sheet with a web app. Pick one order and follow it from payment to dispatch. Every time someone has to check a second tab, send a message, or ask who last edited a row, make a note. That's the work the first version needs to make easier.
+
+#### What one order would look like in the app
+Say you sell homeware and an order comes in for two mugs. Your accounts person matches the transfer and marks order #1428 as paid. It appears on the packing team's list with the items and quantities. When they finish packing, they mark that same order as ready to ship. The dispatch person adds the tracking number and marks it sent. When the customer calls, anyone handling support can pull up #1428 and see where it stands.
+I'd keep the first screen basic. Show the orders waiting today and make it easy to find an order by number. Put the payment reference and tracking number on the order itself. Record who changed the status and when, so if someone marks the wrong order as sent, you can trace what happened and correct it.
+Ask the packing team about split shipments before settling on your statuses. If one mug is ready and the second is backordered, marking the whole order “Dispatched” would put you back in the same mess. If that happens often, give each shipment its own tracking number. If it's rare, agree on how staff will handle it during the pilot.
+
+#### When I'd keep the spreadsheet
+If one person enters ten orders a week and dispatches them all, I'd try adding a unique order number and a status dropdown to the sheet first. You might solve the whole problem in half an hour. A web app starts to make sense when several people need to update an order, staff keep losing track of who owns the next step, or the same details get typed into three places every day.
+Write down what went wrong over the last week. If the sheet has become slow, check that first. If the same package went out twice because two people worked from different copies, that's a good reason to give everyone a shared order record.
+
+#### Start with the orders still on your desk
+I'd import open orders first and keep the old sheet as a read-only archive. Pick a few rows that look odd before importing. A blank cell might mean the payment hasn't been checked, and two rows with the same name might be two different orders. Get someone from your team to review the import with you.
+Try it on a small batch. Hand one order from accounts to packing and through to dispatch, then try one with a failed payment and one with a missing item. If staff can deal with those without keeping a second spreadsheet in sync, you're ready to let the next batch through.
+
+#### What to send me for a quote
+A copy of the sheet with dummy data and a short note showing how one order moves through your team is enough to start. Tell me where people usually get stuck and which tools already hold payment or shipping information. If you're budgeting, my custom web app cost guide explains how staff permissions, data imports, and integrations affect the price.
+Tell me which spreadsheet your team spends the most time fixing and what keeps going wrong. We can work out what the first version would need to handle.
+
+###### Tags:
+Excel Order tracking Custom web apps
+
+###### Harman Sharma
+Previous
+
+###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
+
+##### Categories
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -2591,7 +2648,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -2641,7 +2698,7 @@ Next
 ###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -2716,7 +2773,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -2799,7 +2856,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -2868,7 +2925,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -2948,7 +3005,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -3023,7 +3080,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -3166,7 +3223,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -3306,7 +3363,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -3415,7 +3472,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -3469,7 +3526,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -3542,7 +3599,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -3591,7 +3648,7 @@ Next
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -3674,7 +3731,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -3738,7 +3795,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -3805,7 +3862,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -3886,7 +3943,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles
@@ -3965,7 +4022,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide29
+Guide30
 Case Study8
 
 ##### Latest articles

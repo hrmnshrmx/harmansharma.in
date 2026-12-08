@@ -49,6 +49,10 @@
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://harmansharma.in/blog/replace-excel-with-a-web-app/</loc>
+        <lastmod>2026-12-08</lastmod>
+    </url>
+    <url>
         <loc>https://harmansharma.in/blog/laravel-app-takeover/</loc>
         <lastmod>2026-12-07</lastmod>
     </url>
@@ -58,7 +62,7 @@
     </url>
     <url>
         <loc>https://harmansharma.in/blog/custom-web-app-cost-india/</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-08</lastmod>
     </url>
     <url>
         <loc>https://harmansharma.in/blog/shopify-subscription-store-changing-products/</loc>
@@ -262,7 +266,7 @@
     </url>
     <url>
         <loc>https://harmansharma.in/blog/</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-08</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
