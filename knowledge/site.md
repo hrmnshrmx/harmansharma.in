@@ -4096,6 +4096,9 @@ Shopify product pages with SparkLayer pricing for B2B customers
 ##### Fonz Moto
 Shopify redesign with a bike configurator and HubSpot integration
 
+##### Roger Hannah
+WordPress website with automated commercial property listings
+
 #### LovecraftBYSE
 live preview
 Category
@@ -4223,6 +4226,23 @@ I embedded the Kickflip bike configurator and customised the webhook flow so sav
 ###### Z SERIES COLOUR PREVIEW
 I built the Z Series colour selector in JavaScript. Selecting a colour updates the scooter's front, side and rear images together, so the customer can see the same finish from all three angles. I also handled script embeds during the Shopify migration.
 Moving your store to Shopify or building a configurator? Tell me about your project.
+
+#### Roger Hannah
+I built the WordPress website for Roger Hannah, a Manchester firm of chartered surveyors and commercial property managers. One of the main jobs was keeping the public listings up to date with the team's property system.
+Live preview
+Category
+WordPress development and property integration
+Project Date
+January 2026
+Technology
+WordPress, third-party property integration and scheduled cron jobs
+
+#### Keeping commercial property listings up to date
+A listing can change price, get new photos, or go under offer between two visits. I connected the WordPress property directory to a third-party listing tool so the site could pull in properties and refresh their prices, images, and status.
+
+###### DAILY SYNC AND MANUAL REFRESH
+A daily cron job runs the scheduled sync. I also added a button in WordPress admin so staff can fetch the latest data straight away if a change needs to go live before the next run.
+Need WordPress to pull listings from another system? Tell me where your property data lives.
 
 #### My Apps
 Explore the mobile and web apps I’ve developed to enhance user experience and functionality.
