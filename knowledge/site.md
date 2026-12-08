@@ -4102,6 +4102,9 @@ WordPress website with automated commercial property listings
 ##### Leveraged Breakdowns
 WordPress course platform with paid memberships and streamed lessons
 
+##### Viscata
+Shopify Plus storefront design with a custom wishlist
+
 #### LovecraftBYSE
 live preview
 Category
@@ -4267,6 +4270,24 @@ WooCommerce handles purchases. I used WooCommerce Subscriptions for recurring bi
 ###### STREAMING VIDEO INSIDE THE LESSONS
 I integrated Bunny Stream for the student videos. LearnDash provides the lesson structure in WordPress, while Bunny Stream delivers the video. A student can watch the instruction on the lesson page and use the downloadable course files to follow along in Excel.
 Building a course site with paid access and video lessons? Tell me how you want students to learn and pay.
+
+#### Viscata
+I designed and built Viscata's online store for handmade Spanish espadrilles. It was my first storefront project on Shopify Plus. Most of the work was design. I also built the wishlist from scratch.
+Live preview
+Category
+Shopify Plus design and development
+Project Date
+October 2025
+Technology
+Shopify Plus and custom wishlist functionality
+
+#### From an editorial collection to the right pair
+Someone might arrive looking for a black wedge, or they might see a pair they like in a seasonal campaign. The storefront gives both shoppers a way in. They can browse by style, colour, or material from the navigation, or start with the photography and follow it into a collection.
+The shopping decisions happen further in. On a product page such as the Verona Suede Wedges, the shopper can browse photos and review the available colours and sizes. The design makes room for Viscata's photography while keeping those choices close at hand.
+
+###### A WISHLIST BUILT INTO THE STORE
+Buying shoes often means narrowing down a few pairs before choosing. I built the wishlist so shoppers could save products they liked and collect them in one place. A saved pair still shows colour and size choices, stock status, and an Add to cart button. Building that feature in-house gave Viscata a wishlist without the recurring cost of a separate app.
+Planning a Shopify redesign or replacing an app with a custom feature? Tell me what your store needs.
 
 #### My Apps
 Explore the mobile and web apps I’ve developed to enhance user experience and functionality.
