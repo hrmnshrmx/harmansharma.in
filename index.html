@@ -82,7 +82,7 @@
     <meta name="twitter:image" content="https://harmansharma.in/images/harman.jpg">
 
    <!-- CSS here -->
-	<link rel="preload" as="image" href="/images/harman-hero-474.webp" imagesrcset="/images/harman-hero-474.webp 474w, /images/harman-hero-720.webp 720w, /images/harman-hero-948.webp 948w" imagesizes="(max-width: 500px) 95vw, 474px" fetchpriority="high">
+	<link rel="preload" as="image" href="/images/harman-hero-474.webp?v=2b4f71e8" imagesrcset="/images/harman-hero-474.webp?v=2b4f71e8 474w, /images/harman-hero-720.webp?v=c820c70e 720w, /images/harman-hero-948.webp?v=4e996436 948w" imagesizes="(max-width: 500px) 95vw, 474px" fetchpriority="high">
 	<link rel="preload" href="/fonts/google/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 	<link rel="preload" href="/fonts/google/russoone-latin.woff2" as="font" type="font/woff2" crossorigin>
 	<style id="hero-h1">.hero-h1{margin:0;font:inherit;color:inherit;letter-spacing:inherit}span:where(.hero-h1>.hero-title){display:block;margin:0 0 15px;font-family:var(--hs-ff-heading);font-weight:var(--hs-fw-bold);line-height:1.2}</style>
@@ -645,8 +645,8 @@ body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--h
 </script>
 
                      <div class="hero-image-box d-md-none text-center">
-                        <img src="/images/harman-hero-474.webp" width="474" height="515" style="height:auto"
-  srcset="/images/harman-hero-474.webp 474w, /images/harman-hero-720.webp 720w, /images/harman-hero-948.webp 948w"
+                        <img src="/images/harman-hero-474.webp?v=2b4f71e8" width="474" height="515" style="height:auto"
+  srcset="/images/harman-hero-474.webp?v=2b4f71e8 474w, /images/harman-hero-720.webp?v=c820c70e 720w, /images/harman-hero-948.webp?v=4e996436 948w"
   sizes="(max-width: 500px) 95vw, 474px"
   alt="Harman Sharma, Full Stack Web Developer from Mohali, Punjab, India"
   title="Harman Sharma - Full Stack Web Developer"
@@ -692,8 +692,8 @@ body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--h
                <div class="col-md-6 d-none d-md-block">
                   <div class="hero-image-box text-center">
 				   <div class="hero-img-frame">
-                     <img src="/images/harman-hero-474.webp" width="474" height="515" style="height:auto"
-  srcset="/images/harman-hero-474.webp 474w, /images/harman-hero-720.webp 720w, /images/harman-hero-948.webp 948w"
+                     <img src="/images/harman-hero-474.webp?v=2b4f71e8" width="474" height="515" style="height:auto"
+  srcset="/images/harman-hero-474.webp?v=2b4f71e8 474w, /images/harman-hero-720.webp?v=c820c70e 720w, /images/harman-hero-948.webp?v=4e996436 948w"
   sizes="(max-width: 500px) 95vw, 474px"
   alt="Harman Sharma, Full Stack Web Developer from Mohali, Punjab, India"
   title="Harman Sharma - Full Stack Web Developer"
@@ -2562,9 +2562,8 @@ body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--h
    <script src="js/backToTop.min.js?v=03b8b6b7" defer></script>
    <script src="js/wow.min.js" defer></script>
    <script src="js/lenis.min.js" defer></script>
-   <script src="js/validate.min.js" defer></script>
    <script src="js/meanmenu.min.js?v=fcaffe7f" defer></script>
-   <script src="js/main.min.js?v=23739c05" defer></script>
+   <script src="js/main.min.js?v=e3b5252a" defer></script>
    <script src="js/app.min.js?v=818de085" defer></script>
 
 <script>
@@ -2648,7 +2647,20 @@ function scrollToContact() {
 	(function () {
 		var form = document.getElementById('contact-form');
 		if (!form) return;
-		var done = false;
+		var done = false, pageReady = false, ready = false, resend = false;
+		// Form checking (validate.min.js) needs jQuery, which loads with the page's other
+		// deferred scripts, so it's added after those have run.
+		document.addEventListener('DOMContentLoaded', function () { pageReady = true; });
+		function addValidate() {
+			var v = document.createElement('script');
+			v.src = '/js/validate.min.js';
+			v.onload = function () {
+				if (window.hsInitContactForm) window.hsInitContactForm();
+				ready = true;
+				if (resend) window.jQuery(form).trigger('submit');
+			};
+			document.body.appendChild(v);
+		}
 		function load() {
 			if (done) return;
 			done = true;
@@ -2657,7 +2669,16 @@ function scrollToContact() {
 			s.async = true;
 			s.defer = true;
 			document.body.appendChild(s);
+			if (pageReady || document.readyState === 'complete') addValidate();
+			else document.addEventListener('DOMContentLoaded', addValidate);
 		}
+		// A send pressed before form checking is in waits for it instead of reloading the page.
+		form.addEventListener('submit', function (e) {
+			if (ready) return;
+			e.preventDefault();
+			resend = true;
+			load();
+		});
 		form.addEventListener('focusin', load, { once: true });
 		form.addEventListener('pointerenter', load, { once: true });
 		if ('IntersectionObserver' in window) {

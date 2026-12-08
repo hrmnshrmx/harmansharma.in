@@ -566,8 +566,12 @@
 		splitTextToSpans(target);
 
 		// Contact Form Js
-		if ($("#contact-form").length > 0 && $.fn.validate) {
-            $("#contact-form").validate({
+		// The homepage loads validate.min.js only when the form gets close (see the loader
+		// at the bottom of index.html), so this runs again once that script is in.
+		window.hsInitContactForm = function () {
+		var $cf = $("#contact-form");
+		if (!$cf.length || !$.fn.validate || $cf.data("validator")) return;
+            $cf.validate({
                 rules: {
                     conName: "required",
                     conEmail: {
@@ -617,7 +621,8 @@
                     });
                 },
             });
-        }
+		};
+		window.hsInitContactForm();
 	});
 })(jQuery);
 (function(){
