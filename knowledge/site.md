@@ -4093,6 +4093,9 @@ WordPress platform for online courses and tutoring
 ##### Maximm Cable
 Shopify product pages with SparkLayer pricing for B2B customers
 
+##### Fonz Moto
+Shopify redesign with a bike configurator and HubSpot integration
+
 #### LovecraftBYSE
 live preview
 Category
@@ -4203,6 +4206,23 @@ Someone buying a single extension cord for their desk and a business ordering ca
 ###### HOW IT WAS BUILT
 I customised the price display in Shopify Liquid and used JavaScript to fetch pricing through the SparkLayer API. I made the wholesale display conditional on the customer's B2B role. When the Maximm team changes a price in the SparkLayer dashboard, the product page picks it up automatically. They only have to update it in one place.
 Selling to retail and wholesale customers on Shopify? Tell me how your pricing works.
+
+#### Fonz Moto
+I redesigned Fonz Moto's website and moved it from Squarespace to Shopify. The most interesting part was getting a saved bike build into HubSpot so the sales team could follow up.
+Live preview
+Category
+Shopify redesign and Squarespace migration
+Project Date
+April 2026
+Technology
+Shopify, Kickflip, HubSpot, JavaScript and webhooks
+
+#### From a saved bike build to a HubSpot lead
+I embedded the Kickflip bike configurator and customised the webhook flow so saving a build creates a lead in HubSpot. I also connected custom quote enquiries to HubSpot, giving the sales team a record to follow up on when someone asks for pricing.
+
+###### Z SERIES COLOUR PREVIEW
+I built the Z Series colour selector in JavaScript. Selecting a colour updates the scooter's front, side and rear images together, so the customer can see the same finish from all three angles. I also handled script embeds during the Shopify migration.
+Moving your store to Shopify or building a configurator? Tell me about your project.
 
 #### My Apps
 Explore the mobile and web apps I’ve developed to enhance user experience and functionality.

@@ -84,6 +84,7 @@ Working terms: 30% advance to start; the remaining 70% at completion or split in
   - HarNavCrafts: E-commerce store for handmade crochet flowers, bouquets and gifts.
   - Personally: Personalized supplement formulas, rebuilt monthly.
   - Maximm Cable (March 2026): Harman contributed to the Shopify redesign, integrating the SparkLayer API with Liquid and JavaScript to display dashboard-managed wholesale prices only to B2B customers on product pages.
+  - Fonz Moto (April 2026): Harman redesigned and migrated the site from Squarespace to Shopify, connected saved Kickflip bike builds and custom quote enquiries to HubSpot, and built the Z Series colour selector in JavaScript.
 
 ## Apps
 
