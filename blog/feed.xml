@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>How I Built a Shopify Wishlist Without a Paid App</title>
+      <link>https://harmansharma.in/blog/shopify-wishlist-without-paid-app/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/shopify-wishlist-without-paid-app/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>See how I built a custom wishlist for Viscata on Shopify Plus, what shoppers can do with saved items, and when a wishlist app is worth paying for.</description>
+    </item>
     <item>
       <title>Can a Web App Replace the Excel Sheet Your Business Runs On?</title>
       <link>https://harmansharma.in/blog/replace-excel-with-a-web-app/</link>

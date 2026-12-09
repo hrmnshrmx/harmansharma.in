@@ -660,15 +660,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
+Guide How I Built a Shopify Wishlist Without a Paid App Dec 09, 2026 · 3 min read
 Guide Can a Web App Replace the Excel Sheet Your Business Runs On? Dec 08, 2026 · 3 min read
 Guide Your Laravel Developer Left. How Do You Get Your App Back on Track? Dec 07, 2026 · 3 min read
 Guide WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working Dec 06, 2026 · 3 min read
 Guide How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments? Dec 05, 2026 · 3 min read
-Case Study How I Built a Shopify Subscription Store Where the Product Changes Every Month. Dec 04, 2026 · 3 min read
 View all articles
 
 ##### Topics
@@ -821,7 +821,7 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -901,7 +901,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -991,7 +991,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -1074,7 +1074,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -1125,11 +1125,11 @@ Next
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
-Case Study How I Built a Crochet Store for Ready-Made Gifts and Custom Orders Dec 03, 2026 · 3 min read
+Case Study How I Built a Shopify Subscription Store Where the Product Changes Every Month. Dec 04, 2026 · 3 min read
 View all articles
 
 ##### Topics
@@ -1198,7 +1198,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -1296,7 +1296,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -1348,7 +1348,7 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -1434,7 +1434,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -1511,7 +1511,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -1631,7 +1631,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -1736,7 +1736,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -1876,7 +1876,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -1897,6 +1897,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 09, 2026
+3 min read
+
+##### How I Built a Shopify Wishlist Without a Paid App
+See how I built a custom wishlist for Viscata on Shopify Plus, what shoppers can do with saved items, and when a wishlist app is worth paying for.
+Read More
 Guide
 Dec 08, 2026
 3 min read
@@ -2230,7 +2237,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -2278,7 +2285,7 @@ Next
 ###### Can a Web App Replace the Excel Sheet Your Business Runs On?
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -2342,7 +2349,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -2452,7 +2459,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -2542,7 +2549,7 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -2586,9 +2593,12 @@ Excel Order tracking Custom web apps
 Previous
 
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
+Next
+
+###### How I Built a Shopify Wishlist Without a Paid App
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -2648,7 +2658,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -2698,7 +2708,49 @@ Next
 ###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
-Guide30
+Guide31
+Case Study8
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: How I Built a Shopify Wishlist Without a Paid App (https://harmansharma.in/blog/shopify-wishlist-without-paid-app/)
+
+### How I Built a Shopify Wishlist Without a Paid App
+Home Blog
+Guide By Harman Sharma Dec 09, 2026 3 min read
+A shopper finds a pair of black wedges she likes. She's still looking, so she taps the heart and keeps browsing. Later, when she opens the wishlist, she needs to know whether the shoes come in her size. If all the wishlist gives her is a photo and a link, she has to open each product page again just to find out.
+That's the bit I wanted to get right when I designed and built Viscata's Shopify Plus store. The brand sells handmade Spanish espadrilles, and the wishlist needed to help people narrow down a few pairs. I built it into the storefront to avoid a recurring fee for a separate wishlist app.
+
+#### What happens after someone taps the heart?
+On the Verona Suede Wedges product page, a shopper can add the pair to their wishlist. When I checked the live store in a fresh guest session, I saved the Verona wedges and opened the wishlist to make sure they were there.
+The saved item shows more than the product name and price. It has colour swatches, size choices, a stock indicator and an Add to cart button. If you're choosing between two styles, you can check the sizes on both in the same place. The Viscata project gallery shows the populated wishlist from that test.
+
+#### What I'd check before replacing a wishlist app
+I start by asking what the store uses today. Is it just the heart button and a list of saved products? Or do customers expect their lists to follow them from phone to laptop? Does the marketing team use back-in-stock emails or shared wishlists? The answers change what a replacement has to do.
+If all you need is a way to save a product and come back to it, a small custom feature can make sense, especially during a redesign. If the app already handles account syncing and reminders that your team relies on, factor that work into the estimate. A custom build still needs testing and maintenance when the theme changes.
+I'd also check what happens to old saved items. Find out whether they live in the browser, in customer accounts, or with the app provider. If you can't carry them over, opening the new wishlist with an empty list could surprise regular shoppers. Work out what can be moved before removing the app.
+
+#### The test I'd run before launch
+Pick one product with several colours and an unavailable size. Save it as a guest, open the wishlist and reload the page. Try another colour, check whether the available sizes make sense, and make sure the cart receives the variant you picked. Then remove the item and see what the empty list looks like. If the store needs saved items to follow a signed-in customer across devices, test that separately on a phone and a laptop.
+If you're already paying for a Shopify app and using only part of it, send me your store URL and the feature you want to keep. The best starting point is one thing a shopper does with it today, from the first tap to the last.
+
+###### Tags:
+Shopify Wishlist Shopify Plus
+
+###### Harman Sharma
+Previous
+
+###### Can a Web App Replace the Excel Sheet Your Business Runs On?
+
+##### Categories
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -2773,7 +2825,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -2856,7 +2908,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -2925,7 +2977,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -3005,7 +3057,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -3080,7 +3132,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -3223,7 +3275,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -3363,7 +3415,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -3472,7 +3524,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -3526,7 +3578,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -3599,7 +3651,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -3648,7 +3700,7 @@ Next
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -3731,7 +3783,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -3795,7 +3847,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -3862,7 +3914,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -3943,7 +3995,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -4022,7 +4074,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide30
+Guide31
 Case Study8
 
 ##### Latest articles
@@ -4286,7 +4338,7 @@ Someone might arrive looking for a black wedge, or they might see a pair they li
 The shopping decisions happen further in. On a product page such as the Verona Suede Wedges, the shopper can browse photos and review the available colours and sizes. The design makes room for Viscata's photography while keeping those choices close at hand.
 
 ###### A WISHLIST BUILT INTO THE STORE
-Buying shoes often means narrowing down a few pairs before choosing. I built the wishlist so shoppers could save products they liked and collect them in one place. A saved pair still shows colour and size choices, stock status, and an Add to cart button. Building that feature in-house gave Viscata a wishlist without the recurring cost of a separate app.
+Buying shoes often means narrowing down a few pairs before choosing. I built the wishlist so shoppers could save products they liked and collect them in one place. A saved pair still shows colour and size choices, stock status, and an Add to cart button. Building that feature in-house gave Viscata a wishlist without the recurring cost of a separate app. I wrote more about the Shopify wishlist build and what I check before replacing an app.
 Planning a Shopify redesign or replacing an app with a custom feature? Tell me what your store needs.
 
 #### My Apps

@@ -107,6 +107,7 @@ Working terms: 30% advance to start; the remaining 70% at completion or split in
 ## Blog
 
 - [Blog](https://harmansharma.in/blog/)
+- [How I Built a Shopify Wishlist Without a Paid App](https://harmansharma.in/blog/shopify-wishlist-without-paid-app/): See how I built a custom wishlist for Viscata on Shopify Plus, what shoppers can do with saved items, and when a wishlist app is worth paying for.
 - [Can a Web App Replace the Excel Sheet Your Business Runs On?](https://harmansharma.in/blog/replace-excel-with-a-web-app/): Find out when to replace Excel order tracking with a web app, what to build first, and how to test the switch without disrupting dispatch.
 - [Your Laravel Developer Left. How Do You Get Your App Back on Track?](https://harmansharma.in/blog/laravel-app-takeover/): Need a developer to take over an existing Laravel app? Here is what I check first, from repo and hosting access to backups and a safe first release.
 - [WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working](https://harmansharma.in/blog/woocommerce-checkout-failing/): WooCommerce payments stuck on pending, COD missing, or shipping rates gone? Learn how I trace checkout problems and what to send me for a fix.
