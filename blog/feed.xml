@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>WordPress Site Hacked? What I Check in the First Hour</title>
+      <link>https://harmansharma.in/blog/wordpress-site-hacked-fix/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/wordpress-site-hacked-fix/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>WordPress site hacked or redirecting to spam? What to do in the first hour, how I found a hidden mu-plugin running shell commands, and what cleanup costs.</description>
+    </item>
     <item>
       <title>How I Built a Shopify Wishlist Without a Paid App</title>
       <link>https://harmansharma.in/blog/shopify-wishlist-without-paid-app/</link>
