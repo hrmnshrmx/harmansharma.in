@@ -49,6 +49,10 @@
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://harmansharma.in/blog/move-store-to-shopify/</loc>
+        <lastmod>2026-12-11</lastmod>
+    </url>
+    <url>
         <loc>https://harmansharma.in/blog/wordpress-site-hacked-fix/</loc>
         <lastmod>2026-12-10</lastmod>
     </url>
@@ -274,7 +278,7 @@
     </url>
     <url>
         <loc>https://harmansharma.in/blog/</loc>
-        <lastmod>2026-12-10</lastmod>
+        <lastmod>2026-12-11</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>

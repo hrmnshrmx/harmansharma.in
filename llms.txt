@@ -107,6 +107,7 @@ Working terms: 30% advance to start; the remaining 70% at completion or split in
 ## Blog
 
 - [Blog](https://harmansharma.in/blog/)
+- [Moving Your Store to Shopify? What Carries Over and What Breaks](https://harmansharma.in/blog/move-store-to-shopify/): Moving your store to Shopify? What carries over, why old links and bookmarks break, how I fixed the 404s with redirects, and what to check before launch.
 - [WordPress Site Hacked? What I Check in the First Hour](https://harmansharma.in/blog/wordpress-site-hacked-fix/): WordPress site hacked or redirecting to spam? What to do in the first hour, how I found a hidden mu-plugin running shell commands, and what cleanup costs.
 - [How I Built a Shopify Wishlist Without a Paid App](https://harmansharma.in/blog/shopify-wishlist-without-paid-app/): See how I built a custom wishlist for Viscata on Shopify Plus, what shoppers can do with saved items, and when a wishlist app is worth paying for.
 - [Can a Web App Replace the Excel Sheet Your Business Runs On?](https://harmansharma.in/blog/replace-excel-with-a-web-app/): Find out when to replace Excel order tracking with a web app, what to build first, and how to test the switch without disrupting dispatch.

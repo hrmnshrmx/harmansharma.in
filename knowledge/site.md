@@ -660,15 +660,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
+Guide Moving Your Store to Shopify? What Carries Over and What Breaks Dec 11, 2026 · 5 min read
 Guide WordPress Site Hacked? What I Check in the First Hour Dec 10, 2026 · 5 min read
 Guide How I Built a Shopify Wishlist Without a Paid App Dec 09, 2026 · 3 min read
 Guide Can a Web App Replace the Excel Sheet Your Business Runs On? Dec 08, 2026 · 3 min read
 Guide Your Laravel Developer Left. How Do You Get Your App Back on Track? Dec 07, 2026 · 3 min read
-Guide WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working Dec 06, 2026 · 3 min read
 View all articles
 
 ##### Topics
@@ -821,7 +821,7 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -901,7 +901,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -991,7 +991,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -1074,7 +1074,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -1125,7 +1125,7 @@ Next
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -1197,7 +1197,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -1295,7 +1295,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -1347,7 +1347,7 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -1433,7 +1433,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -1510,7 +1510,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -1630,7 +1630,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -1735,7 +1735,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -1875,7 +1875,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -1896,6 +1896,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 11, 2026
+5 min read
+
+##### Moving Your Store to Shopify? What Carries Over and What Breaks
+Moving your store to Shopify? What carries over, why old links and bookmarks break, how I fixed the 404s with redirects, and what to check before launch.
+Read More
 Guide
 Dec 10, 2026
 5 min read
@@ -2243,7 +2250,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -2291,11 +2298,11 @@ Next
 ###### Can a Web App Replace the Excel Sheet Your Business Runs On?
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
-Guide How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments? Dec 05, 2026 · 3 min read
+Guide WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working Dec 06, 2026 · 3 min read
 View all articles
 
 ##### Topics
@@ -2356,7 +2363,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -2466,7 +2473,101 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide32
+Guide33
+Case Study8
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Moving Your Store to Shopify? What Carries Over and What Breaks (https://harmansharma.in/blog/move-store-to-shopify/)
+
+### Moving Your Store to Shopify? What Carries Over and What Breaks
+Home Blog
+Guide By Harman Sharma Dec 11, 2026 5 min read
+Someone bookmarked a product on your old site months ago. They come back to order again, tap the bookmark and land on a "Page not found". They don't know you've moved to Shopify. As far as they can tell, the product's gone, or maybe the whole shop has.
+That was the main problem I ran into on a store I recently moved from Squarespace to Shopify. The client didn't want a new look. They wanted the site to stay exactly as it was. They were moving because Shopify makes adding products and managing orders much easier.
+
+#### What I moved, and what we left behind
+The store had 18+ pages and 500+ products. I rebuilt the whole site on a free Shopify theme and matched it to the old design, because that's what the client asked for. You don't always need a paid theme to get a site that looks like yours.
+We didn't move customer accounts or past orders. The client decided against it. They already kept their customer records in HubSpot, so their customer management stayed in the same place and nothing there had to change.
+From start to launch, the migration took 21 to 23 days.
+
+#### Why do old links break when you move to Shopify?
+Shopify uses fixed address patterns. Products live under /products/, pages under /pages/ and collections under /collections/, and you can't change them. Squarespace, WooCommerce and Wix all use their own patterns. So even when a product keeps the same name, its address usually changes. Here's a typical product on a Squarespace store:
+Old: yourstore.com/shop/p/blue-mug New: yourstore.com/products/blue-mug
+Everything that points at the old address breaks. That includes bookmarks, Google results, links in old emails and Instagram posts, and links other websites gave you over the years.
+
+#### How I fixed the 404s
+After launch, people who had bookmarked old addresses were landing on 404 pages. Rankings dipped for a few days too, while Google caught up with the new addresses. I added redirects in Shopify for both the page URLs and the product URLs. Each old address now sends visitors, and Google, to the matching page on the new store.
+If you're planning a move, build the redirect list before launch day, not after the 404s start. Here's how I'd go about it:
+List every old URL. Your old site's sitemap (usually yourstore.com/sitemap.xml) is the easiest place to start. Add any pages you know get traffic from ads or emails.
+Map each one to its new address in a spreadsheet: old path in one column, new path in the other.
+Import the list into Shopify's URL redirects. You can add them one by one in the admin or upload them all as a CSV.
+Send discontinued products to the closest collection, not the homepage. A shopper looking for a blue mug should land on mugs.
+Know Shopify's one quirk. A redirect only works if nothing exists at the old address on the new store. If a new page uses the same path, the redirect is ignored.
+Watch Search Console for a few weeks after launch. The Pages report lists addresses Google tried that returned "Not found (404)". Add a redirect for anything you missed.
+
+#### What carries over and what doesn't
+Products, variants and images can be moved with a CSV import or a migration tool. Check a few products with lots of variants by hand afterwards.
+Pages and blog posts: the text moves, but each layout has to be rebuilt in the Shopify theme.
+Customer accounts: names and emails can be imported, but passwords can't. Customers have to set a new one from an account invite. If, like my client, you already keep customers in a CRM, you may not need to move them at all.
+Order history can be imported, but it's often not worth it. Decide whether your team really needs old orders inside Shopify or can look them up in an export.
+Forms, tracking codes and embedded scripts need to be put back one by one and tested. These are easy to forget because they don't show up in a product export.
+
+#### Can you do the move yourself?
+Sometimes, yes. If you have a few dozen products, you're happy with a standard Shopify theme and your old site doesn't get much traffic from Google, you can probably handle it. Import your products from a CSV, add the redirects in the admin, and work through my pre-launch checklist before you switch the domain.
+It's worth getting help when you have hundreds of products, the new store has to look like the old one, a lot of your sales start on Google, or other tools like a CRM, booking forms or shipping are connected to the site. If you're still not sure Shopify is the right platform, read my comparison of WordPress, Shopify and custom code first.
+
+#### What decides the time and the quote
+A few things decide how long a migration takes:
+How many products and pages you have, and how messy the product data is.
+Whether the new store has to match the old design or can use a fresh theme.
+How many old URLs need redirects.
+Which tools need reconnecting, such as a CRM, forms or a shipping service.
+Whether customer accounts and past orders need to move.
+The store I described above, with 18+ pages, 500+ products and the same design, took 21 to 23 days. I give a fixed quote once I've seen your current store and we've agreed what's moving. If the move also needs features Shopify doesn't do out of the box, my guide on when to hire a Shopify developer explains where custom work comes in.
+
+#### What to send me
+Your current store address and the platform it's on.
+Roughly how many products and pages you have.
+Whether you want the same design or something new.
+The tools connected to the store, like your CRM, forms, payments and shipping.
+Whether customer accounts and past orders need to come across.
+Send me your store details and I'll tell you what will move cleanly, what needs rebuilding and how long it should take. If you'd like a quick look at how your current site is doing first, run the free website check.
+
+#### Frequently asked questions
+
+##### Will I lose my Google rankings if I move to Shopify?
+You may see a short dip while Google picks up the new addresses. On the store above, rankings dropped for a few days. Redirecting every old page and product to its new address is what protects your rankings.
+
+##### Can I keep my old URLs on Shopify?
+Usually not exactly. Shopify always puts products under /products/ and pages under /pages/, so most addresses change. That's why the redirect list matters so much.
+
+##### Will my customers' passwords move to Shopify?
+No. Shopify can import customer names and emails, but not passwords. Customers set a new password from an account invite. If you already manage customers in a CRM, you might not need to move them at all.
+
+##### How long does a move to Shopify take?
+It depends on the size of the store and how much has to match the old site. My last one, with 18+ pages and 500+ products rebuilt in the same design, took 21 to 23 days.
+
+##### Do I need a paid Shopify theme?
+Not always. I rebuilt that store on a free Shopify theme and matched it to the old design. A paid theme only makes sense when it already does something you'd otherwise pay a developer to build.
+
+###### Tags:
+Shopify Migration SEO
+
+###### Harman Sharma
+Previous
+
+###### WordPress Site Hacked? What I Check in the First Hour
+
+##### Categories
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -2556,7 +2657,7 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -2605,7 +2706,7 @@ Next
 ###### How I Built a Shopify Wishlist Without a Paid App
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -2665,7 +2766,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -2715,7 +2816,7 @@ Next
 ###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -2760,7 +2861,7 @@ Next
 ###### WordPress Site Hacked? What I Check in the First Hour
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -2835,7 +2936,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -2918,7 +3019,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -2987,7 +3088,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -3067,7 +3168,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -3142,7 +3243,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -3285,7 +3386,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -3425,7 +3526,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -3534,7 +3635,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -3588,7 +3689,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -3661,7 +3762,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -3710,7 +3811,7 @@ Next
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -3793,7 +3894,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -3857,7 +3958,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -3924,7 +4025,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -4016,9 +4117,12 @@ WordPress Security Malware
 Previous
 
 ###### How I Built a Shopify Wishlist Without a Paid App
+Next
+
+###### Moving Your Store to Shopify? What Carries Over and What Breaks
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -4099,7 +4203,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
@@ -4178,7 +4282,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide32
+Guide33
 Case Study8
 
 ##### Latest articles
