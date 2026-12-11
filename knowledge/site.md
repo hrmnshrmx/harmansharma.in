@@ -4582,7 +4582,7 @@ Live preview
 Category
 WordPress community platform
 Project Date
-2026
+September 2026
 Technology
 WordPress, BuddyBoss, Elementor and GamiPress
 
