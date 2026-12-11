@@ -4723,7 +4723,7 @@ I look at your website myself and send you the three changes that would make the
 Do you save my website address?
 Not when you only run the check. If you ask for suggestions, I save your name, contact details, website address and the results so I can reply to you. The privacy policy has the details.
 
-## Page: Lab - Page 2 | Harman Sharma - Web Experiments & Side Projects (https://harmansharma.in/lab/2/)
+## Page: Lab Page 2: Web Experiments & Side Projects | Harman Sharma (https://harmansharma.in/lab/2/)
 
 ### Lab
 ★★★★★5.0 on Google (12 reviews)
@@ -4781,7 +4781,7 @@ An interactive life-visualization experience that transforms your age, milestone
 Visit Live
 1 2 3
 
-## Page: Lab - Page 3 | Harman Sharma - Web Experiments & Side Projects (https://harmansharma.in/lab/3/)
+## Page: Lab Page 3: Web Experiments & Side Projects | Harman Sharma (https://harmansharma.in/lab/3/)
 
 ### Lab
 ★★★★★5.0 on Google (12 reviews)
@@ -5264,7 +5264,7 @@ Jaanoaur Socho Verified Google review
 King Priyam Verified Google review
 See all reviews on Google
 
-## Page: Web Developer in Mohali, Chandigarh & Tricity | Harman Sharma (https://harmansharma.in/web-developer-mohali/)
+## Page: Web Developer Mohali, Chandigarh & Tricity | Harman Sharma (https://harmansharma.in/web-developer-mohali/)
 
 ### Web Developer in Mohali & the Tricity
 ★★★★★5.0 on Google (12 reviews)
