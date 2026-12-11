@@ -1409,6 +1409,7 @@ Small changes and fixes: from ₹800 an hour. A tweak to a section, fixing somet
 Custom Shopify features: from ₹30,000. Custom sections, theme work and custom apps for features your store needs.
 A new Shopify store: from ₹40,000, ready to take orders and payments.
 Before deciding, add up what your apps cost you in a year. If you're replacing two or three of them with one custom feature, it often pays for itself. More on choosing between platforms in WordPress vs Shopify vs custom code.
+Moving to Shopify from Squarespace, WooCommerce or Wix? Read what carries over and what breaks in a move to Shopify before you start, especially the part about redirects.
 
 #### How to brief a developer (so you get an accurate quote)
 You don't need technical words. Just tell them:
@@ -2969,6 +2970,7 @@ Buy the domain yourself, on your own account. Not your developer's, not your cou
 
 #### 3. Pick the platform
 For most small stores it's Shopify or WooCommerce. Short version: Shopify if you want something simple that just works and you're fine paying monthly. WooCommerce if you need something unusual or don't want monthly app fees eating your margin. I wrote a whole post on this: WordPress vs Shopify vs custom code.
+If you already sell on Squarespace, Wix or WooCommerce and want to switch, my guide to moving your store to Shopify explains how to keep old product links and Google rankings from breaking.
 Lovecraftbyse is on WooCommerce for one reason. Customers upload their own photo and see it inside the frame before they pay. That live preview was the whole point of the store, and it was much easier to build on WooCommerce.
 
 #### 4. Payments: apply early
@@ -4165,6 +4167,7 @@ WordPress also needs updates every few weeks. You can click the update button yo
 If you're selling products and you want the store to just work, Shopify is hard to beat. Hosting, security, checkout and payments are all handled for you. Adding products and processing orders is simple enough that most owners pick it up in a day.
 The catch is that you're renting. You pay Shopify a monthly plan, and a lot of useful features are paid apps that each add their own monthly fee. Those add up quietly. Shopify also doesn't like unusual requirements: if you need something its themes and apps can't do, it needs custom Shopify development, and that costs more than the same feature would on WooCommerce.
 Check Shopify's current India pricing before you decide. If a specific feature is driving the choice, my guide to when to hire a Shopify developer explains what to try in the theme or with an app first.
+Already selling on another platform and thinking of switching? My guide to moving your store to Shopify covers what carries over, what breaks and how to keep your old links working.
 
 #### WooCommerce: the store you fully own
 WooCommerce turns a WordPress site into a store. There's no monthly platform fee, and you can change literally anything. For Lovecraftbyse, customers upload their own photo and see it inside the frame before paying. I built that live photo preview on WooCommerce, and doing the same on Shopify would have been a lot harder.
