@@ -4368,6 +4368,9 @@ WordPress course platform with paid memberships and streamed lessons
 ##### Viscata
 Shopify Plus storefront design with a custom wishlist
 
+##### Staffy Lover
+Custom Shopify theme for a Staffy gift store and community
+
 #### LovecraftBYSE
 live preview
 Category
@@ -4551,6 +4554,24 @@ The shopping decisions happen further in. On a product page such as the Verona S
 ###### A WISHLIST BUILT INTO THE STORE
 Buying shoes often means narrowing down a few pairs before choosing. I built the wishlist so shoppers could save products they liked and collect them in one place. A saved pair still shows colour and size choices, stock status, and an Add to cart button. Building that feature in-house gave Viscata a wishlist without the recurring cost of a separate app. I wrote more about the Shopify wishlist build and what I check before replacing an app.
 Planning a Shopify redesign or replacing an app with a custom feature? Tell me what your store needs.
+
+#### Staffy Lover
+I designed and built the Shopify theme for Staffy Lover, a store for Staffordshire Bull Terrier owners. It sells Staffy-themed t-shirts, mugs, phone cases, cards and canvas prints, and links to the brand's Patreon, poems and dog food deals. I did the whole storefront on my own, from the design to the finished theme.
+Live preview
+Category
+Shopify theme design and development
+Project Date
+April 2026
+Technology
+Shopify and a custom-built theme
+
+#### A store that starts with the community
+Staffy Lover has a community of more than 700,000 Staffy owners on Facebook, Instagram and TikTok. The homepage leads with what they follow the brand for. Shortcuts to the Patreon, the poems and the dog food deals for the USA and the UK sit above the shop.
+Further down, a "most loved this month" grid lets shoppers switch between mugs, t-shirts, phone cases, cards and canvas prints without leaving the page. Product pages keep the colour and size choices clear, and a country selector shows prices in the shopper's own currency.
+
+###### PAGES BEYOND THE SHOP
+Not every page sells a product. The Patreon page brings fans closer to Molly and Stanley's stories, the poems are sent to visitors who sign up by email, and the dog food pages point UK and US owners to discounted food. I built them in the same theme, so the community pages and the shop feel like one site.
+Need a Shopify theme designed and built for your brand? Tell me about your store.
 
 #### My Apps
 Explore the mobile and web apps I’ve developed to enhance user experience and functionality.
@@ -4793,7 +4814,7 @@ Loading live preview…
 Open live site
 
 ##### Cookbook
-Recipes Next.js Netlify
+Recipes Next.js Cloudflare Pages
 A fast, searchable recipe discovery website for exploring dishes and cooking ideas through a clean, responsive web experience.
 Visit Live
 harnavcrafts.com
