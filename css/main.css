@@ -1190,6 +1190,12 @@ body.light-mode .mode-btn i.fa-sun{
 	font-size: 25px;
 	border: none;
 }
+.hs-header-area .mobile-menu ul li.current-menu-ancestor > a:not(.mean-expand) {
+	text-decoration: underline;
+	text-decoration-color: var(--hs-theme-primary);
+	text-decoration-thickness: 2px;
+	text-underline-offset: 8px;
+}
 .hs-header-area .mobile-menu ul li a.mean-expand {
 	width: 30px;
 	height: 30px;

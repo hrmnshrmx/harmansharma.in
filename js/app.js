@@ -211,27 +211,8 @@ function initNavigation() {
         $(".header-absolute .home-logo").addClass("not_chng");
     }
 
-    // Remove previous active classes
-    $("#mainMenu li, #stickyMenu li")
-        .removeClass("current-menu-ancestor");
-
-    $("#mainMenu a, #stickyMenu a")
-        .removeClass("current-menu-item");
-
-    // Build current href
-    let href = "/";
-
-    if (page !== "home") {
-        href = "/" + page;
-    }
-
-    // Highlight active menu
-    const sel = [href, href === "/" ? null : href + "/"].filter(Boolean)
-        .map(h => `#mainMenu a[href="${h}"], #stickyMenu a[href="${h}"]`).join(", ");
-    $(sel)
-        .addClass("current-menu-item")
-        .parent()
-        .addClass("current-menu-ancestor");
+    // The current page's menu link is marked in the HTML by tools/build-includes.py
+    // (current-menu-ancestor / current-menu-item / aria-current), in every menu.
 
 }
 

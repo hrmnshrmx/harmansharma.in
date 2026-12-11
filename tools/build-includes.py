@@ -36,6 +36,20 @@ def first_footer(text, new):
         raise SystemExit("expected exactly one </main>")
     return text.replace("</main>", "</main>\n" + new, 1)
 
+MENU = {"", "about", "services", "creations", "apps", "lab", "blog", "faq", "contact"}
+
+def header_for(page):
+    # Mark the menu link of the page's section (blog posts -> Blog, /lab/2/ -> Lab) as
+    # current, in both menus. The mobile menu is copied from them, so it gets it too.
+    parts = page.relative_to(ROOT).parts[:-1]
+    section = parts[0] if parts else ""
+    if section not in MENU:
+        return HEADER
+    href = "/" + (section + "/" if section else "")
+    return re.sub(r'<li class="">(\s*)<a class="" href="' + re.escape(href) + '">',
+                  r'<li class="current-menu-ancestor">\1<a class="current-menu-item" href="' + href + '" aria-current="page">',
+                  HEADER)
+
 changed = 0
 for page in sorted(ROOT.rglob("index.html")):
     if ".git" in page.parts or "includes" in page.parts:
@@ -43,7 +57,7 @@ for page in sorted(ROOT.rglob("index.html")):
     text = page.read_text()
     if 'id="content"' not in text or "js/app." not in text:
         continue
-    out = put(text, H0, H1, HEADER, first_header)
+    out = put(text, H0, H1, header_for(page), first_header)
     out = put(out, F0, F1, FOOTER, first_footer)
     if out != text:
         page.write_text(out)

@@ -106,6 +106,9 @@ python3 tools/build-includes.py
 ```
 
 This refreshes the header/footer in every page. Commit the updated pages.
+It also marks each page's own menu link as current (underlined, `aria-current="page"`;
+blog posts mark Blog, `/lab/2/` marks Lab), so no script is needed for it. On Windows
+run it as `PYTHONUTF8=1 python tools/build-includes.py`.
 
 ### Editing CSS (or the top part of any page)
 
