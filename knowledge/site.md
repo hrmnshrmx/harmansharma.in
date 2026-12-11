@@ -4371,6 +4371,9 @@ Shopify Plus storefront design with a custom wishlist
 ##### Staffy Lover
 Custom Shopify theme for a Staffy gift store and community
 
+##### Bloomr
+WordPress community for health professionals and members
+
 #### LovecraftBYSE
 live preview
 Category
@@ -4572,6 +4575,24 @@ Further down, a "most loved this month" grid lets shoppers switch between mugs, 
 ###### PAGES BEYOND THE SHOP
 Not every page sells a product. The Patreon page brings fans closer to Molly and Stanley's stories, the poems are sent to visitors who sign up by email, and the dog food pages point UK and US owners to discounted food. I built them in the same theme, so the community pages and the shop feel like one site.
 Need a Shopify theme designed and built for your brand? Tell me about your store.
+
+#### Bloomr
+I built Bloomr, a UK community for health, wellness and fitness. Members find verified professionals, connect with people and local groups, and keep a record of their progress. Professionals apply to become Bloomr Verified, and gyms, studios and clinics can sign up as partners. I built the whole WordPress site on my own.
+Live preview
+Category
+WordPress community platform
+Project Date
+2026
+Technology
+WordPress, BuddyBoss, Elementor and GamiPress
+
+#### One place for support, people and progress
+Bloomr has three audiences. Members want support they can trust and a way to see how they are doing. Professionals want to show they are qualified and reach new clients. Organisations want to bring their people and services together. The homepage gives each one its own way in.
+Members can log more than 100 activities, habits, results and milestones across seven areas of health, from daily steps and lifting PBs to mindful minutes. Each entry stays private unless the member chooses to share it with their connections or the community.
+
+###### MAKING TRUST VISIBLE
+Professionals don't simply sign up. They apply, upload proof of identity and qualifications, and agree to a code of conduct, and the Bloomr team reviews them before the Bloomr Verified badge appears on their profile. The verification page explains each step, so members know what the badge means.
+Planning a membership or community site on WordPress? Tell me what your members need.
 
 #### My Apps
 Explore the mobile and web apps I’ve developed to enhance user experience and functionality.
