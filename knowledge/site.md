@@ -302,7 +302,7 @@ AI Development
 Google reviews
 
 #### Google 5-star reviews
-Real feedback from clients I've built for — find me on Google.
+Real feedback from clients I've built for - find me on Google.
 5.0 ★★★★★Based on 12 Google reviews
 ★★★★★20 Nov 2026
 Great experience working with Harman! He did an amazing job on my website. Professional, helpful, and easy to work with. Highly recommended!
@@ -4962,7 +4962,7 @@ Home FAQ
 18 answers · updated November 2026
 
 #### Frequently Asked Questions
-Pricing, payments, timelines and support — everything you might want to know before we start working together.
+Pricing, payments, timelines and support - everything you might want to know before we start working together.
 Replies within a few hours
 3 revision rounds
 30 days free support
@@ -4972,25 +4972,24 @@ Pricing & Payment3
 Process5
 After Launch3
 Getting Started1
-Can’t find an answer?Ask me directly — get in touch.
+Can’t find an answer?Ask me directly - get in touch.
 
 #### Services
 5 questions
-I build custom websites and web apps with PHP, WordPress, Laravel, Shopify and React, plus AI-driven features and API integrations — from landing pages to full e-commerce stores and custom backends.
+I build custom websites and web apps with PHP, WordPress, Laravel, Shopify and React, plus AI-driven features and API integrations - from landing pages to full e-commerce stores and custom backends.
 Yes. I build complete Shopify stores and custom Shopify apps for features your store needs that themes and existing apps can’t do.
 Yes. I add AI-driven features such as chat assistants, smart search and content tools, and connect your site to AI services through APIs.
-Absolutely. I regularly fix, improve and extend existing PHP, WordPress, Laravel and Shopify projects — not just build from scratch.
-I’ve built and published several Android apps — you can see them on my Apps page. If you need an app, tell me about it and I’ll let you know whether it’s a good fit.
+I’ve built and published several Android apps - you can see them on my Apps page. If you need an app, tell me about it and I’ll let you know whether it’s a good fit.
 
 #### Pricing & Payment
 3 questions
 Portfolio websitefrom₹5,000India pricing
 Business websitefrom₹12,000India pricing
 E-commerce store WooCommerce / Shopifyfrom₹40,000India pricing
-Custom web applications start from ₹60,000. See every package on the Services & Pricing page. The final price depends on your requirements — tell me about your project and I’ll send a free, no-obligation quote.
+Custom web applications start from ₹60,000. See every package on the Services & Pricing page. The final price depends on your requirements - tell me about your project and I’ll send a free, no-obligation quote.
 30%70%
-30% advance to start the project70% at completion — or split into milestones
-A 30% advance starts the project. The remaining 70% can be paid at completion, or split into milestones as the work progresses — whichever suits your project.
+30% advance to start the project70% at completion - or split into milestones
+A 30% advance starts the project. The remaining 70% can be paid at completion, or split into milestones as the work progresses - whichever suits your project.
 Most work is priced per project. For ongoing or open-ended work, hourly billing is also available.
 
 #### Process
@@ -5012,7 +5011,7 @@ Yes. I work remotely with clients worldwide and stay reachable across time zones
 #### After Launch
 3 questions
 Yes. I’ll help you choose and set up hosting and your domain, and handle the launch.
-Yes — you get 30 days of free support after launch for bug fixes and small adjustments. After that, I offer maintenance and support packages to keep your site secure and up to date.
+Yes - you get 30 days of free support after launch for bug fixes and small adjustments. After that, I offer maintenance and support packages to keep your site secure and up to date.
 Yes. Every site I build is responsive (works on phones, tablets and desktops) and comes with the SEO basics: clean structure, page titles and descriptions, and a sitemap.
 
 #### Getting Started
@@ -5120,7 +5119,7 @@ Open live site
 
 ##### Harman Play
 Games Web App Vercel
-A hub of quick browser mini-games — Wordle, Snake, 2048, Trivia and more. No accounts, no ads, works on every device.
+A hub of quick browser mini-games - Wordle, Snake, 2048, Trivia and more. No accounts, no ads, works on every device.
 Visit Live
 global.harmansharma.in
 Loading live preview…
@@ -5161,7 +5160,7 @@ Open live site
 
 ##### HarNavCrafts
 Ecommerce Web Store Cloudflare Pages
-An online store for handmade crochet flowers, bouquets, keychains and plushies — with cart, coupon checkout and a D1-backed order pipeline.
+An online store for handmade crochet flowers, bouquets, keychains and plushies - with cart, coupon checkout and a D1-backed order pipeline.
 Visit Live
 musik.harmansharma.in
 Loading live preview…
@@ -5169,7 +5168,7 @@ Open live site
 
 ##### Musik
 Android App Music Streaming Cloudflare Pages
-An Android Punjabi music app — free and offline streaming with synced lyrics, charts, listening stats and crossfade. No account, no ads.
+An Android Punjabi music app - free and offline streaming with synced lyrics, charts, listening stats and crossfade. No account, no ads.
 Visit Live
 weather.harmansharma.in
 Loading live preview…
@@ -5194,7 +5193,7 @@ Open live site
 
 ##### PDFFix
 PDF Editing Original Fonts No Uploads
-A private, browser-based PDF editor that lets you edit existing text and replace wording while preserving the original fonts. Your files stay on your device — no account and no uploads.
+A private, browser-based PDF editor that lets you edit existing text and replace wording while preserving the original fonts. Your files stay on your device - no account and no uploads.
 Visit Live
 qrstudio.harmansharma.in
 Loading live preview…
@@ -5202,7 +5201,7 @@ Open live site
 
 ##### QRStudio
 QR Codes Bulk + Scanner No Account
-A free QR code studio to design, generate and customize QR codes for URLs, Wi-Fi, contacts, payments and more. Add a logo, generate in bulk, scan codes and download in high quality — no account required.
+A free QR code studio to design, generate and customize QR codes for URLs, Wi-Fi, contacts, payments and more. Add a logo, generate in bulk, scan codes and download in high quality - no account required.
 Visit Live
 screenrec.harmansharma.in
 Loading live preview…
@@ -5210,7 +5209,7 @@ Open live site
 
 ##### ScreenRec
 Screen Recording React Cloudflare
-A free, privacy-first screen recorder that captures your desktop, a window or a browser tab with optional microphone audio and a webcam overlay. Preview and download the WebM locally — no account, no uploads.
+A free, privacy-first screen recorder that captures your desktop, a window or a browser tab with optional microphone audio and a webcam overlay. Preview and download the WebM locally - no account, no uploads.
 Visit Live
 img.harmansharma.in
 Loading live preview…
