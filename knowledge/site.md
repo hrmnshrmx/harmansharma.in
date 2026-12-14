@@ -1137,6 +1137,107 @@ Available for projects
 ##### Need a website or online store?
 Let's talk
 
+## Page: Your Web Developer Disappeared. How Do You Get Your Website Back? (https://harmansharma.in/blog/developer-disappeared-website-access/)
+
+### Your Web Developer Disappeared. How Do You Get Your Website Back?
+Home Blog
+Guide By Harman Sharma Dec 12, 2026 6 min read
+The site shows an error, so you message the developer who built it. Two ticks, no reply. You try again a few days later. Still nothing. Then a renewal reminder for your domain lands in someone else's inbox, and you realise you don't even know whose account it's in.
+This happens more than people think. Usually nobody's being dishonest. The developer took a full-time job, moved on, or just stopped checking messages from old clients. But your website, and often your business email, now depends on someone you can't reach.
+Here's the order I'd work in to get everything back. You can do a lot of it yourself.
+
+#### First, work out what you actually need back
+A website is really four separate things, and each one can sit in a different account:
+The domain (yourbusiness.in). It's rented yearly from a registrar like GoDaddy, Hostinger or BigRock. Whoever controls it controls where your site and email point.
+The hosting, where the site's files and database live.
+The website login, such as your WordPress admin.
+Business email, if you use addresses on your own domain through Google Workspace, Zoho or your host.
+Make a simple list: each of these, which company it's with if you know, and whether you can log in. Dig through old emails and bank statements for invoices. If you ever paid a registrar or host directly, that payment helps prove the account is yours.
+
+#### Get the domain back first
+The domain matters most. If it expires, your site and your email both stop, and a lapsed domain can end up with someone else.
+Start with a WHOIS lookup to find which registrar it's with and when it expires. Many registrars hide the owner's details for privacy, but the registrar name and expiry date usually still show. If the expiry is close, that's your deadline for everything else.
+Then send the developer one clear written message. Keep it polite and specific: you'd like the domain moved to an account in your name, or the transfer code (sometimes called the EPP or auth code) so you can move it yourself, by a date a week or two away. People who've gone quiet often answer a short, practical request faster than a string of "any update?" messages.
+If there's still no reply, contact the registrar's support directly. If the domain was registered with your name, your business name or your email as the owner, they can usually help you prove that and take control. Have your ID, business documents and any old invoices ready. If it's registered entirely in the developer's own name, it gets harder, and that's when old payment records and written agreements really matter.
+
+#### Then get a full copy of the site
+Before you change anything else, get the website itself into your hands: every file and the database.
+If you can still log in to WordPress as an admin, this is the easy case. A backup plugin can export the whole site, files and database together, and you can move that to new hosting in your own name. Take the copy before anything else changes.
+If you can't log in, try "Lost your password?" on the WordPress login page. It sends a reset link to the admin email address on the account. If that address is yours, you're back in.
+If the hosting account and the admin email are both the developer's, the host usually won't talk to you, because you're not their customer. Then your options are to keep trying the developer, or to rebuild. A rebuild sounds worse than it is. Your text and images can often be recovered from the live site itself, or from old copies saved on the Wayback Machine.
+
+#### What not to do while you wait
+Don't change the domain's DNS until a working copy of the site is running somewhere else. Point it at nothing and your site and email go dark.
+Don't let the domain expire while you sort out the transfer. If you're able to renew it, renew it first.
+Don't post about it publicly. It rarely speeds anything up, and you may still need the developer's help with one last login.
+
+#### Once you're back in, lock it down
+Getting access back is half the job. The other half is making sure you never depend on one person's inbox again:
+Move the domain and hosting into accounts registered with your own email.
+Change every password: registrar, hosting, WordPress, FTP, database and email.
+Remove admin users you don't recognise, and give any future developer their own login rather than yours.
+Turn on automatic renewal for the domain, and two-factor login wherever it's offered.
+Keep a regular off-site backup that you can reach without anyone's help.
+When I build a site, the domain and hosting go in the client's name from day one, for exactly this reason. If you're hiring someone new, it's one of the questions worth asking before you pay.
+
+#### Can you do this yourself?
+Often, yes. If the domain is already in your name and you can still log in to WordPress, you can take a backup, move to new hosting and change your passwords in an afternoon, with your new host's support helping on the technical bits.
+It's worth getting help when the domain is close to expiry, the site has a store or bookings that can't go down, there's custom code involved, or you're not sure what's connected to what. If it's a Laravel or custom app rather than a WordPress site, my guide on taking over an app from a developer who left covers that side.
+
+#### What it costs
+I bill this kind of rescue work at ₹800 an hour, and I give you an estimate before I start, once I've seen what you can and can't access. Moving a site you can still log in to is usually quick. Getting a domain back through a registrar's support takes longer, mostly in waiting for replies.
+If there's no copy of the site to recover, it becomes a rebuild instead, and I'll give you a fixed quote for that. Once everything is back in your name, you can look after it yourself or have someone handle updates and backups. My guide to website maintenance costs explains what that usually involves.
+
+#### What to send me
+Your website address.
+What you can still log in to (domain, hosting, WordPress, email) and what you can't.
+The registrar and host, if you know them, and any invoices or emails from them.
+When the domain expires, if you've checked.
+Whether the site takes orders, bookings or payments.
+Send me what you have and I'll tell you what's recoverable, what order to do it in and roughly how long it'll take. I usually reply within a few hours.
+
+#### Frequently asked questions
+
+##### Can my developer keep my domain?
+In practice, a domain belongs to whoever is listed as its owner with the registrar. That's why it should always be registered in your name or your business's name, even when someone else sets it up for you. If it turns into a real dispute, talk to a lawyer.
+
+##### What happens if my domain expires before I get it back?
+Most domains have a short grace period after expiry when only the current owner can renew, then a redemption period that costs more. After that the domain can be released for anyone to register. If you can renew it in the meantime, do.
+
+##### Will my website go down while it's moved?
+It shouldn't. I set up the copy on the new hosting first, test it, and only then point the domain at it. Visitors keep seeing the old site until the switch.
+
+##### Can I get my site back if I only have the WordPress login?
+Usually, yes. As an admin you can export the full site with a backup plugin and move it to hosting in your own name. Do it soon, while that login still works.
+
+##### Do I need the old developer's permission to hire someone new?
+Unless your contract says otherwise, no. You need access to the accounts, not permission. Once the domain and hosting are in your name, any developer can work on the site.
+
+###### Tags:
+WordPress Domain Hosting
+
+###### Harman Sharma
+Previous
+
+###### Moving Your Store to Shopify? What Carries Over and What Breaks
+Next
+
+###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
+
+##### Categories
+Guide33
+Case Study8
+
+##### Latest articles
+Guide WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working Dec 06, 2026 · 3 min read
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
 ## Page: When Should You Hire a Developer Instead of Installing Another WordPress Plugin? (https://harmansharma.in/blog/developer-vs-wordpress-plugin/)
 
 ### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
@@ -1898,6 +1999,27 @@ Home Blog
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
 Guide
+Dec 14, 2026
+6 min read
+
+##### Traffic Dropped After Your New Website Launched? Here's Why
+Launched a new website and Google traffic or enquiries fell? How I find the missing redirects, titles and pages, and what fixing it costs.
+Read More
+Guide
+Dec 13, 2026
+6 min read
+
+##### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
+Your host upgraded PHP and now WordPress shows a critical error or a broken page? What causes it, what to try first, and when to call me.
+Read More
+Guide
+Dec 12, 2026
+6 min read
+
+##### Your Web Developer Disappeared. How Do You Get Your Website Back?
+Your web developer stopped replying and still holds your domain, hosting or logins? How to get your website back, in order, and what to send me.
+Read More
+Guide
 Dec 11, 2026
 5 min read
 
@@ -2303,7 +2425,6 @@ Guide33
 Case Study8
 
 ##### Latest articles
-Guide WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working Dec 06, 2026 · 3 min read
 View all articles
 
 ##### Topics
@@ -2566,6 +2687,9 @@ Shopify Migration SEO
 Previous
 
 ###### WordPress Site Hacked? What I Check in the First Hour
+Next
+
+###### Your Web Developer Disappeared. How Do You Get Your Website Back?
 
 ##### Categories
 Guide33
@@ -3019,6 +3143,103 @@ Previous
 Next
 
 ###### Instagram or a Website? What Your Small Business Actually Needs
+
+##### Categories
+Guide33
+Case Study8
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Traffic Dropped After Your New Website Launched? Here's Why (https://harmansharma.in/blog/traffic-dropped-after-new-website/)
+
+### Traffic Dropped After Your New Website Launched? Here's Why
+Home Blog
+Guide By Harman Sharma Dec 14, 2026 6 min read
+The new website went live a month ago. It looks far better than the old one, and everyone said so. But the enquiry form has gone quiet. When you finally open Search Console, the clicks from Google fell off a cliff the week you launched.
+That's frustrating, because you paid for an upgrade. The good news is that the cause is usually something specific that got lost in the move, and most of it can be put back.
+
+#### First, check it really is the new site
+Before blaming the redesign, rule out three things:
+Tracking. If the drop only shows in Google Analytics, check the analytics code made it onto the new site. A missing tag looks exactly like lost traffic. Search Console counts clicks on Google's side, so it doesn't depend on your tracking code.
+Season. Compare with the same weeks last year, not just last month. Some businesses always dip at certain times of year.
+A Google update. Google lists its ranking updates on the Google Search Status Dashboard. If a big one rolled out the same week, sites everywhere moved, not just yours.
+If the drop lines up with your launch date and shows in Search Console, the new site is the likely cause.
+
+#### What usually goes wrong
+It's rarely one big mistake. It's usually a few small things nobody checked on launch day:
+Old links now go nowhere. The new site uses different page addresses, so /services.html becomes /services/. Every Google result, bookmark and link from another site still points at the old address and lands on a 404 page.
+Search engines were left blocked. New sites are built on a staging copy that's hidden from Google, and sometimes that setting goes live too. In WordPress it's the "Discourage search engines from indexing this site" box under Settings, Reading. A Disallow: / line left in robots.txt does the same thing.
+Pages that ranked were cut. The new design merged five service pages into one, or dropped the old blog. Those pages may have been bringing in most of your visitors.
+Titles and descriptions were reset. Page titles that used to say "Physiotherapy clinic in Mohali" now just say "Home" or "Services".
+Canonical tags point at the staging site. Each page quietly tells Google that the real version lives on the test address.
+The www or https version doesn't redirect. So Google sees two copies of the site, or the old version still answers.
+
+#### How I find what's missing
+Search Console tells you most of it, if it's set up:
+The Performance report, comparing dates. Compare the four weeks before launch with the four weeks after, then open the Pages tab. That shows exactly which pages lost their clicks.
+The Pages report. Look at the reasons pages aren't indexed. "Not found (404)" lists old addresses Google tried that no longer work. "Excluded by 'noindex' tag" catches the blocked-site problem.
+URL Inspection. Paste in one important page to see whether Google can crawl it and which version it treats as the main one.
+Then I need the old site's list of addresses. The old sitemap is best if anyone kept it. If not, a Search Console export from before launch, your analytics landing pages and old copies on the Wayback Machine usually fill in the gaps.
+
+#### The order I fix things in
+Unblock the site. If search engines are blocked, nothing else matters until that's fixed.
+Redirect the old addresses. Each old page gets a permanent (301) redirect to its closest new page, not all of them to the home page. Someone looking for your pricing page should land on pricing.
+Put back what ranked. If a page that brought in visitors was cut, bring its content back on the new site, at the address the old page now redirects to.
+Restore titles and descriptions, starting with the pages that lost the most.
+Fix the canonical tags and the www and https redirects.
+Submit the new sitemap in Search Console and request indexing for the most important pages.
+I've dealt with the redirect side of this myself. When I moved a store from Squarespace to Shopify, people with old bookmarks landed on 404 pages and rankings dipped for a few days, until I added redirects for the old page and product addresses.
+
+#### How long recovery takes
+Honestly, it varies. Once the fixes are in, Google has to crawl the old addresses again and follow the redirects. A site that was accidentally blocked can start coming back within days of being unblocked. Pages that were cut take longer to win back. Anyone promising your exact rankings back by a certain date is guessing.
+The sooner you fix it, the better. Redirects added a week after launch save more than redirects added six months later, by which time other sites have stopped linking to your old pages.
+
+#### Can you fix it yourself?
+Some of it, yes. Unticking the WordPress "discourage search engines" box takes seconds. On WordPress, a redirect plugin lets you add 301 redirects from the admin, and Shopify has URL redirects built in. If there are only a handful of old pages, you can map them yourself in an afternoon.
+It's worth getting help when there are dozens or hundreds of old addresses, the site moved to a new platform, or you've fixed the obvious things and traffic still hasn't come back. If you're about to launch a new site rather than fix one, my pre-launch checklist covers how to avoid all of this.
+
+#### What it costs
+This comes under my Speed & SEO fix-up, which starts at ₹8,000. The final price depends on how many old addresses need redirects and whether any pages need rebuilding. I'll give you a fixed quote once I've looked at your Search Console data and the old site's pages.
+
+#### What to send me
+Your website address, and the old one if it changed.
+The date the new site went live.
+Access to Search Console. You can add me as a user from its settings, so you don't need to share your Google password.
+The old sitemap or a list of old pages, if you have one.
+Which platform the new site is on, and who built it.
+Send me the details and I'll tell you what's missing and what I'd fix first. I usually reply within a few hours. If you'd like a quick look at the site's speed and basic health first, run the free website check.
+
+#### Frequently asked questions
+
+##### Why did my traffic drop after a website redesign?
+Usually because old page addresses stopped working without redirects, pages that ranked were removed, page titles changed, or search engines were accidentally left blocked after staging. Search Console shows which one it is.
+
+##### How long does it take to get traffic back after a redesign?
+It depends on what went wrong and how quickly it's fixed. An accidentally blocked site can start recovering within days. Winning back pages that were removed takes longer. Fixing things early helps most.
+
+##### Do I need 301 redirects for every old page?
+For every old page that had visitors, links or Google rankings, yes. Send each one to its closest match on the new site rather than to the home page.
+
+##### Should I switch back to my old website?
+Usually not. The old site's pages and addresses can be brought into the new one with redirects and restored content. Switching back often causes a second drop.
+
+##### Can a slow new website cause the drop?
+It can play a part, especially on phones, but it's rarely the main reason for a sudden drop at launch. Missing redirects and blocked pages are far more common, so check those first.
+
+###### Tags:
+SEO Redirects Search Console
+
+###### Harman Sharma
+Previous
+
+###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
 
 ##### Categories
 Guide33
@@ -4025,6 +4246,102 @@ Previous
 Next
 
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
+
+##### Categories
+Guide33
+Case Study8
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do (https://harmansharma.in/blog/wordpress-php-upgrade-broke-site/)
+
+### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
+Home Blog
+Guide By Harman Sharma Dec 13, 2026 6 min read
+Your host sends an email saying they're upgrading PHP on your server. You don't think much of it. The next morning, someone tells you your website just says "There has been a critical error on this website." Nothing else. No menu, no pages, no contact form.
+Your site hasn't been hacked, and you didn't break anything. Something on it was written for an old version of PHP, and the new version won't run it.
+
+#### Why a PHP upgrade breaks WordPress sites
+PHP is the language WordPress runs on. Each major new version removes some old features that were marked as outdated years earlier. WordPress itself keeps up. The problem is usually an older theme, a plugin nobody has updated in years, or a bit of custom code someone added to the theme.
+Hosts upgrade because old PHP versions stop getting security fixes. PHP 7.4, which a lot of older sites still ran on, stopped getting them at the end of 2022. Staying on it isn't safe, so sooner or later the upgrade happens, whether your site is ready or not.
+The usual culprits are things PHP 8 removed outright. You'll see errors like these:
+PHP Fatal error: Uncaught Error: Call to undefined function create_function() PHP Fatal error: Uncaught Error: Call to undefined function each() PHP Fatal error: Array and string offset access syntax with curly braces is no longer supported
+
+#### What to do in the first ten minutes
+Check your admin email inbox. Since version 5.2, WordPress emails the site's admin address when a fatal error happens, with a recovery mode link. That link lets you log in and switch off the plugin or theme that crashed, even while the site is down.
+Switch PHP back, but only for now. Most hosts let you pick the PHP version in the control panel. In cPanel it's usually under MultiPHP Manager or Select PHP Version. Going back to the previous version usually brings the site straight back. It's a stopgap, not a fix, and some hosts won't let you go back very far.
+Don't start deleting plugins. You can lose settings and content that way, and it doesn't tell you what actually broke. Find the cause first.
+
+#### How I find what broke
+The error message is the clue. The full version names the exact file and line, and the file path tells you whether it's a plugin, the theme or custom code.
+If the host shows an error log, I start there. If it doesn't, I turn on WordPress's own debug log by adding these lines to wp-config.php:
+define( 'WP_DEBUG', true ); define( 'WP_DEBUG_LOG', true ); define( 'WP_DEBUG_DISPLAY', false );
+Errors then go to wp-content/debug.log instead of showing on the page to visitors. Turn it off again when you're done.
+If you can't get into the dashboard at all, you can switch off a plugin by renaming its folder in your host's File Manager. Change wp-content/plugins/old-slider to old-slider-off and WordPress skips it. Rename it back to turn it on again.
+I do the actual fixing on a staging copy of the site running the new PHP version, not on the live site. That way the live site can stay on the old version and keep working while I fix things properly.
+
+#### Update it, replace it or fix the code?
+Once I know what broke, it usually goes one of three ways:
+Update it. If the plugin or theme is still maintained, the author has often fixed it already. An update may be all it takes. Make sure you have a backup first.
+Replace it. If it hasn't been updated in years, it won't be. I swap it for a maintained plugin that does the same job, or a few lines of custom code if that's simpler. Nulled "free premium" plugins come out completely. They can't be updated and they're a common way sites get hacked, which I covered in my post on cleaning up a hacked WordPress site.
+Fix the code. Custom code in a theme can usually be corrected in place. The old create_function() pattern, for example, becomes a normal function.
+// Old: stopped working in PHP 8 add_filter( 'excerpt_length', create_function( '', 'return 30;' ) ); // New add_filter( 'excerpt_length', function () { return 30; } );
+After the fix, I check the pages that matter: the home page, the forms, checkout if there's a store, and the admin. Then the live site moves to the new PHP version and I keep an eye on the error log for a day or two.
+
+#### What about warnings that don't break anything?
+You may also see "Deprecated" notices in the log. They don't take the site down today. They're PHP telling you that something will be removed in a later version. They're worth fixing while someone's already in the code, because today's deprecation notice is the next upgrade's fatal error.
+
+#### When it's a sign of something bigger
+One old plugin is a quick fix. But if the theme is years out of date, the page builder is several major versions behind and half the plugins are abandoned, patching each one keeps costing you money. That's when rebuilding on a maintained theme works out cheaper over a couple of years. My post on signs your WordPress site needs a redesign goes through how to tell.
+
+#### Can you fix it yourself?
+Sometimes, yes. If the error names one plugin and there's an update for it, back up the site, update the plugin, and switch PHP up again. If the recovery mode email lets you deactivate a plugin and the site comes back, you've found the problem.
+It's worth getting help when the error points at your theme or custom code, when you run a store and can't risk checkout breaking, or when fixing one error just reveals the next one. For other common breakages, see my list of WordPress problems I fix.
+
+#### What it costs
+I bill PHP compatibility fixes at ₹800 an hour, with an estimate before I start. Once I've seen the error log and the list of plugins, I can usually tell you whether it's a small job or a bigger one, and whether a rebuild makes more sense than patching. If your site is down, I treat it as urgent.
+
+#### What to send me
+Your website address.
+The error message, or a screenshot of it.
+Which PHP version the host moved you from and to, if you know.
+Hosting or cPanel access, and a WordPress admin login. Make a separate admin user for me rather than sharing your own password.
+Send me the details and I'll tell you what broke and what it'll take to fix. I usually reply within a few hours.
+
+#### Frequently asked questions
+
+##### Can I just stay on the old PHP version?
+For a few days while it's being fixed, yes. Long term, no. Old PHP versions don't get security fixes any more, and many hosts will force the upgrade eventually anyway.
+
+##### Which PHP version should my WordPress site run?
+One that still gets security updates. Right now that means PHP 8.3 or newer. Check WordPress's requirements page and what your host offers, then test your site on that version on a staging copy first.
+
+##### Why did my site break when I didn't change anything?
+Because the server changed underneath it. Your theme and plugins stayed the same, but the PHP version running them moved on, and some old code doesn't work there any more.
+
+##### Will I lose my content?
+No. Your posts, pages and settings live in the database, and a PHP error doesn't touch them. Once the broken code is fixed or switched off, everything is still there.
+
+##### Will a newer PHP version make my site faster?
+Usually a little, because newer PHP versions run WordPress faster. It won't fix a slow site on its own, though. Images, plugins and hosting usually matter more.
+
+###### Tags:
+WordPress PHP Bug Fixes
+
+###### Harman Sharma
+Previous
+
+###### Your Web Developer Disappeared. How Do You Get Your Website Back?
+Next
+
+###### Traffic Dropped After Your New Website Launched? Here's Why
 
 ##### Categories
 Guide33

@@ -49,6 +49,18 @@
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://harmansharma.in/blog/traffic-dropped-after-new-website/</loc>
+        <lastmod>2026-12-14</lastmod>
+    </url>
+    <url>
+        <loc>https://harmansharma.in/blog/wordpress-php-upgrade-broke-site/</loc>
+        <lastmod>2026-12-13</lastmod>
+    </url>
+    <url>
+        <loc>https://harmansharma.in/blog/developer-disappeared-website-access/</loc>
+        <lastmod>2026-12-12</lastmod>
+    </url>
+    <url>
         <loc>https://harmansharma.in/blog/move-store-to-shopify/</loc>
         <lastmod>2026-12-11</lastmod>
     </url>
@@ -278,7 +290,7 @@
     </url>
     <url>
         <loc>https://harmansharma.in/blog/</loc>
-        <lastmod>2026-12-11</lastmod>
+        <lastmod>2026-12-14</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>

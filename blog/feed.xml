@@ -6,7 +6,31 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>Traffic Dropped After Your New Website Launched? Here&#x27;s Why</title>
+      <link>https://harmansharma.in/blog/traffic-dropped-after-new-website/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/traffic-dropped-after-new-website/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Launched a new website and Google traffic or enquiries fell? How I find the missing redirects, titles and pages, and what fixing it costs.</description>
+    </item>
+    <item>
+      <title>Host Upgraded PHP and Your WordPress Site Broke? Here&#x27;s What I Do</title>
+      <link>https://harmansharma.in/blog/wordpress-php-upgrade-broke-site/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/wordpress-php-upgrade-broke-site/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Your host upgraded PHP and now WordPress shows a critical error or a broken page? What causes it, what to try first, and when to call me.</description>
+    </item>
+    <item>
+      <title>Your Web Developer Disappeared. How Do You Get Your Website Back?</title>
+      <link>https://harmansharma.in/blog/developer-disappeared-website-access/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/developer-disappeared-website-access/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Your web developer stopped replying and still holds your domain, hosting or logins? How to get your website back, in order, and what to send me.</description>
+    </item>
     <item>
       <title>Moving Your Store to Shopify? What Carries Over and What Breaks</title>
       <link>https://harmansharma.in/blog/move-store-to-shopify/</link>
