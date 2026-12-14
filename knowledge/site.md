@@ -581,7 +581,7 @@ I wrote about the plain version in how I built a contact form without a backend.
 
 ##### 4. Order and delivery updates that stop the same phone call
 If you ship orders, you know the call: “Where is my parcel?” A customer doesn't want a clever conversation. They want a tracking link. Connect the store to your courier, push the update to WhatsApp or email, and the phone stops ringing. I've done this with Shiprocket on a live WooCommerce store; the details are in the Shiprocket integration case study.
-Keep a human path open. AI is great at the first 80% of that question. The last 20% — a delayed shipment, a wrong address, an angry customer — needs a person.
+Keep a human path open. AI is great at the first 80% of that question. The last 20% - a delayed shipment, a wrong address, an angry customer - needs a person.
 
 ##### 5. An internal helper trained on your business, not the whole internet
 This one doesn't talk to customers, so people forget it. Your team can ask it things like “what's our warranty?”, “which plan includes revisions?” or “what did we promise this client?” using only your own documents. It saves you repeating yourself and it keeps answers consistent.
@@ -591,7 +591,7 @@ You don't need a huge setup. I run model calls on Cloudflare Workers AI, which i
 I'm not against AI. I use it every day. I am against paying for a feature that nobody can explain.
 A chatbot with no job. If it can't name your service, give a price range, book a call or pass the lead to you, it's a toy. Write down the one job before you buy it.
 AI-written service pages. Fifty pages of the same paragraph don't help a customer or Google. Three clear pages that answer real questions beat a content factory every time.
-Heavy plugins that slow the site. One chat widget I measured added 609 KB to every page. That's before anyone typed a word. If the site is already slow, fix that first — here's why WordPress sites get slow.
+Heavy plugins that slow the site. One chat widget I measured added 609 KB to every page. That's before anyone typed a word. If the site is already slow, fix that first - here's why WordPress sites get slow.
 Fake personalisation. “Hi, Ramesh” on a banner isn't personal. Knowing he came from a Google search for “WooCommerce speed fix in India” and showing the right case study is.
 No human fallback. The moment the bot gets stuck, the visitor should reach you. If the only instruction is “ask again”, you've built a dead end.
 
@@ -615,17 +615,17 @@ Make the site fast before adding a heavy feature
 Small changes / bug fixes
 From ₹800 / $35 per hour
 Form edits, small routing changes, patches
-Model calls are usually billed separately. Cloudflare Workers AI is pay-for-what-you-use. Google's Gemini paid tier lists prices per 1 million tokens — for example, Gemini 3.5 Flash-Lite was listed at $0.30 input and $2.50 output when I checked (Gemini API pricing). Prices change. Ask for a monthly cap and who owns the account. Full details are on my services page.
+Model calls are usually billed separately. Cloudflare Workers AI is pay-for-what-you-use. Google's Gemini paid tier lists prices per 1 million tokens - for example, Gemini 3.5 Flash-Lite was listed at $0.30 input and $2.50 output when I checked (Gemini API pricing). Prices change. Ask for a monthly cap and who owns the account. Full details are on my services page.
 
 #### Before you pay anyone: 7 questions
 Ask these and you'll spot most bad AI projects in five minutes.
-What exact enquiry is this meant to create — a call, a quote, a booking, a sale?
+What exact enquiry is this meant to create - a call, a quote, a booking, a sale?
 What three pieces of information must it collect before it hands over?
 Where does that information go, and who reads it?
 What happens when the AI doesn't know the answer?
 How much extra weight does the widget add to the page?
 Who pays the model bill, and is there a monthly cap?
-Do we own the code, the prompts and the data — or rent them from a vendor?
+Do we own the code, the prompts and the data - or rent them from a vendor?
 If someone can't answer question 4, walk away. A human handover is the difference between a lead and a dead end.
 
 #### Frequently asked questions
@@ -660,15 +660,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
+Guide Traffic Dropped After Your New Website Launched? Here's Why Dec 14, 2026 · 6 min read
+Guide Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do Dec 13, 2026 · 6 min read
+Guide Your Web Developer Disappeared. How Do You Get Your Website Back? Dec 12, 2026 · 6 min read
 Guide Moving Your Store to Shopify? What Carries Over and What Breaks Dec 11, 2026 · 5 min read
 Guide WordPress Site Hacked? What I Check in the First Hour Dec 10, 2026 · 5 min read
-Guide How I Built a Shopify Wishlist Without a Paid App Dec 09, 2026 · 3 min read
-Guide Can a Web App Replace the Excel Sheet Your Business Runs On? Dec 08, 2026 · 3 min read
-Guide Your Laravel Developer Left. How Do You Get Your App Back on Track? Dec 07, 2026 · 3 min read
 View all articles
 
 ##### Topics
@@ -821,7 +821,7 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -901,7 +901,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -991,7 +991,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -1074,7 +1074,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -1125,7 +1125,7 @@ Next
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -1225,11 +1225,11 @@ Next
 ###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
-Guide WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working Dec 06, 2026 · 3 min read
+Guide How I Built a Shopify Wishlist Without a Paid App Dec 09, 2026 · 3 min read
 View all articles
 
 ##### Topics
@@ -1298,7 +1298,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -1396,7 +1396,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -1448,7 +1448,7 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -1535,7 +1535,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -1612,7 +1612,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -1732,7 +1732,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -1837,7 +1837,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -1872,7 +1872,7 @@ Good answer: a clear name and a direct way to reach them. Red flag: "I'll handle
 
 ##### 3. What exactly is in this quote?
 "Website: ₹15,000" is not a scope. Ask how many pages, whether the text and photos are written by you or them, whether the contact form and WhatsApp button are included, what basic SEO means, how many revision rounds you get, and what support you get after launch. I wrote down exactly what my own ₹12,000 website includes for this reason.
-Good answer: a short written list with prices and exclusions. Red flag: "everything is included" — nothing is everything.
+Good answer: a short written list with prices and exclusions. Red flag: "everything is included" - nothing is everything.
 
 ##### 4. Can I see the scope and timeline before I pay?
 You should be able to read the plan before the first payment. It doesn't have to be a 40-page contract. A one-page scope with milestones and dates is enough for a small site. I put real price ranges for Indian websites in another post if you want to sanity-check a number first.
@@ -1883,19 +1883,19 @@ This is where a good developer separates from a fast talker. You're not being di
 
 ##### 5. How do changes and revisions work?
 Everyone wants changes. The question is whether they're expected and priced, or treated as a favour. My own packages include three revision rounds, and an extra round is a small fixed add-on.
-Good answer: "Two or three rounds are included; after that it's ₹X per hour or a fixed quote." Red flag: "Just tell me whenever" — that sounds generous until you're too polite to ask for fixes.
+Good answer: "Two or three rounds are included; after that it's ₹X per hour or a fixed quote." Red flag: "Just tell me whenever" - that sounds generous until you're too polite to ask for fixes.
 
 ##### 6. Where will the site be built? Can I see a staging copy?
 A staging copy is a private version of your site. Work happens there, and the live site keeps running until everything is tested. No staging usually means changes are made live, in front of customers, at 11 at night.
 Good answer: "You'll get a link to a copy, and we switch over when it's ready." Red flag: "I'll just edit the live site, it's faster." I've written about why that's risky on a redesign.
 
-##### 7. How will you test it — on a real phone, or just on your laptop?
+##### 7. How will you test it - on a real phone, or just on your laptop?
 Ask which phone, which pages, and what they check. Forms, payments, WhatsApp buttons and menus are the things that break most often on mobile. If they mention page speed, ask for a before-and-after number, not a promise. Google's "good" thresholds are a Largest Contentful Paint of 2,500 ms or less, Interaction to Next Paint of 200 ms or less and Cumulative Layout Shift of 0.1 or less (web.dev, updated May 2025).
 Good answer: "I test the key pages on a phone before launch and send you the results." Red flag: "It looks fine on my screen." My pre-launch website checklist shows what I test before a site goes live.
 
 ##### 8. What happens if you disappear, or I want to move on?
 Unpleasant question, important answer. Can you log in? Do you get the code? Is there any documentation? A developer who plans to hand over cleanly is a developer who plans to be around.
-Good answer: "Everything is yours — files, code, logins, and a short handover note." Red flag: "You don't need to worry about that."
+Good answer: "Everything is yours - files, code, logins, and a short handover note." Red flag: "You don't need to worry about that."
 
 #### Questions 9-12: money, ownership and after launch
 These are the questions people ask me most often, usually after a bad experience. Ask them at the start instead.
@@ -1951,7 +1951,7 @@ No. For a small project, an advance to book the work and the balance on delivery
 ##### Is the cheapest developer worth it?
 Sometimes, if the scope is clear and the exclusions are listed. Usually a very cheap quote means the form, the mobile testing, the redirects or the support quietly aren't included. Ask what's missing, then compare like for like. A finished cheap site beats an expensive one that isn't finished.
 
-##### Freelancer or agency — which is better?
+##### Freelancer or agency - which is better?
 Both can do good work. A freelancer is usually cheaper and you talk to the person building it. An agency can handle bigger teams and more moving parts. The question to ask either one is the same: who will actually do the work, and who answers when something breaks?
 
 ##### What should I ask about SEO before hiring?
@@ -1977,7 +1977,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -2373,7 +2373,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -2421,7 +2421,7 @@ Next
 ###### Can a Web App Replace the Excel Sheet Your Business Runs On?
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -2485,7 +2485,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -2510,7 +2510,7 @@ If I had 60 seconds: Verify and complete your Google Business Profile, use the r
 Google does not publish a neat scorecard for local results, but its own guidance is fairly plain. When someone searches for a business or place near them, Google tries to show nearby results that are relevant and trustworthy. I explain it to clients as five questions.
 Is this a real, verified business? A verified Google Business Profile tells Google you are allowed to represent the business. An unverified or abandoned listing is a bad start.
 Does the search match what you offer? If someone searches "ladder safety door engineer in Chandigarh" and your listing says only "constructor", you are not relevant enough. Categories, services and page words matter.
-Are your details the same everywhere? Your business name, address and phone number — often called NAP — should match on your website, Google listing, maps and directories. Conflicting numbers make you look less reliable.
+Are your details the same everywhere? Your business name, address and phone number - often called NAP - should match on your website, Google listing, maps and directories. Conflicting numbers make you look less reliable.
 Do real people vouch for you? Reviews, photos and replies are signals that a business exists and serves customers. Buying reviews is not a shortcut; it is a risk.
 Can Google and customers actually use your site? A slow, broken, phone-hostile site makes every other effort harder. Google's published "good" thresholds are a Largest Contentful Paint of 2,500 ms or less, Interaction to Next Paint of 200 ms or less and Cumulative Layout Shift of 0.1 or less (web.dev, updated May 2025). I check those on a real phone, not just a laptop.
 Google's help page on how to improve local ranking on Google says the same thing in fewer words: verify, keep information complete and current, respond to reviews, and add useful photos. Boring advice, but it beats buying 500 backlinks.
@@ -2537,7 +2537,7 @@ If your current site is slow, start there. A WordPress speed fix is often worth 
 #### Reviews and NAP: the boring bits that work
 Ask for a review when the job is done and the customer is happy, not three weeks later when they have forgotten your name. A WhatsApp message with a direct link to your profile is enough. "If you are happy with the work, a short Google review helps a lot" gets more replies than a long email template.
 Reply to every review, including the awkward ones. Thank the person, keep it short, and never argue in public. For a negative review, give a phone number or email and move the conversation offline. Future customers are reading your response as much as the complaint.
-Then check NAP. Your name, address and phone number should be written the same way on your website, Google profile, social pages and any local directory you care about. Use the same "Dr. Sharma" or "Sharma Dental Clinic", not four versions. One wrong digit in a phone number can cost you the call. This is also why I keep domain and listing access in the client's name — you should be able to fix your own details without asking a developer.
+Then check NAP. Your name, address and phone number should be written the same way on your website, Google profile, social pages and any local directory you care about. Use the same "Dr. Sharma" or "Sharma Dental Clinic", not four versions. One wrong digit in a phone number can cost you the call. This is also why I keep domain and listing access in the client's name - you should be able to fix your own details without asking a developer.
 
 #### My 10-minute phone check for any local business
 Before you spend money on ads or a new website, do this on your phone. It is the same check I do on a free website check.
@@ -2595,7 +2595,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -2692,7 +2692,7 @@ Next
 ###### Your Web Developer Disappeared. How Do You Get Your Website Back?
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -2782,7 +2782,7 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -2831,7 +2831,7 @@ Next
 ###### How I Built a Shopify Wishlist Without a Paid App
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -2891,7 +2891,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -2941,7 +2941,7 @@ Next
 ###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -2986,7 +2986,7 @@ Next
 ###### WordPress Site Hacked? What I Check in the First Hour
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -3061,7 +3061,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -3145,7 +3145,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -3242,7 +3242,7 @@ Previous
 ###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -3311,7 +3311,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -3391,7 +3391,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -3466,7 +3466,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -3485,7 +3485,7 @@ Home Blog
 Guide By Harman Sharma Nov 22, 2026 6 min read
 If your website looks tired, the first thought is usually "we need a new one." Sometimes that's right. I have also watched people spend ₹18,000 on a shiny new site when an ₹800 fix would have done the job. If you are a small business owner in India staring at a redesign quote, this one is for you.
 Here is the short version. A website redesign vs fix call comes down to one question: is the problem structural, or is it just one or two broken things? If your pages, rankings and content are healthy, fix what is broken. If the foundation is holding the business back, rebuild it.
-If I had 60 seconds with you: Fix first when you can point to one or two things that are actually broken — a form, a slow homepage, a phone layout — and your content and rankings are fine. Redesign when three or more structural problems are stacked up: an unsupported theme, abandoned plugins, mobile navigation that doesn't work, pages you can't edit, or a business that has outgrown its own site. Still unsure? Fix what you can measure, then measure again.
+If I had 60 seconds with you: Fix first when you can point to one or two things that are actually broken - a form, a slow homepage, a phone layout - and your content and rankings are fine. Redesign when three or more structural problems are stacked up: an unsupported theme, abandoned plugins, mobile navigation that doesn't work, pages you can't edit, or a business that has outgrown its own site. Still unsure? Fix what you can measure, then measure again.
 
 #### Website redesign vs fix: the quick decision table
 Treat this as a first filter, not the final quote. It's the same conversation I have with clients before I open the site and start poking around.
@@ -3520,25 +3520,25 @@ If people are already finding you on Google, that's worth keeping. I have seen r
 Speed is something you measure, not something you redraw. Google's "good" numbers are a Largest Contentful Paint of 2,500 ms or less, an Interaction to Next Paint of 200 ms or less and a Cumulative Layout Shift of 0.1 or less (web.dev, updated May 2025). If your site is nowhere near those, start with image compression, unused scripts and plugin cleanup. More often than not, that's a speed fix-up, not a rebuild.
 
 ##### 4. It's dated, but the structure works
-Old colours, an old logo, a hero section that screams 2018 — that can usually be handled with a design refresh: new fonts, better spacing, current photos, a tighter homepage. You don't have to rebuild the CMS, rewrite every page and move every URL just to make the site look like your business today.
+Old colours, an old logo, a hero section that screams 2018 - that can usually be handled with a design refresh: new fonts, better spacing, current photos, a tighter homepage. You don't have to rebuild the CMS, rewrite every page and move every URL just to make the site look like your business today.
 
 ##### 5. You can't say what the new site should do differently
-"Make it modern" isn't a brief. If you can't name three concrete jobs for the new site — more phone calls, an online store, a booking form, prices you can edit yourself — a redesign will just give you a prettier version of the same problems. Write the brief before you start collecting quotes.
+"Make it modern" isn't a brief. If you can't name three concrete jobs for the new site - more phone calls, an online store, a booking form, prices you can edit yourself - a redesign will just give you a prettier version of the same problems. Write the brief before you start collecting quotes.
 
 ##### 6. Enquiries are low, but the offer is unclear
 If someone lands on your site and can't work out what you do, where you work or what it costs, a new layout won't fix it. Clearer words, a visible phone number and an easier way to contact you usually will. That's the same ground I cover in 5 mistakes that make your website lose customers.
 
 ##### 7. Your platform still fits
-WordPress with a supported theme, WooCommerce with plugins that are still maintained, Shopify with a clean theme — all fine. A redesign won't fix bad hosting, an abandoned plugin or weak product photos. Fix the cause first. If you're not sure where the cause is, that's what a short audit is for.
+WordPress with a supported theme, WooCommerce with plugins that are still maintained, Shopify with a clean theme - all fine. A redesign won't fix bad hosting, an abandoned plugin or weak product photos. Fix the cause first. If you're not sure where the cause is, that's what a short audit is for.
 
 #### When to redesign a website (and when not to)
-Now the other side of the coin. A redesign earns its keep when several structural problems are tangled together — not because one page looks tired. Usually I'm looking for three or more of these:
+Now the other side of the coin. A redesign earns its keep when several structural problems are tangled together - not because one page looks tired. Usually I'm looking for three or more of these:
 The mobile layout has to be rebuilt, not tweaked: menus won't open, buttons are too small, content runs off screen.
 The theme hasn't had an update in years, plugins are abandoned, or you're stuck on an old PHP version.
 You can't change your own text, prices or photos without calling a developer.
 Your business has changed: new services, a new location, a rebrand, or you now sell online.
 You need something the current site can't do: bookings, customer logins, a store or a proper quote form.
-That's the same territory I cover in 7 signs your WordPress site needs a redesign. If the site needs to do genuinely new things, we're talking about a rebuild rather than a redesign — and that needs planning: scope, staging copy, launch checklist. All of it.
+That's the same territory I cover in 7 signs your WordPress site needs a redesign. If the site needs to do genuinely new things, we're talking about a rebuild rather than a redesign - and that needs planning: scope, staging copy, launch checklist. All of it.
 
 #### Website redesign cost vs the cost of website fixes
 These are my starting prices in India, not industry averages. They're here so you can sanity-check a quote:
@@ -3557,7 +3557,7 @@ A modern version of the same site, with content and rankings kept
 New online store
 From ₹40,000
 WooCommerce or Shopify, payments, shipping and testing
-The trouble with a cheap redesign is all the work that quietly isn't included: moving content across, mapping old URLs to new ones, checking forms and analytics, testing on real phones. Ask what's actually in the quote. If those jobs are missing, it isn't cheaper — it's unfinished. More detail on the services page.
+The trouble with a cheap redesign is all the work that quietly isn't included: moving content across, mapping old URLs to new ones, checking forms and analytics, testing on real phones. Ask what's actually in the quote. If those jobs are missing, it isn't cheaper - it's unfinished. More detail on the services page.
 
 #### The 7-point test I use before quoting either
 Answer yes or no to each one. Score a point for every yes.
@@ -3568,14 +3568,14 @@ Your services or products have changed and the site describes the old business.
 You need a new function: store, bookings, logins or a proper quote form.
 Important pages have no useful content, or are missing from the navigation.
 You have a written brief of what the new site must do better.
-0-2 points: fix the specific problems, then measure again. 3-4 points: handle the measurable items now and plan a redesign in phases. 5-7 points: put the money into a redesign. Treat this as a decision aid, not a quote — a short audit will always beat a checklist.
+0-2 points: fix the specific problems, then measure again. 3-4 points: handle the measurable items now and plan a redesign in phases. 5-7 points: put the money into a redesign. Treat this as a decision aid, not a quote - a short audit will always beat a checklist.
 
 #### If you do redesign, protect these five things
 The risky part of a redesign isn't the colour palette. It's losing what the old site already earned.
 URLs that already rank. Keep them where you can. If you have to change an address, use a permanent server-side redirect (HTTP 301 or 308). Google reads that as a signal that the new page is the one to rank (Google Search Central, Redirects and Google Search).
 Content worth keeping. Every useful page, post and image comes across with you, including the text search engines already understand.
 Titles and descriptions that are already pulling people in from search.
-Forms, email and tracking. Test them on the new build before you launch — not after a visitor emails you to say the form stopped working.
+Forms, email and tracking. Test them on the new build before you launch - not after a visitor emails you to say the form stopped working.
 Your live site. Build on a staging copy and switch over once everything's tested. Read Google's guidance on moves with URL changes before anyone deletes an old page.
 
 #### Frequently asked questions
@@ -3590,7 +3590,7 @@ Look for three or more structural signs: a broken mobile layout, unsupported sof
 It shouldn't, as long as the move is handled properly. Keep the addresses that already rank, carry the content across and map any changed addresses with permanent 301 redirects. Rankings tend to drop when old pages get deleted, URLs change with no redirects, or titles and descriptions that were working get rewritten.
 
 ##### How long does a redesign take?
-It depends on how many pages there are, how quickly you can supply content, and how fast feedback comes back. A small brochure site moves a lot faster than a store with payments and shipping. Ask for a written schedule with fixed milestones — and make sure testing on real phones is one of them.
+It depends on how many pages there are, how quickly you can supply content, and how fast feedback comes back. A small brochure site moves a lot faster than a store with payments and shipping. Ask for a written schedule with fixed milestones - and make sure testing on real phones is one of them.
 
 #### The honest answer
 So, website redesign vs fix: if one or two measurable problems are dragging your site down, fix them and measure again. If three or more structural signs are stacked up, put the money into a proper redesign. I'll tell you which one you're looking at, even when the honest answer is "spend less".
@@ -3609,7 +3609,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -3749,7 +3749,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -3777,14 +3777,14 @@ Mobile-friendly design. I build so the site works on a phone first, then check i
 Contact form plus WhatsApp button. The form sends enquiries to your email, and the WhatsApp button gives people a second way to reach you. I've written about why a form alone can fail in 5 mistakes that make a website lose customers.
 Basic SEO setup. Clean page structure, one clear title and description per page, a sitemap, and sensible headings. This is the foundation, not a promise of page one on Google.
 3 revision rounds. You get three rounds within the agreed scope. Small wording and layout changes are fine. A whole new design is a new scope.
-30 days of free support. Bug fixes and small tweaks after launch. Longer-term cover is optional — I explain it in what happens after launch.
+30 days of free support. Bug fixes and small tweaks after launch. Longer-term cover is optional - I explain it in what happens after launch.
 Speed-minded build. Compressed images, tidy code and no needless plugins. I don't bolt on a page builder and call it finished.
 You own everything. You get the files, admin access and full control. If we stop working together, your site stays yours.
 That's the whole package. If someone offers the same thing for ₹3,000, ask what's missing. Usually it's the testing, the support and the ownership.
 
 #### What costs extra (and why)
 This is the part people wish they'd read before paying. These are my starting add-on prices in India, not scare numbers.
-Extra page: from ₹1,500. A new service page, a proper About page, a location page — anything beyond the first five.
+Extra page: from ₹1,500. A new service page, a proper About page, a location page - anything beyond the first five.
 Logo: from ₹3,000. If you need a fresh identity, that's a separate design job. You can also send me your existing logo.
 Hindi or Punjabi version: from ₹5,000. A real translation pass, not a machine jammed into the layout.
 Domain and hosting setup: from ₹2,000. The domain and hosting fees go to the provider, not me. I help set it up and keep it in your name.
@@ -3806,7 +3806,7 @@ If your content isn't ready, the clock pauses. I can't write your services, choo
 
 #### How payment works
 There's no mystery here. A 30% advance starts the project. The remaining 70% is due at completion, or in milestones for bigger jobs. In India I take UPI or bank transfer. For clients outside India, PayPal or Wise. Prices on the services page switch to USD for international clients.
-Domain and hosting are paid separately to the provider. That's deliberate — I've seen too many business owners locked out of their own domain by a developer who "managed" it for them. Your domain, hosting and files stay in your name. Always.
+Domain and hosting are paid separately to the provider. That's deliberate - I've seen too many business owners locked out of their own domain by a developer who "managed" it for them. Your domain, hosting and files stay in your name. Always.
 
 #### What "basic SEO setup" really means
 This phrase gets abused, so let me be precise. Basic SEO on the ₹12,000 site means the pages are structured properly, each page has a clear title and description, headings follow a sensible order, images have alt text, a sitemap exists, and the site loads fast on a phone. Google's own guidance on title links and snippets explains why those basics matter.
@@ -3818,7 +3818,7 @@ Whether you hire me or somebody else, ask these before you transfer money.
 Exactly how many pages, and can you name them?
 Who writes the content, and what happens if it's late?
 Is the domain in my name, and who holds the hosting login?
-What does support mean after launch — and for how long?
+What does support mean after launch - and for how long?
 What's the first thing that would cost extra?
 Can I see the site on a phone before you call it done?
 Do I get the files if we stop working together?
@@ -3858,7 +3858,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -3912,7 +3912,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -3985,7 +3985,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -4034,7 +4034,7 @@ Next
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -4117,7 +4117,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -4181,7 +4181,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -4248,7 +4248,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -4344,7 +4344,7 @@ Next
 ###### Traffic Dropped After Your New Website Launched? Here's Why
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -4441,7 +4441,7 @@ Next
 ###### Moving Your Store to Shopify? What Carries Over and What Breaks
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -4523,7 +4523,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
@@ -4602,7 +4602,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide33
+Guide36
 Case Study8
 
 ##### Latest articles
