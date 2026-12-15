@@ -490,3 +490,25 @@ body[data-page="blog-single"] .hs-single__post .hs-post__thumb img {
 .light-mode .hs-post__content pre code {
 	color: inherit;
 }
+
+/* ---------------------------------------------------------
+   TEXT LINKS IN PAGE COPY (e.g. the About page)
+   The theme purple (#8750f7) is only 4.35:1 on the dark page
+   background. #b996ff is 8.4:1; #6a35e0 is 6.0:1 in light mode.
+--------------------------------------------------------- */
+.hs-text-link {
+	color: #b996ff;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+.hs-text-link:hover,
+.hs-text-link:focus-visible {
+	color: #c9b2ff;
+}
+.light-mode .hs-text-link {
+	color: #6a35e0;
+}
+.light-mode .hs-text-link:hover,
+.light-mode .hs-text-link:focus-visible {
+	color: #5b21b6;
+}
