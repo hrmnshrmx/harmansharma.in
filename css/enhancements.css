@@ -453,3 +453,40 @@ body[data-page="blog-single"] .hs-single__post .hs-post__thumb img {
 		to { -webkit-transform: translateZ(0); transform: translateZ(0); }
 	}
 }
+
+/* ---------------------------------------------------------
+   BLOG POST TEXT LINKS AND INLINE CODE
+   Bootstrap's default link blue (#0d6efd) and code pink
+   (#d63384) only reach 4.48:1 on the dark post background,
+   just under the 4.5:1 WCAG AA minimum. These pass with room:
+   dark  #b996ff links 8.5:1, #f472b6 code 7.6:1 (on #050709)
+   light #6a35e0 links 6.0:1, #be185d code 5.5:1 (on #f6f3fc)
+--------------------------------------------------------- */
+.hs-post__content a:not([class]) {
+	color: #b996ff;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+.hs-post__content a:not([class]):hover,
+.hs-post__content a:not([class]):focus-visible {
+	color: #c9b2ff;
+}
+.hs-post__content code {
+	color: #f472b6;
+}
+.hs-post__content pre code {
+	color: inherit;
+}
+.light-mode .hs-post__content a:not([class]) {
+	color: #6a35e0;
+}
+.light-mode .hs-post__content a:not([class]):hover,
+.light-mode .hs-post__content a:not([class]):focus-visible {
+	color: #5b21b6;
+}
+.light-mode .hs-post__content code {
+	color: #be185d;
+}
+.light-mode .hs-post__content pre code {
+	color: inherit;
+}
