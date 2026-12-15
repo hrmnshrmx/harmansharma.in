@@ -660,15 +660,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
+Guide WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix Dec 15, 2026 · 6 min read
 Guide Traffic Dropped After Your New Website Launched? Here's Why Dec 14, 2026 · 6 min read
 Guide Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do Dec 13, 2026 · 6 min read
 Guide Your Web Developer Disappeared. How Do You Get Your Website Back? Dec 12, 2026 · 6 min read
 Guide Moving Your Store to Shopify? What Carries Over and What Breaks Dec 11, 2026 · 5 min read
-Guide WordPress Site Hacked? What I Check in the First Hour Dec 10, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -821,7 +821,7 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -901,7 +901,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -991,7 +991,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -1074,7 +1074,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -1125,7 +1125,7 @@ Next
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -1225,11 +1225,11 @@ Next
 ###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
-Guide How I Built a Shopify Wishlist Without a Paid App Dec 09, 2026 · 3 min read
+Guide WordPress Site Hacked? What I Check in the First Hour Dec 10, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -1298,7 +1298,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -1396,7 +1396,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -1448,7 +1448,7 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -1535,7 +1535,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -1612,7 +1612,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -1732,7 +1732,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -1837,7 +1837,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -1977,7 +1977,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -1998,6 +1998,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 15, 2026
+6 min read
+
+##### WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix
+Your WordPress form says sent, but enquiries never arrive. Why form emails get lost, how I fix them for good, and what to send me.
+Read More
 Guide
 Dec 14, 2026
 6 min read
@@ -2373,7 +2380,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -2421,7 +2428,7 @@ Next
 ###### Can a Web App Replace the Excel Sheet Your Business Runs On?
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -2485,7 +2492,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -2595,7 +2602,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -2692,7 +2699,7 @@ Next
 ###### Your Web Developer Disappeared. How Do You Get Your Website Back?
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -2782,7 +2789,7 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -2831,7 +2838,7 @@ Next
 ###### How I Built a Shopify Wishlist Without a Paid App
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -2891,7 +2898,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -2941,7 +2948,7 @@ Next
 ###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -2986,7 +2993,7 @@ Next
 ###### WordPress Site Hacked? What I Check in the First Hour
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -3061,7 +3068,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -3145,7 +3152,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -3240,9 +3247,12 @@ SEO Redirects Search Console
 Previous
 
 ###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
+Next
+
+###### WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -3311,7 +3321,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -3391,7 +3401,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -3466,7 +3476,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -3609,7 +3619,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -3749,7 +3759,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -3858,7 +3868,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -3912,7 +3922,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -3985,7 +3995,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -4034,7 +4044,7 @@ Next
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -4117,7 +4127,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -4181,7 +4191,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -4248,7 +4258,103 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide36
+Guide37
+Case Study8
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix (https://harmansharma.in/blog/wordpress-contact-form-not-sending-emails/)
+
+### WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix
+Home Blog
+Guide By Harman Sharma Dec 15, 2026 6 min read
+A customer calls and asks why nobody answered the message they sent through your website last week. You check your inbox. Nothing. So you fill in the form yourself, it says "Thank you, your message has been sent", and still nothing turns up. Not in the inbox, not in spam.
+The form isn't broken, exactly. It's doing its job and handing the message over. The problem is what happens after that. It's one of the most common WordPress problems I see, and the worst part is that it's silent. Most owners find out weeks later, from a customer who gave up waiting.
+
+#### Why "sent" doesn't mean delivered
+When someone submits your form, WordPress passes the email to your web server to send. By default it uses the server's own mail function, with no login and no proof that the server is allowed to send email for your domain. The form shows "sent" the moment the server accepts the message. Whether Gmail, Outlook or Zoho ever accepts it is a separate question, and nobody tells the form.
+Email providers have got much stricter about mail that can't prove where it came from. Gmail and Yahoo both tightened their sender rules in 2024. Unauthenticated mail from a shared hosting server is exactly what those rules are built to catch, so it lands in spam or quietly disappears.
+
+#### Test it properly first
+Send yourself a test. Fill in the form using a personal address that isn't on your business domain, like a Gmail account. That's what real customers use.
+Check the receiving inbox and its spam folder. Give it a few minutes. If you use Google Workspace or Zoho, also check any webmail inbox your hosting company gave you.
+Open the form's settings. Check the address it sends to. Typos and old staff email addresses are more common than you'd think.
+Look at the From field. In Contact Form 7 it's on the Mail tab. If it says something like [your-email], the form is pretending to send from the visitor's own address.
+The result points to the cause:
+What you see
+Likely cause
+Nothing arrives, not even in spam
+The host blocks or limits server mail, or the receiving provider rejects it
+It arrives in spam
+No SPF or DKIM record for your domain, or mail sent straight from the server
+It's in the hosting webmail, not your real inbox
+The server thinks it handles your email and delivers it locally
+Only some enquiries arrive
+The From address is the visitor's, which fails checks at some providers
+It stopped after a change
+A new host, email provider or plugin update didn't carry a setting or DNS record over
+The local delivery one catches a lot of people. If your email moved to Google Workspace or Zoho but your cPanel still thinks it's in charge of mail for your domain, form emails go to a mailbox on the hosting server that nobody opens. In cPanel, that's the Email Routing setting. It should be set to remote when your email lives somewhere else.
+
+#### How I fix it for good
+Send through a real mail service. I install an SMTP plugin (WP Mail SMTP and FluentSMTP both have free versions) and connect it to a proper sender: your Google Workspace or Zoho account, or a transactional email service like Brevo or Amazon SES for sites that send a lot. The site then logs in to send mail, like any email app does.
+Add the domain records. SPF and DKIM are DNS records that tell other providers which services may send email for your domain. I add the ones your mail service gives, plus a basic DMARC record. Your domain should have one SPF record that lists every service sending for it, not one per service.
+Fix the From and Reply-To. The From address goes on your own domain, like enquiries@yourbusiness.in. The visitor's address goes in Reply-To, so you can still just hit reply.
+Keep a copy of every enquiry. Even with good delivery, I want each entry saved in the WordPress dashboard too. Contact Form 7 doesn't keep copies on its own, and the free Flamingo plugin adds that. Many other form plugins save entries already.
+Test to more than one inbox. Gmail, Outlook and your own address. I check the email's headers to confirm SPF and DKIM pass, not just that it arrived.
+For a domain using Google Workspace, the records look roughly like this. The exact values come from your email provider, and the DKIM record is generated in your Workspace admin:
+yourbusiness.in TXT "v=spf1 include:_spf.google.com ~all" _dmarc.yourbusiness.in TXT "v=DMARC1; p=none; rua=mailto:dmarc@yourbusiness.in"
+A nice side effect: WooCommerce order emails and password resets go out the same way as form emails, so they start arriving reliably too. If your store's order emails were missing as well, that was probably the same problem. My guide to WooCommerce checkout problems covers the payment side.
+
+#### Can you fix it yourself?
+Often, yes. If your business email is on Google Workspace or Zoho and you can log in to wherever your domain's DNS is managed, install an SMTP plugin, follow its setup wizard, add the DNS records it asks for and send a test. DNS changes can take a little while to show up, so test again later if the first one fails.
+It's worth getting help when you don't know where your DNS is managed, when several services send email for your domain (a newsletter tool, invoicing software, the website) and the SPF record has to cover all of them, when it's a store and order emails are missing too, or when the form is custom code rather than a plugin. It's also one of the problems on my list of WordPress problems I fix most often.
+Whoever fixes it, test the form once a month, and every time you change host, email provider or form plugin. It takes two minutes. Testing every form is also on my pre-launch checklist for new sites.
+
+#### What it costs
+I bill this at ₹800 an hour, with an estimate before I start. Once I can see the form settings, the hosting and the domain's DNS, I can tell you what's wrong and roughly how long it'll take. If you'd rather have someone keep an eye on the whole site after that, my maintenance plans start at ₹2,500 a month.
+
+#### What to send me
+Your website address.
+Which form plugin you use, if you know.
+Where your business email is hosted: Google Workspace, Zoho, your web host, or a plain Gmail address.
+Where your domain is registered and who manages its DNS.
+A WordPress admin login made just for me, and hosting access if you have it.
+Send me the details and I'll tell you where your enquiries are going and what it'll take to fix. I usually reply within a few hours. If you suspect the form isn't the only reason enquiries are low, my post on traffic but no enquiries covers the rest.
+
+#### Frequently asked questions
+
+##### Why does my WordPress contact form say sent but no email arrives?
+Because "sent" only means your web server accepted the message. If WordPress sends it straight from the server instead of through an authenticated mail service, or your domain has no SPF and DKIM records, Gmail and other providers send it to spam or drop it.
+
+##### Do I need an SMTP plugin for WordPress?
+For any site where form emails matter, yes. A free SMTP plugin connected to your email provider or a transactional email service is the most reliable way to send email from WordPress.
+
+##### Why do my contact form emails go to spam?
+Usually because the domain has no SPF or DKIM records, the email is sent directly from the hosting server, or the From address is the visitor's email instead of one on your own domain.
+
+##### Can I get back enquiries that never arrived?
+Only if they were saved somewhere. Check whether your form plugin stores entries in the dashboard, and check any webmail inbox on your hosting account. If neither kept a copy, they're gone, which is why I set up saved entries as part of the fix.
+
+##### Will fixing this also fix WooCommerce order emails?
+Usually, yes. WooCommerce emails, password resets and form emails all go out through the same WordPress mail function, so once that sends through a proper service, all of them benefit.
+
+###### Tags:
+WordPress Contact Form Email
+
+###### Harman Sharma
+Previous
+
+###### Traffic Dropped After Your New Website Launched? Here's Why
+
+##### Categories
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -4344,7 +4450,7 @@ Next
 ###### Traffic Dropped After Your New Website Launched? Here's Why
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -4441,7 +4547,7 @@ Next
 ###### Moving Your Store to Shopify? What Carries Over and What Breaks
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -4523,7 +4629,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles
@@ -4602,7 +4708,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide36
+Guide37
 Case Study8
 
 ##### Latest articles

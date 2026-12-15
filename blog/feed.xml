@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>WordPress Contact Form Says &quot;Sent&quot; but No Emails Arrive? Here&#x27;s the Fix</title>
+      <link>https://harmansharma.in/blog/wordpress-contact-form-not-sending-emails/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/wordpress-contact-form-not-sending-emails/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Your WordPress form says sent, but enquiries never arrive. Why form emails get lost, how I fix them for good, and what to send me.</description>
+    </item>
     <item>
       <title>Traffic Dropped After Your New Website Launched? Here&#x27;s Why</title>
       <link>https://harmansharma.in/blog/traffic-dropped-after-new-website/</link>

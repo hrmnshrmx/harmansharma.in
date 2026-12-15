@@ -49,6 +49,10 @@
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://harmansharma.in/blog/wordpress-contact-form-not-sending-emails/</loc>
+        <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
         <loc>https://harmansharma.in/blog/traffic-dropped-after-new-website/</loc>
         <lastmod>2026-12-14</lastmod>
     </url>
@@ -290,7 +294,7 @@
     </url>
     <url>
         <loc>https://harmansharma.in/blog/</loc>
-        <lastmod>2026-12-14</lastmod>
+        <lastmod>2026-12-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>

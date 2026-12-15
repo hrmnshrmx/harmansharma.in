@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+
+	<!-- Google tag (gtag.js) -->
+	<link rel="dns-prefetch" href="https://www.googletagmanager.com">
+	<link rel="preconnect" href="https://www.google.com">
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'G-1SM7X2Y58N');
+	  // Load gtag.js only once the visitor does something (scroll, tap, key press), or after
+	  // 10s if they do nothing, so it never competes with the page loading. It always waits
+	  // for scrolling to pause first so it never drops animation frames. The page_view
+	  // queued above is sent as soon as it loads.
+	  (function () {
+	    var loaded = false, quiet;
+	    function loadGtag() {
+	      if (loaded) return;
+	      loaded = true;
+	      var s = document.createElement('script');
+	      s.async = true;
+	      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-1SM7X2Y58N';
+	      document.head.appendChild(s);
+	    }
+	    function whenQuiet() {
+	      if (loaded) return;
+	      clearTimeout(quiet);
+	      quiet = setTimeout(function () {
+	        if ('requestIdleCallback' in window) requestIdleCallback(loadGtag, { timeout: 1000 });
+	        else loadGtag();
+	      }, 400);
+	    }
+	    ['scroll', 'touchmove', 'wheel', 'click', 'keydown'].forEach(function (e) {
+	      window.addEventListener(e, whenQuiet, { passive: true });
+	    });
+	    setTimeout(whenQuiet, 10000);
+	  })();
+	</script>
+
+	<meta charset="utf-8">
+	<meta http-equiv="x-ua-compatible" content="ie=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<title>Contact Form Not Sending Emails? The Fix | Harman Sharma</title>
+
+	<meta name="description" content="Your WordPress form says sent, but enquiries never arrive. Why form emails get lost, how I fix them for good, and what to send me.">
+
+	<link rel="alternate" type="application/rss+xml" title="Harman Sharma Blog" href="https://harmansharma.in/blog/feed.xml">
+	<link rel="canonical" href="https://harmansharma.in/blog/wordpress-contact-form-not-sending-emails/">
+
+	<meta name="author" content="Harman Sharma">
+	<meta name="theme-color" content="#8750f7">
+	<meta name="robots" content="index, follow, max-image-preview:large">
+
+	<!-- Favicons -->
+	<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png?v=2">
+   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+   <link rel="manifest" href="/site.webmanifest">
+
+	<!-- Open Graph -->
+	<meta property="og:title" content="WordPress Contact Form Says &quot;Sent&quot; but No Emails Arrive? Here&#x27;s the Fix">
+	<meta property="og:description" content="Your WordPress form says sent, but enquiries never arrive. Why form emails get lost, how I fix them for good, and what to send me.">
+	<meta property="og:image" content="https://harmansharma.in/images/wordpress-contact-form-not-sending-emails.webp">
+	<meta property="og:image:width" content="1672">
+	<meta property="og:image:height" content="941">
+	<meta property="og:image:alt" content="Contact Form Not Sending Emails? by Harman Sharma, with a contact form that says the message was sent and an inbox showing no new enquiries">
+	<meta property="og:url" content="https://harmansharma.in/blog/wordpress-contact-form-not-sending-emails/">
+	<meta property="og:type" content="article">
+	<meta property="article:published_time" content="2026-12-15">
+	<meta property="article:author" content="https://harmansharma.in/about/">
+	<meta property="og:site_name" content="Harman Sharma">
+	<meta property="og:locale" content="en_IN">
+
+	<!-- Twitter -->
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="WordPress Contact Form Says &quot;Sent&quot; but No Emails Arrive? Here&#x27;s the Fix">
+	<meta name="twitter:description" content="Your WordPress form says sent, but enquiries never arrive. Why form emails get lost, how I fix them for good, and what to send me.">
+	<meta name="twitter:image" content="https://harmansharma.in/images/wordpress-contact-form-not-sending-emails.webp">
+	<meta name="twitter:image:alt" content="Contact Form Not Sending Emails? by Harman Sharma, with a contact form that says the message was sent and an inbox showing no new enquiries">
+
+	<!-- CSS -->	<link rel="preload" as="image" media="(max-width: 767px)" href="/images/breadcrumb-bg-800.webp" fetchpriority="high">
+	<link rel="preload" as="image" media="not all and (max-width: 767px)" href="/images/breadcrumb-bg.webp" fetchpriority="high">
+	<style>.breadcrumb_area{background-image:url(/images/breadcrumb-bg.webp)}@media(max-width:767px){.breadcrumb_area{background-image:url(/images/breadcrumb-bg-800.webp)}}</style>
+	<link rel="preload" href="/fonts/google/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
+	<style id="site-fonts">
+/* cyrillic */ @font-face {font-family:'Russo One';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/google/russoone-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+/* latin-ext */ @font-face {font-family:'Russo One';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/google/russoone-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+/* latin */ @font-face {font-family:'Russo One';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/google/russoone-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* latin-ext */ @font-face {font-family:'Sora';font-style:normal;font-weight:300;font-display:swap;src:url(/fonts/google/sora-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+/* latin */ @font-face {font-family:'Sora';font-style:normal;font-weight:300;font-display:swap;src:url(/fonts/google/sora-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* latin-ext */ @font-face {font-family:'Sora';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/google/sora-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+/* latin */ @font-face {font-family:'Sora';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/google/sora-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* latin-ext */ @font-face {font-family:'Sora';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/google/sora-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+/* latin */ @font-face {font-family:'Sora';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/google/sora-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* latin-ext */ @font-face {font-family:'Sora';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/google/sora-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+/* latin */ @font-face {font-family:'Sora';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/google/sora-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+	</style>
+<style id="critical-css">@charset "UTF-8";
+/*!
+Animate.css - http://daneden.me/animate
+Licensed under the MIT license
+
+Copyright (c) 2013 Daniel Eden
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+*/
+@-webkit-keyframes bounceInUp{0%{opacity:0;-webkit-transform:translateY(2000px);transform:translateY(2000px)}60%{opacity:1;-webkit-transform:translateY(-30px);transform:translateY(-30px)}80%{-webkit-transform:translateY(10px);transform:translateY(10px)}to{-webkit-transform:translateY(0);transform:translateY(0)}}@keyframes bounceInUp{0%{opacity:0;-webkit-transform:translateY(2000px);-ms-transform:translateY(2000px);transform:translateY(2000px)}60%{opacity:1;-webkit-transform:translateY(-30px);-ms-transform:translateY(-30px);transform:translateY(-30px)}80%{-webkit-transform:translateY(10px);-ms-transform:translateY(10px);transform:translateY(10px)}to{-webkit-transform:translateY(0);-ms-transform:translateY(0);transform:translateY(0)}}@-webkit-keyframes fadeInUp{0%{opacity:0;-webkit-transform:translateY(20px);transform:translateY(20px)}to{opacity:1;-webkit-transform:translateY(0);transform:translateY(0)}}@keyframes fadeInUp{0%{opacity:0;-webkit-transform:translateY(20px);-ms-transform:translateY(20px);transform:translateY(20px)}to{opacity:1;-webkit-transform:translateY(0);-ms-transform:translateY(0);transform:translateY(0)}}.fadeInUp{-webkit-animation-name:fadeInUp;animation-name:fadeInUp}
+/*!
+ * Bootstrap  v5.3.2 (https://getbootstrap.com/)
+ * Copyright 2011-2023 The Bootstrap Authors
+ * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
+ */
+:root{--bs-blue:#0d6efd;--bs-indigo:#6610f2;--bs-purple:#6f42c1;--bs-pink:#d63384;--bs-red:#dc3545;--bs-orange:#fd7e14;--bs-yellow:#ffc107;--bs-green:#198754;--bs-teal:#20c997;--bs-cyan:#0dcaf0;--bs-black:#000;--bs-white:#fff;--bs-gray:#6c757d;--bs-gray-dark:#343a40;--bs-gray-100:#f8f9fa;--bs-gray-200:#e9ecef;--bs-gray-300:#dee2e6;--bs-gray-400:#ced4da;--bs-gray-500:#adb5bd;--bs-gray-600:#6c757d;--bs-gray-700:#495057;--bs-gray-800:#343a40;--bs-gray-900:#212529;--bs-primary:#0d6efd;--bs-secondary:#6c757d;--bs-success:#198754;--bs-info:#0dcaf0;--bs-warning:#ffc107;--bs-danger:#dc3545;--bs-light:#f8f9fa;--bs-dark:#212529;--bs-primary-rgb:13,110,253;--bs-secondary-rgb:108,117,125;--bs-success-rgb:25,135,84;--bs-info-rgb:13,202,240;--bs-warning-rgb:255,193,7;--bs-danger-rgb:220,53,69;--bs-light-rgb:248,249,250;--bs-dark-rgb:33,37,41;--bs-primary-text-emphasis:#052c65;--bs-secondary-text-emphasis:#2b2f32;--bs-success-text-emphasis:#0a3622;--bs-info-text-emphasis:#055160;--bs-warning-text-emphasis:#664d03;--bs-danger-text-emphasis:#58151c;--bs-light-text-emphasis:#495057;--bs-dark-text-emphasis:#495057;--bs-primary-bg-subtle:#cfe2ff;--bs-secondary-bg-subtle:#e2e3e5;--bs-success-bg-subtle:#d1e7dd;--bs-info-bg-subtle:#cff4fc;--bs-warning-bg-subtle:#fff3cd;--bs-danger-bg-subtle:#f8d7da;--bs-light-bg-subtle:#fcfcfd;--bs-dark-bg-subtle:#ced4da;--bs-primary-border-subtle:#9ec5fe;--bs-secondary-border-subtle:#c4c8cb;--bs-success-border-subtle:#a3cfbb;--bs-info-border-subtle:#9eeaf9;--bs-warning-border-subtle:#ffe69c;--bs-danger-border-subtle:#f1aeb5;--bs-light-border-subtle:#e9ecef;--bs-dark-border-subtle:#adb5bd;--bs-white-rgb:255,255,255;--bs-black-rgb:0,0,0;--bs-font-sans-serif:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue","Noto Sans","Liberation Sans",Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";--bs-font-monospace:SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;--bs-gradient:linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));--bs-body-font-family:var(--bs-font-sans-serif);--bs-body-font-size:1rem;--bs-body-font-weight:400;--bs-body-line-height:1.5;--bs-body-color:#212529;--bs-body-color-rgb:33,37,41;--bs-body-bg:#fff;--bs-body-bg-rgb:255,255,255;--bs-emphasis-color:#000;--bs-emphasis-color-rgb:0,0,0;--bs-secondary-color:rgba(33, 37, 41, 0.75);--bs-secondary-color-rgb:33,37,41;--bs-secondary-bg:#e9ecef;--bs-secondary-bg-rgb:233,236,239;--bs-tertiary-color:rgba(33, 37, 41, 0.5);--bs-tertiary-color-rgb:33,37,41;--bs-tertiary-bg:#f8f9fa;--bs-tertiary-bg-rgb:248,249,250;--bs-heading-color:inherit;--bs-link-color:#0d6efd;--bs-link-color-rgb:13,110,253;--bs-link-decoration:underline;--bs-link-hover-color:#0a58ca;--bs-link-hover-color-rgb:10,88,202;--bs-code-color:#d63384;--bs-highlight-color:#212529;--bs-highlight-bg:#fff3cd;--bs-border-width:1px;--bs-border-style:solid;--bs-border-color:#dee2e6;--bs-border-color-translucent:rgba(0, 0, 0, 0.175);--bs-border-radius:0.375rem;--bs-border-radius-sm:0.25rem;--bs-border-radius-lg:0.5rem;--bs-border-radius-xl:1rem;--bs-border-radius-xxl:2rem;--bs-border-radius-2xl:var(--bs-border-radius-xxl);--bs-border-radius-pill:50rem;--bs-box-shadow:0 0.5rem 1rem rgba(0, 0, 0, 0.15);--bs-box-shadow-sm:0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);--bs-box-shadow-lg:0 1rem 3rem rgba(0, 0, 0, 0.175);--bs-box-shadow-inset:inset 0 1px 2px rgba(0, 0, 0, 0.075);--bs-focus-ring-width:0.25rem;--bs-focus-ring-opacity:0.25;--bs-focus-ring-color:rgba(13, 110, 253, 0.25);--bs-form-valid-color:#198754;--bs-form-valid-border-color:#198754;--bs-form-invalid-color:#dc3545;--bs-form-invalid-border-color:#dc3545}*,::after,::before{box-sizing:border-box}@media (prefers-reduced-motion:no-preference){:root{scroll-behavior:smooth}}body{margin:0;font-family:var(--bs-body-font-family);font-size:var(--bs-body-font-size);font-weight:var(--bs-body-font-weight);line-height:var(--bs-body-line-height);color:var(--bs-body-color);text-align:var(--bs-body-text-align);background-color:var(--bs-body-bg);-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}.h1,.h3,h1,h3{margin-top:0;margin-bottom:.5rem;font-weight:500;line-height:1.2;color:var(--bs-heading-color)}.h1,h1{font-size:calc(1.375rem + 1.5vw)}@media (min-width:1200px){.h1,h1{font-size:2.5rem}}.h3,h3{font-size:calc(1.3rem + .6vw)}@media (min-width:1200px){.h3,h3{font-size:1.75rem}}p{margin-top:0;margin-bottom:1rem}ul{padding-left:2rem}ul{margin-top:0;margin-bottom:1rem}ul ul{margin-bottom:0}a{color:rgba(var(--bs-link-color-rgb),var(--bs-link-opacity,1));text-decoration:underline}a:hover{--bs-link-color-rgb:var(--bs-link-hover-color-rgb)}a:not([href]):not([class]),a:not([href]):not([class]):hover{color:inherit;text-decoration:none}img,svg{vertical-align:middle}label{display:inline-block}button{border-radius:0}button:focus:not(:focus-visible){outline:0}button,input{margin:0;font-family:inherit;font-size:inherit;line-height:inherit}button{text-transform:none}[role=button]{cursor:pointer}[type=button],[type=submit],button{-webkit-appearance:button}[type=button]:not(:disabled),[type=submit]:not(:disabled),button:not(:disabled){cursor:pointer}::-moz-focus-inner{padding:0;border-style:none}::-webkit-datetime-edit-day-field,::-webkit-datetime-edit-fields-wrapper,::-webkit-datetime-edit-hour-field,::-webkit-datetime-edit-minute,::-webkit-datetime-edit-month-field,::-webkit-datetime-edit-text,::-webkit-datetime-edit-year-field{padding:0}::-webkit-inner-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-color-swatch-wrapper{padding:0}::-webkit-file-upload-button{font:inherit;-webkit-appearance:button}::file-selector-button{font:inherit;-webkit-appearance:button}.container{--bs-gutter-x:1.5rem;--bs-gutter-y:0;width:100%;padding-right:calc(var(--bs-gutter-x)*.5);padding-left:calc(var(--bs-gutter-x)*.5);margin-right:auto;margin-left:auto}@media (min-width:576px){.container{max-width:540px}}@media (min-width:768px){.container{max-width:720px}}@media (min-width:992px){.container{max-width:960px}}@media (min-width:1200px){.container{max-width:1140px}}@media (min-width:1400px){.container{max-width:1320px}}:root{--bs-breakpoint-xs:0;--bs-breakpoint-sm:576px;--bs-breakpoint-md:768px;--bs-breakpoint-lg:992px;--bs-breakpoint-xl:1200px;--bs-breakpoint-xxl:1400px}.row{--bs-gutter-x:1.5rem;--bs-gutter-y:0;display:flex;flex-wrap:wrap;margin-top:calc(-1*var(--bs-gutter-y));margin-right:calc(-.5*var(--bs-gutter-x));margin-left:calc(-.5*var(--bs-gutter-x))}.row>*{flex-shrink:0;width:100%;max-width:100%;padding-right:calc(var(--bs-gutter-x)*.5);padding-left:calc(var(--bs-gutter-x)*.5);margin-top:var(--bs-gutter-y)}.col{flex:1 0 0%}.col-12{flex:0 0 auto;width:100%}@media (min-width:992px){.col-lg-4{flex:0 0 auto;width:33.33333333%}}.btn{--bs-btn-padding-x:0.75rem;--bs-btn-padding-y:0.375rem;--bs-btn-font-family: ;--bs-btn-font-size:1rem;--bs-btn-font-weight:400;--bs-btn-line-height:1.5;--bs-btn-color:var(--bs-body-color);--bs-btn-bg:transparent;--bs-btn-border-width:var(--bs-border-width);--bs-btn-border-color:transparent;--bs-btn-border-radius:var(--bs-border-radius);--bs-btn-hover-border-color:transparent;--bs-btn-box-shadow:inset 0 1px 0 rgba(255, 255, 255, 0.15),0 1px 1px rgba(0, 0, 0, 0.075);--bs-btn-disabled-opacity:0.65;--bs-btn-focus-box-shadow:0 0 0 0.25rem rgba(var(--bs-btn-focus-shadow-rgb), .5);display:inline-block;padding:var(--bs-btn-padding-y) var(--bs-btn-padding-x);font-family:var(--bs-btn-font-family);font-size:var(--bs-btn-font-size);font-weight:var(--bs-btn-font-weight);line-height:var(--bs-btn-line-height);color:var(--bs-btn-color);text-align:center;text-decoration:none;vertical-align:middle;cursor:pointer;-webkit-user-select:none;-moz-user-select:none;user-select:none;border:var(--bs-btn-border-width) solid var(--bs-btn-border-color);border-radius:var(--bs-btn-border-radius);background-color:var(--bs-btn-bg);transition:color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out,box-shadow .15s ease-in-out}@media (prefers-reduced-motion:reduce){.btn{transition:none}}.btn:hover{color:var(--bs-btn-hover-color);background-color:var(--bs-btn-hover-bg);border-color:var(--bs-btn-hover-border-color)}.btn:focus-visible{color:var(--bs-btn-hover-color);background-color:var(--bs-btn-hover-bg);border-color:var(--bs-btn-hover-border-color);outline:0;box-shadow:var(--bs-btn-focus-box-shadow)}.btn:first-child:active,:not(.btn-check)+.btn:active{color:var(--bs-btn-active-color);background-color:var(--bs-btn-active-bg);border-color:var(--bs-btn-active-border-color)}.btn:first-child:active:focus-visible,:not(.btn-check)+.btn:active:focus-visible{box-shadow:var(--bs-btn-focus-box-shadow)}.btn:disabled{color:var(--bs-btn-disabled-color);pointer-events:none;background-color:var(--bs-btn-disabled-bg);border-color:var(--bs-btn-disabled-border-color);opacity:var(--bs-btn-disabled-opacity)}.nav{--bs-nav-link-padding-x:1rem;--bs-nav-link-padding-y:0.5rem;--bs-nav-link-font-weight: ;--bs-nav-link-color:var(--bs-link-color);--bs-nav-link-hover-color:var(--bs-link-hover-color);--bs-nav-link-disabled-color:var(--bs-secondary-color);display:flex;flex-wrap:wrap;padding-left:0;margin-bottom:0;list-style:none}.placeholder{display:inline-block;min-height:1em;vertical-align:middle;cursor:wait;background-color:currentcolor;opacity:.5}.placeholder.btn::before{display:inline-block;content:""}.d-flex{display:flex!important}.flex-column{flex-direction:column!important}.flex-wrap{flex-wrap:wrap!important}.justify-content-center{justify-content:center!important}.align-items-center{align-items:center!important}.mb-0{margin-bottom:0!important}.ms-3{margin-left:1rem!important}.pe-1{padding-right:.25rem!important}.ps-3{padding-left:1rem!important}.text-center{text-align:center!important}@media (min-width:768px){.ms-md-4{margin-left:1.5rem!important}}@media (min-width:992px){.d-lg-none{display:none!important}}
+/*!
+*    ______ _       _   _
+*    |  ____| |     | | (_)
+*    | |__  | | __ _| |_ _  ___ ___  _ __
+*    |  __| | |/ _` | __| |/ __/ _ \| '_ \
+*    | |    | | (_| | |_| | (_| (_) | | | |
+*    |_|    |_|\__,_|\__|_|\___\___/|_| |_|
+*
+*         https://www.flaticon.com
+*/
+.progress-wrap{position:fixed;right:50px;bottom:50px;height:46px;width:46px;cursor:pointer;display:block;border-radius:50px;box-shadow:inset 0 0 0 2px rgba(135,80,247,.5);z-index:99;opacity:0;visibility:hidden;transform:translateY(15px);-webkit-transition:all 200ms linear;transition:all 200ms linear}.progress-wrap::after{position:absolute;content:"";font-family:"Font Awesome 5 Pro";text-align:center;line-height:46px;font-size:20px;color:var(--hs-theme-primary);left:0;top:0;height:46px;width:46px;cursor:pointer;display:block;z-index:1;-webkit-transition:all 200ms linear;transition:all 200ms linear}.progress-wrap svg path{fill:none}.progress-wrap svg.progress-circle path{stroke:var(--hs-theme-primary);stroke-width:4;box-sizing:border-box;-webkit-transition:all 200ms linear;transition:all 200ms linear}button::-moz-focus-inner{padding:0;border:0}:root{--hs-ff-body:"Sora", sans-serif;--hs-ff-heading:"Sora", sans-serif;--hs-ff-russo:"Russo One", sans-serif;--hs-ff-fontawesome:"Font Awesome 6 Pro";--hs-body:#dddddd;--hs-white:#ffffff;--hs-off-white:#f6f3fc;--hs-black:#000000;--hs-black-2:#050709;--hs-black3:#5c6266;--hs-black4:#585859;--hs-h3-black:#0b0410;--hs-heading-primary:#102039;--hs-heading-secondary:#ea1826;--hs-theme-primary:#8750f7;--hs-theme-primary-1:#2400ff;--hs-theme-primary-2:#9b8dff;--hs-theme-primary-3:#4654f9;--hs-theme-h3-primary-1:#814cec;--hs-theme-secondary:#2a1454;--hs-theme-accent-1:#0f0715;--hs-theme-accent-2:#140c1c;--hs-grey-1:#747779;--hs-grey-2:#d9d9d9;--hs-grey-3:#dddddd;--hs-grey-4:#22272c;--hs-grey-5:#636363;--hs-grey-6:#1b262e;--hs-bg:#0c1115;--hs-bg-2:#0e1418;--hs-bg-3:#10171c;--hs-bg-4:#151b1f;--hs-h3-bg:#15091d;--hs-border:#1b2227;--hs-border1:#2a343c;--hs-fw-normal:normal;--hs-fw-elight:200;--hs-fw-light:300;--hs-fw-regular:400;--hs-fw-medium:500;--hs-fw-sbold:600;--hs-fw-bold:700;--hs-fw-ebold:800;--hs-fw-black:900;--hs-fz-body:16px;--hs-fz-btn:15px;--hs-fz-p:18px;--hs-fz-h1:65px;--hs-fz-h2:45px;--hs-fz-h3:30px;--hs-fz-h4:24px;--hs-fz-h5:22px;--hs-fz-h6:18px;--hs-fz-sub-title:36px}*{margin:0;padding:0;-webkit-box-sizing:border-box;box-sizing:border-box;scrollbar-width:thin;scrollbar-color:var(--hs-theme-primary) var(--hs-theme-secondary)}::-webkit-scrollbar{height:4px;width:4px;background:var(--hs-theme-secondary)}::-webkit-scrollbar-thumb{background:var(--hs-theme-primary);-webkit-border-radius:1ex;-webkit-box-shadow:0 0 0 rgba(0,0,0,.75)}::-webkit-scrollbar-corner{background:0 0}.mode-btn{cursor:pointer}html,body{min-height:100%;overflow-x:hidden}img{max-width:100%}body{font-family:var(--hs-ff-body);font-size:var(--hs-fz-body);font-weight:var(--hs-fw-regular);color:var(--hs-body);background-color:var(--hs-theme-accent-1)}h1,h3{font-family:var(--hs-ff-heading);font-weight:var(--hs-fw-bold);line-height:1.2;color:var(--hs-white);margin-bottom:15px}h1{font-size:var(--hs-fz-h1)}h3{font-size:var(--hs-fz-h3)}h1>a,h3>a{color:inherit;font-size:inherit;font-family:inherit;font-weight:inherit;text-decoration:none}a:hover{text-decoration:none}a h1:hover,a h3:hover{text-decoration:none}.site-content{overflow:hidden}.hs-btn-primary{text-decoration:none;display:-webkit-inline-box;display:-ms-inline-flexbox;display:inline-flex;gap:10px;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;font-size:var(--hs-fz-btn);line-height:1;font-weight:var(--hs-fw-bold);color:var(--hs-white);text-transform:capitalize;background-size:200%;background-image:-webkit-gradient(linear,left top,right top,from(var(--hs-theme-primary)),color-stop(51%,var(--hs-theme-secondary)),to(var(--hs-theme-primary)));background-image:-o-linear-gradient(left,var(--hs-theme-primary) 0%,var(--hs-theme-secondary) 51%,var(--hs-theme-primary) 100%);background-image:linear-gradient(to right,var(--hs-theme-primary) 0%,var(--hs-theme-secondary) 51%,var(--hs-theme-primary) 100%);border:0;border-radius:50px;padding:17px 35px;-webkit-transition:.4s;-o-transition:.4s;transition:.4s}.hs-btn-primary i{-webkit-transform:rotate(-45deg);-ms-transform:rotate(-45deg);transform:rotate(-45deg);-webkit-transition:.4s;-o-transition:.4s;transition:.4s}.hs-btn-primary:hover{background-position:-100%}.hs-btn-primary:hover i{-webkit-transform:rotate(0);-ms-transform:rotate(0);transform:rotate(0)}.preloader{position:fixed;z-index:10;height:100vh;width:100%;left:0;top:0;display:-webkit-box;display:-ms-flexbox;display:flex;overflow:hidden;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center;background:0 0;z-index:99999999999999}.preloader svg{position:absolute;top:0;width:100vw;height:110vh;fill:var(--hs-black-2)}.preloader .preloader-heading .load-text{font-size:20px;font-weight:200;letter-spacing:15px;text-transform:uppercase;z-index:20}.load-text span{-webkit-animation:loading 1s infinite alternate;animation:loading 1s infinite alternate}.load-text span:nth-child(1){-webkit-animation-delay:0s;animation-delay:0s}.load-text span:nth-child(2){-webkit-animation-delay:.1s;animation-delay:.1s}.load-text span:nth-child(3){-webkit-animation-delay:.2s;animation-delay:.2s}.load-text span:nth-child(4){-webkit-animation-delay:.3s;animation-delay:.3s}.load-text span:nth-child(5){-webkit-animation-delay:.4s;animation-delay:.4s}.load-text span:nth-child(6){-webkit-animation-delay:.5s;animation-delay:.5s}.load-text span:nth-child(7){-webkit-animation-delay:.6s;animation-delay:.6s}@-webkit-keyframes loading{0%{opacity:1}to{opacity:0}}@keyframes loading{0%{opacity:1}to{opacity:0}}@-webkit-keyframes bounceInUp{0%,10%,35%,50%,to{-webkit-animation-timing-function:cubic-bezier(.215,.61,.355,1);animation-timing-function:cubic-bezier(.215,.61,.355,1)}10%{-webkit-transform:translate3d(0,0,0);transform:translate3d(0,0,0)}35%{-webkit-transform:translate3d(0,-10px,0);transform:translate3d(0,-10px,0)}50%{-webkit-transform:translate3d(0,2px,0);transform:translate3d(0,2px,0)}80%{-webkit-transform:translate3d(0,-90px,0);transform:translate3d(0,-90px,0)}to{-webkit-transform:translate3d(0,-3000px,0);transform:translate3d(0,-3000px,0)}}@keyframes bounceInUp{0%,10%,35%,50%,to{-webkit-animation-timing-function:cubic-bezier(.215,.61,.355,1);animation-timing-function:cubic-bezier(.215,.61,.355,1)}10%{-webkit-transform:translate3d(0,0,0);transform:translate3d(0,0,0)}35%{-webkit-transform:translate3d(0,-10px,0);transform:translate3d(0,-10px,0)}50%{-webkit-transform:translate3d(0,2px,0);transform:translate3d(0,2px,0)}80%{-webkit-transform:translate3d(0,-90px,0);transform:translate3d(0,-90px,0)}to{-webkit-transform:translate3d(0,-3000px,0);transform:translate3d(0,-3000px,0)}}.hs-header-area{padding:20px 0;position:relative;z-index:9;background-color:var(--hs-black-2)}.hs-header-area.header-absolute{position:absolute;background-color:transparent;left:0;top:0;width:100%;z-index:99}.hs-header-area.header-2{width:100%;position:fixed;top:-90px;left:0;padding:10px 0;z-index:100;opacity:0;transition:.3s;box-shadow:0 0 30px rgba(135,80,247,.2)}.hs-header-area.header-2.sticky-out{top:0;opacity:1;animation:bounceInUp 1s;animation-duration:1s;animation-fill-mode:forwards}.hs-header-area .logo-box{max-width:160px;width:100%;margin-top:0}.hs-header-area .logo-box a{display:inline-block}.hs-header-area .header-menu{margin-left:auto}.hs-header-area .header-menu ul{margin:0;padding:0;list-style:none;display:-webkit-box;display:-ms-flexbox;display:flex;-ms-flex-wrap:wrap;flex-wrap:wrap;-webkit-box-align:center;-ms-flex-align:center;align-items:center;column-gap:45px}.hs-header-area .header-menu ul>li{position:relative}.mode-btn{min-width:40px}.hs-header-area .header-menu ul>li>a{display:flex;align-items:center;gap:8px;color:var(--hs-white);font-size:var(--hs-fz-btn);font-weight:var(--hs-fw-medium);text-decoration:none;position:relative;padding:30px 0;transition:.5s;z-index:1}.hs-header-area .header-menu ul>li>a::before{content:"";position:absolute;width:100%;height:2px;border-radius:4px;background:var(--hs-theme-primary);background:-o-linear-gradient(190deg,var(--hs-theme-secondary) 0%,var(--hs-theme-primary) 100%);background:linear-gradient(260deg,var(--hs-theme-secondary) 0%,var(--hs-theme-primary) 100%);bottom:25px;left:0;-webkit-transform-origin:right;-ms-transform-origin:right;transform-origin:right;-webkit-transform:scaleX(0);-ms-transform:scaleX(0);transform:scaleX(0);-webkit-transition:-webkit-transform .3s ease-in-out;transition:-webkit-transform .3s ease-in-out;-o-transition:transform .3s ease-in-out;transition:transform .3s ease-in-out;transition:transform .3s ease-in-out,-webkit-transform .3s ease-in-out}.hs-header-area .header-menu ul>li:hover>a::before{-webkit-transform-origin:left;-ms-transform-origin:left;transform-origin:left;-webkit-transform:scaleX(1);-ms-transform:scaleX(1);transform:scaleX(1)}.hs-header-area .header-button{margin-left:55px}.hs-header-area .menu-bar{margin-left:25px}.hs-header-area .menu-bar button{border:0;padding:0;background-color:transparent;height:25px;display:flex;flex-direction:column;justify-content:space-between;position:relative;transform-origin:center center;transform:rotate(0deg);cursor:pointer;transition:transform 300ms ease}.hs-header-area .menu-bar button span{height:3px;width:35px;display:block;background:var(--hs-white);cursor:pointer;transition:all .3s ease-in-out 0s;margin-left:auto}.hs-header-area .menu-bar button span:nth-child(2){width:40px;transition-delay:200ms}.hs-header-area .menu-bar button span:nth-child(3){width:30px}.hs-header-area .menu-bar button span:nth-child(4){position:absolute;top:-8px;left:50%;transform:translateX(-50%);display:block;width:3px;height:0;transition:height 400ms}.hs-header-area .mobile-menu{overflow:hidden;position:fixed;left:0;top:80px;width:100%;min-height:90vh;overflow-y:auto;background-color:var(--hs-theme-secondary);-webkit-transform-origin:top;-ms-transform-origin:top;transform-origin:top;-webkit-transform:scaleY(0);-ms-transform:scaleY(0);transform:scaleY(0);-webkit-transition:all .4s ease-in-out 0s;-o-transition:all .4s ease-in-out 0s;transition:all .4s ease-in-out 0s;z-index:-1}.hs-header-area .mobile-menu ul{-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;padding:20px 0;max-width:65%;margin-left:auto;margin-right:auto}.hs-header-area .mobile-menu ul li{width:100%;display:block}.hs-header-area .mobile-menu ul li a:not(.mean-expand){width:100%;text-transform:uppercase;line-height:1.2;padding:15px 0;letter-spacing:1px;font-size:25px;border:0}.hs-post__meta{display:flex;align-items:center;flex-wrap:wrap;column-gap:25px;row-gap:10px;margin-bottom:20px}.hs-post__meta span{display:inline-flex;font-size:16px;line-height:1;letter-spacing:.01em;color:var(--hs-body)}.hs-post__meta span a{text-decoration:none;font-size:inherit;line-height:1;color:inherit;transition:all .4s ease-in-out 0s}.hs-post__meta span a:hover{color:var(--hs-theme-primary)}.hs-post__meta span i{color:var(--hs-theme-primary);margin-right:8px}.hs-post-details__area{background-color:var(--hs-black-2);padding-top:120px;padding-bottom:120px}.hs-single__post{margin-bottom:50px}.hs-single__post .hs-post__thumb{margin-bottom:35px;position:relative}.hs-single__post .hs-post__thumb img{border-radius:8px 8px 0 0}.hs-single__post h1,.hs-single__post h3{margin-top:30px}.hs-single__post p{margin-bottom:20px}.hs-single__post ul{list-style:none;padding:0;margin:0 0 20px 0}.hs-single__post ul li{display:block;position:relative;z-index:1;font-weight:var(--hs-fw-medium);padding-left:25px}.hs-single__post ul li:not(:last-child){margin-bottom:10px}.hs-single__post ul li::before{content:"";font-family:var(--hs-ff-fontawesome);font-weight:var(--hs-fw-bold);color:var(--hs-theme-primary);position:absolute;left:0;top:0}.hs_main_sidebar .sidebar_widget{background-color:var(--hs-theme-accent-2);padding:30px 25px;border-radius:8px}.hs_main_sidebar .sidebar_widget:not(:last-child){margin-bottom:30px}.breadcrumb_area{position:relative;z-index:1;padding:140px 0 60px;min-height:350px;display:flex;align-items:center;background-position:center;background-size:cover;background-repeat:no-repeat;background-color:var(--hs-theme-accent-2)}.breadcrumb_area::after{content:"";position:absolute;left:0;top:0;width:100%;height:100%;background-color:var(--hs-theme-accent-2);z-index:-1;opacity:.7}.breadcrumb_content .title{font-size:50px;line-height:1.2;text-align:center;color:var(--hs-white);margin-bottom:0}.breadcrumb_content .breadcrumb_navigation{margin-top:15px}.breadcrumb_navigation{display:flex;align-items:center;gap:10px}.breadcrumb_navigation span{font-size:16px;color:var(--hs-white);font-weight:var(--hs-fw-regular)}.breadcrumb_navigation span a{text-decoration:none;color:inherit;font-size:inherit;font-weight:var(--hs-fw-medium);position:relative;z-index:1}.breadcrumb_navigation span a::after{content:"";position:absolute;right:0;bottom:0;width:0%;height:1px;background-color:var(--hs-white);transition:.4s}.breadcrumb_navigation span a:hover::after{width:100%;right:auto;left:0}input{user-select:text}.music-widget{position:fixed;bottom:24px;left:24px;z-index:9999;display:flex;align-items:center;gap:12px;padding:8px 18px 8px 8px;border-radius:50px;background:rgba(20,10,35,.85);backdrop-filter:blur(10px);border:1px solid rgba(168,85,247,.25);box-shadow:0 8px 24px rgba(0,0,0,.4);font-family:inherit}.play-btn{flex-shrink:0;width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#7c3aed,#a855f7);color:#fff;box-shadow:0 3px 10px rgba(124,58,237,.5);transition:transform .2s ease,box-shadow .2s ease}.play-btn:hover{transform:scale(1.08);box-shadow:0 4px 16px rgba(168,85,247,.7)}.play-btn:active{transform:scale(.94)}.icon-play{margin-left:2px}.track-info{display:flex;flex-direction:column;line-height:1.25;min-width:120px;gap:3px}.track-title{font-weight:600;font-size:14px;color:#fff}.track-artist{font-size:12px;color:#c4b5fd}.eq-bars{display:flex;align-items:center;justify-content:center;gap:3px;height:18px;flex-shrink:0;opacity:.35}.eq-bars span{width:3px;height:6px;background:#974bf3;border-radius:2px;display:inline-block}.eq-bars span:nth-child(1){animation-delay:0s}.eq-bars span:nth-child(2){animation-delay:.2s}.eq-bars span:nth-child(3){animation-delay:.4s}.eq-bars span:nth-child(4){animation-delay:.1s}@media (max-width:480px){div#music-widget{scale:.7;transform:translate(-28%,19px)}}@property --border-angle{syntax:"<angle>";inherits:false;initial-value:0deg}.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}.hs-scroll-progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:100002;pointer-events:none}.hs-scroll-progress span{display:block;width:100%;height:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#4654f9,var(--hs-theme-primary, #8750f7) 55%,#c9b2ff);box-shadow:0 0 12px rgba(135,80,247,.75);border-radius:0 3px 3px 0;will-change:transform}@supports (animation-timeline:scroll()){.hs-scroll-progress span{animation:hs-progress-grow linear both;animation-timeline:scroll(root block)}}@keyframes hs-progress-grow{0%{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes fadeInUp{0%{opacity:0;transform:translate3d(0,32px,0)}to{opacity:1;transform:translate3d(0,0,0)}}@keyframes hs-header-out{0%{opacity:1;transform:translate3d(0,0,0)}to{opacity:0;transform:translate3d(0,-110%,0)}}.hs-header-area.header-2.sticky-out{animation:hs-header-out .35s ease-in forwards}html:not(.hs-sticky-ready) .hs-header-area.header-2.sticky-out{animation:none;opacity:0;transform:translate3d(0,-110%,0)}@media (prefers-reduced-motion:reduce){.hs-header-area.header-2.sticky-out{animation-duration:.01ms}}.hs-header-area.header-2:not(.sticky){pointer-events:none}.hs-header-area.header-2:not(.sticky) *{pointer-events:none!important}html:not(.hs-sticky-ready) .hs-header-area.header-2.sticky-out{visibility:hidden}.hs-post__meta--top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;margin-bottom:22px}.hs-post__meta--top span{margin:0!important}.hs-post__cat{display:inline-flex;align-items:center;padding:7px 14px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff!important;text-decoration:none;background:linear-gradient(135deg,#a78bfa,var(--hs-theme-primary, #8750f7) 55%,#5b21b6);box-shadow:0 6px 16px -6px rgba(135,80,247,.85)}body[data-page=blog-single] .hs-single__post .hs-post__thumb{margin-bottom:34px;border-radius:18px;overflow:hidden;border:1px solid rgba(135,80,247,.2)}body[data-page=blog-single] .hs-single__post .hs-post__thumb img{width:100%;height:auto;min-height:0;object-fit:contain;border-radius:0;display:block}@media only screen and (max-width:767px){body[data-page=blog-single] .breadcrumb_content .title{font-size:28px;line-height:1.25;padding-top:35px}body[data-page=blog-single] .hs-single__post .hs-post__thumb{border-radius:14px;margin-bottom:26px}.hs-post__meta--top{gap:8px 16px;font-size:14px}}
+/*! #######################################################################
+
+	MeanMenu 2.0.7
+	--------
+
+	To be used with jquery.meanmenu.js by Chris Wharton (http://www.meanthemes.com/plugins/meanmenu/)
+
+####################################################################### */
+@media only screen and (min-width:1200px) and (max-width:1399px){.hs-header-area .header-button{margin-left:35px}.hs-header-area .header-menu ul{gap:30px}.hs-header-area .header-menu ul li a{padding:25px 0}}@media only screen and (min-width:992px) and (max-width:1199px){.hs-header-area{padding:30px 0 15px}.hs-header-area .logo-box{margin-right:15px}.hs-header-area .header-button{margin-left:20px}.hs-header-area .header-menu ul{gap:20px}.hs-header-area .header-menu ul li a{padding:25px 0}.hs-post-details__area{padding-top:100px;padding-bottom:100px}}@media only screen and (min-width:768px) and (max-width:991px){h1{font-size:50px}h3{font-size:25px}.hs-header-area{padding:20px 0 15px}.hs-header-area .logo-box{margin-right:15px}.hs-header-area .header-button{margin-left:auto}.hs-header-area .header-menu{position:absolute;left:0;top:100%;width:100%;min-height:90vh;overflow-y:auto;background-color:var(--hs-theme-secondary);transform-origin:top;transform:scaleY(0);transition:all .4s ease-in-out 0s}.hs-header-area .header-menu ul{flex-direction:column;padding:20px 0}.hs-header-area .header-menu ul li{width:100%;display:flex;justify-content:center}.hs-header-area .header-menu ul li a{justify-content:center;width:100%;text-transform:uppercase;line-height:1;padding:15px 0;letter-spacing:1px;font-size:25px}.hs-header-area .header-menu ul li a::before{display:none}.hs_main_sidebar{margin-top:40px;border-top:1px solid var(--hs-grey-3);padding-top:41px}.breadcrumb_area{padding:110px 0 50px;min-height:300px}.hs-post-details__area{padding-top:80px;padding-bottom:80px}.hs-post-details__area .hs_main_sidebar{border-top:1px solid var(--hs-grey-4);margin-top:60px}.breadcrumb_content .title{font-size:40px}}@media only screen and (max-width:767px){.progress-wrap{right:20px;bottom:20px}.hs-header-area .menu-bar{margin-left:0!important}.hs-header-area .mobile-menu{top:65px!important}h1{font-size:40px}h3{font-size:22px}.hs-header-area{padding:20px 0 15px}.hs-header-area .logo-box{margin-right:15px;max-width:120px!important;margin-top:0}.hs-header-area .header-button{margin-left:6px;margin-right:8px}.hs-header-area.header-2{padding:13px 0!important}.menu-header{justify-content:space-between}.hs-header-area .header-button a{padding:12px 18px!important;font-size:14px}.hs-header-area .header-menu{position:absolute;left:0;top:100%;width:100%;min-height:90vh;overflow-y:auto;background-color:var(--hs-theme-secondary);transform-origin:top;transform:scaleY(0);transition:all .4s ease-in-out 0s}.hs-header-area .header-menu ul{flex-direction:column;padding:20px 0}.hs-header-area .header-menu ul li{width:100%;display:flex;justify-content:center}.hs-header-area .header-menu ul li:not(:last-child){margin-bottom:20px}.hs-header-area .header-menu ul li a{justify-content:center;width:100%;text-transform:uppercase;line-height:1;padding:10px 0;letter-spacing:1px;font-size:22px}.hs-header-area .header-menu ul li a::before{display:none}.hs-header-area .mobile-menu ul{max-width:90%}.hs_main_sidebar{margin-top:40px;border-top:1px solid var(--hs-grey-3);padding-top:41px}.hs_main_sidebar .sidebar_widget{padding:30px 15px}.breadcrumb_area{padding:83px 0 37px;min-height:250px}.hs-post__meta{column-gap:15px;margin-bottom:15px}.breadcrumb_content .title{font-size:35px}.hs-post-details__area{padding-top:60px;padding-bottom:60px}.hs-single__post .hs-post__thumb img{min-height:250px;object-fit:cover}.hs-single__post p{margin-bottom:15px}.hs-single__post h1,.hs-single__post h3{margin-top:20px}.hs-post-details__area .hs_main_sidebar{border-top:1px solid var(--hs-grey-4);margin-top:60px}}@media only screen and (max-width:380px){.hs-header-area .header-button{margin-left:2px;margin-right:0}.mode-btn{margin-left:0!important;min-width:20px}}@media (min-width:992px){.hs-post-details__area .col-lg-8{flex:0 0 auto;width:66.66666667%}}.hs-blog-sidebar{--sb-bg:linear-gradient(180deg, rgba(135, 80, 247, .07), rgba(135, 80, 247, .02)), #120a1a;--sb-border:rgba(135, 80, 247, .16);--sb-border-hover:rgba(135, 80, 247, .45);--sb-text:#c9c3d6;--sb-muted:#8f88a0;--sb-heading:#ffffff;--sb-field:#0b0610;--sb-chip:rgba(135, 80, 247, .1);display:flex;flex-direction:column;gap:24px;height:100%;padding-left:12px}.hs-blog-sidebar .sidebar_widget{background:var(--sb-bg);border:1px solid var(--sb-border);border-radius:18px;padding:26px 24px;margin:0!important}.hs-sb-title{display:flex;align-items:center;gap:10px;font-size:13px!important;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sb-heading)!important;margin:0 0 18px!important}.hs-sb-title::before{content:"";width:18px;height:3px;border-radius:3px;background:linear-gradient(90deg,#8750f7,#c9b2ff)}.hs-blog-sidebar .hs-sb-search{padding:10px}.hs-sb-search__form{position:relative;display:flex;align-items:center}.hs-sb-search__icon{position:absolute;left:18px;font-size:16px;color:var(--sb-muted);pointer-events:none}.hs-sb-search__form input{width:100%;height:52px;padding:0 60px 0 46px;border-radius:12px;border:1px solid transparent;background:var(--sb-field);color:var(--sb-heading);font-size:15px;outline:0;transition:border-color .25s ease,box-shadow .25s ease}.hs-sb-search__form input::placeholder{color:var(--sb-muted)}.hs-sb-search__form input:focus{border-color:rgba(135,80,247,.7);box-shadow:0 0 0 4px rgba(135,80,247,.15)}.hs-sb-search__form input::-webkit-search-cancel-button{display:none}.hs-sb-search__btn{position:absolute;right:6px;width:40px;height:40px;border:0;border-radius:10px;display:grid;place-items:center;color:#fff;cursor:pointer;background:linear-gradient(135deg,#9b6bff,#6a35e0);box-shadow:0 6px 16px -6px rgba(135,80,247,.9);transition:transform .25s ease,box-shadow .25s ease}.hs-sb-search__btn:hover{transform:translateX(2px);box-shadow:0 8px 20px -6px #8750f7}.hs-sb-cats__list{list-style:none;margin:0;padding:0;display:grid;gap:8px}.hs-sb-cats__list a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:12px;border:1px solid transparent;background:rgba(255,255,255,.025);color:var(--sb-text);font-size:15px;font-weight:500;text-decoration:none;transition:background .25s ease,border-color .25s ease,color .25s ease}.hs-sb-cats__name{display:inline-flex;align-items:center;gap:12px}.hs-sb-cats__name i{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;font-size:14px;color:#b996ff;background:var(--sb-chip)}.hs-sb-cats__count{min-width:30px;height:26px;padding:0 9px;border-radius:999px;display:inline-grid;place-items:center;font-size:12px;font-weight:700;color:#c9b2ff;background:var(--sb-chip);transition:background .25s ease,color .25s ease}.hs-sb-cats__list a:hover{color:var(--sb-heading);background:rgba(135,80,247,.08);border-color:var(--sb-border)}.hs-sb-cats__list a:hover .hs-sb-cats__count{background:#8750f7;color:#fff}.hs-sb-recent__list{list-style:none;margin:0;padding:0;display:grid;gap:6px}.hs-sb-post{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;padding:10px;margin:0-10px;border-radius:14px;text-decoration:none;transition:background .25s ease}.hs-sb-post__thumb{display:block;width:96px;height:64px;border-radius:10px;overflow:hidden;border:1px solid var(--sb-border);background:#1a1124}.hs-sb-post__thumb img{width:100%;height:100%;object-fit:cover;object-position:left top;transition:transform .5s ease}.hs-sb-post__body{display:flex;flex-direction:column;gap:5px;min-width:0}.hs-sb-post__cat{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#a982ff}.hs-sb-post__title{font-size:14.5px;font-weight:600;line-height:1.4;color:var(--sb-heading);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;transition:color .25s ease}.hs-sb-post__meta{font-size:12px;color:var(--sb-muted)}.hs-sb-post__meta i{color:#8750f7;margin-right:3px}.hs-sb-post:hover{background:rgba(135,80,247,.08)}.hs-sb-post:hover .hs-sb-post__thumb img{transform:scale(1.08)}.hs-sb-post:hover .hs-sb-post__title{color:#c9b2ff}.hs-blog-sidebar a:focus-visible,.hs-blog-sidebar button:focus-visible{outline:2px solid #c9b2ff;outline-offset:2px}@media (max-width:1199px){.hs-blog-sidebar{padding-left:0}.hs-blog-sidebar .sidebar_widget{padding:22px 18px}.hs-sb-post{grid-template-columns:80px 1fr}.hs-sb-post__thumb{width:80px;height:56px}}@media (max-width:991px){.hs-post-details__area .hs-blog-sidebar{display:grid;grid-template-columns:1fr 1fr;gap:20px;height:auto;margin-top:20px;padding-top:40px;border-top:1px solid var(--sb-border)!important}.hs-blog-sidebar .hs-sb-search,.hs-blog-sidebar .hs-sb-recent{grid-column:1/-1}.hs-sb-recent__list{grid-template-columns:1fr 1fr;column-gap:20px}}@media (max-width:767px){.hs-post-details__area .hs-blog-sidebar{grid-template-columns:1fr}.hs-sb-recent__list{grid-template-columns:1fr}}body[data-page=blog-single]{overflow-x:clip;overflow-y:visible}body[data-page=blog-single] .site-content{overflow:clip}.hs-single__post .hs-post__content h3{font-size:var(--hs-fz-h5)}@media only screen and (min-width:768px) and (max-width:991px){.hs-single__post .hs-post__content h3{font-size:20px}}@media only screen and (max-width:767px){.hs-single__post .hs-post__content h3{font-size:18px}}</style>
+
+
+
+
+
+
+
+
+
+	<style id="post-code">.hs-single__post pre{background:#1a1124;color:#e8e2f4;border:1px solid rgba(135,80,247,.35);border-radius:10px;padding:18px 20px;margin:0 0 22px;overflow-x:auto;font-size:14px;line-height:1.65}.hs-single__post pre code{color:inherit;background:none;padding:0;font-size:inherit;white-space:pre}</style>
+	<!-- BlogPosting Schema -->
+	<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://harmansharma.in/blog/wordpress-contact-form-not-sending-emails/#article",
+  "mainEntityOfPage": "https://harmansharma.in/blog/wordpress-contact-form-not-sending-emails/",
+  "headline": "WordPress Contact Form Says \"Sent\" but No Emails Arrive? Here's the Fix",
+  "description": "Your WordPress form says sent, but enquiries never arrive. Why form emails get lost, how I fix them for good, and what to send me.",
+  "image": "https://harmansharma.in/images/wordpress-contact-form-not-sending-emails.webp",
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15",
+  "author": {
+    "@type": "Person",
+    "@id": "https://harmansharma.in/#person",
+    "name": "Harman Sharma",
+    "url": "https://harmansharma.in/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "@id": "https://harmansharma.in/#person",
+    "name": "Harman Sharma",
+    "url": "https://harmansharma.in/"
+  },
+  "inLanguage": "en-IN",
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "WordPress"
+    },
+    {
+      "@type": "Thing",
+      "name": "Contact forms"
+    },
+    {
+      "@type": "Thing",
+      "name": "Email deliverability"
+    }
+  ],
+  "keywords": [
+    "WordPress contact form not sending emails",
+    "contact form emails going to spam",
+    "WordPress SMTP setup",
+    "SPF and DKIM records"
+  ],
+  "wordCount": 1408,
+  "articleSection": "Guide"
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "@id": "https://harmansharma.in/blog/wordpress-contact-form-not-sending-emails/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does my WordPress contact form say sent but no email arrives?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because \"sent\" only means your web server accepted the message. If WordPress sends it straight from the server instead of through an authenticated mail service, or your domain has no SPF and DKIM records, Gmail and other providers send it to spam or drop it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an SMTP plugin for WordPress?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For any site where form emails matter, yes. A free SMTP plugin connected to your email provider or a transactional email service is the most reliable way to send email from WordPress."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do my contact form emails go to spam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually because the domain has no SPF or DKIM records, the email is sent directly from the hosting server, or the From address is the visitor's email instead of one on your own domain."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get back enquiries that never arrived?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if they were saved somewhere. Check whether your form plugin stores entries in the dashboard, and check any webmail inbox on your hosting account. If neither kept a copy, they're gone, which is why I set up saved entries as part of the fix."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will fixing this also fix WooCommerce order emails?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually, yes. WooCommerce emails, password resets and form emails all go out through the same WordPress mail function, so once that sends through a proper service, all of them benefit."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://harmansharma.in/blog/wordpress-contact-form-not-sending-emails/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://harmansharma.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://harmansharma.in/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "WordPress Contact Form Says \"Sent\" but No Emails Arrive? Here's the Fix",
+          "item": "https://harmansharma.in/blog/wordpress-contact-form-not-sending-emails/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+
+<body class="dark-mode" data-page="blog-single">
+   <!-- Preloader Area Start -->
+   <div class="preloader">
+      <svg viewBox="0 0 1000 1000" preserveAspectRatio="none">
+         <path id="preloaderSvg" d="M0,1005S175,995,500,995s500,5,500,5V0H0Z"></path>
+      </svg>
+
+      <div class="preloader-heading">
+         <div class="load-text">
+            <span>L</span>
+            <span>o</span>
+            <span>a</span>
+            <span>d</span>
+            <span>i</span>
+            <span>n</span>
+            <span>g</span>
+         </div>
+      </div>
+   </div>
+   <!-- Preloader Area End -->
+
+   <!-- start: Back To Top -->
+   <div class="progress-wrap" id="scrollUp">
+      <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+         <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"></path>
+      </svg>
+   </div>
+   <!--header willbe added here -->
+
+<!-- HEADER:START (generated from includes/header.html) -->
+<div class="hs-scroll-progress" aria-hidden="true"><span id="hsScrollProgress"></span></div>
+<header class="hs-header-area header-absolute">
+  <div class="container">
+	 <div class="row">
+		<div class="col-12 d-flex flex-wrap align-items-center menu-header">
+		   <div class="logo-box">
+			  <a href="/">
+				 <img src="https://harmansharma.in/images/harman-logo.svg" width="160" height="45" style="height:auto" alt="Harman Sharma" class="home-logo" data-light-src="https://harmansharma.in/images/harman-dark-logo.svg" data-dark-src="https://harmansharma.in/images/harman-logo.svg">
+			  </a>
+		   </div>
+
+		   <div class="header-menu" id="headerMenu">
+			  <nav>
+				<ul id="mainMenu">
+					<li class="">
+						<a class="" href="/">Home</a>
+					</li>
+					<li class="">
+						<a class="" href="/about/">About</a>
+					</li>
+					<li class="">
+						<a class="" href="/services/">Services</a>
+					</li>
+					<li class="">
+						<a class="" href="/creations/">Creations</a>
+					</li>
+					<li class="">
+						<a class="" href="/apps/">Apps</a>
+					</li>
+					<li class="">
+						<a class="" href="/lab/">Lab</a>
+					</li>
+					<li class="current-menu-ancestor">
+						<a class="current-menu-item" href="/blog/" aria-current="page">Blog</a>
+					</li>
+					<li class="">
+						<a class="" href="/faq/">FAQ</a>
+					</li>
+					<li class="">
+						<a class="" href="/contact/">Contact</a>
+					</li>
+				</ul>
+			  </nav>
+		   </div>
+		   <div class="mode-btn ms-md-4 ms-3 cursor-pointer" role="button" tabindex="0" aria-label="Switch between dark and light mode">
+				<p class="ps-3 mb-0 pe-1"><i class="fa-solid theme-toggle fa-moon"></i></p>
+			</div>
+		   <div class="mobile-menu d-lg-none"></div>
+		   <div class="header-button">
+				<a href="/contact/" class="btn hs-btn-primary hire-btn">
+					Hire me!
+				</a>
+			</div>
+		   <div class="menu-bar d-lg-none">
+			  <button type="button" aria-label="Open menu">
+				 <span></span>
+				 <span></span>
+				 <span></span>
+				 <span></span>
+			  </button>
+		   </div>
+		</div>
+	 </div>
+  </div>
+</header>
+<header class="hs-header-area header-2 header-sticky sticky-out">
+  <div class="container">
+	 <div class="row">
+		<div class="col-12 d-flex flex-wrap align-items-center menu-header">
+		   <div class="logo-box">
+			  <a href="/">
+				  
+				  <img src="https://harmansharma.in/images/harman-logo.svg" width="160" height="45" style="height:auto" alt="Harman Sharma" class="home-logo" data-light-src="https://harmansharma.in/images/harman-dark-logo.svg" data-dark-src="https://harmansharma.in/images/harman-logo.svg">
+			  </a>
+		   </div>
+		   <div class="header-menu">
+			  <nav>
+				 <ul id="stickyMenu">	
+					<li class="">
+						<a class="" href="/">Home</a>
+					</li>
+					<li class="">
+						<a class="" href="/about/">About</a>
+					</li>
+					<li class="">
+						<a class="" href="/services/">Services</a>
+					</li>
+					<li class="">
+						<a class="" href="/creations/">Creations</a>
+					</li>
+					<li class="">
+						<a class="" href="/apps/">Apps</a>
+					</li>
+					<li class="">
+						<a class="" href="/lab/">Lab</a>
+					</li>
+					<li class="current-menu-ancestor">
+						<a class="current-menu-item" href="/blog/" aria-current="page">Blog</a>
+					</li>
+					<li class="">
+						<a class="" href="/faq/">FAQ</a>
+					</li>
+					<li class="">
+						<a class="" href="/contact/">Contact</a>
+					</li>
+				 </ul>
+			  </nav>
+		   </div>
+			<div class="mode-btn ms-md-4 ms-3 cursor-pointer" role="button" tabindex="0" aria-label="Switch between dark and light mode">
+				<p class="ps-3 mb-0 pe-1"><i class="fa-solid theme-toggle fa-moon"></i></p>
+			</div>
+		   <div class="mobile-menu d-lg-none"></div>
+		   <div class="header-button">
+				<a href="/contact/" class="btn hs-btn-primary hire-btn">
+					Hire me!
+				</a>
+			</div>
+		   <div class="menu-bar d-lg-none">
+			  <button type="button" aria-label="Open menu">
+				 <span></span>
+				 <span></span>
+				 <span></span>
+				 <span></span>
+			  </button>
+		   </div>
+		</div>
+	 </div>
+  </div>
+</header>
+<!-- HEADER:END -->
+
+   <main class="site-content" id="content">
+      <!-- START: Breadcrumb Area -->
+        <section class="breadcrumb_area" data-bg-color="#140C1C" style="background-color:#140C1C">
+            <div class="container">
+                <div class="row">
+                    <div class="col">
+                        <div class="breadcrumb_content d-flex flex-column align-items-center">
+                            <h1 class="title wow fadeInUp text-center" data-wow-delay=".3s">WordPress Contact Form Says &quot;Sent&quot; but No Emails Arrive? Here&#x27;s the Fix</h1>
+                            <div class="breadcrumb_navigation wow fadeInUp" data-wow-delay=".5s">
+                                <span><a href="/">Home</a></span>
+                                    <i class="far fa-long-arrow-right"></i>
+                                <span class="current-item"><a href="/blog/">Blog</a></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+      <!-- END: Breadcrumb Area -->
+
+      <!-- START: Blog Details Section -->
+      <section class="full-width hs-post-details__area">
+         <div class="container">
+            <div class="row justify-content-center">
+               <div class="col-lg-8">
+                  <div class="hs-post-details__container">
+                     <article class="hs-single__post">
+                        <div class="hs-post__meta entry-meta hs-post__meta--top"><a href="/blog/" class="hs-post__cat">Guide</a><span><i class="fa-light fa-user"></i> <a href="/about/">By Harman Sharma</a></span>
+                              <span><i class="fa-light fa-calendar-days"></i> <time datetime="2026-12-15">Dec 15, 2026</time></span>
+                              <span><i class="fa-light fa-clock"></i> 6 min read</span></div>
+                        <div class="hs-post__thumb"><img decoding="async" srcset="/images/wordpress-contact-form-not-sending-emails-480.webp 480w, /images/wordpress-contact-form-not-sending-emails-800.webp 800w, /images/wordpress-contact-form-not-sending-emails.webp 1672w" sizes="(min-width: 1400px) 856px, (min-width: 992px) 65vw, calc(100vw - 24px)" src="/images/wordpress-contact-form-not-sending-emails.webp" width="1672" height="941" style="height:auto" alt="Contact Form Not Sending Emails? by Harman Sharma, with a contact form that says the message was sent and an inbox showing no new enquiries"></div>
+
+                        <div class="hs-post__content">
+<p>A customer calls and asks why nobody answered the message they sent through your website last week. You check your inbox. Nothing. So you fill in the form yourself, it says "Thank you, your message has been sent", and still nothing turns up. Not in the inbox, not in spam.</p>
+<p>The form isn't broken, exactly. It's doing its job and handing the message over. The problem is what happens after that. It's one of the most common WordPress problems I see, and the worst part is that it's silent. Most owners find out weeks later, from a customer who gave up waiting.</p>
+
+<h2 id="why">Why "sent" doesn't mean delivered</h2>
+<p>When someone submits your form, WordPress passes the email to your web server to send. By default it uses the server's own mail function, with no login and no proof that the server is allowed to send email for your domain. The form shows "sent" the moment the server accepts the message. Whether Gmail, Outlook or Zoho ever accepts it is a separate question, and nobody tells the form.</p>
+<p>Email providers have got much stricter about mail that can't prove where it came from. Gmail and Yahoo both tightened their sender rules in 2024. Unauthenticated mail from a shared hosting server is exactly what those rules are built to catch, so it lands in spam or quietly disappears.</p>
+
+<h2 id="test">Test it properly first</h2>
+<ol>
+<li><strong>Send yourself a test.</strong> Fill in the form using a personal address that isn't on your business domain, like a Gmail account. That's what real customers use.</li>
+<li><strong>Check the receiving inbox and its spam folder.</strong> Give it a few minutes. If you use Google Workspace or Zoho, also check any webmail inbox your hosting company gave you.</li>
+<li><strong>Open the form's settings.</strong> Check the address it sends to. Typos and old staff email addresses are more common than you'd think.</li>
+<li><strong>Look at the From field.</strong> In Contact Form 7 it's on the Mail tab. If it says something like <code>[your-email]</code>, the form is pretending to send from the visitor's own address.</li>
+</ol>
+<p>The result points to the cause:</p>
+<div style="overflow-x:auto;margin:18px 0">
+<table style="width:100%;border-collapse:collapse;font-size:15px;min-width:560px">
+<thead>
+<tr><th style="text-align:left;padding:10px;border-bottom:2px solid var(--hs-theme-primary)">What you see</th><th style="text-align:left;padding:10px;border-bottom:2px solid var(--hs-theme-primary)">Likely cause</th></tr>
+</thead>
+<tbody>
+<tr><td style="padding:10px;border-bottom:1px solid var(--hs-border)"><strong>Nothing arrives, not even in spam</strong></td><td style="padding:10px;border-bottom:1px solid var(--hs-border)">The host blocks or limits server mail, or the receiving provider rejects it</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid var(--hs-border)"><strong>It arrives in spam</strong></td><td style="padding:10px;border-bottom:1px solid var(--hs-border)">No SPF or DKIM record for your domain, or mail sent straight from the server</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid var(--hs-border)"><strong>It's in the hosting webmail, not your real inbox</strong></td><td style="padding:10px;border-bottom:1px solid var(--hs-border)">The server thinks it handles your email and delivers it locally</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid var(--hs-border)"><strong>Only some enquiries arrive</strong></td><td style="padding:10px;border-bottom:1px solid var(--hs-border)">The From address is the visitor's, which fails checks at some providers</td></tr>
+<tr><td style="padding:10px;border-bottom:1px solid var(--hs-border)"><strong>It stopped after a change</strong></td><td style="padding:10px;border-bottom:1px solid var(--hs-border)">A new host, email provider or plugin update didn't carry a setting or DNS record over</td></tr>
+</tbody>
+</table>
+</div>
+<p>The local delivery one catches a lot of people. If your email moved to Google Workspace or Zoho but your cPanel still thinks it's in charge of mail for your domain, form emails go to a mailbox on the hosting server that nobody opens. In cPanel, that's the Email Routing setting. It should be set to remote when your email lives somewhere else.</p>
+
+<h2 id="fix">How I fix it for good</h2>
+<ol>
+<li><strong>Send through a real mail service.</strong> I install an SMTP plugin (WP Mail SMTP and FluentSMTP both have free versions) and connect it to a proper sender: your Google Workspace or Zoho account, or a transactional email service like Brevo or Amazon SES for sites that send a lot. The site then logs in to send mail, like any email app does.</li>
+<li><strong>Add the domain records.</strong> SPF and DKIM are DNS records that tell other providers which services may send email for your domain. I add the ones your mail service gives, plus a basic DMARC record. Your domain should have one SPF record that lists every service sending for it, not one per service.</li>
+<li><strong>Fix the From and Reply-To.</strong> The From address goes on your own domain, like enquiries@yourbusiness.in. The visitor's address goes in Reply-To, so you can still just hit reply.</li>
+<li><strong>Keep a copy of every enquiry.</strong> Even with good delivery, I want each entry saved in the WordPress dashboard too. Contact Form 7 doesn't keep copies on its own, and the free Flamingo plugin adds that. Many other form plugins save entries already.</li>
+<li><strong>Test to more than one inbox.</strong> Gmail, Outlook and your own address. I check the email's headers to confirm SPF and DKIM pass, not just that it arrived.</li>
+</ol>
+<p>For a domain using Google Workspace, the records look roughly like this. The exact values come from your email provider, and the DKIM record is generated in your Workspace admin:</p>
+<pre><code>yourbusiness.in         TXT  "v=spf1 include:_spf.google.com ~all"
+_dmarc.yourbusiness.in  TXT  "v=DMARC1; p=none; rua=mailto:dmarc@yourbusiness.in"</code></pre>
+<p>A nice side effect: WooCommerce order emails and password resets go out the same way as form emails, so they start arriving reliably too. If your store's order emails were missing as well, that was probably the same problem. My guide to <a href="/blog/woocommerce-checkout-failing/">WooCommerce checkout problems</a> covers the payment side.</p>
+
+<h2 id="do-it-yourself">Can you fix it yourself?</h2>
+<p>Often, yes. If your business email is on Google Workspace or Zoho and you can log in to wherever your domain's DNS is managed, install an SMTP plugin, follow its setup wizard, add the DNS records it asks for and send a test. DNS changes can take a little while to show up, so test again later if the first one fails.</p>
+<p>It's worth getting help when you don't know where your DNS is managed, when several services send email for your domain (a newsletter tool, invoicing software, the website) and the SPF record has to cover all of them, when it's a store and order emails are missing too, or when the form is custom code rather than a plugin. It's also one of the problems on my list of <a href="/blog/common-wordpress-problems-fixed/">WordPress problems I fix most often</a>.</p>
+<p>Whoever fixes it, test the form once a month, and every time you change host, email provider or form plugin. It takes two minutes. Testing every form is also on my <a href="/blog/pre-launch-website-checklist/">pre-launch checklist</a> for new sites.</p>
+
+<h2 id="cost">What it costs</h2>
+<p>I bill this at ₹800 an hour, with an estimate before I start. Once I can see the form settings, the hosting and the domain's DNS, I can tell you what's wrong and roughly how long it'll take. If you'd rather have someone keep an eye on the whole site after that, my <a href="/blog/website-maintenance-cost-india/">maintenance plans</a> start at ₹2,500 a month.</p>
+
+<h2 id="send-me">What to send me</h2>
+<ul>
+<li>Your website address.</li>
+<li>Which form plugin you use, if you know.</li>
+<li>Where your business email is hosted: Google Workspace, Zoho, your web host, or a plain Gmail address.</li>
+<li>Where your domain is registered and who manages its DNS.</li>
+<li>A WordPress admin login made just for me, and hosting access if you have it.</li>
+</ul>
+<p><a href="/contact/?plan=bug-fixes">Send me the details</a> and I'll tell you where your enquiries are going and what it'll take to fix. I usually reply within a few hours. If you suspect the form isn't the only reason enquiries are low, my post on <a href="/blog/website-traffic-but-no-enquiries/">traffic but no enquiries</a> covers the rest.</p>
+
+<h2 id="faq">Frequently asked questions</h2>
+<h3>Why does my WordPress contact form say sent but no email arrives?</h3>
+<p>Because "sent" only means your web server accepted the message. If WordPress sends it straight from the server instead of through an authenticated mail service, or your domain has no SPF and DKIM records, Gmail and other providers send it to spam or drop it.</p>
+<h3>Do I need an SMTP plugin for WordPress?</h3>
+<p>For any site where form emails matter, yes. A free SMTP plugin connected to your email provider or a transactional email service is the most reliable way to send email from WordPress.</p>
+<h3>Why do my contact form emails go to spam?</h3>
+<p>Usually because the domain has no SPF or DKIM records, the email is sent directly from the hosting server, or the From address is the visitor's email instead of one on your own domain.</p>
+<h3>Can I get back enquiries that never arrived?</h3>
+<p>Only if they were saved somewhere. Check whether your form plugin stores entries in the dashboard, and check any webmail inbox on your hosting account. If neither kept a copy, they're gone, which is why I set up saved entries as part of the fix.</p>
+<h3>Will fixing this also fix WooCommerce order emails?</h3>
+<p>Usually, yes. WooCommerce emails, password resets and form emails all go out through the same WordPress mail function, so once that sends through a proper service, all of them benefit.</p>
+                        </div>
+                     </article>
+
+                     <!-- post tags & social share -->
+                     <div class="single-post_tag_share">
+                        <div class="hs_tag">
+                           <h4 class="tag__title">Tags:</h4>
+                           <div class="tagcloud">
+                              <a href="/blog/?q=WordPress#blog-section" rel="tag">WordPress</a>
+                              <a href="/blog/?q=Contact+Form#blog-section" rel="tag">Contact Form</a>
+                              <a href="/blog/?q=Email#blog-section" rel="tag">Email</a>
+                           </div>
+                        </div>
+                        <div class="share_link">
+                           <a href="https://www.facebook.com/hrmn.shrmx" target="_blank" class="facebook" title="Share this on Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                           <a href="https://x.com/hrmnshrmx" class="twitter" title="Share this on Twitter" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+                           <a href="https://www.linkedin.com/in/harman-sharma-334304222" class="linkedin" title="Share this on Linkedin" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                     </div>
+
+
+                     <!-- START: Author Box (kept as-is per request) -->
+                     <div class="post-author">
+                        <img src="/images/harman-author192.webp" width="192" height="209" loading="lazy" decoding="async" alt="Harman Sharma">
+                        <div>
+                           <h5 class="post-author__name"><a href="/about/" rel="author" style="color:inherit">Harman Sharma</a></h5>
+                           <p class="post-author__bio">Web developer working across WordPress, WooCommerce, and Cloudflare's ecosystem. Writes about performance, hosting, and the practical side of freelance dev work.</p>
+                        </div>
+                     </div>
+                     <!-- END: Author Box -->
+
+                     <!-- post navigation -->
+                      <div class="single-post__navigation">
+                         <div class="hs-navigation_post previous">
+                            <div class="hs-navigation-post_inner prev_post"><div class="navigation-post_img"><a href="/blog/traffic-dropped-after-new-website/"><img loading="lazy" decoding="async" width="192" height="108" src="/images/traffic-dropped-after-new-website-thumb192.webp" alt="Traffic Dropped After Your New Website? by Harman Sharma, with a search traffic chart that falls at launch and recovers after redirects are added"></a></div><div class="hs-content"><div class="post_pagination_nav"><i class="fa-regular fa-angle-double-left" aria-hidden="true"></i> Previous</div><div class="post_pagination_title"><h5 class="title"><a href="/blog/traffic-dropped-after-new-website/">Traffic Dropped After Your New Website Launched? Here&#x27;s Why</a></h5></div></div></div>
+                         </div>
+                      </div>
+                   </div>
+                </div>
+
+<!-- SIDEBAR:START (generated by tools/build-blog-sidebar.py) -->
+<div class="col-lg-4">
+   <aside class="hs_main_sidebar hs-blog-sidebar" aria-label="Blog sidebar">
+      <div class="sidebar_widget hs-sb-search wow fadeInUp" data-wow-delay=".2s">
+         <form class="hs-sb-search__form" action="/blog/#blog-section" method="get" role="search">
+            <label class="sr-only" for="hs-sb-q">Search the blog</label>
+            <i class="fa-light fa-magnifying-glass hs-sb-search__icon" aria-hidden="true"></i>
+            <input type="search" id="hs-sb-q" name="q" placeholder="Search articles..." autocomplete="off">
+            <button type="submit" class="hs-sb-search__btn" aria-label="Search"><i class="fa-light fa-arrow-right"></i></button>
+         </form>
+      </div>
+      <div class="sidebar_widget hs-sb-cats wow fadeInUp" data-wow-delay=".2s">
+         <h3 class="hs-sb-title">Categories</h3>
+         <ul class="hs-sb-cats__list">
+            <li><a href="/blog/?category=guide#blog-section"><span class="hs-sb-cats__name"><i class="fa-light fa-lightbulb" aria-hidden="true"></i>Guide</span><span class="hs-sb-cats__count">37</span></a></li>
+            <li><a href="/blog/?category=case-study#blog-section"><span class="hs-sb-cats__name"><i class="fa-light fa-rocket" aria-hidden="true"></i>Case Study</span><span class="hs-sb-cats__count">8</span></a></li>
+         </ul>
+      </div>
+      <div class="sidebar_widget hs-sb-recent wow fadeInUp" data-wow-delay=".2s">
+         <h3 class="hs-sb-title">Latest articles</h3>
+         <ul class="hs-sb-recent__list">
+            <li>
+               <a class="hs-sb-post" href="/blog/traffic-dropped-after-new-website/">
+                  <span class="hs-sb-post__thumb"><img loading="lazy" src="/images/traffic-dropped-after-new-website-thumb192.webp" alt="" width="96" height="64"></span>
+                  <span class="hs-sb-post__body">
+                     <span class="hs-sb-post__cat">Guide</span>
+                     <span class="hs-sb-post__title">Traffic Dropped After Your New Website Launched? Here&#x27;s Why</span>
+                     <span class="hs-sb-post__meta"><i class="fa-light fa-calendar-days" aria-hidden="true"></i> Dec 14, 2026 &middot; 6 min read</span>
+                  </span>
+               </a>
+            </li>
+            <li>
+               <a class="hs-sb-post" href="/blog/wordpress-php-upgrade-broke-site/">
+                  <span class="hs-sb-post__thumb"><img loading="lazy" src="/images/wordpress-php-upgrade-broke-site-thumb192.webp" alt="" width="96" height="64"></span>
+                  <span class="hs-sb-post__body">
+                     <span class="hs-sb-post__cat">Guide</span>
+                     <span class="hs-sb-post__title">Host Upgraded PHP and Your WordPress Site Broke? Here&#x27;s What I Do</span>
+                     <span class="hs-sb-post__meta"><i class="fa-light fa-calendar-days" aria-hidden="true"></i> Dec 13, 2026 &middot; 6 min read</span>
+                  </span>
+               </a>
+            </li>
+            <li>
+               <a class="hs-sb-post" href="/blog/developer-disappeared-website-access/">
+                  <span class="hs-sb-post__thumb"><img loading="lazy" src="/images/developer-disappeared-website-access-thumb192.webp" alt="" width="96" height="64"></span>
+                  <span class="hs-sb-post__body">
+                     <span class="hs-sb-post__cat">Guide</span>
+                     <span class="hs-sb-post__title">Your Web Developer Disappeared. How Do You Get Your Website Back?</span>
+                     <span class="hs-sb-post__meta"><i class="fa-light fa-calendar-days" aria-hidden="true"></i> Dec 12, 2026 &middot; 6 min read</span>
+                  </span>
+               </a>
+            </li>
+            <li>
+               <a class="hs-sb-post" href="/blog/move-store-to-shopify/">
+                  <span class="hs-sb-post__thumb"><img loading="lazy" src="/images/move-store-to-shopify-thumb192.webp" alt="" width="96" height="64"></span>
+                  <span class="hs-sb-post__body">
+                     <span class="hs-sb-post__cat">Guide</span>
+                     <span class="hs-sb-post__title">Moving Your Store to Shopify? What Carries Over and What Breaks</span>
+                     <span class="hs-sb-post__meta"><i class="fa-light fa-calendar-days" aria-hidden="true"></i> Dec 11, 2026 &middot; 5 min read</span>
+                  </span>
+               </a>
+            </li>
+            <li>
+               <a class="hs-sb-post" href="/blog/wordpress-site-hacked-fix/">
+                  <span class="hs-sb-post__thumb"><img loading="lazy" src="/images/wordpress-site-hacked-fix-thumb192.webp" alt="" width="96" height="64"></span>
+                  <span class="hs-sb-post__body">
+                     <span class="hs-sb-post__cat">Guide</span>
+                     <span class="hs-sb-post__title">WordPress Site Hacked? What I Check in the First Hour</span>
+                     <span class="hs-sb-post__meta"><i class="fa-light fa-calendar-days" aria-hidden="true"></i> Dec 10, 2026 &middot; 5 min read</span>
+                  </span>
+               </a>
+            </li>
+         </ul>
+         <a class="hs-sb-all" href="/blog/">View all articles <i class="fa-light fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+      <div class="sidebar_widget hs-sb-topics wow fadeInUp" data-wow-delay=".2s">
+         <h3 class="hs-sb-title">Topics</h3>
+         <div class="hs-sb-topics__list">
+            <a href="/blog/?q=woocommerce#blog-section">#WooCommerce</a>
+            <a href="/blog/?q=wordpress#blog-section">#WordPress</a>
+            <a href="/blog/?q=shopify#blog-section">#Shopify</a>
+            <a href="/blog/?q=whatsapp#blog-section">#WhatsApp</a>
+            <a href="/blog/?q=shiprocket#blog-section">#Shiprocket</a>
+            <a href="/blog/?q=chatbot#blog-section">#Chatbot</a>
+            <a href="/blog/?q=portfolio#blog-section">#Portfolio</a>
+         </div>
+      </div>
+      <div class="sidebar_widget hs-sb-cta">
+         <span class="hs-sb-cta__eyebrow"><span class="hs-sb-cta__dot" aria-hidden="true"></span> Available for projects</span>
+         <h3 class="hs-sb-cta__title">Need a website or online store?</h3>
+         <p class="hs-sb-cta__text">I build fast WordPress, WooCommerce and custom sites for businesses in India. Tell me what you need.</p>
+         <a class="hs-sb-cta__btn" href="/contact/">Let's talk <i class="fa-light fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+   </aside>
+</div>
+<!-- SIDEBAR:END -->
+            </div>
+         </div>
+      </section>
+      <!-- END: Blog Details Section -->
+
+   </main>
+<!-- FOOTER:START (generated from includes/footer.html) -->
+<footer class="hs-footer-area">
+  <div class="container">
+	 <div class="row">
+		<div class="col-md-12 text-center">
+		   <div class="footer-logo-box">
+				<a href="/">
+				  <img src="https://harmansharma.in/images/harman-logo.svg" width="160" height="45" style="height:auto" alt="Harman Sharma" class="" data-light-src="https://harmansharma.in/images/harman-logo.svg" data-dark-src="https://harmansharma.in/images/harman-dark-logo.svg">
+				</a>
+		   </div>
+		   <div class="footer-menu">
+			  <nav>
+				 <ul>
+					<li><a href="/about/">About</a></li>
+					<li><a href="/services/">Services</a></li>
+					<li><a href="/creations/">Creations</a></li>
+					<li><a href="/apps/">Apps</a></li>
+					<li><a href="/lab/">Lab</a></li>
+					<li><a href="/blog/">Blog</a></li>
+					<li><a href="/contact/">Contact</a></li>
+					<li><a href="/faq/">FAQ</a></li>
+					<li><a href="/web-developer-mohali/">Web Developer in Mohali</a></li>
+					<li><a href="/web-developer-punjab/">Web Developer in Punjab</a></li>
+					<li><a href="/web-developer-india/">Web Developer in India</a></li>
+					<li><a href="/free-website-check/">Free Website Check</a></li>
+						<li><a href="/privacy-policy/">Privacy Policy</a></li>
+						<li><a href="/terms-conditions/">Terms &amp; Conditions</a></li>
+				 </ul>
+			  </nav>
+		   </div>
+		   <div class="copy-text">
+			  <p style="margin-bottom:8px">Worked with me? <a href="https://g.page/r/CVG3XomQytClEAI/review" target="_blank" rel="noopener">Leave a Google review ★</a></p>
+			  <p id="copyright-time">© 2024-<span id="curyear">2026</span> Harman Sharma, Web Developer in Mohali, Punjab, India. All rights reserved.</p>
+		   </div>
+		</div>
+	 </div>
+  </div>
+</footer>
+<!-- Chat assistant ("Harman's Assistant"): only this button loads with the page.
+     The chat window (css/chat-widget.css + js/chat-widget.js) loads on first use.
+     After editing either file, update its ?v= below and run tools/build-includes.py. -->
+<button type="button" class="hs-chat-fab" id="hs-chat-fab" aria-label="Chat with Harman's Assistant" aria-haspopup="dialog" aria-expanded="false" aria-controls="hs-chat">
+  <svg class="hs-chat-fab__open" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M6 4h12a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-6.5l-4.3 3.4A.75.75 0 0 1 6 18.8V16a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3z"/><circle cx="8.25" cy="10" r="1.35" fill="#7a45ec"/><circle cx="12" cy="10" r="1.35" fill="#7a45ec"/><circle cx="15.75" cy="10" r="1.35" fill="#7a45ec"/></svg>
+  <svg class="hs-chat-fab__close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+</button>
+<style>
+/* Footer copyright text: lighter purple for readable contrast on the dark footer (both themes). */
+.hs-footer-area .copy-text p,.hs-footer-area .copy-text p>a{color:#c9b2ff}
+.hs-footer-area .copy-text p>a:hover{color:#fff}
+/* Contact/Creations footer glow sits 100px past the right edge: clip it sideways only, so the page is never wider than the screen. */
+.hs-footer-area.style-2{overflow-x:clip}
+.hs-chat-fab{position:fixed;right:24px;bottom:24px;z-index:9990;width:58px;height:58px;border:0;border-radius:50%;display:grid;place-items:center;color:#fff;cursor:pointer;background:linear-gradient(135deg,#8750f7,#6334d6);box-shadow:0 6px 18px rgba(0,0,0,.35),0 2px 10px rgba(135,80,247,.4),0 0 0 1px rgba(255,255,255,.1) inset;transition:transform .2s ease,box-shadow .2s ease;-webkit-tap-highlight-color:transparent}
+.hs-chat-fab:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.4),0 4px 16px rgba(135,80,247,.5)}
+.hs-chat-fab:focus-visible{outline:3px solid #c7bfff;outline-offset:3px}
+.hs-chat-fab svg{width:28px;height:28px;grid-area:1/1;transition:opacity .18s,transform .18s}
+.hs-chat-fab__close{width:24px!important;height:24px!important;opacity:0;transform:rotate(-45deg) scale(.6)}
+.hs-chat-fab.is-open .hs-chat-fab__open{opacity:0;transform:rotate(45deg) scale(.6)}
+.hs-chat-fab.is-open .hs-chat-fab__close{opacity:1;transform:none}
+.hs-chat-fab.is-loading{cursor:progress}
+.hs-chat-fab.has-unread::before{content:attr(data-count);position:absolute;top:-3px;right:-3px;min-width:20px;height:20px;padding:0 5px;box-sizing:border-box;border-radius:10px;background:#ff4d6d;color:#fff;font:700 11px/20px system-ui,sans-serif;text-align:center;box-shadow:0 0 0 2px #0f0715}
+.hs-chat-fab.has-unread{animation:hs-fab-ring 2.4s ease-out 3}
+.hs-chat-fab.is-bump::before{animation:hs-fab-bump .4s cubic-bezier(.2,.9,.3,1.5)}
+@keyframes hs-fab-bump{from{transform:scale(.3)}}
+@keyframes hs-fab-ring{0%{box-shadow:0 6px 18px rgba(0,0,0,.35),0 0 0 0 rgba(135,80,247,.55)}70%,100%{box-shadow:0 6px 18px rgba(0,0,0,.35),0 0 0 16px rgba(135,80,247,0)}}
+.hs-chat-fab.is-loading::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid transparent;border-top-color:#c7bfff;animation:hs-fab-spin .8s linear infinite}
+@keyframes hs-fab-spin{to{transform:rotate(360deg)}}
+.progress-wrap{right:30px;bottom:96px}
+@media (max-width:767px){.hs-chat-fab{right:16px;bottom:16px;width:54px;height:54px}.progress-wrap{right:20px;bottom:82px}}
+@media (prefers-reduced-motion:reduce){.hs-chat-fab,.hs-chat-fab svg{transition:none}.hs-chat-fab.is-loading::after,.hs-chat-fab.has-unread,.hs-chat-fab.is-bump::before{animation:none}}
+</style>
+<script>
+/* Loads the chat window on first use (or just before, on hover/touch), and
+   reopens it on the next page if it was open when the visitor left. */
+(function () {
+	var fab = document.getElementById('hs-chat-fab');
+	if (!fab) return;
+	var started = false, wantOpen = false;
+	function load(open) {
+		wantOpen = wantOpen || open;
+		if (window.hsChat) { if (open) window.hsChat.toggle(); return; }
+		if (started) { if (open) fab.classList.add('is-loading'); return; }
+		started = true;
+		if (open) fab.classList.add('is-loading');
+		var css = document.createElement('link');
+		css.rel = 'stylesheet';
+		css.href = '/css/chat-widget.css?v=0f2b984c';
+		document.head.appendChild(css);
+		var js = document.createElement('script');
+		js.src = '/js/chat-widget.js?v=f1a2b3c7';
+		js.onload = function () {
+			fab.classList.remove('is-loading');
+			if (window.hsChat) window.hsChat.init({ open: wantOpen });
+		};
+		js.onerror = function () { started = false; fab.classList.remove('is-loading'); };
+		document.head.appendChild(js);
+	}
+	// A light tap on the phone when the chat opens or closes. Android: vibrate.
+	// iPhone (iOS 18+): Safari gives a system tap when a hidden switch is toggled.
+	// Only ever runs inside the visitor's own tap; desktops simply do nothing.
+	var tick;
+	window.hsHaptic = function () {
+		try {
+			if (!window.matchMedia('(pointer: coarse)').matches) return;
+			if (navigator.vibrate) { navigator.vibrate(12); return; }
+			if (!tick) {
+				tick = document.createElement('label');
+				tick.setAttribute('aria-hidden', 'true');
+				tick.style.cssText = 'position:fixed;left:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none';
+				tick.innerHTML = '<input type="checkbox" switch tabindex="-1">';
+				document.body.appendChild(tick);
+			}
+			tick.click();
+		} catch (e) { /* no haptics: fine */ }
+	};
+	fab.addEventListener('click', function () { window.hsHaptic(); load(true); });
+	['pointerenter', 'touchstart', 'focus'].forEach(function (e) {
+		fab.addEventListener(e, function () { load(false); }, { once: true, passive: true });
+	});
+	try {
+		var saved = JSON.parse(localStorage.getItem('hs-chat') || 'null');
+		var welcomeSeen = true;
+		try { welcomeSeen = localStorage.getItem('hs-chat-welcome-seen') === '1'; } catch (e) {}
+		// Unread replies from an earlier page: show the count on the button right away.
+		if (saved && saved.unread > 0) {
+			fab.classList.add('has-unread');
+			fab.setAttribute('data-count', saved.unread > 9 ? '9+' : String(saved.unread));
+		}
+		// Reopen the chat if it was open; otherwise, if there are unread replies,
+		// Harman is replying personally, or the visitor chatted in the last hour,
+		// load it quietly so new replies still show up (badge + preview).
+		// Also load quietly once on a first-ever visit to show the welcome preview.
+		var shouldLoad = saved && (saved.open || saved.unread > 0 || (saved.id && (saved.mode === 'human' || Date.now() - (saved.active || 0) < 3600000)));
+		if (shouldLoad || !welcomeSeen) {
+			// Reopening: right after load, but only on computers. On phones the chat fills
+			// the screen, so it never opens by itself on a new page or after a refresh: it
+			// loads quietly instead (unread badge + preview still work) and the page stays visible.
+			// Quiet background load: only once the page is idle (and a few seconds in),
+			// so it never competes with the page itself.
+			var reopen = shouldLoad && saved.open && !window.matchMedia('(max-width: 575px)').matches;
+			var go = reopen ? function () { load(true); } : function () {
+				setTimeout(function () {
+					(window.requestIdleCallback || function (f) { f(); })(function () { load(false); }, { timeout: 5000 });
+				}, 3000);
+			};
+			if (document.readyState === 'complete') go();
+			else window.addEventListener('load', go);
+		}
+	} catch (e) { /* ignore */ }
+})();
+</script>
+<script>
+/* Lifts the loading screen as soon as this page's fonts are in (at the latest once the
+   page has been read), instead of waiting for jQuery and main.js to download first.
+   Same steps and timings as before: text 0-100ms, curve 100-220ms, flatten 220-340ms,
+   slide up 340-500ms (power1.out). main.js calls window.hsIntro() too, as a backup. */
+(function () {
+	var d = document.documentElement, started = false;
+	function start() {
+		if (started) return;
+		started = true;
+		d.classList.add('hs-intro');
+		var svg = document.getElementById('preloaderSvg');
+		var svgText = document.querySelector('.hero-section .intro_text svg text');
+		var pre = document.querySelector('.preloader');
+		var ease = function (t) { return 1 - (1 - t) * (1 - t); };
+		var nums = function (s) { return s.match(/-?\d*\.?\d+/g).map(Number); };
+		var pathD = function (n) {
+			return 'M' + n[0] + ' ' + n[1] + 'S' + n[2] + ' ' + n[3] + ' ' + n[4] + ' ' + n[5] +
+				's' + n[6] + ' ' + n[7] + ' ' + n[8] + ' ' + n[9] + 'V' + n[10] + 'H' + n[11] + 'Z';
+		};
+		var curve = nums('M0 502S175 272 500 272s500 230 500 230V0H0Z');
+		var flat = nums('M0 2S175 1 500 1s500 1 500 1V0H0Z');
+		var startD = svg ? nums(svg.getAttribute('d')) : null;
+		var heading = Array.prototype.slice.call(document.querySelectorAll('.preloader-heading .load-text, .preloader-heading .cont'));
+		var headingOpacity = heading.map(function (el) { return parseFloat(getComputedStyle(el).opacity) || 1; });
+		var lerpD = function (from, to, e) { return pathD(from.map(function (v, i) { return v + (to[i] - v) * e; })); };
+		var seg = function (t, a, b) { return ease(Math.min(1, Math.max(0, (t - a) / (b - a)))); };
+		var t0 = null;
+		requestAnimationFrame(function frame(now) {
+			if (t0 === null) t0 = now;
+			var t = now - t0, e1 = seg(t, 0, 100);
+			heading.forEach(function (el, i) {
+				el.style.transform = 'translate(0px, ' + (-100 * e1) + 'px)';
+				el.style.opacity = headingOpacity[i] * (1 - e1);
+			});
+			if (svg && t >= 100) svg.setAttribute('d', t < 220 ? lerpD(startD, curve, seg(t, 100, 220)) : lerpD(curve, flat, seg(t, 220, 340)));
+			if (pre && t >= 340) pre.style.transform = 'translate(0px, ' + (-1500 * seg(t, 340, 500)) + 'px)';
+			if (t < 500) return requestAnimationFrame(frame);
+			if (pre) { pre.style.zIndex = -1; pre.style.display = 'none'; }
+			if (svgText) {
+				svgText.classList.add('animate-stroke');
+				if (svgText.ownerSVGElement) svgText.ownerSVGElement.classList.add('is-on');
+			}
+		});
+	}
+	window.hsIntro = start;
+	document.addEventListener('DOMContentLoaded', start); // never later than before
+	if (window.hsHeroReady) {
+		// Home page: its script in <head> adds .hs-intro once the hero's fonts and typing line are ready.
+		if (d.classList.contains('hs-intro')) start();
+		else new MutationObserver(function (m, o) {
+			if (d.classList.contains('hs-intro')) { o.disconnect(); start(); }
+		}).observe(d, { attributes: true, attributeFilter: ['class'] });
+	} else if (document.fonts && document.fonts.load) {
+		// Other pages: wait for the main text font (preloaded in <head>), so text doesn't swap fonts after.
+		document.fonts.load('400 1em Sora', 'Hi').then(start, start);
+	} else start();
+})();
+</script>
+<!-- FOOTER:END -->
+<!-- 🎵 Floating Music Player Widget -->
+<div id="music-widget" class="music-widget">
+  <button id="music-toggle" class="play-btn" aria-label="Play music">
+    <svg id="icon-play" class="icon-play" viewBox="0 0 24 24" width="22" height="22">
+      <path d="M8 5v14l11-7z" fill="currentColor"/>
+    </svg>
+    <svg id="icon-pause" class="icon-pause" viewBox="0 0 24 24" width="22" height="22" style="display:none;">
+      <rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor"/>
+      <rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor"/>
+    </svg>
+  </button>
+
+  <div class="track-info">
+    <span class="track-title">🎵 My Vibe</span>
+    <span class="track-artist">Akhar - Amrinder Gill</span>
+  </div>
+
+  <div id="eq-bars" class="eq-bars">
+    <span></span><span></span><span></span><span></span>
+  </div>
+</div>
+
+<audio id="bg-music" loop preload="none">
+  <source src="/assets/music/akhar-ag.mp3" type="audio/mpeg">
+</audio>
+   <!-- JSS here -->
+<!-- STYLESHEETS:START (generated by tools/critical-css.mjs) -->
+<link rel="preload" href="/css/font-awesome-pro.subset.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/css/font-awesome-pro.subset.min.css"></noscript>
+<link rel="stylesheet" href="/css/bundles/d367274e5e.css" data-sources="/css/animate.purged.min.css?v=8143173a /css/bootstrap.purged.min.css /css/hs-icons.css?v=edc1e9ad /css/nice-select.css /css/backToTop.css?v=f928d258 /css/owl.carousel.min.css /css/odometer-theme-default.css /css/magnific-popup.css /css/main.purged.min.css?v=cbabb33d /css/light-mode.css?v=6a6cd442 /css/enhancements.css?v=4d3ed6f4 /css/meanmenu.css /css/responsive.purged.min.css?v=274598f7 /css/spacing.css?ver=1.0.0 /css/blog-sidebar.css?v=ee3de42c">
+<style data-moved>
+	.post-author {
+		max-width: 100%;
+		margin: 30px 0 0;
+		background: var(--hs-theme-accent-2);
+		border-radius: 16px;
+		padding: 28px;
+		display: flex;
+		align-items: center;
+		gap: 22px;
+	}
+	.light-mode .post-author {
+		background: rgba(135,80,247,0.05);
+	}
+	.post-author img {
+		width:72px;
+		height:72px;
+		border-radius:50%;
+		object-fit:cover;
+		flex-shrink:0;
+	}
+	.post-author__name {
+		font-size:17px;
+		margin:0 0 6px;
+	}
+	.post-author__bio {
+		font-size:14px;
+		color:rgba(255,255,255,0.6);
+		margin:0;
+		line-height:1.6;
+	}
+	.light-mode .post-author__bio {
+		color:rgba(16,32,57,0.6);
+	}
+	</style>
+<!-- STYLESHEETS:END -->
+   <script src="/js/jquery.min.js" defer></script>
+   <script src="/js/backToTop.min.js?v=03b8b6b7" defer></script>
+   <script src="/js/wow.min.js" defer></script>
+   <script src="/js/lenis.min.js" defer></script>
+   <script src="/js/meanmenu.min.js?v=fcaffe7f" defer></script>
+   <script src="/js/main.min.js?v=e3b5252a" defer></script>
+   <script src="/js/app.min.js?v=61536c10" defer></script>
+
+<script>
+function scrollToContact() {
+	const contactSection = document.getElementById('contact-section');
+	if (contactSection) {
+		contactSection.scrollIntoView({ behavior: 'smooth' });
+	}
+}
+</script>
+
+
+</body></html>
