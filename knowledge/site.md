@@ -660,15 +660,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
+Guide Your Domain Expired and the Website Is Down. Can You Get It Back? Dec 16, 2026 · 6 min read
 Guide WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix Dec 15, 2026 · 6 min read
 Guide Traffic Dropped After Your New Website Launched? Here's Why Dec 14, 2026 · 6 min read
 Guide Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do Dec 13, 2026 · 6 min read
 Guide Your Web Developer Disappeared. How Do You Get Your Website Back? Dec 12, 2026 · 6 min read
-Guide Moving Your Store to Shopify? What Carries Over and What Breaks Dec 11, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -821,7 +821,7 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -901,7 +901,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -991,7 +991,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -1074,7 +1074,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -1125,7 +1125,7 @@ Next
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -1225,11 +1225,11 @@ Next
 ###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
-Guide WordPress Site Hacked? What I Check in the First Hour Dec 10, 2026 · 5 min read
+Guide Moving Your Store to Shopify? What Carries Over and What Breaks Dec 11, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -1298,7 +1298,115 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide37
+Guide38
+Case Study8
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Your Domain Expired and the Website Is Down. Can You Get It Back? (https://harmansharma.in/blog/domain-expired-website-down/)
+
+### Your Domain Expired and the Website Is Down. Can You Get It Back?
+Home Blog
+Guide By Harman Sharma Dec 16, 2026 6 min read
+A client came to me recently with his website down. It was on Hostinger, and the .com domain and the hosting had both expired at the same time. He was under a lot of pressure and really worried about it, the way anyone is when their business suddenly vanishes from the internet and they don't know if it's coming back.
+I took it one step at a time, and once he could see what had happened and what came next, he was reassured. That's the main thing I want you to know if you're in the same spot. An expired domain is usually fixable, as long as you move quickly. Here's how it works and what to do first.
+
+#### Is it the domain, the hosting, or both?
+They're two separate things, often renewed separately, and they break in different ways. The domain is your address. The hosting is where the website's files live. If either one lapses, the site goes down.
+Start with a WHOIS lookup. Search "whois yourbusiness.com" and open any lookup site. It shows your registrar, the company your domain is registered with, and the expiry date. Then log in to your hosting account and see whether it says expired or suspended.
+What you see
+Likely cause
+A parking page or a "renew this domain" notice
+The domain expired and the registrar has pointed it at their own page
+"This site can't be reached"
+Usually the domain expired, or its DNS was switched off
+Your host's "account suspended" page
+The hosting expired
+Emails to your business address bounce
+The domain expired, or your email was on the hosting that expired
+Both accounts show expired
+Both lapsed together, like my client's
+
+#### How long you've got with a .com
+A .com doesn't disappear the moment it expires. It goes through stages, and getting it back costs more at each one:
+Grace period. Right after expiry, the domain is still yours and you can renew it at the normal price, or close to it. The registrar decides how long this lasts, often somewhere up to about a month.
+Redemption period. Next come about 30 days where you can still get the domain back, but the registrar adds a restore fee on top of the renewal. That fee is often several times the normal yearly price.
+Gone. If nobody restores it, the domain is deleted a few days later and anyone can register it. Some registrars also auction expired domains during the grace period, so a domain can go to a new owner without ever being deleted.
+Your registrar's own terms decide the exact days and fees, so check their help pages or ask their support. Country domains like .in have their own rules too. The point is simple: the earlier you renew, the cheaper and easier it is.
+
+#### What to do in the first hour
+Find out who the registrar is. The WHOIS lookup tells you. Search your inbox for that company's name too. Renewal reminders and invoices will be there, often in a folder nobody checks.
+Renew the domain first. The domain is the part someone else could take. Hosting can be sorted straight after.
+Check why auto-renew didn't work. The usual reason is an expired card or a payment that didn't go through. Update the card before you renew, or the same thing happens next year.
+Then renew the hosting. If it expired too, renew it and ask the host whether your files and database are still there. Hosts usually suspend an account first and delete it later, but how long they keep it varies, so ask.
+Don't change anything else yet. No new hosting somewhere else, no changing nameservers, no new website. Changing settings in a panic is how a one-hour problem turns into a one-week one.
+If you can't log in because the domain sits in your old developer's name or account, that's a different problem. My guide to getting your website back when your developer disappears walks through it.
+
+#### After renewing, check everything came back
+Renewing isn't quite the end of it. When the domain and the hosting have both lapsed, as they had for my client, these are worth checking once they're renewed:
+The site loads for everyone. It can take a few hours for the domain to work again everywhere, because internet providers hold on to the old answer for a while. Check on your phone's mobile data, not just the office Wi-Fi.
+The padlock is back. If the SSL certificate lapsed while the site was down, it may need reissuing. Free certificates usually renew on their own once the site is back, but sometimes they need a nudge.
+Email works both ways. Send an email to your business address from a personal Gmail, then reply to it. Emails people sent you while the domain was down usually bounced back to them. They won't turn up later, so if you were expecting something important, ask the sender to try again.
+The contact form sends. Fill it in and check the enquiry arrives. If it says sent but nothing turns up, that's a separate problem, and my post on contact forms that don't send emails covers it.
+Nothing went missing. Open the main pages, the admin, and the checkout if it's a store. If the host had already deleted files, this is when you find out, and when a backup matters.
+
+#### Stop it happening again
+Turn on auto-renew for both the domain and the hosting, with a card that won't expire soon.
+Make sure renewal emails go to an address you actually read, not an old staff email or your developer's.
+Renew the domain for a few years at once. It's one less date to worry about.
+Keep the domain and hosting in your own name, on your own account.
+Put both expiry dates in your phone's calendar, with a reminder a month before.
+If you'd rather have someone keep an eye on the site for you, my maintenance plans start at ₹2,500 a month.
+
+#### Can you fix it yourself?
+Often, yes. If the domain is still in its grace period and you can log in to the registrar, renewing takes a few minutes. Same for the hosting. You don't need a developer to click Renew, and I'd rather tell you that than charge you for it.
+It's worth getting help when you can't log in or the account isn't in your name, when the domain has gone into redemption and you're not sure what you're paying for, when it's renewed but the site still won't load, when email or the padlock didn't come back, or when the host has already deleted your files.
+
+#### What it costs
+I bill this at ₹800 an hour, with an estimate before I start. The renewal fees you pay directly to your registrar and host, in your own name, so the domain stays yours. If your site is down, I treat it as urgent.
+
+#### What to send me
+Your website address.
+Where the domain is registered and where the site is hosted, if you know. If you don't, I'll look it up.
+Whether you can log in to those accounts, and whose name they're in.
+A screenshot of what the site shows right now.
+Whether your business email is down too.
+Send me the details and I'll tell you where things stand and what it'll take to get you back online. I usually reply within a few hours.
+
+#### Frequently asked questions
+
+##### What happens when a domain expires?
+Your website and any email on that domain stop working. The domain stays yours for a grace period, then a redemption period with a restore fee, and after that it's deleted and anyone can register it.
+
+##### How long do I have to renew an expired .com domain?
+Usually a grace period set by your registrar, often up to about a month, at roughly the normal price. After that, about 30 days of redemption with a restore fee on top. Check your registrar's terms for the exact days.
+
+##### Will I lose my website if my domain expires?
+Not because of the domain alone. Your files sit on the hosting, not the domain, so the site comes back once you renew. If the hosting expired too, the host may delete the files after a while, so renew both quickly and ask the host whether they still have them.
+
+##### Why is my site still down after I renewed the domain?
+It can take a few hours for the change to reach everyone. If it's still down after a day, check that the hosting hasn't expired too, that the domain still points to the right nameservers, and that the SSL certificate is valid.
+
+##### Can someone else buy my domain after it expires?
+Not while you can still renew it. But some registrars auction expired domains during the grace period, and if you don't renew in time, the winner gets it. Don't wait for the redemption stage to act.
+
+###### Tags:
+Domain Hosting Website Rescue
+
+###### Harman Sharma
+Previous
+
+###### WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix
+
+##### Categories
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -1396,7 +1504,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -1448,7 +1556,7 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -1535,7 +1643,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -1612,7 +1720,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -1732,7 +1840,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -1837,7 +1945,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -1977,7 +2085,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -1998,6 +2106,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 16, 2026
+6 min read
+
+##### Your Domain Expired and the Website Is Down. Can You Get It Back?
+Domain expired and your website and email went down? What the grace and redemption periods mean, how to renew fast, and when it's too late.
+Read More
 Guide
 Dec 15, 2026
 6 min read
@@ -2380,7 +2495,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -2428,7 +2543,7 @@ Next
 ###### Can a Web App Replace the Excel Sheet Your Business Runs On?
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -2492,7 +2607,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -2602,7 +2717,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -2699,7 +2814,7 @@ Next
 ###### Your Web Developer Disappeared. How Do You Get Your Website Back?
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -2789,7 +2904,7 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -2838,7 +2953,7 @@ Next
 ###### How I Built a Shopify Wishlist Without a Paid App
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -2898,7 +3013,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -2948,7 +3063,7 @@ Next
 ###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -2993,7 +3108,7 @@ Next
 ###### WordPress Site Hacked? What I Check in the First Hour
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -3068,7 +3183,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -3152,7 +3267,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -3252,7 +3367,7 @@ Next
 ###### WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -3321,7 +3436,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -3401,7 +3516,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -3476,7 +3591,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -3619,7 +3734,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -3759,7 +3874,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -3868,7 +3983,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -3922,7 +4037,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -3995,7 +4110,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -4044,7 +4159,7 @@ Next
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -4127,7 +4242,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -4191,7 +4306,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -4258,7 +4373,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -4352,9 +4467,12 @@ WordPress Contact Form Email
 Previous
 
 ###### Traffic Dropped After Your New Website Launched? Here's Why
+Next
+
+###### Your Domain Expired and the Website Is Down. Can You Get It Back?
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -4450,7 +4568,7 @@ Next
 ###### Traffic Dropped After Your New Website Launched? Here's Why
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -4547,7 +4665,7 @@ Next
 ###### Moving Your Store to Shopify? What Carries Over and What Breaks
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -4629,7 +4747,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
@@ -4708,7 +4826,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide37
+Guide38
 Case Study8
 
 ##### Latest articles
