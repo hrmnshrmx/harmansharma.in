@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>Business Emails Going to Spam? Here&#x27;s Why and How I Fix It</title>
+      <link>https://harmansharma.in/blog/business-email-going-to-spam/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/business-email-going-to-spam/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Quotes and invoices landing in clients&#x27; spam folders? How SPF, DKIM and DMARC work in plain English, and when you can set them yourself.</description>
+    </item>
     <item>
       <title>Your Domain Expired and the Website Is Down. Can You Get It Back?</title>
       <link>https://harmansharma.in/blog/domain-expired-website-down/</link>

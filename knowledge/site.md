@@ -913,6 +913,96 @@ Available for projects
 ##### Need a website or online store?
 Let's talk
 
+## Page: Business Emails Going to Spam? Here's Why and How I Fix It (https://harmansharma.in/blog/business-email-going-to-spam/)
+
+### Business Emails Going to Spam? Here's Why and How I Fix It
+Home Blog
+Guide By Harman Sharma Dec 17, 2026 5 min read
+A client of mine had bought Google Workspace for their business through a reseller. Proper email on their own domain, paid for every month. And their emails kept going to spam. Quotes, replies, follow-ups, all sitting in the junk folder on the other side, where nobody looks.
+The mailbox itself was fine. What was missing were a few small records in the domain's DNS settings, the ones that tell Gmail and Outlook "yes, this email really is from us". I added the records. That's the whole story, and it's the story for most businesses I see with this problem.
+If you're paying for business email and people keep saying "it went to my spam", here's what's usually going on.
+
+#### Why would my emails go to spam when I'm not spamming anyone?
+Because the receiving side can't tell you apart from someone faking your address. Anyone can put info@yourbusiness.in in the "From" line. So Gmail, Outlook and Yahoo check whether the domain has published proof that this server is allowed to send its email. No proof, and your email looks exactly like a fake one.
+Buying Google Workspace or Zoho Mail doesn't add that proof for you. The mailbox works the moment it's set up. The records that prove it's really you have to be added separately, in your domain's DNS. When a reseller or a busy IT person sets things up, this step often gets skipped, because nothing visibly breaks. Emails send. They just don't land where they should.
+Gmail and Yahoo have been strict about this since 2024. Every sender needs at least SPF or DKIM, and anyone sending in bulk needs all three records below.
+
+#### The three records, in plain English
+SPF is a list of servers allowed to send email for your domain. For Google Workspace it's one line in a TXT record.
+DKIM is a signature on every email you send. The receiving server checks it against a key in your DNS. If it matches, the email wasn't faked or changed on the way.
+DMARC tells receiving servers what to do when an email fails those checks, and can send you reports about who's sending as your domain.
+For a domain that only sends through Google Workspace, they look roughly like this. Your DKIM value comes from your own admin console, so don't copy one from the internet.
+Type Host Value TXT @ v=spf1 include:_spf.google.com ~all TXT google._domainkey v=DKIM1; k=rsa; p=(long key from your admin console) TXT _dmarc v=DMARC1; p=none; rua=mailto:you@yourbusiness.in
+Starting DMARC at p=none is deliberate. It watches without blocking anything, so you can see what's sending as you before you tighten it.
+
+#### How to check yours in two minutes
+Send an email from your business address to a personal Gmail. Open it, click the three dots, then "Show original". Near the top you'll see SPF, DKIM and DMARC, each with PASS or FAIL.
+Three PASSes and you're still landing in spam? Then it's probably the content, a new domain with no sending history, or a lot of emails sent at once. All FAILs or a missing line? That's the records, and that's the easy fix.
+
+#### If a reseller set up your email
+This is where people get stuck. You pay the reseller, but you may not have the admin login for Google Workspace, and someone else may control your domain's DNS. Both are needed to fix this, because DKIM is generated inside the Workspace admin console and all three records go into DNS.
+Ask the reseller for super admin access to your Workspace, or ask them to turn on DKIM and send you the record. And find out where your domain's DNS is managed, whether that's the registrar, your hosting or Cloudflare. It's your email and your domain. You should have the keys to both.
+
+#### The mistakes I see most
+Two SPF records. One from the old hosting, one added for Google. You're only allowed one, and with two, both fail. Merge them into a single line.
+DKIM generated but never switched on. In Google Workspace you add the record in DNS, then go back and click "Start authentication". People forget the second step.
+The website sends from a different server. Your contact form or WooCommerce order emails go out from the hosting, not Google, so they need to be in SPF too, or sent through proper SMTP. My post on contact forms not sending emails covers that side.
+Records added in the wrong place. If your domain uses Cloudflare or your host's nameservers, records added at the registrar do nothing.
+
+#### Can you fix it yourself?
+Yes, if you can log in to your Google Workspace admin and your DNS. Google's own setup pages walk you through SPF and DKIM, and DMARC is one more line. Changes usually show up within an hour or so, though DNS can take longer. If you're comfortable with that, do it, and don't pay anyone.
+It's worth getting help when you don't know where your DNS lives, when there's a mix of Google, hosting and a website all sending email, when the records look right but checks still fail, or when the reseller isn't answering. Sorting that out is usually quick for someone who does it often. If your domain itself has lapsed, that's a different problem, and my guide to an expired domain taking your site and email down is the place to start.
+
+#### What it costs
+I bill this at ₹800 an hour, with an estimate before I start. Your email subscription stays with Google or your reseller, in your name. I just set up the records and check every sender passes.
+
+#### What to send me
+Your domain and the email address that's landing in spam.
+Who you bought the email from: Google directly, a reseller, Zoho or your hosting.
+Where your domain is registered, if you know. If you don't, I'll look it up.
+A screenshot of "Show original" from a test email, if you can get one.
+Whether your website sends emails too, like contact forms or order emails.
+Send me the details and I'll tell you what's missing and what it'll take to fix. I usually reply within a few minutes.
+
+#### Frequently asked questions
+
+##### Why are my Google Workspace emails going to spam?
+Usually because SPF, DKIM or DMARC records are missing or wrong in your domain's DNS. Google Workspace doesn't add them for you, so receiving servers can't confirm the email really comes from your business.
+
+##### What are SPF, DKIM and DMARC?
+Three DNS records. SPF lists the servers allowed to send your email, DKIM adds a signature to each email, and DMARC tells receiving servers what to do when those checks fail.
+
+##### How do I check if my emails pass SPF and DKIM?
+Send an email from your business address to a Gmail account, open it, click the three dots and choose Show original. It shows PASS or FAIL for SPF, DKIM and DMARC.
+
+##### Can I have two SPF records?
+No. A domain should have only one SPF record. If you have two, both fail, so merge them into a single line that includes every service that sends your email.
+
+##### How long does it take for the fix to work?
+New DNS records usually work within an hour or so, though some can take longer to reach everyone. Send a fresh test email and check Show original again once they're live.
+
+###### Tags:
+Email Google Workspace Website Rescue
+
+###### Harman Sharma
+Previous
+
+###### Your Domain Expired and the Website Is Down. Can You Get It Back?
+
+##### Categories
+Guide38
+Case Study8
+
+##### Latest articles
+Guide Moving Your Store to Shopify? What Carries Over and What Breaks Dec 11, 2026 · 5 min read
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
 ## Page: Website Not Working Properly? Common WordPress Problems I Can Fix (https://harmansharma.in/blog/common-wordpress-problems-fixed/)
 
 ### Website Not Working Properly? Common WordPress Problems I Can Fix
@@ -1229,7 +1319,6 @@ Guide38
 Case Study8
 
 ##### Latest articles
-Guide Moving Your Store to Shopify? What Carries Over and What Breaks Dec 11, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -1404,6 +1493,9 @@ Domain Hosting Website Rescue
 Previous
 
 ###### WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix
+Next
+
+###### Business Emails Going to Spam? Here's Why and How I Fix It
 
 ##### Categories
 Guide38
@@ -2106,6 +2198,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 17, 2026
+5 min read
+
+##### Business Emails Going to Spam? Here's Why and How I Fix It
+Quotes and invoices landing in clients' spam folders? How SPF, DKIM and DMARC work in plain English, and when you can set them yourself.
+Read More
 Guide
 Dec 16, 2026
 6 min read
