@@ -86,7 +86,7 @@ def sidebar(cards, current):
         '         <ul class="hs-sb-cats__list">',
     ]
     for name, n in cats.items():
-        out.append(f'            <li><a href="/blog/?category={slugify(name)}#blog-section"><span class="hs-sb-cats__name"><i class="fa-light {CAT_ICONS.get(name, 'fa-code')}" aria-hidden="true"></i>{e(name)}</span><span class="hs-sb-cats__count">{n}</span></a></li>')
+        out.append(f'            <li><a href="/blog/?category={slugify(name)}#blog-section"><span class="hs-sb-cats__name"><i class="fa-light {CAT_ICONS.get(name, "fa-code")}" aria-hidden="true"></i>{e(name)}</span><span class="hs-sb-cats__count">{n}</span></a></li>')
     out += ['         </ul>', '      </div>']
     # recent posts
     out += [
