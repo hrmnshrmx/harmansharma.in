@@ -1830,7 +1830,7 @@ Let's talk
 Home Blog
 Guide By Harman Sharma Nov 27, 2026 8 min read
 If you compare two Google listings in the same city, one at 4.2 with nine reviews and another at 4.7 with 180, you already know which one gets the call. The second owner is not always better at the work. They are usually just better at asking. Getting Google reviews for a small business in India is less of a trick and more of a habit a busy owner can actually keep.
-I build websites and handle local SEO for small businesses in Mohali, and my own Google profile sits at 5.0 from 12 reviews. That is not a huge number, but every review is real and every reply is written by me. This is the exact system I tell clients to use. It starts with one rule: never buy a single review.
+I build websites and handle local SEO for small businesses in Mohali, and my own Google profile sits at 5.0 from 13 reviews. That is not a huge number, but every review is real and every reply is written by me. This is the exact system I tell clients to use. It starts with one rule: never buy a single review.
 If I had 60 seconds: Claim and verify your Google Business Profile, pick the right category, and get the short "Ask for reviews" link. Ask a happy customer on the same day the work is finished, in one short WhatsApp message. When the review lands, reply in two or three lines and move the conversation offline if there is a complaint. Do that every week. Reviews are a habit, not a campaign.
 
 #### Why reviews move both Google and customers
