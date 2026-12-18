@@ -5107,6 +5107,9 @@ Custom Shopify theme for a Staffy gift store and community
 ##### Bloomr
 WordPress community for health professionals and members
 
+##### Divs
+Shopify store for an Indian fermented drinks brand
+
 #### LovecraftBYSE
 live preview
 Category
@@ -5326,6 +5329,24 @@ Members can log more than 100 activities, habits, results and milestones across 
 ###### MAKING TRUST VISIBLE
 Professionals don't simply sign up. They apply, upload proof of identity and qualifications, and agree to a code of conduct, and the Bloomr team reviews them before the Bloomr Verified badge appears on their profile. The verification page explains each step, so members know what the badge means.
 Planning a membership or community site on WordPress? Tell me what your members need.
+
+#### Divs
+I built the Shopify store for Divs, a Chennai brand making low-sugar fermented drinks and foods: kombucha, milk and coconut water kefir, kimchi, non-alcoholic ginger beer, raw forest honey and starter cultures for home brewers. The store sells across India, and I built the whole thing on my own.
+Live preview
+Category
+Shopify store design and development
+Project Date
+2026
+Technology
+Shopify with custom theme sections
+
+#### Shopping by how you want to feel
+Most visitors arrive with a need, not a product name. So beyond the usual categories, the homepage has a "Shop Your Way" section with tabs for no added sugar, low sugar, high fibre, pregnancy friendly and how you want to feel. Each tab shows the matching drinks straight away, without leaving the page.
+Every product page keeps the important facts close: flavour choices as buttons, separate panels for benefits, storage and ingredients, and an add to cart bar that stays on screen while shoppers read.
+
+###### BUILDING TRUST IN A NEW KIND OF DRINK
+Kombucha and kefir are still new to many shoppers in India, so the store does a lot of explaining. Illustrated cards cover what the drinks do and leave out, customer reviews and press mentions sit on the homepage, and a "Not a Kombucha Person?" section points people to honey, ginger beer and coconut water instead.
+Selling food or drinks online in India? Tell me about your store.
 
 #### My Apps
 Explore the mobile and web apps I’ve developed to enhance user experience and functionality.

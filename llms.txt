@@ -91,6 +91,7 @@ Working terms: 30% advance to start; the remaining 70% at completion or split in
   - Viscata (October 2025): Harman designed and built the Shopify Plus storefront for handmade Spanish espadrilles and developed a custom wishlist to avoid recurring app fees. It was his first Shopify Plus storefront project.
   - Staffy Lover (April 2026): Harman designed and built the custom Shopify theme for Staffy Lover, a store of Staffy-themed t-shirts, mugs, phone cases, cards and canvas prints for a community of over 700,000 Staffordshire Bull Terrier owners, including its Patreon, poems and USA and UK dog food pages.
   - Bloomr (September 2026): Harman built Bloomr, a UK health, wellness and fitness community on WordPress with BuddyBoss, Elementor and GamiPress. Members find Bloomr Verified professionals, connect with communities and track over 100 activities, habits and milestones across seven areas of health; professionals apply and are verified (identity, qualifications, code of conduct); organisations can become partners.
+  - Divs (2026): Harman built the Shopify store for Divs, a Chennai brand of low-sugar fermented drinks and foods (kombucha, milk and coconut water kefir, kimchi, non-alcoholic ginger beer, raw forest honey and starter cultures) that sells across India. Shoppers can browse by preference (no added sugar, low sugar, high fibre, pregnancy friendly, feelings) as well as by category.
 
 ## Apps
 
