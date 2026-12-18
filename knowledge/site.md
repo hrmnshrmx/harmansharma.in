@@ -5,7 +5,7 @@
 
 ### I am Harman Sharma Web Developer + Full Stack Web Developer
 I’m Harman Sharma, a Full Stack Web Developer and website designer based in Mohali, Punjab, India, specializing in PHP, WordPress, Laravel, Shopify, React and AI. I build fast, user-friendly websites, e-commerce platforms, web applications and custom digital solutions for real business needs.
-★★★★★5.0 on Google (12 reviews)
+★★★★★5.0 on Google (13 reviews)
 Download CV
 4.7+
 Years of Experience
@@ -303,7 +303,7 @@ Google reviews
 
 #### Google 5-star reviews
 Real feedback from clients I've built for - find me on Google.
-5.0 ★★★★★Based on 12 Google reviews
+5.0 ★★★★★Based on 13 Google reviews
 ★★★★★20 Nov 2026
 Great experience working with Harman! He did an amazing job on my website. Professional, helpful, and easy to work with. Highly recommended!
 Nitin Singh Verified Google review
@@ -379,7 +379,7 @@ Leave a review on Google
 ## Page: About Harman Sharma | Full Stack Web Developer, India (https://harmansharma.in/about/)
 
 ### About Harman Sharma
-★★★★★5.0 on Google (12 reviews)
+★★★★★5.0 on Google (13 reviews)
 Home About
 
 #### Who is Harman Sharma?
@@ -453,7 +453,7 @@ Technologies Explored
 Google reviews
 
 #### Google 5-star reviews
-5.0 ★★★★★Based on 12 Google reviews
+5.0 ★★★★★Based on 13 Google reviews
 ★★★★★20 Nov 2026
 Nitin Singh Verified Google review
 ★★★★★19 Nov 2026
@@ -478,7 +478,7 @@ contact@harmansharma.in
 ## Page: Apps | Harman Sharma - Android & Mobile Apps (https://harmansharma.in/apps/)
 
 ### Android Apps
-★★★★★5.0 on Google (12 reviews)
+★★★★★5.0 on Google (13 reviews)
 Home Apps
 
 #### My Apps
@@ -660,15 +660,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
+Guide Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything Dec 18, 2026 · 4 min read
+Guide Business Emails Going to Spam? Here's Why and How I Fix It Dec 17, 2026 · 5 min read
 Guide Your Domain Expired and the Website Is Down. Can You Get It Back? Dec 16, 2026 · 6 min read
 Guide WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix Dec 15, 2026 · 6 min read
 Guide Traffic Dropped After Your New Website Launched? Here's Why Dec 14, 2026 · 6 min read
-Guide Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do Dec 13, 2026 · 6 min read
-Guide Your Web Developer Disappeared. How Do You Get Your Website Back? Dec 12, 2026 · 6 min read
 View all articles
 
 ##### Topics
@@ -821,7 +821,7 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -901,7 +901,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -988,13 +988,16 @@ Email Google Workspace Website Rescue
 Previous
 
 ###### Your Domain Expired and the Website Is Down. Can You Get It Back?
+Next
+
+###### Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
-Guide Moving Your Store to Shopify? What Carries Over and What Breaks Dec 11, 2026 · 5 min read
+Guide Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do Dec 13, 2026 · 6 min read
 View all articles
 
 ##### Topics
@@ -1081,7 +1084,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -1164,7 +1167,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -1215,7 +1218,7 @@ Next
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -1315,7 +1318,7 @@ Next
 ###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -1387,7 +1390,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -1498,7 +1501,7 @@ Next
 ###### Business Emails Going to Spam? Here's Why and How I Fix It
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -1596,7 +1599,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -1648,7 +1651,7 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -1735,7 +1738,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -1812,7 +1815,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -1932,7 +1935,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -2037,7 +2040,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -2177,7 +2180,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -2192,12 +2195,19 @@ Let's talk
 ## Page: Blog | Web Development Articles by Harman Sharma (https://harmansharma.in/blog/)
 
 ### Blog
-★★★★★5.0 on Google (12 reviews)
+★★★★★5.0 on Google (13 reviews)
 Home Blog
 
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 18, 2026
+4 min read
+
+##### Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything
+Moving WordPress to a new host? What carries over, what breaks (email, SSL, forms), and how I move sites without downtime or lost data.
+Read More
 Guide
 Dec 17, 2026
 5 min read
@@ -2594,7 +2604,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -2642,7 +2652,7 @@ Next
 ###### Can a Web App Replace the Excel Sheet Your Business Runs On?
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -2706,7 +2716,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -2816,7 +2826,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -2913,7 +2923,90 @@ Next
 ###### Your Web Developer Disappeared. How Do You Get Your Website Back?
 
 ##### Categories
-Guide38
+Guide40
+Case Study8
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything (https://harmansharma.in/blog/move-wordpress-site-new-host/)
+
+### Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything
+Home Blog
+Guide By Harman Sharma Dec 18, 2026 4 min read
+Your hosting renewal email arrives and the price has doubled. Or the site's been slow for months and support keeps telling you to "upgrade your plan". You've found a better host. The only thing stopping you is the fear of breaking the website, or worse, your email.
+That fear is fair. Moving WordPress isn't hard, but there are a few steps where things quietly go wrong. Here's what actually moves, what usually breaks, and the order I do it in so the site doesn't go down.
+
+#### Should you even move?
+Not always. If the site is slow because of a heavy theme or twenty plugins, a new host won't fix much. My post on why WordPress sites get slow covers that. Move when the host itself is the problem: renewal prices that keep jumping, support that doesn't answer, an old PHP version they won't update, or a server that goes down more than it should.
+
+#### What actually has to move
+Files. Themes, plugins and the uploads folder, which is usually the biggest part.
+The database. Every page, post, order, user and setting lives here. The files without it are an empty shell.
+DNS. Your domain gets pointed at the new server. This is the moment the move actually happens for visitors.
+Email, if it's on the hosting. The one people forget. If your info@ mailbox lives on the old host, it doesn't come along with WordPress.
+
+#### What breaks most often
+Email stops. DNS gets switched and the MX records don't come with it. If your email is with Google Workspace or Zoho, those records have to be copied across exactly. If it's on the old hosting, the mailboxes need a new home first.
+No SSL on the new host. The site shows a "Not secure" warning, or doesn't load at all. The certificate has to be issued on the new server, usually right after DNS points there.
+Contact forms go quiet. The new server sends mail differently, so test the form after every move. Here's why a form can say "sent" when nothing arrives.
+A newer PHP version. The new host runs newer PHP and an old plugin falls over. I've written about fixing a site after a PHP upgrade separately.
+Half-finished moves. Someone copied the files but an old database, so the last week's orders or enquiries are missing.
+
+#### The order I do it in
+Take a full backup of files and database, and keep it somewhere that isn't either host.
+Write down every DNS record as it is now, especially MX and the TXT records for email.
+Copy the site to the new host and test it there before anyone sees it, using a temporary address.
+Check the forms, logins and checkout, if it's a store, on the new server's PHP version.
+Switch DNS, copy the email records exactly, and issue SSL.
+Keep the old hosting running for a week or two. If anything was missed, it's still there.
+For a store taking orders, I pick a quiet time and do a final database copy just before the switch, so nothing placed during the move gets lost.
+
+#### Can you do it yourself?
+Often, yes. A lot of hosts offer free migration, and a migration plugin handles a small site well. If it's a simple brochure site and your email is with Google or Zoho, try your new host's free migration first, then go through the list above yourself. No need to pay anyone for that.
+Get help when it's a WooCommerce store taking orders, when your email lives on the old hosting, when the site is too big for a free plugin, or when you don't have the logins for your hosting or domain. If an old developer has those, start with this guide.
+
+#### What it costs
+I bill moves at ₹800 an hour, with an estimate before I start. The new hosting goes in your name, on your card, so you own it from day one.
+
+#### What to send me
+Your website address.
+Where it's hosted now, and where you want to move, if you've picked.
+Where your email is: Google Workspace, Zoho or the hosting.
+Whether it's a store taking orders.
+Whether you have the logins for your hosting and domain.
+Send me the details and I'll tell you what the move involves and roughly how long it'll take. I usually reply within a few minutes.
+
+#### Frequently asked questions
+
+##### Will my website go down when I change hosting?
+Not if it's done in the right order. The site is copied and tested on the new host first, and the old one stays live until DNS switches over, so visitors see one or the other.
+
+##### Will I lose my emails if I move my website?
+Only if your email is on the old hosting or the MX records aren't copied. If your email is with Google Workspace or Zoho, copying the DNS records exactly keeps it working.
+
+##### How long does a WordPress migration take?
+A small site can usually be moved and tested in a few hours. DNS changes can take a few more hours to reach everyone. Bigger stores take longer because of the final database copy.
+
+##### Does changing hosts affect SEO?
+Not if the URLs stay the same and the site doesn't go down for long. Google sees the same pages at the same addresses, just served from a different server.
+
+###### Tags:
+WordPress Hosting Website Rescue
+
+###### Harman Sharma
+Previous
+
+###### Business Emails Going to Spam? Here's Why and How I Fix It
+
+##### Categories
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -3003,7 +3096,7 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -3052,7 +3145,7 @@ Next
 ###### How I Built a Shopify Wishlist Without a Paid App
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -3112,7 +3205,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -3162,7 +3255,7 @@ Next
 ###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -3207,7 +3300,7 @@ Next
 ###### WordPress Site Hacked? What I Check in the First Hour
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -3282,7 +3375,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -3366,7 +3459,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -3466,7 +3559,7 @@ Next
 ###### WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -3535,7 +3628,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -3615,7 +3708,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -3690,7 +3783,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -3833,7 +3926,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -3973,7 +4066,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -4082,7 +4175,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -4136,7 +4229,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -4209,7 +4302,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -4258,7 +4351,7 @@ Next
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -4341,7 +4434,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -4405,7 +4498,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -4472,7 +4565,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -4571,7 +4664,7 @@ Next
 ###### Your Domain Expired and the Website Is Down. Can You Get It Back?
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -4667,7 +4760,7 @@ Next
 ###### Traffic Dropped After Your New Website Launched? Here's Why
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -4764,7 +4857,7 @@ Next
 ###### Moving Your Store to Shopify? What Carries Over and What Breaks
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -4846,7 +4939,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -4925,7 +5018,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide38
+Guide40
 Case Study8
 
 ##### Latest articles
@@ -4940,7 +5033,7 @@ Let's talk
 ## Page: Contact Harman Sharma | Hire a Web Developer in India (https://harmansharma.in/contact/)
 
 ### Contact
-★★★★★5.0 on Google (12 reviews)
+★★★★★5.0 on Google (13 reviews)
 Home Contact
 Phone
 +91 86*** ***73
@@ -4955,7 +5048,7 @@ Tell me about your website, store or web app and I’ll reply with honest advice
 Google reviews
 
 #### Google 5-star reviews
-5.0 ★★★★★Based on 12 Google reviews
+5.0 ★★★★★Based on 13 Google reviews
 ★★★★★20 Nov 2026
 Nitin Singh Verified Google review
 ★★★★★19 Nov 2026
@@ -4973,7 +5066,7 @@ See all reviews on Google
 ## Page: Portfolio | Harman Sharma - Web Development Projects (https://harmansharma.in/creations/)
 
 ### Creations
-★★★★★5.0 on Google (12 reviews)
+★★★★★5.0 on Google (13 reviews)
 Home Creations
 
 #### My Recent Works
@@ -5280,7 +5373,7 @@ Download App
 ## Page: FAQ | Harman Sharma - Pricing, Process & Support (https://harmansharma.in/faq/)
 
 ### FAQ
-★★★★★5.0 on Google (12 reviews)
+★★★★★5.0 on Google (13 reviews)
 Home FAQ
 18 answers · updated November 2026
 
@@ -5348,7 +5441,7 @@ Start a project contact@harmansharma.in
 Google reviews
 
 #### Google 5-star reviews
-5.0 ★★★★★Based on 12 Google reviews
+5.0 ★★★★★Based on 13 Google reviews
 ★★★★★20 Nov 2026
 Nitin Singh Verified Google review
 ★★★★★19 Nov 2026
@@ -5366,7 +5459,7 @@ See all reviews on Google
 ## Page: Free Website Speed Check (Mobile & Desktop) | Harman Sharma (https://harmansharma.in/free-website-check/)
 
 ### Free Website Check
-★★★★★5.0 on Google (12 reviews)
+★★★★★5.0 on Google (13 reviews)
 Home Free Website Check
 
 #### How does your website do on a phone?
@@ -5407,7 +5500,7 @@ Not when you only run the check. If you ask for suggestions, I save your name, c
 ## Page: Lab Page 2: Web Experiments & Side Projects | Harman Sharma (https://harmansharma.in/lab/2/)
 
 ### Lab
-★★★★★5.0 on Google (12 reviews)
+★★★★★5.0 on Google (13 reviews)
 Home Lab Page 2
 
 #### Lab
@@ -5465,7 +5558,7 @@ Visit Live
 ## Page: Lab Page 3: Web Experiments & Side Projects | Harman Sharma (https://harmansharma.in/lab/3/)
 
 ### Lab
-★★★★★5.0 on Google (12 reviews)
+★★★★★5.0 on Google (13 reviews)
 Home Lab Page 3
 
 #### Lab
@@ -5506,7 +5599,7 @@ Visit Live
 ## Page: Lab | Harman Sharma - Web Experiments & Side Projects (https://harmansharma.in/lab/)
 
 ### Lab
-★★★★★5.0 on Google (12 reviews)
+★★★★★5.0 on Google (13 reviews)
 Home Lab
 
 #### Lab
@@ -5563,7 +5656,7 @@ Visit Live
 ## Page: Privacy Policy | Harman Sharma (https://harmansharma.in/privacy-policy/)
 
 ### Privacy Policy
-★★★★★5.0 on Google (12 reviews)
+★★★★★5.0 on Google (13 reviews)
 Home Privacy Policy
 Last updated: 17 November 2026
 This Privacy Policy explains how Harman Sharma ("I", "me" or "my") collects, uses and protects your information when you visit harmansharma.in (the "Website"). By using the Website, you agree to the practices described below.
@@ -5627,7 +5720,7 @@ If you have any questions about this Privacy Policy, please contact me at contac
 ## Page: Website Design & Development Prices in India | Harman Sharma (https://harmansharma.in/services/)
 
 ### Services & Pricing
-★★★★★5.0 on Google (12 reviews)
+★★★★★5.0 on Google (13 reviews)
 Home Services & Pricing
 Available for new projects
 
@@ -5800,7 +5893,7 @@ Get a free quote See my work
 Google reviews
 
 #### Google 5-star reviews
-5.0 ★★★★★Based on 12 Google reviews
+5.0 ★★★★★Based on 13 Google reviews
 ★★★★★20 Nov 2026
 Nitin Singh Verified Google review
 ★★★★★19 Nov 2026
@@ -5818,7 +5911,7 @@ See all reviews on Google
 ## Page: Terms & Conditions | Harman Sharma (https://harmansharma.in/terms-conditions/)
 
 ### Terms & Conditions
-★★★★★5.0 on Google (12 reviews)
+★★★★★5.0 on Google (13 reviews)
 Home Terms & Conditions
 Last updated: 1 August 2026
 Welcome to harmansharma.in (the "Website"), operated by Harman Sharma ("I", "me" or "my"). By accessing or using this Website, you agree to be bound by these Terms & Conditions. If you do not agree, please do not use the Website.
@@ -5859,7 +5952,7 @@ For any questions about these Terms & Conditions, contact me at contact@harmansh
 ## Page: Web Developer & Website Designer in India | Harman Sharma (https://harmansharma.in/web-developer-india/)
 
 ### Web Developer & Website Designer in India
-★★★★★5.0 on Google (12 reviews)
+★★★★★5.0 on Google (13 reviews)
 Home Web Developer in India
 Based in Mohali, Punjab · Working with businesses across India
 I’m Harman Sharma, a freelance full stack web developer and website designer from Mohali, Punjab, India. I design and build websites, online stores and web applications for businesses across India, from local shops and clinics to growing e-commerce brands and startups. I’ve been building websites professionally since 2022, mainly with PHP, WordPress, WooCommerce, Laravel, Shopify and React. You work with me directly: the person who quotes your project is the person who designs and codes it.
@@ -5930,7 +6023,7 @@ Get a free quote
 Google reviews
 
 #### Google 5-star reviews
-5.0 ★★★★★Based on 12 Google reviews
+5.0 ★★★★★Based on 13 Google reviews
 ★★★★★20 Nov 2026
 Nitin Singh Verified Google review
 ★★★★★19 Nov 2026
@@ -5948,7 +6041,7 @@ See all reviews on Google
 ## Page: Web Developer Mohali, Chandigarh & Tricity | Harman Sharma (https://harmansharma.in/web-developer-mohali/)
 
 ### Web Developer in Mohali & the Tricity
-★★★★★5.0 on Google (12 reviews)
+★★★★★5.0 on Google (13 reviews)
 Home Web Developer in Mohali
 Based in Mohali, Punjab · Working with the Tricity and clients across India
 I’m Harman Sharma, a full stack web developer based in Mohali, Punjab. I build and fix websites, online stores and web applications for businesses in Mohali, Chandigarh, Panchkula, Zirakpur, Kharar and the rest of the Tricity, and for clients across India and abroad. I’ve been building websites professionally since 2022, mainly with PHP, WordPress, WooCommerce, Laravel and Shopify. You deal with me directly, from the first call to the launch.
@@ -6005,7 +6098,7 @@ Get a free quote
 Google reviews
 
 #### Google 5-star reviews
-5.0 ★★★★★Based on 12 Google reviews
+5.0 ★★★★★Based on 13 Google reviews
 ★★★★★20 Nov 2026
 Nitin Singh Verified Google review
 ★★★★★19 Nov 2026
@@ -6023,7 +6116,7 @@ See all reviews on Google
 ## Page: Web Developer & Website Designer in Punjab | Harman Sharma (https://harmansharma.in/web-developer-punjab/)
 
 ### Web Developer & Website Designer in Punjab
-★★★★★5.0 on Google (12 reviews)
+★★★★★5.0 on Google (13 reviews)
 Home Web Developer in Punjab
 Based in Mohali, Punjab · Working with businesses across Punjab and India
 I’m Harman Sharma, a full stack web developer and website designer from Mohali, Punjab. I design and build websites, online stores and web applications for businesses across Punjab, in Ludhiana, Amritsar, Jalandhar, Patiala, Bathinda, Mohali and beyond. I’ve been building websites professionally since 2022, mainly with PHP, WordPress, WooCommerce, Laravel and Shopify, and you deal with me directly from the first call to the launch.
@@ -6070,7 +6163,7 @@ Get a free quote
 Google reviews
 
 #### Google 5-star reviews
-5.0 ★★★★★Based on 12 Google reviews
+5.0 ★★★★★Based on 13 Google reviews
 ★★★★★20 Nov 2026
 Nitin Singh Verified Google review
 ★★★★★19 Nov 2026

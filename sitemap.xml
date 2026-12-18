@@ -49,6 +49,10 @@
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://harmansharma.in/blog/move-wordpress-site-new-host/</loc>
+        <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
         <loc>https://harmansharma.in/blog/business-email-going-to-spam/</loc>
         <lastmod>2026-12-17</lastmod>
     </url>
@@ -302,7 +306,7 @@
     </url>
     <url>
         <loc>https://harmansharma.in/blog/</loc>
-        <lastmod>2026-12-17</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
