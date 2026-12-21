@@ -6,7 +6,31 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>Website Showing a Cloudflare Error 521, 522 or 525? Here&#x27;s What It Means</title>
+      <link>https://harmansharma.in/blog/cloudflare-error-521-522-fix/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/cloudflare-error-521-522-fix/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Your site shows a Cloudflare error page and customers can&#x27;t get in. What 521, 522 and 525 mean, what to check first, and how I fix it.</description>
+    </item>
+    <item>
+      <title>Why Your Shopify Store Is Slow (and What Actually Fixes It)</title>
+      <link>https://harmansharma.in/blog/shopify-store-slow-fix/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/shopify-store-slow-fix/</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>A slow Shopify store usually comes down to apps, images and theme code. Here&#x27;s what I check first, and what&#x27;s worth paying to fix.</description>
+    </item>
+    <item>
+      <title>Locked Out of Your WordPress Admin? How I Get You Back In</title>
+      <link>https://harmansharma.in/blog/locked-out-of-wordpress-admin/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/locked-out-of-wordpress-admin/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Forgot your password, the reset email never comes, or wp-admin keeps redirecting? Here&#x27;s how I get owners back into WordPress safely.</description>
+    </item>
     <item>
       <title>Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything</title>
       <link>https://harmansharma.in/blog/move-wordpress-site-new-host/</link>

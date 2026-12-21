@@ -660,15 +660,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
+Guide Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means Dec 21, 2026 · 5 min read
+Guide Why Your Shopify Store Is Slow (and What Actually Fixes It) Dec 20, 2026 · 5 min read
+Guide Locked Out of Your WordPress Admin? How I Get You Back In Dec 19, 2026 · 6 min read
 Guide Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything Dec 18, 2026 · 4 min read
 Guide Business Emails Going to Spam? Here's Why and How I Fix It Dec 17, 2026 · 5 min read
-Guide Your Domain Expired and the Website Is Down. Can You Get It Back? Dec 16, 2026 · 6 min read
-Guide WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix Dec 15, 2026 · 6 min read
-Guide Traffic Dropped After Your New Website Launched? Here's Why Dec 14, 2026 · 6 min read
 View all articles
 
 ##### Topics
@@ -821,7 +821,7 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -901,7 +901,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -993,11 +993,113 @@ Next
 ###### Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
-Guide Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do Dec 13, 2026 · 6 min read
+Guide Your Domain Expired and the Website Is Down. Can You Get It Back? Dec 16, 2026 · 6 min read
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means (https://harmansharma.in/blog/cloudflare-error-521-522-fix/)
+
+### Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means
+Home Blog
+Guide By Harman Sharma Dec 21, 2026 5 min read
+A customer messages you: "Your website isn't opening." You check. Instead of your homepage there's a plain page with a big number, 522, and three little icons: a browser, a cloud and a server, with a red cross under the last one. You didn't change anything. So what broke?
+That page comes from Cloudflare, which sits between your visitors and your hosting. The good news is that the error page usually tells you exactly where the problem is. The less good news is that it's usually your server, not Cloudflare. Here's how to read it, and what to do next.
+
+#### Read the error page first
+Cloudflare's error page shows three steps: your browser, Cloudflare, and the host. Each one says Working or Error. If the browser and Cloudflare say Working and the host says Error, Cloudflare is fine. It just couldn't get a proper answer from your hosting server.
+Real Cloudflare outages do happen, but they're rare and they take down thousands of sites at once. You'd hear about it, and Cloudflare's status page would say so. If it's only your site, look at your server.
+
+#### What the numbers mean
+Error
+What happened
+Usual cause
+521 Web server is down
+Cloudflare reached your server, but it refused the connection
+The server or web service is down, or a firewall is blocking Cloudflare
+522 Connection timed out
+Cloudflare couldn't get through to your server at all
+Wrong server IP in DNS, an overloaded server, or a firewall quietly dropping Cloudflare
+524 A timeout occurred
+The server connected but took too long to answer, about 100 seconds
+A slow script, a heavy import or a stuck database query
+525 SSL handshake failed
+Cloudflare couldn't set up a secure connection with your server
+SSL set to Full, but no working certificate on the server
+526 Invalid SSL certificate
+The server's certificate isn't valid
+An expired or self-signed certificate with SSL set to Full (strict)
+
+#### What to check in the first 10 minutes
+Is your hosting active? Log in to your hosting account. An unpaid renewal or a suspended account shows up here first. If your domain or hosting has expired, this guide is the one you need.
+Does your host know about a problem? Check their status page, or ask support whether your server is down.
+Does DNS point to the right server? In Cloudflare, open DNS and compare the IP address in your A record with the one in your hosting panel. After a host move, or when a host shifts you to a new server, a stale IP is the classic cause of a 522.
+Did anything change on the server? A new security plugin, a firewall rule, an SSL certificate that just ran out.
+Don't start flipping random Cloudflare settings. If you do change something, write it down so you can put it back.
+
+#### When the server is blocking Cloudflare
+With Cloudflare in front, all your visitors reach your server through Cloudflare's IP addresses. To a server firewall, that can look like a handful of visitors making thousands of requests, so it blocks them. Then the whole site goes down with a 521 or 522.
+The fix is to allow Cloudflare's IP ranges on the server firewall. Cloudflare publishes the list. On shared hosting you can't do this yourself, but a support ticket saying "please allow Cloudflare's IP ranges, my site shows a 522" usually gets it sorted.
+
+#### The SSL setting behind 525 and redirect loops
+Cloudflare's SSL/TLS mode decides how it talks to your server. Get it wrong and you'll see either a 525 or a page that redirects forever.
+Flexible. Cloudflare talks to your server without encryption. If your server or WordPress also forces HTTPS, you get "too many redirects".
+Full. Encrypted, but your server needs a certificate. With none set up, you get a 525.
+Full (strict). Encrypted, and the certificate must be valid. This is what you want.
+The proper fix is a valid certificate on the server, then Full (strict). Most hosts issue one free, or you can install a free Cloudflare origin certificate. Switching to Flexible just to make the error disappear hides the problem and often creates a redirect loop instead.
+
+#### Can you do it yourself?
+Often, yes. If the A record has the wrong IP, fixing it takes a minute. If the hosting was suspended over an unpaid bill, paying it brings the site back. If your host's server is down, you wait for them. None of that needs me.
+Get help when the host says everything's fine but the site's still down, when you see 525 or 526 and don't know where the certificate lives, when a 524 keeps coming back on certain pages, or when you don't have the Cloudflare or hosting login. If you've just changed hosts, my notes on moving WordPress to a new host cover what usually gets missed.
+
+#### What it costs
+I charge ₹800 an hour, with an estimate before I start, and a site that's down gets treated as urgent. Cloudflare's free plan covers most business sites, so you shouldn't need to buy anything to fix these errors.
+
+#### What to send me
+Your website address.
+A screenshot of the error page, with the error number showing.
+Who your hosting is with, and whether you can log in there and to Cloudflare.
+Anything that changed recently: a host move, a renewal, an SSL change.
+Send me the details and I'll tell you where the connection is breaking and what it'll take to fix. I usually reply within a few minutes.
+
+#### Frequently asked questions
+
+##### Is a Cloudflare 522 error Cloudflare's fault?
+Almost never. A 522 means Cloudflare is working but couldn't get through to your hosting server. The cause is usually on the server side: it's down or overloaded, a firewall is blocking Cloudflare, or DNS points to the wrong IP.
+
+##### What's the difference between Cloudflare error 521 and 522?
+With a 521, your server answered but refused the connection. With a 522, Cloudflare got no answer at all before it gave up. Both point to the hosting server rather than Cloudflare.
+
+##### Should I turn off Cloudflare to fix the error?
+Pausing Cloudflare can help you test whether the server works on its own, but it doesn't fix anything and it exposes your server's address. The server problem still needs fixing.
+
+##### How do I fix Cloudflare error 525?
+Make sure your server has a working SSL certificate, either a free one from your host or a Cloudflare origin certificate, then set Cloudflare's SSL mode to Full (strict).
+
+##### Will a Cloudflare error hurt my Google rankings?
+A short outage of a few hours won't. If the site stays down for days, Google may start dropping pages from search, so it's worth fixing quickly.
+
+###### Tags:
+Cloudflare Hosting Website Rescue
+
+###### Harman Sharma
+Previous
+
+###### Why Your Shopify Store Is Slow (and What Actually Fixes It)
+
+##### Categories
+Guide43
+Case Study8
+
+##### Latest articles
 View all articles
 
 ##### Topics
@@ -1084,7 +1186,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -1167,7 +1269,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -1218,7 +1320,7 @@ Next
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -1318,7 +1420,7 @@ Next
 ###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -1390,7 +1492,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -1501,7 +1603,7 @@ Next
 ###### Business Emails Going to Spam? Here's Why and How I Fix It
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -1599,7 +1701,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -1651,7 +1753,7 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -1738,7 +1840,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -1815,7 +1917,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -1935,7 +2037,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -2040,7 +2142,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -2180,7 +2282,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -2201,6 +2303,27 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 21, 2026
+5 min read
+
+##### Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means
+Your site shows a Cloudflare error page and customers can't get in. What 521, 522 and 525 mean, what to check first, and how I fix it.
+Read More
+Guide
+Dec 20, 2026
+5 min read
+
+##### Why Your Shopify Store Is Slow (and What Actually Fixes It)
+A slow Shopify store usually comes down to apps, images and theme code. Here's what I check first, and what's worth paying to fix.
+Read More
+Guide
+Dec 19, 2026
+6 min read
+
+##### Locked Out of Your WordPress Admin? How I Get You Back In
+Forgot your password, the reset email never comes, or wp-admin keeps redirecting? Here's how I get owners back into WordPress safely.
+Read More
 Guide
 Dec 18, 2026
 4 min read
@@ -2604,7 +2727,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -2652,7 +2775,7 @@ Next
 ###### Can a Web App Replace the Excel Sheet Your Business Runs On?
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -2716,7 +2839,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -2826,7 +2949,116 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide40
+Guide43
+Case Study8
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Locked Out of Your WordPress Admin? How I Get You Back In (https://harmansharma.in/blog/locked-out-of-wordpress-admin/)
+
+### Locked Out of Your WordPress Admin? How I Get You Back In
+Home Blog
+Guide By Harman Sharma Dec 19, 2026 6 min read
+You type your password. Wrong. You type it again, slower this time. Still wrong. You click "Lost your password?", wait for the email, check spam, wait some more. Nothing. And there's a price on the homepage that needed changing yesterday.
+Getting locked out of WordPress is one of the most common messages I get, and it's almost never as bad as it feels. Your site and everything on it are still there. You just can't get through the front door. Here's how I work out which door is stuck, and how you can often open it yourself.
+
+#### First, which kind of lockout is it?
+"I can't log in" covers a few different problems. What you see on screen usually tells you which one you've got.
+What you see
+What it usually means
+Wrong password, and the reset email never comes
+Your site can't send email properly
+"Too many failed login attempts"
+A security plugin has blocked you, sometimes your whole IP address
+You log in and land back on the login page
+A cookie, site address or SSL setting is sending you round in a loop
+The login page shows "not found"
+A plugin moved your login page to a different address
+"Sorry, you are not allowed to access this page"
+Your account has lost its admin role
+It wants a code from a phone you don't have anymore
+Two-factor login with no backup codes
+
+#### The reset email never arrives
+This is the most common one. WordPress sends the reset link from your own web server, and a lot of servers send mail badly, so it gets dropped or lands in spam. If your contact form has been quiet lately too, it's the same problem. I've written about why WordPress emails go missing separately.
+Before anything else, check where the reset is going. It goes to the email on your user account, which might be an old Gmail, your developer's address, or an info@ inbox nobody opens.
+If you can log in to your hosting, you can skip email completely:
+Your host's WordPress tool. Many hosting panels, like Softaculous in cPanel or the WordPress section in Hostinger, have a "change admin password" option. Easiest route by far.
+phpMyAdmin. Open the database, find the users table (usually wp_users, but the prefix can be different), edit your user, and type a new password into user_pass with the MD5 function selected. WordPress accepts it once and switches it to a stronger hash when you log in.
+WP-CLI, if your host gives you SSH access: wp user update yourname --user_pass="your-new-password"
+Take a database backup before you touch phpMyAdmin. One wrong click in there can do far more damage than a lockout ever will.
+
+#### A security plugin blocked you
+Security plugins lock out anyone who gets the password wrong a few times. That's their job. The trouble is they can't tell the owner from an attacker.
+The block usually lifts by itself after a while, anywhere from a few minutes to a day depending on the settings. Trying again from mobile data instead of your office Wi-Fi often works sooner, because your IP address changes.
+If you can't wait, open your hosting's File Manager, go to wp-content/plugins and rename the security plugin's folder, say from wordfence to wordfence-off. WordPress can't find it, so it switches it off. Log in, rename the folder back, then reactivate the plugin from the Plugins page. Don't leave it off. The same trick works when a two-factor plugin wants a code from a phone you've lost.
+
+#### The login page keeps sending you back
+You enter the right password, the page flickers, and you're back where you started. Or the browser says the page "redirected you too many times". Usually it's one of these:
+Cookies. Try a private window first. If that works, clear the cookies for your site and you're done.
+The site address is wrong. WordPress stores its own address in the database. If it says http:// while the site runs on https://, or the www doesn't match, your login doesn't stick. This often happens after a host move, or after someone changes the address in Settings.
+SSL settings fighting each other. Common on sites behind Cloudflare with SSL set to Flexible while the server also forces HTTPS.
+For the address, two lines in wp-config.php override whatever the database says:
+define( 'WP_HOME', 'https://yourbusiness.in' ); define( 'WP_SITEURL', 'https://yourbusiness.in' );
+Use your real address, exactly as the browser shows it when the site loads properly.
+
+#### The login page says "not found"
+Some security plugins move the login page from /wp-admin to a secret address. Good idea, until nobody remembers the address. Search your old emails from whoever built the site. If it isn't there, rename that plugin's folder the same way as above and /wp-login.php comes back.
+
+#### When a lockout is really a hack
+Some lockouts aren't accidents. If your account is gone, your role has been downgraded, the admin email has changed to one you don't recognise, or there are admin users nobody created, treat it as a break-in. Getting back in is only step one, because the hole they came through is still open. My post on what I check in the first hour after a hack covers what comes next.
+
+#### Can you do it yourself?
+Often, yes. If you have your hosting login, the host's password tool or the folder rename fixes most lockouts in a few minutes. Your host's support team can usually reset the password for you too. Ask them first. It's free.
+Get help when you don't have the hosting login either, when phpMyAdmin makes you nervous (fair enough), when you can't break a redirect loop, or when anything points to a hack. If the hosting is in an old developer's name, start with this guide.
+
+#### What it costs
+I charge ₹800 an hour, with an estimate before I start. A plain lockout is a small job. If I find signs of a hack while I'm in there, I'll tell you what I found and what the cleanup involves before doing any more work.
+
+#### What to send me
+Your website address.
+What you see when you try to log in. A screenshot is perfect.
+Whether you can still log in to your hosting, and who it's with.
+Anything that changed recently: a new plugin, a host move, a new developer.
+Send me the details and I'll tell you what's blocking you and roughly how long it'll take. I usually reply within a few minutes.
+
+#### Frequently asked questions
+
+##### Will I lose my website if I'm locked out of WordPress?
+No. A lockout only stops you getting into the dashboard. Your pages, posts, orders and images are still in the database and files, and visitors can still see the site.
+
+##### How do I reset my WordPress password without email?
+Through your hosting. Use your host's WordPress password tool, edit your user in phpMyAdmin with the MD5 function, or run a WP-CLI command if you have SSH. Back up the database before using phpMyAdmin.
+
+##### How long does a WordPress lockout last after too many attempts?
+It depends on the security plugin's settings, usually anywhere from a few minutes to a day. Trying from a different network, or renaming the plugin's folder, gets you in sooner.
+
+##### Can my web host reset my WordPress password?
+Usually, yes. Most hosts will reset it or show you how once they've confirmed you own the account. It's worth asking them before paying anyone.
+
+##### Why does my WordPress login page keep refreshing?
+It's usually old cookies, a site address in the settings that doesn't match the real one (http vs https, or www), or an SSL setting conflict, often with Cloudflare on Flexible.
+
+###### Tags:
+WordPress Website Rescue Security
+
+###### Harman Sharma
+Previous
+
+###### Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything
+Next
+
+###### Why Your Shopify Store Is Slow (and What Actually Fixes It)
+
+##### Categories
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -2923,7 +3155,7 @@ Next
 ###### Your Web Developer Disappeared. How Do You Get Your Website Back?
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -3004,9 +3236,12 @@ WordPress Hosting Website Rescue
 Previous
 
 ###### Business Emails Going to Spam? Here's Why and How I Fix It
+Next
+
+###### Locked Out of Your WordPress Admin? How I Get You Back In
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -3096,7 +3331,7 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -3145,7 +3380,7 @@ Next
 ###### How I Built a Shopify Wishlist Without a Paid App
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -3205,7 +3440,98 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide40
+Guide43
+Case Study8
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Why Your Shopify Store Is Slow (and What Actually Fixes It) (https://harmansharma.in/blog/shopify-store-slow-fix/)
+
+### Why Your Shopify Store Is Slow (and What Actually Fixes It)
+Home Blog
+Guide By Harman Sharma Dec 20, 2026 5 min read
+You open your own store on your phone while you wait for your chai. The logo shows, then a blank space, then a banner pops in and shoves everything down. By the time the product photos load, you're already wondering how many customers gave up before you did.
+Shopify is fast to start with. It hosts your store, caches it and serves images from its own network. So when a Shopify store is slow, it's almost always something added on top: apps, images, theme code and outside scripts. Here's what I look at, and what's actually worth paying for.
+
+#### Measure the right pages first
+Most people test their homepage once and panic at the number. Test on mobile, because that's where most of your shoppers are, and test the pages that sell: a product page and a collection page, not only the homepage. Run PageSpeed Insights or my free website check two or three times, because the score jumps around.
+Shopify also has its own web performance report in the admin, under Analytics, built from real visitors' data. That's closer to what your customers feel than one lab test. If both say the store is fine, it probably is, and your money's better spent elsewhere.
+
+#### Apps, and the code they leave behind
+This is the big one. Every app that shows something on your storefront, like reviews, pop-ups, upsells, chat or a currency switcher, adds its own scripts. Each one makes the phone do a bit more work before the page is usable.
+The sneaky part is apps you've already removed. Older apps pasted code straight into the theme files, and uninstalling them doesn't always take that code out. So you can stop paying for an app and still be loading it.
+Go through your apps list and remove what you don't use.
+In the theme editor, open App embeds and switch off anything you don't need on every page.
+For apps you've already removed, check the theme code for leftover snippets. This part needs care.
+Sometimes the better fix is a few lines of theme code instead of an app. When I built the Viscata store, I made a custom wishlist rather than paying for a wishlist app every month. Not every app has to go. But every app should earn its place.
+
+#### Images and video in the first screen
+The first screen decides how fast the whole store feels. A slideshow of five big banners, an autoplaying video, or a hero image straight off the photographer's camera all slow it down.
+Use one strong hero image instead of a slider. Far fewer people click past the first slide than you'd hope.
+Keep autoplay video off the first screen on mobile, or show a light still image until someone taps play.
+Make sure the theme sends smaller images to phones. Good themes already do. Old or heavily edited ones sometimes don't.
+
+#### Theme bloat
+Themes that try to do everything load code for everything, on every page. Page builder apps add another layer on top. And a theme that's been edited by three different developers over the years usually carries scripts nobody uses anymore.
+Fonts count too. Two or three font families with several weights each add up quickly. One family in two weights is usually plenty.
+If the theme is very old and patched all over, a clean modern theme can end up faster than any amount of tuning. That's a bigger decision, and I'll tell you straight if I think you've reached that point.
+
+#### What you can't change on Shopify
+Shopify runs the servers, so there's no hosting upgrade or server caching to fiddle with, and checkout belongs to Shopify. It also loads a few of its own scripts on every store. That's fine. It just means the work is in your theme and your apps, not the platform.
+It's also why "speed booster" apps rarely help. Most of them add one more script to solve the problem of too many scripts.
+
+#### Can you do it yourself?
+A fair bit of it, yes. Remove apps you don't use, switch off app embeds you don't need, swap the slider for one image, and drop tracking pixels for tools you've stopped using. Test again after each change. None of that costs anything, and it's often where the biggest gains are.
+Get help when the slowness is in the theme code, when you suspect leftover app code, or when you're not sure which app is safe to remove. Whoever does it, work on a duplicate of the theme, never the live one. Shopify lets you copy a theme in one click.
+
+#### What it costs
+My Speed & SEO fix-up starts at ₹8,000, with a fixed quote once I've looked at the store. Small changes are ₹800 an hour. If the store really needs a theme rebuild or custom features, custom Shopify development starts at ₹30,000, and I'll explain why before you spend that.
+I work on a copy of your theme, test it on real phones, and show you the before and after before anything goes live. If you're weighing up bigger custom work too, here's when it makes sense to hire a Shopify developer.
+
+#### What to send me
+Your store address.
+The pages that feel slowest to you.
+A screenshot of your installed apps.
+Your theme's name, and whether anyone has edited its code.
+Send me the details and I'll tell you what's slowing the store down and what I'd fix first. I usually reply within a few minutes.
+
+#### Frequently asked questions
+
+##### Why is my Shopify store slow if Shopify handles the hosting?
+Because the hosting usually isn't the problem. Slow Shopify stores almost always come down to apps, large images or video in the first screen, heavy theme code and outside scripts like chat widgets and tracking pixels.
+
+##### Do Shopify speed apps work?
+Rarely. Most add another script to the store. The real gains come from removing apps you don't need, fixing images and cleaning up the theme.
+
+##### Does uninstalling a Shopify app remove its code?
+Newer apps that use app embeds and app blocks clean up after themselves. Older apps that edited theme files can leave code behind, and that has to be removed by hand.
+
+##### Does a slow Shopify store hurt sales and SEO?
+A slow mobile store loses shoppers who won't wait. Google also looks at page experience, including Core Web Vitals, though relevant content still matters more for rankings.
+
+##### Should I switch to a new Shopify theme to make the store faster?
+Only if the current theme is very old or heavily patched. Otherwise, fix the apps, images and scripts first. It's cheaper and often enough.
+
+###### Tags:
+Shopify Speed E-commerce
+
+###### Harman Sharma
+Previous
+
+###### Locked Out of Your WordPress Admin? How I Get You Back In
+Next
+
+###### Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means
+
+##### Categories
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -3255,7 +3581,7 @@ Next
 ###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -3300,7 +3626,7 @@ Next
 ###### WordPress Site Hacked? What I Check in the First Hour
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -3375,7 +3701,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -3459,7 +3785,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -3559,7 +3885,7 @@ Next
 ###### WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -3628,7 +3954,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -3708,7 +4034,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -3783,7 +4109,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -3926,7 +4252,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -4066,7 +4392,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -4175,7 +4501,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -4229,7 +4555,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -4302,7 +4628,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -4351,7 +4677,7 @@ Next
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -4434,7 +4760,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -4498,7 +4824,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -4565,7 +4891,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -4664,7 +4990,7 @@ Next
 ###### Your Domain Expired and the Website Is Down. Can You Get It Back?
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -4760,7 +5086,7 @@ Next
 ###### Traffic Dropped After Your New Website Launched? Here's Why
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -4857,7 +5183,7 @@ Next
 ###### Moving Your Store to Shopify? What Carries Over and What Breaks
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -4939,7 +5265,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles
@@ -5018,7 +5344,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide40
+Guide43
 Case Study8
 
 ##### Latest articles

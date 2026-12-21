@@ -49,6 +49,18 @@
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://harmansharma.in/blog/cloudflare-error-521-522-fix/</loc>
+        <lastmod>2026-12-21</lastmod>
+    </url>
+    <url>
+        <loc>https://harmansharma.in/blog/shopify-store-slow-fix/</loc>
+        <lastmod>2026-12-20</lastmod>
+    </url>
+    <url>
+        <loc>https://harmansharma.in/blog/locked-out-of-wordpress-admin/</loc>
+        <lastmod>2026-12-19</lastmod>
+    </url>
+    <url>
         <loc>https://harmansharma.in/blog/move-wordpress-site-new-host/</loc>
         <lastmod>2026-12-18</lastmod>
     </url>
@@ -306,7 +318,7 @@
     </url>
     <url>
         <loc>https://harmansharma.in/blog/</loc>
-        <lastmod>2026-12-18</lastmod>
+        <lastmod>2026-12-21</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
