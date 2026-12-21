@@ -5,7 +5,7 @@
 
 ### I am Harman Sharma Web Developer + Full Stack Web Developer
 I’m Harman Sharma, a Full Stack Web Developer and website designer based in Mohali, Punjab, India, specializing in PHP, WordPress, Laravel, Shopify, React and AI. I build fast, user-friendly websites, e-commerce platforms, web applications and custom digital solutions for real business needs.
-★★★★★5.0 on Google (13 reviews)
+★★★★★5.0 on Google (15 reviews)
 Download CV
 4.7+
 Years of Experience
@@ -303,7 +303,7 @@ Google reviews
 
 #### Google 5-star reviews
 Real feedback from clients I've built for - find me on Google.
-5.0 ★★★★★Based on 13 Google reviews
+5.0 ★★★★★Based on 15 Google reviews
 ★★★★★20 Nov 2026
 Great experience working with Harman! He did an amazing job on my website. Professional, helpful, and easy to work with. Highly recommended!
 Nitin Singh Verified Google review
@@ -379,7 +379,7 @@ Leave a review on Google
 ## Page: About Harman Sharma | Full Stack Web Developer, India (https://harmansharma.in/about/)
 
 ### About Harman Sharma
-★★★★★5.0 on Google (13 reviews)
+★★★★★5.0 on Google (15 reviews)
 Home About
 
 #### Who is Harman Sharma?
@@ -453,7 +453,7 @@ Technologies Explored
 Google reviews
 
 #### Google 5-star reviews
-5.0 ★★★★★Based on 13 Google reviews
+5.0 ★★★★★Based on 15 Google reviews
 ★★★★★20 Nov 2026
 Nitin Singh Verified Google review
 ★★★★★19 Nov 2026
@@ -478,7 +478,7 @@ contact@harmansharma.in
 ## Page: Apps | Harman Sharma - Android & Mobile Apps (https://harmansharma.in/apps/)
 
 ### Android Apps
-★★★★★5.0 on Google (13 reviews)
+★★★★★5.0 on Google (15 reviews)
 Home Apps
 
 #### My Apps
@@ -1935,7 +1935,7 @@ Let's talk
 Home Blog
 Guide By Harman Sharma Nov 27, 2026 8 min read
 If you compare two Google listings in the same city, one at 4.2 with nine reviews and another at 4.7 with 180, you already know which one gets the call. The second owner is not always better at the work. They are usually just better at asking. Getting Google reviews for a small business in India is less of a trick and more of a habit a busy owner can actually keep.
-I build websites and handle local SEO for small businesses in Mohali, and my own Google profile sits at 5.0 from 13 reviews. That is not a huge number, but every review is real and every reply is written by me. This is the exact system I tell clients to use. It starts with one rule: never buy a single review.
+I build websites and handle local SEO for small businesses in Mohali, and my own Google profile sits at 5.0 from 15 reviews. That is not a huge number, but every review is real and every reply is written by me. This is the exact system I tell clients to use. It starts with one rule: never buy a single review.
 If I had 60 seconds: Claim and verify your Google Business Profile, pick the right category, and get the short "Ask for reviews" link. Ask a happy customer on the same day the work is finished, in one short WhatsApp message. When the review lands, reply in two or three lines and move the conversation offline if there is a complaint. Do that every week. Reviews are a habit, not a campaign.
 
 #### Why reviews move both Google and customers
@@ -2297,7 +2297,7 @@ Let's talk
 ## Page: Blog | Web Development Articles by Harman Sharma (https://harmansharma.in/blog/)
 
 ### Blog
-★★★★★5.0 on Google (13 reviews)
+★★★★★5.0 on Google (15 reviews)
 Home Blog
 
 #### Recent Blogs
@@ -5359,7 +5359,7 @@ Let's talk
 ## Page: Contact Harman Sharma | Hire a Web Developer in India (https://harmansharma.in/contact/)
 
 ### Contact
-★★★★★5.0 on Google (13 reviews)
+★★★★★5.0 on Google (15 reviews)
 Home Contact
 Phone
 +91 86*** ***73
@@ -5374,7 +5374,7 @@ Tell me about your website, store or web app and I’ll reply with honest advice
 Google reviews
 
 #### Google 5-star reviews
-5.0 ★★★★★Based on 13 Google reviews
+5.0 ★★★★★Based on 15 Google reviews
 ★★★★★20 Nov 2026
 Nitin Singh Verified Google review
 ★★★★★19 Nov 2026
@@ -5392,7 +5392,7 @@ See all reviews on Google
 ## Page: Portfolio | Harman Sharma - Web Development Projects (https://harmansharma.in/creations/)
 
 ### Creations
-★★★★★5.0 on Google (13 reviews)
+★★★★★5.0 on Google (15 reviews)
 Home Creations
 
 #### My Recent Works
@@ -5720,7 +5720,7 @@ Download App
 ## Page: FAQ | Harman Sharma - Pricing, Process & Support (https://harmansharma.in/faq/)
 
 ### FAQ
-★★★★★5.0 on Google (13 reviews)
+★★★★★5.0 on Google (15 reviews)
 Home FAQ
 18 answers · updated November 2026
 
@@ -5788,7 +5788,7 @@ Start a project contact@harmansharma.in
 Google reviews
 
 #### Google 5-star reviews
-5.0 ★★★★★Based on 13 Google reviews
+5.0 ★★★★★Based on 15 Google reviews
 ★★★★★20 Nov 2026
 Nitin Singh Verified Google review
 ★★★★★19 Nov 2026
@@ -5806,7 +5806,7 @@ See all reviews on Google
 ## Page: Free Website Speed Check (Mobile & Desktop) | Harman Sharma (https://harmansharma.in/free-website-check/)
 
 ### Free Website Check
-★★★★★5.0 on Google (13 reviews)
+★★★★★5.0 on Google (15 reviews)
 Home Free Website Check
 
 #### How does your website do on a phone?
@@ -5847,7 +5847,7 @@ Not when you only run the check. If you ask for suggestions, I save your name, c
 ## Page: Lab Page 2: Web Experiments & Side Projects | Harman Sharma (https://harmansharma.in/lab/2/)
 
 ### Lab
-★★★★★5.0 on Google (13 reviews)
+★★★★★5.0 on Google (15 reviews)
 Home Lab Page 2
 
 #### Lab
@@ -5905,7 +5905,7 @@ Visit Live
 ## Page: Lab Page 3: Web Experiments & Side Projects | Harman Sharma (https://harmansharma.in/lab/3/)
 
 ### Lab
-★★★★★5.0 on Google (13 reviews)
+★★★★★5.0 on Google (15 reviews)
 Home Lab Page 3
 
 #### Lab
@@ -5946,7 +5946,7 @@ Visit Live
 ## Page: Lab | Harman Sharma - Web Experiments & Side Projects (https://harmansharma.in/lab/)
 
 ### Lab
-★★★★★5.0 on Google (13 reviews)
+★★★★★5.0 on Google (15 reviews)
 Home Lab
 
 #### Lab
@@ -6003,7 +6003,7 @@ Visit Live
 ## Page: Privacy Policy | Harman Sharma (https://harmansharma.in/privacy-policy/)
 
 ### Privacy Policy
-★★★★★5.0 on Google (13 reviews)
+★★★★★5.0 on Google (15 reviews)
 Home Privacy Policy
 Last updated: 17 November 2026
 This Privacy Policy explains how Harman Sharma ("I", "me" or "my") collects, uses and protects your information when you visit harmansharma.in (the "Website"). By using the Website, you agree to the practices described below.
@@ -6067,7 +6067,7 @@ If you have any questions about this Privacy Policy, please contact me at contac
 ## Page: Website Design & Development Prices in India | Harman Sharma (https://harmansharma.in/services/)
 
 ### Services & Pricing
-★★★★★5.0 on Google (13 reviews)
+★★★★★5.0 on Google (15 reviews)
 Home Services & Pricing
 Available for new projects
 
@@ -6240,7 +6240,7 @@ Get a free quote See my work
 Google reviews
 
 #### Google 5-star reviews
-5.0 ★★★★★Based on 13 Google reviews
+5.0 ★★★★★Based on 15 Google reviews
 ★★★★★20 Nov 2026
 Nitin Singh Verified Google review
 ★★★★★19 Nov 2026
@@ -6258,7 +6258,7 @@ See all reviews on Google
 ## Page: Terms & Conditions | Harman Sharma (https://harmansharma.in/terms-conditions/)
 
 ### Terms & Conditions
-★★★★★5.0 on Google (13 reviews)
+★★★★★5.0 on Google (15 reviews)
 Home Terms & Conditions
 Last updated: 1 August 2026
 Welcome to harmansharma.in (the "Website"), operated by Harman Sharma ("I", "me" or "my"). By accessing or using this Website, you agree to be bound by these Terms & Conditions. If you do not agree, please do not use the Website.
@@ -6299,7 +6299,7 @@ For any questions about these Terms & Conditions, contact me at contact@harmansh
 ## Page: Web Developer & Website Designer in India | Harman Sharma (https://harmansharma.in/web-developer-india/)
 
 ### Web Developer & Website Designer in India
-★★★★★5.0 on Google (13 reviews)
+★★★★★5.0 on Google (15 reviews)
 Home Web Developer in India
 Based in Mohali, Punjab · Working with businesses across India
 I’m Harman Sharma, a freelance full stack web developer and website designer from Mohali, Punjab, India. I design and build websites, online stores and web applications for businesses across India, from local shops and clinics to growing e-commerce brands and startups. I’ve been building websites professionally since 2022, mainly with PHP, WordPress, WooCommerce, Laravel, Shopify and React. You work with me directly: the person who quotes your project is the person who designs and codes it.
@@ -6370,7 +6370,7 @@ Get a free quote
 Google reviews
 
 #### Google 5-star reviews
-5.0 ★★★★★Based on 13 Google reviews
+5.0 ★★★★★Based on 15 Google reviews
 ★★★★★20 Nov 2026
 Nitin Singh Verified Google review
 ★★★★★19 Nov 2026
@@ -6388,7 +6388,7 @@ See all reviews on Google
 ## Page: Web Developer Mohali, Chandigarh & Tricity | Harman Sharma (https://harmansharma.in/web-developer-mohali/)
 
 ### Web Developer in Mohali & the Tricity
-★★★★★5.0 on Google (13 reviews)
+★★★★★5.0 on Google (15 reviews)
 Home Web Developer in Mohali
 Based in Mohali, Punjab · Working with the Tricity and clients across India
 I’m Harman Sharma, a full stack web developer based in Mohali, Punjab. I build and fix websites, online stores and web applications for businesses in Mohali, Chandigarh, Panchkula, Zirakpur, Kharar and the rest of the Tricity, and for clients across India and abroad. I’ve been building websites professionally since 2022, mainly with PHP, WordPress, WooCommerce, Laravel and Shopify. You deal with me directly, from the first call to the launch.
@@ -6445,7 +6445,7 @@ Get a free quote
 Google reviews
 
 #### Google 5-star reviews
-5.0 ★★★★★Based on 13 Google reviews
+5.0 ★★★★★Based on 15 Google reviews
 ★★★★★20 Nov 2026
 Nitin Singh Verified Google review
 ★★★★★19 Nov 2026
@@ -6463,7 +6463,7 @@ See all reviews on Google
 ## Page: Web Developer & Website Designer in Punjab | Harman Sharma (https://harmansharma.in/web-developer-punjab/)
 
 ### Web Developer & Website Designer in Punjab
-★★★★★5.0 on Google (13 reviews)
+★★★★★5.0 on Google (15 reviews)
 Home Web Developer in Punjab
 Based in Mohali, Punjab · Working with businesses across Punjab and India
 I’m Harman Sharma, a full stack web developer and website designer from Mohali, Punjab. I design and build websites, online stores and web applications for businesses across Punjab, in Ludhiana, Amritsar, Jalandhar, Patiala, Bathinda, Mohali and beyond. I’ve been building websites professionally since 2022, mainly with PHP, WordPress, WooCommerce, Laravel and Shopify, and you deal with me directly from the first call to the launch.
@@ -6510,7 +6510,7 @@ Get a free quote
 Google reviews
 
 #### Google 5-star reviews
-5.0 ★★★★★Based on 13 Google reviews
+5.0 ★★★★★Based on 15 Google reviews
 ★★★★★20 Nov 2026
 Nitin Singh Verified Google review
 ★★★★★19 Nov 2026
