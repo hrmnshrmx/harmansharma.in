@@ -1218,6 +1218,7 @@ So instead of a person reading an order on one screen and typing it into another
 A few real examples from my own work:
 WooCommerce → Shiprocket. On Lovecraftbyse, paid orders go to Shiprocket automatically, and confirmed COD orders go with one click from the admin. No more copying addresses.
 WooCommerce → WhatsApp. Customers get order updates on WhatsApp through Meta's official API: placed, shipped, delivered, plus a review request. There's even an AI auto-reply for common questions, and the owner gets push alerts on their phone.
+Shopify → SparkLayer. On Maximm Cable, signed-in trade buyers see their own wholesale price on the product page, fetched from SparkLayer. Everyone else sees retail.
 Website → AI models. The chat assistant on this site talks to AI models through their APIs, with a backup provider if the first one is busy, and emails me when a new lead comes in.
 Contact form → database. My own contact form saves every enquiry through a small serverless function, with no traditional backend server to maintain.
 
@@ -3610,6 +3611,7 @@ Home Blog
 Guide By Harman Sharma Dec 22, 2026 6 min read
 A shop asks for 200 pieces and wants your trade price. You find the latest price list, check it really is the latest, attach the PDF and wait. They reply with quantities. Somebody in your office types the order in by hand. Meanwhile your Shopify store sits there showing them the same retail price as everybody else.
 So you think about putting trade prices on the website, and the next worry arrives: what if retail customers see them? They don't have to. One store can show two prices for the same product, and the right person sees the right one. Here's how I've set that up, and when you don't need me for it.
+The short answer: trade customers sign in, and the store shows wholesale prices only to accounts you've approved. Shopify's own B2B tools can do that on every plan from Basic up, with up to three price lists. If you need more than that, you're looking at Shopify Plus, or a wholesale app with some theme work.
 
 #### Do you need a second store?
 Usually not. A separate wholesale store sounds tidy until you're updating the same product photo twice and wondering which stock count is right.
@@ -5338,6 +5340,7 @@ If you're selling products and you want the store to just work, Shopify is hard 
 The catch is that you're renting. You pay Shopify a monthly plan, and a lot of useful features are paid apps that each add their own monthly fee. Those add up quietly. Shopify also doesn't like unusual requirements: if you need something its themes and apps can't do, it needs custom Shopify development, and that costs more than the same feature would on WooCommerce.
 Check Shopify's current India pricing before you decide. If a specific feature is driving the choice, my guide to when to hire a Shopify developer explains what to try in the theme or with an app first.
 Already selling on another platform and thinking of switching? My guide to moving your store to Shopify covers what carries over, what breaks and how to keep your old links working.
+Selling to shops as well as the public? Here's how to show wholesale prices on Shopify to trade customers only, without running a second store.
 
 #### WooCommerce: the store you fully own
 WooCommerce turns a WordPress site into a store. There's no monthly platform fee, and you can change literally anything. For Lovecraftbyse, customers upload their own photo and see it inside the frame before paying. I built that live photo preview on WooCommerce, and doing the same on Shopify would have been a lot harder.
@@ -5655,7 +5658,7 @@ Shopify Liquid, JavaScript and SparkLayer API
 Someone buying a single extension cord for their desk and a business ordering cables for an office can open the same product link. The first shopper sees the retail price. When a customer signs in with a B2B role, the page shows their wholesale price from SparkLayer.
 
 ###### HOW IT WAS BUILT
-I customised the price display in Shopify Liquid and used JavaScript to fetch pricing through the SparkLayer API. I made the wholesale display conditional on the customer's B2B role. When the Maximm team changes a price in the SparkLayer dashboard, the product page picks it up automatically. They only have to update it in one place.
+I customised the price display in Shopify Liquid and used JavaScript to fetch pricing through the SparkLayer API. I made the wholesale display conditional on the customer's B2B role. When the Maximm team changes a price in the SparkLayer dashboard, the product page picks it up automatically. They only have to update it in one place. Read how wholesale prices work on Shopify.
 Selling to retail and wholesale customers on Shopify? Tell me how your pricing works.
 
 #### Fonz Moto
