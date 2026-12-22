@@ -660,15 +660,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
+Guide Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers Dec 22, 2026 · 6 min read
 Guide Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means Dec 21, 2026 · 5 min read
 Guide Why Your Shopify Store Is Slow (and What Actually Fixes It) Dec 20, 2026 · 5 min read
 Guide Locked Out of Your WordPress Admin? How I Get You Back In Dec 19, 2026 · 6 min read
 Guide Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything Dec 18, 2026 · 4 min read
-Guide Business Emails Going to Spam? Here's Why and How I Fix It Dec 17, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -821,7 +821,7 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -901,7 +901,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -993,11 +993,10 @@ Next
 ###### Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
-Guide Your Domain Expired and the Website Is Down. Can You Get It Back? Dec 16, 2026 · 6 min read
 View all articles
 
 ##### Topics
@@ -1094,12 +1093,16 @@ Cloudflare Hosting Website Rescue
 Previous
 
 ###### Why Your Shopify Store Is Slow (and What Actually Fixes It)
+Next
+
+###### Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
+Guide Business Emails Going to Spam? Here's Why and How I Fix It Dec 17, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -1186,7 +1189,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -1269,7 +1272,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -1320,7 +1323,7 @@ Next
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -1420,7 +1423,7 @@ Next
 ###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -1492,7 +1495,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -1603,7 +1606,7 @@ Next
 ###### Business Emails Going to Spam? Here's Why and How I Fix It
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -1701,7 +1704,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -1753,7 +1756,7 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -1840,7 +1843,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -1917,7 +1920,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -2037,7 +2040,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -2142,7 +2145,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -2282,7 +2285,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -2303,6 +2306,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 22, 2026
+6 min read
+
+##### Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers
+Need trade prices for approved buyers and retail prices for everyone else? How I set this up on Shopify, what it takes, and when an app alone is enough.
+Read More
 Guide
 Dec 21, 2026
 5 min read
@@ -2727,7 +2737,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -2775,7 +2785,7 @@ Next
 ###### Can a Web App Replace the Excel Sheet Your Business Runs On?
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -2839,7 +2849,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -2949,7 +2959,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -3058,7 +3068,7 @@ Next
 ###### Why Your Shopify Store Is Slow (and What Actually Fixes It)
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -3155,7 +3165,7 @@ Next
 ###### Your Web Developer Disappeared. How Do You Get Your Website Back?
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -3241,7 +3251,7 @@ Next
 ###### Locked Out of Your WordPress Admin? How I Get You Back In
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -3331,7 +3341,7 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -3380,7 +3390,7 @@ Next
 ###### How I Built a Shopify Wishlist Without a Paid App
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -3440,7 +3450,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -3531,7 +3541,7 @@ Next
 ###### Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -3581,7 +3591,108 @@ Next
 ###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
-Guide43
+Guide44
+Case Study8
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers (https://harmansharma.in/blog/shopify-wholesale-prices-b2b/)
+
+### Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers
+Home Blog
+Guide By Harman Sharma Dec 22, 2026 6 min read
+A shop asks for 200 pieces and wants your trade price. You find the latest price list, check it really is the latest, attach the PDF and wait. They reply with quantities. Somebody in your office types the order in by hand. Meanwhile your Shopify store sits there showing them the same retail price as everybody else.
+So you think about putting trade prices on the website, and the next worry arrives: what if retail customers see them? They don't have to. One store can show two prices for the same product, and the right person sees the right one. Here's how I've set that up, and when you don't need me for it.
+
+#### Do you need a second store?
+Usually not. A separate wholesale store sounds tidy until you're updating the same product photo twice and wondering which stock count is right.
+It can make sense if your trade range is completely different, or a separate team runs that side of the business. If it's the same products at different prices, I'd keep one store and let the login decide what people see.
+
+#### Look at what Shopify already gives you
+This changed recently. Wholesale features used to be mostly a Shopify Plus thing. In April 2026 Shopify opened many of them to the Basic, Grow and Advanced plans too, so check your admin before you pay anyone, me included.
+What you need
+Basic, Grow, Advanced
+Plus
+Company accounts for trade buyers
+Yes
+Wholesale price lists (catalogs)
+Up to 3 active
+No such limit
+A price list for one specific company
+Yes
+Pay later terms, like net 30
+Yes
+Deposits and part payments
+Yes
+Shopify does move these limits around, so look at its own list of B2B features by plan before you decide anything.
+If you have one or two trade price levels, this may be all you need. When every buyer has their own negotiated price, three lists run out fast. That's when people start looking at Plus, or at a wholesale app such as SparkLayer.
+
+#### How it works on Maximm Cable
+In March 2026 our team redesigned the Maximm Cable store on Shopify. My part was SparkLayer, and how the product pages show prices to wholesale buyers.
+Think of someone buying one extension cord for their desk, and a business ordering cables for a whole office. Both can open the same product link. The first person sees the retail price. When a customer signs in with a B2B role, the page shows their wholesale price.
+I changed the price display in the theme's Liquid code, then used JavaScript to fetch the price through SparkLayer's API. The wholesale price only shows if the signed-in customer has that B2B role.
+The bit I like most is what happens afterwards. When the Maximm team changes a price in SparkLayer, the product page picks it up. They update it in one place, and nobody has to call a developer because a price went up. You can see the project on my Creations page.
+
+#### Where trade prices slip out
+Getting the product page right is half the job. These are the places I'd check on any store before trade buyers get their logins:
+The page's code. If the trade price is loaded for everyone and just hidden with CSS, anyone curious can find it. It shouldn't be sent to a retail visitor at all.
+Everywhere else a price appears. Collection pages, search results, quick view pop-ups, "you may also like". Someone always forgets one.
+The cart and checkout. Changing the number on the page doesn't change what Shopify charges. The buyer has to pay the price they were shown.
+That half second while it loads. A trade buyer may see the retail price flash up before theirs appears. It's harmless, but it makes people doubt the total.
+Test it with three browsers open: one logged out, one with a normal customer account and one with a trade account. Add the same product to the cart in each. It's dull work, but it's how you find the mistake before your biggest buyer does.
+
+#### When you can do this without me
+If Shopify's own catalogs cover your price levels, set them up yourself. It's admin work, not coding. The same goes for a wholesale app that already looks right in your theme. Install it on a copy of the theme, test it, and keep your money.
+And if you have four trade buyers who order twice a year, honestly, the PDF is fine.
+It's worth paying a developer when the app and your theme don't get along, when prices live in another system and have to stay in sync, or when your pricing rules need a paragraph to explain. I've written more about when to hire a Shopify developer, and about connecting two systems if yours is that sort of job.
+
+#### What it costs
+My custom Shopify work starts at ₹30,000 for clients in India and $999 for clients abroad. Please read that as the floor, not the usual bill for a wholesale setup. It's a number for one clearly defined piece of work on a healthy theme.
+Customer-specific prices, a sync with your accounting or stock software, minimum order rules and a heavily edited theme all push it up, because each one has to be built and then tested with every type of customer. A brand new store is a separate job, from ₹40,000 or $1,299, with the wholesale side quoted on top.
+You get a fixed quote before I start. Your Shopify plan and any app subscription are separate, and you pay those companies directly.
+I won't be the cheapest quote you get. But this is the part of your store that decides what your best customers are charged, and I'd be careful about who you let near it.
+
+#### What to send me
+Your store address and which Shopify plan you're on.
+How your trade pricing works today. A photo of the price list is fine.
+Roughly how many trade buyers you have, and whether they all pay the same price.
+Any wholesale app you've tried, and what annoyed you about it.
+Send me the details and I'll tell you if Shopify can already do it, or what it would take to build. I usually reply within a few minutes.
+
+#### Frequently asked questions
+
+##### Can Shopify show different prices to different customers?
+Yes. Shopify's own B2B features can show wholesale prices to approved company accounts, and wholesale apps can do it too. Customers need to be signed in so the store knows which price to show them.
+
+##### Do I need Shopify Plus for wholesale pricing?
+Not always. Since April 2026 the Basic, Grow and Advanced plans include B2B features with up to three active catalogs. You still need Plus to assign a catalog directly to one company, or to take deposits and part payments.
+
+##### Can I hide wholesale prices from retail customers?
+Yes, as long as the trade price is only sent to signed-in trade buyers. Hiding it with CSS isn't enough, because it can still be read in the page's code.
+
+##### How much does it cost to add B2B pricing to a Shopify store?
+My custom Shopify work starts at ₹30,000 in India and $999 abroad. Treat that as the floor. Customer-specific prices, syncing with other software and a heavily edited theme cost more, and you get a fixed quote before I start.
+
+##### Can I sell retail and wholesale from the same Shopify store?
+Yes. If you sell the same products to both, one store is usually easier to run. You keep one set of products and one stock count, and the login decides the price.
+
+###### Tags:
+Shopify Wholesale E-commerce
+
+###### Harman Sharma
+Previous
+
+###### Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means
+
+##### Categories
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -3626,7 +3737,7 @@ Next
 ###### WordPress Site Hacked? What I Check in the First Hour
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -3701,7 +3812,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -3785,7 +3896,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -3885,7 +3996,7 @@ Next
 ###### WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -3954,7 +4065,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -4034,7 +4145,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -4109,7 +4220,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -4252,7 +4363,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -4392,7 +4503,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -4501,7 +4612,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -4555,7 +4666,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -4628,7 +4739,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -4677,7 +4788,7 @@ Next
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -4760,7 +4871,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -4824,7 +4935,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -4891,7 +5002,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -4990,7 +5101,7 @@ Next
 ###### Your Domain Expired and the Website Is Down. Can You Get It Back?
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -5086,7 +5197,7 @@ Next
 ###### Traffic Dropped After Your New Website Launched? Here's Why
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -5183,7 +5294,7 @@ Next
 ###### Moving Your Store to Shopify? What Carries Over and What Breaks
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -5265,7 +5376,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles
@@ -5344,7 +5455,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide43
+Guide44
 Case Study8
 
 ##### Latest articles

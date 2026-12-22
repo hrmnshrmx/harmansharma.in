@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers</title>
+      <link>https://harmansharma.in/blog/shopify-wholesale-prices-b2b/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/shopify-wholesale-prices-b2b/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Need trade prices for approved buyers and retail prices for everyone else? How I set this up on Shopify, what it takes, and when an app alone is enough.</description>
+    </item>
     <item>
       <title>Website Showing a Cloudflare Error 521, 522 or 525? Here&#x27;s What It Means</title>
       <link>https://harmansharma.in/blog/cloudflare-error-521-522-fix/</link>
