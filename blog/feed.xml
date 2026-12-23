@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>How Much Does It Cost to Build a Website That Sells Your Courses?</title>
+      <link>https://harmansharma.in/blog/online-course-website-cost-india/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/online-course-website-cost-india/</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Want to sell courses from your own website? See what drives the cost, when a course platform is the better deal, and what I&#x27;d build first on WordPress.</description>
+    </item>
     <item>
       <title>Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers</title>
       <link>https://harmansharma.in/blog/shopify-wholesale-prices-b2b/</link>

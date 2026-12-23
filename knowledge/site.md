@@ -660,15 +660,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
+Guide How Much Does It Cost to Build a Website That Sells Your Courses? Dec 23, 2026 · 6 min read
 Guide Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers Dec 22, 2026 · 6 min read
 Guide Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means Dec 21, 2026 · 5 min read
 Guide Why Your Shopify Store Is Slow (and What Actually Fixes It) Dec 20, 2026 · 5 min read
 Guide Locked Out of Your WordPress Admin? How I Get You Back In Dec 19, 2026 · 6 min read
-Guide Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything Dec 18, 2026 · 4 min read
 View all articles
 
 ##### Topics
@@ -821,7 +821,7 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -901,7 +901,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -993,7 +993,7 @@ Next
 ###### Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -1098,11 +1098,11 @@ Next
 ###### Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
-Guide Business Emails Going to Spam? Here's Why and How I Fix It Dec 17, 2026 · 5 min read
+Guide Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything Dec 18, 2026 · 4 min read
 View all articles
 
 ##### Topics
@@ -1189,7 +1189,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -1273,7 +1273,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -1310,7 +1310,7 @@ Take the login on TippedYou. A creator could upload a video. A viewer could watc
 #### And what will you pay every month?
 Ask for hosting, paid services and maintenance to be listed separately from the build. Payment gateway fees are worth working out against the number of bookings you expect in a month. You can use my website maintenance cost guide to check what ongoing support covers, including who's looking after backups.
 If you'd like a quote for your web app, a copy of the spreadsheet you use now, with made-up names and numbers, is a good place to start. Show me the column your team keeps having to go back and correct. I'd like to know what happens there before we decide how many screens you need.
-Still deciding whether to build? My guide on when to replace Excel with a web app walks through a practical order-tracking example.
+Still deciding whether to build? My guide on when to replace Excel with a web app walks through a practical order-tracking example. If you teach and mostly want to sell lessons, see what a course website costs instead.
 
 ###### Tags:
 Laravel Pricing Web apps
@@ -1324,7 +1324,7 @@ Next
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -1424,7 +1424,7 @@ Next
 ###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -1496,7 +1496,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -1607,7 +1607,7 @@ Next
 ###### Business Emails Going to Spam? Here's Why and How I Fix It
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -1705,7 +1705,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -1757,7 +1757,7 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -1844,7 +1844,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -1921,7 +1921,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -2041,7 +2041,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -2146,7 +2146,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -2286,7 +2286,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -2307,6 +2307,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 23, 2026
+6 min read
+
+##### How Much Does It Cost to Build a Website That Sells Your Courses?
+Want to sell courses from your own website? See what drives the cost, when a course platform is the better deal, and what I'd build first on WordPress.
+Read More
 Guide
 Dec 22, 2026
 6 min read
@@ -2738,7 +2745,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -2786,7 +2793,7 @@ Next
 ###### Can a Web App Replace the Excel Sheet Your Business Runs On?
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -2850,7 +2857,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -2960,7 +2967,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -3069,7 +3076,7 @@ Next
 ###### Why Your Shopify Store Is Slow (and What Actually Fixes It)
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -3166,7 +3173,7 @@ Next
 ###### Your Web Developer Disappeared. How Do You Get Your Website Back?
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -3252,7 +3259,126 @@ Next
 ###### Locked Out of Your WordPress Admin? How I Get You Back In
 
 ##### Categories
-Guide44
+Guide45
+Case Study8
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: How Much Does It Cost to Build a Website That Sells Your Courses? (https://harmansharma.in/blog/online-course-website-cost-india/)
+
+### How Much Does It Cost to Build a Website That Sells Your Courses?
+Home Blog
+Guide By Harman Sharma Dec 23, 2026 6 min read
+Your course lives in a WhatsApp group. Someone pays by UPI and sends a screenshot, you check it, add them to the group, then paste the lesson links one by one. At ten students that's fine. At sixty you're answering "sir, link not opening" at 11 at night, and you're fairly sure two people in there never paid.
+So you ask three developers what a proper course website costs. You get three numbers that look like they're for three different projects. They probably are. "Course website" can mean five pages and a payment button, or student accounts, quizzes, monthly billing and private video. Here's what sits behind the number, and what you can leave out for now.
+The short answer: I don't have one flat price for a course website. A site that takes payments starts at ₹40,000 with me ($1,299 for clients abroad), and the course side is quoted on top once I know what your students need to do. You'll also have running costs for hosting, plugin licences and video.
+
+#### Do you need your own site yet?
+Maybe not. If you haven't sold the course to anyone, don't build a website for it. Run one batch over Zoom, collect payment with a link, and see if people finish it. You'll change half the lessons after that first batch anyway.
+Hosted course platforms are a decent next step. You pay them a subscription, sometimes a cut of each sale too, and they handle the logins and the video. For one course and a small audience, that's often cheaper than hiring me.
+Your own site starts to make sense when the platform's fees hurt every month, when you want courses, coaching and downloads sold in one place, or when you keep hearing "sorry, we don't support that" from their help desk.
+
+#### What pushes the price up or down
+What you ask for
+Effect on the quote
+Needed on day one?
+Course pages, student login, one-time payment
+The base of the job
+Yes
+Private video inside lessons
+Some setup, then a running cost
+Yes, if you teach by video
+Monthly membership
+More work, more testing
+Only if you add new lessons regularly
+Quizzes and certificates
+Small if they're standard, more if they're custom
+Usually not
+Several teachers with their own logins and payouts
+A much bigger project
+Rarely
+That last row catches people out. One teacher selling their own courses is a website. Many teachers selling to many students is a marketplace, and it needs rules for approvals, commission and refunds. If that's your plan, read what a custom web app costs first.
+Your content matters too. If the lessons are recorded, named and in order, the build moves. If they're spread over two phones and a Drive folder, somebody has to sort that out, and you don't want to pay a developer to do it.
+
+#### Where should the videos live?
+Not on your normal web hosting. It's built for pages, and a class of students watching long videos at the same time will slow the whole site down.
+Unlisted YouTube is free and it works, but anyone with the link can watch and pass it on. That's fine for a free lesson. I wouldn't put a paid course there.
+The middle road is a video service such as Bunny Stream. You pay for storage and for what gets watched, and it has settings to stop the video being embedded on other people's sites. Nothing stops a determined student from recording their screen, though. If a developer promises you that, ask them how.
+
+#### One-time payment or monthly membership?
+One-time is simpler. Someone pays, they get access, done. Start there if the course has a clear end.
+Monthly billing brings its own questions. What happens when a card fails? Does access stop that day, or after a week? Can they pause? Somebody has to decide all that before it's built, and then every case needs testing.
+In India there's also the bank side. The customer approves the recurring payment once, and after that charges up to ₹15,000 can go through without an OTP each time. Check that your payment gateway supports recurring payments on your account before you plan a business around them.
+
+#### How I built one: Leveraged Breakdowns
+Leveraged Breakdowns teaches real estate private equity and financial modelling. I built their full WordPress site in November 2024.
+A visitor can read the course outline before paying. Once they've bought it, they work through the modules in order, from introductory modelling up to longer case studies, with Excel files to download and follow along. The video plays right there on the lesson page.
+Four pieces do the work behind that:
+LearnDash organises the modules, lessons and quizzes.
+WooCommerce takes the payment.
+WooCommerce Subscriptions handles recurring billing for the membership.
+Bunny Stream delivers the videos.
+None of those is something I wrote from scratch, and that's the point. Paying someone to code a quiz system from zero is usually a waste. The work is in making the four behave like one website, so a student who pays lands in the right course and never has to know there are four things running. There's more about it on my Creations page.
+
+#### The bills after launch
+Ask about these before you sign anything, because they often go missing from quotes:
+Domain and hosting. Logged-in students put more load on a server than casual visitors do, so the very cheapest plan may struggle.
+Plugin licences. LearnDash and WooCommerce Subscriptions are paid plugins that renew every year. Check the current prices on their own sites.
+Video. This grows as more students watch.
+Payment gateway fees on each sale.
+Updates and backups. You can do these yourself. My Care plan is ₹2,500 a month if you'd rather not, and I've broken down what maintenance costs in India separately.
+Get the hosting, licences and video account in your own name. If you and your developer part ways, you shouldn't have to ask them for your own course.
+
+#### What I'd build first
+One course, one price, one payment method. A page that explains who it's for, a login, the lessons and an email that tells people how to get in.
+Leave out the app, the points and badges, the community forum and the discount engine. Let real students use the plain version for a month. They'll tell you what's missing, and it won't be what you guessed.
+
+#### What I charge
+For clients in India, an online store with payments starts at ₹40,000. Abroad, it's $1,299. I use that as the starting point for a course site, then add the course area, video and membership based on what you need. If you want something built from the ground up in Laravel, that starts at ₹60,000.
+The quote is free and fixed. You pay 30% to start, and the rest at the end or split over milestones. You also get 30 days of support after launch, which is when students find the things nobody tested.
+
+#### What to send me
+What you teach, and how you sell it today.
+How many courses you have, and roughly how many hours of video.
+One-time price, monthly, or both.
+Where your students are, India or abroad. It decides the payment gateway.
+A course site you like using, even if it's a big one.
+Send me the details and I'll tell you what it would cost, or if a hosted platform is the better deal for now. I usually reply within a few hours.
+
+#### Frequently asked questions
+
+##### How much does an online course website cost in India?
+It depends on what students need to do. With me, a website that takes payments starts at ₹40,000, and the course area, private video and memberships are quoted on top. Hosting, plugin licences and video are separate running costs.
+
+##### Can I sell courses on WordPress?
+Yes. A common setup is LearnDash for the lessons and quizzes, WooCommerce for payments, and a separate video service for the lessons. That's how I built the Leveraged Breakdowns site.
+
+##### Is it cheaper to use a course platform than my own website?
+At the start, often yes. A hosted platform makes sense for one course and a small audience. Your own site becomes the better deal when the monthly fees add up, or when you need something the platform won't do.
+
+##### Can I stop students from sharing my course videos?
+You can make it harder. Put lessons behind a login and use a video service that blocks embedding on other sites. No setup fully stops screen recording.
+
+##### How long does it take to build a course website?
+My usual website timeline is 2 to 4 weeks. Memberships, custom features or lessons that aren't ready can make it longer, so I give you a timeline with the quote.
+
+###### Tags:
+WordPress Courses Pricing
+
+###### Harman Sharma
+Previous
+
+###### Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers
+
+##### Categories
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -3342,7 +3468,7 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -3391,7 +3517,7 @@ Next
 ###### How I Built a Shopify Wishlist Without a Paid App
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -3451,7 +3577,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -3542,7 +3668,7 @@ Next
 ###### Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -3592,7 +3718,7 @@ Next
 ###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -3692,9 +3818,12 @@ Shopify Wholesale E-commerce
 Previous
 
 ###### Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means
+Next
+
+###### How Much Does It Cost to Build a Website That Sells Your Courses?
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -3739,7 +3868,7 @@ Next
 ###### WordPress Site Hacked? What I Check in the First Hour
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -3814,7 +3943,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -3898,7 +4027,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -3998,7 +4127,7 @@ Next
 ###### WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -4044,7 +4173,7 @@ Honestly, that's how you want it anyway. The domain gets registered in your name
 Hosting works the same way - paid to the provider, in your name. But if your site is a simple static portfolio, you might not need to pay for hosting at all. Static sites can run on Cloudflare Pages for free (this website does), and I'll guide you through setting it up.
 
 #### What if your budget is ₹5-10k?
-If customers need accounts, an admin dashboard or a custom payment workflow, see what goes into pricing a web app in India.
+If customers need accounts, an admin dashboard or a custom payment workflow, see what goes into pricing a web app in India. Selling lessons? Here is what an online course website costs.
 Then just tell me, it's fine. With that budget, a clean single-page portfolio is what I can build properly. Your intro, your work, your services and a contact form. For a freelancer, a designer or someone just starting out, that's usually all you need anyway.
 What you won't get for ₹5,000 is an online store, a booking system, or anything with logins. If someone does promise you all of that at that price, it's worth asking what's being left out - support after launch, who owns the site, what happens when something breaks.
 
@@ -4067,7 +4196,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -4147,7 +4276,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -4222,7 +4351,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -4365,7 +4494,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -4505,7 +4634,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -4614,7 +4743,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -4668,7 +4797,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -4741,7 +4870,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -4790,7 +4919,7 @@ Next
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -4873,7 +5002,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -4937,7 +5066,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -5004,7 +5133,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -5103,7 +5232,7 @@ Next
 ###### Your Domain Expired and the Website Is Down. Can You Get It Back?
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -5199,7 +5328,7 @@ Next
 ###### Traffic Dropped After Your New Website Launched? Here's Why
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -5296,7 +5425,7 @@ Next
 ###### Moving Your Store to Shopify? What Carries Over and What Breaks
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -5379,7 +5508,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
@@ -5458,7 +5587,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide44
+Guide45
 Case Study8
 
 ##### Latest articles
