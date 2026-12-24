@@ -660,15 +660,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
+Guide How Much Does a Property Listing Website Cost in India? Dec 24, 2026 · 5 min read
 Guide How Much Does It Cost to Build a Website That Sells Your Courses? Dec 23, 2026 · 6 min read
 Guide Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers Dec 22, 2026 · 6 min read
 Guide Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means Dec 21, 2026 · 5 min read
 Guide Why Your Shopify Store Is Slow (and What Actually Fixes It) Dec 20, 2026 · 5 min read
-Guide Locked Out of Your WordPress Admin? How I Get You Back In Dec 19, 2026 · 6 min read
 View all articles
 
 ##### Topics
@@ -821,7 +821,7 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -901,7 +901,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -993,7 +993,7 @@ Next
 ###### Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -1098,11 +1098,11 @@ Next
 ###### Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
-Guide Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything Dec 18, 2026 · 4 min read
+Guide Locked Out of Your WordPress Admin? How I Get You Back In Dec 19, 2026 · 6 min read
 View all articles
 
 ##### Topics
@@ -1189,7 +1189,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -1273,7 +1273,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -1324,7 +1324,7 @@ Next
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -1424,7 +1424,7 @@ Next
 ###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -1496,7 +1496,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -1607,7 +1607,7 @@ Next
 ###### Business Emails Going to Spam? Here's Why and How I Fix It
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -1705,7 +1705,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -1757,7 +1757,7 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -1844,7 +1844,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -1921,7 +1921,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -2041,7 +2041,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -2146,7 +2146,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -2286,7 +2286,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -2307,6 +2307,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 24, 2026
+5 min read
+
+##### How Much Does a Property Listing Website Cost in India?
+Planning a property website with search, maps and live listings? See what drives the cost in India, and how I built one that updates its listings every day.
+Read More
 Guide
 Dec 23, 2026
 6 min read
@@ -2745,7 +2752,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -2793,7 +2800,7 @@ Next
 ###### Can a Web App Replace the Excel Sheet Your Business Runs On?
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -2857,7 +2864,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -2967,7 +2974,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -3076,7 +3083,7 @@ Next
 ###### Why Your Shopify Store Is Slow (and What Actually Fixes It)
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -3173,7 +3180,7 @@ Next
 ###### Your Web Developer Disappeared. How Do You Get Your Website Back?
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -3259,7 +3266,7 @@ Next
 ###### Locked Out of Your WordPress Admin? How I Get You Back In
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -3376,9 +3383,12 @@ WordPress Courses Pricing
 Previous
 
 ###### Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers
+Next
+
+###### How Much Does a Property Listing Website Cost in India?
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -3468,7 +3478,105 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide45
+Guide46
+Case Study8
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: How Much Does a Property Listing Website Cost in India? (https://harmansharma.in/blog/property-listing-website-cost-india/)
+
+### How Much Does a Property Listing Website Cost in India?
+Home Blog
+Guide By Harman Sharma Dec 24, 2026 5 min read
+A buyer calls about the flat you posted last week. It's gone, you tell them. They ask what else you have, so you scroll through your gallery, pick out eleven photos, and send them on WhatsApp with the price typed underneath. Then the next person calls about the same flat.
+A website can take a good part of that off you. But ask what one costs and you'll hear anything from the price of a phone to the price of a car. Here's why, and which parts you can leave for later.
+The short answer: a business website starts at ₹25,000 with me ($799 for clients abroad), and that's where a simple property site begins. Listings, search and maps are quoted on top. If you want a portal where other people log in and post properties, that's a web app, from ₹60,000 or $1,999.
+
+#### Do you need one, or are the portals enough?
+If you handle five or six properties at a time and the portals keep your phone ringing, stay there. I mean it. A website won't bring you a crowd in its first month.
+The trouble with portals is that your listing sits right beside everyone else's. On your own site there's only you. Someone sees your board outside a building, looks up your name, and finds everything you have in one place. If that already happens, or you want one link to send people instead of eleven photos, a site starts to earn its keep.
+
+#### What pushes the price up
+What you ask for
+Effect on the quote
+Needed on day one?
+Listing pages, photos, basic search and an enquiry button
+The base of the job
+Yes
+Filters for area, type, budget and size
+Small, if your listing details are tidy
+Yes
+Map view
+Some extra work, and the map service may bill you for heavy use
+Nice to have
+Listings pulled in from another system
+One of the bigger extras. Depends on what that system lets me connect to
+Only if you have lots of listings
+Owners and agents posting their own properties
+A much bigger project
+Rarely
+Watch that last row. Showing your own properties is a website. Letting strangers post theirs means logins, approvals, fake listings to catch and maybe payments. If that's the plan, read what a custom web app costs before you ask anyone for a quote.
+
+#### Who's going to keep the listings fresh?
+This matters more than the design. A property site full of sold flats is worse than no site, because people call, get told it's gone, and stop trusting the rest.
+With twenty or thirty listings, adding them by hand is fine. You fill in a form, upload the photos, and mark it sold when it's sold. It takes discipline, not money.
+Once your team already keeps everything in some property software, typing it all in twice gets old quickly. That's when it's worth connecting the two.
+
+#### How I built one: Roger Hannah
+Roger Hannah is a firm of chartered surveyors and commercial property managers in Manchester. I built their WordPress site in January 2026, and that double typing was the thing to avoid.
+Their properties already lived in a separate property tool, so I connected the website to it. Once a day, the site fetches the listings and updates prices, photos and status. If something goes under offer, the team changes it in the tool they already use, and the website follows.
+Once a day isn't always soon enough, though. A price can change at noon. So I added a refresh button in the WordPress admin, and they can pull in the latest version whenever they need it.
+Visitors can filter by tenure, property type, region and size, and switch between a grid and a map. It's on my Creations page if you'd like a look. If your listings are stuck in another system too, my guide to connecting two platforms explains how that sort of job works.
+
+#### What I'd build first
+A clean page for each property, with good photos, the price, the area and a WhatsApp button that already says which property they're asking about. Simple filters. That's enough to start.
+Skip the loan calculator, the 3D tour and the app. And spend a little on photos. No developer can fix a dark picture of a bathroom.
+
+#### What you'll pay, and what comes after
+You get a free, fixed quote before I start. It's 30% to begin, and the rest at the end or split over milestones, with 30 days of support after launch.
+Domain and hosting are separate and stay in your name. Photos pile up fast on a property site, so don't pick a hosting plan with tiny storage. If you'd like someone to handle updates and backups, my Care plan is ₹2,500 a month, or you can see what maintenance involves and do it yourself.
+
+#### What to send me
+What you deal in: flats, plots, shops, offices, or a mix.
+Roughly how many listings you have at one time.
+Where they live now. A spreadsheet, some software or your phone gallery are all fine answers.
+A property site you like using.
+Send me the details and I'll tell you what it would cost, or if you're better off sticking with the portals for now. I usually reply within a few hours.
+
+#### Frequently asked questions
+
+##### How much does a real estate website cost in India?
+With me, a business website starts at ₹25,000 and that's where a simple property site begins. Listings, filters, a map or a sync with other software are quoted on top. A portal where other people post properties starts from ₹60,000.
+
+##### Can I build a property listing website on WordPress?
+Yes. WordPress suits an agency or builder showing its own properties. I built the Roger Hannah site on it, with filters, a map view and listings that update from their property tool.
+
+##### Can my website update its listings automatically?
+Yes, if the software you keep them in offers a feed or an API. Ask the company behind it before you pay for anything. If it has neither, you'll be adding listings by hand.
+
+##### Do I still need the property portals?
+Probably, at least at the start. Portals bring people who have never heard of you. Your own site is for people who already have your name, your board or your link.
+
+##### How long does a property website take?
+My usual website timeline is 2 to 4 weeks. A sync with other software or a custom portal takes longer, so you get a timeline with the quote.
+
+###### Tags:
+WordPress Property Pricing
+
+###### Harman Sharma
+Previous
+
+###### How Much Does It Cost to Build a Website That Sells Your Courses?
+
+##### Categories
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -3517,7 +3625,7 @@ Next
 ###### How I Built a Shopify Wishlist Without a Paid App
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -3577,7 +3685,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -3668,7 +3776,7 @@ Next
 ###### Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -3718,7 +3826,7 @@ Next
 ###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -3823,7 +3931,7 @@ Next
 ###### How Much Does It Cost to Build a Website That Sells Your Courses?
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -3868,7 +3976,7 @@ Next
 ###### WordPress Site Hacked? What I Check in the First Hour
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -3943,7 +4051,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -4027,7 +4135,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -4127,7 +4235,7 @@ Next
 ###### WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -4196,7 +4304,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -4276,7 +4384,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -4351,7 +4459,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -4494,7 +4602,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -4634,7 +4742,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -4743,7 +4851,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -4797,7 +4905,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -4870,7 +4978,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -4919,7 +5027,7 @@ Next
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -5002,7 +5110,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -5066,7 +5174,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -5133,7 +5241,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -5232,7 +5340,7 @@ Next
 ###### Your Domain Expired and the Website Is Down. Can You Get It Back?
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -5328,7 +5436,7 @@ Next
 ###### Traffic Dropped After Your New Website Launched? Here's Why
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -5425,7 +5533,7 @@ Next
 ###### Moving Your Store to Shopify? What Carries Over and What Breaks
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -5508,7 +5616,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
@@ -5587,7 +5695,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide45
+Guide46
 Case Study8
 
 ##### Latest articles
