@@ -660,15 +660,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
+Guide Website Enquiries Not Reaching HubSpot? How I Connect the Two Dec 25, 2026 · 6 min read
 Guide How Much Does a Property Listing Website Cost in India? Dec 24, 2026 · 5 min read
 Guide How Much Does It Cost to Build a Website That Sells Your Courses? Dec 23, 2026 · 6 min read
 Guide Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers Dec 22, 2026 · 6 min read
 Guide Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means Dec 21, 2026 · 5 min read
-Guide Why Your Shopify Store Is Slow (and What Actually Fixes It) Dec 20, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -821,7 +821,7 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -901,7 +901,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -993,7 +993,7 @@ Next
 ###### Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -1098,11 +1098,11 @@ Next
 ###### Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
-Guide Locked Out of Your WordPress Admin? How I Get You Back In Dec 19, 2026 · 6 min read
+Guide Why Your Shopify Store Is Slow (and What Actually Fixes It) Dec 20, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -1189,7 +1189,104 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide46
+Guide47
+Case Study8
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Website Enquiries Not Reaching HubSpot? How I Connect the Two (https://harmansharma.in/blog/connect-website-to-hubspot/)
+
+### Website Enquiries Not Reaching HubSpot? How I Connect the Two
+Home Blog
+Guide By Harman Sharma Dec 25, 2026 6 min read
+Someone fills in the form on your website on a Tuesday afternoon. It lands in the info@ inbox. The person who watches that inbox is on leave, so it sits there until Friday. By then the customer has called somebody else, and your sales team, who live in HubSpot all day, never knew they existed.
+Or the enquiries do get into HubSpot, because someone types them in. When they remember. With half the phone number missing.
+The short answer: if you have an ordinary contact form, HubSpot can probably collect it already, and you may not need a developer. You need one when the form is unusual, when the lead comes from something that isn't a form at all, or when the details turn up blank or on the wrong person.
+
+#### Try the free way first
+Two things are worth an hour of your time before you pay me anything.
+The first is HubSpot's own form. You make it in HubSpot, paste it into your page, and every entry goes straight in. If you don't mind how it looks, stop there. You're done.
+The second is keeping the form you have. HubSpot can collect entries from other forms on your site once its tracking code is installed and the setting for it is switched on. A plain name, email and message form often works with nothing else.
+Then test it properly. Open a private window, send an enquiry with an email address HubSpot has never seen, and go and look for it. Don't trust the thank you message. That only tells you the website was happy.
+
+#### Where the leads go missing
+If the test entry didn't show up, start with the form itself. HubSpot lists the forms it can't collect, and these are the ones I'd look at first:
+What you see
+Likely reason
+Nothing arrives, from any form
+The tracking code is missing or blocked, or form collection is switched off
+One form never shows up
+It sits in an iframe, which is common with booking and quote tools, or a script sends it in its own way
+The lead arrives without the page or product they asked about
+That detail was in a hidden field, and HubSpot doesn't collect those
+A new person's details appear on an old contact
+Both people used the same browser, and HubSpot matched them by cookie
+That last one sounds rare until you think about a tablet on a shop counter, or a salesperson filling in the form for customers all day on one laptop. HubSpot's own forms have a setting called "Always create new contact for new email" that deals with it.
+And if the form isn't sending its normal email either, HubSpot isn't your problem. Start with why a form says "sent" but nothing arrives.
+
+#### When the lead isn't a form: Fonz Moto
+Fonz Moto sells electric scooters, and buyers can put together their own on the website. I redesigned their Shopify store in April 2026, and the most interesting part was getting a saved bike into HubSpot.
+Think about what a saved build is. Somebody has picked a powertrain and a paint finish and cared enough to press save. That's a warmer lead than most contact forms will ever give you. But they haven't filled in "contact us", so an ordinary form connection would never notice them.
+The bike builder is a tool called Kickflip, which I embedded in the store. When a customer saves a build, it can send out a small message saying so. That's a webhook. I customised that flow so each saved build creates a lead in HubSpot.
+I connected the custom quote enquiries too. When someone asks for a price, the sales team has a record to follow up on. You can see the project on my Creations page.
+Your version might be a price calculator, a booking or an abandoned quote. Same idea. Find the moment a visitor shows they're serious, and make sure that moment reaches a person.
+
+#### Four things to settle before anyone writes code
+What counts as a lead. If newsletter sign-ups and price requests land in the same pile, your team will stop looking at the pile.
+Which details matter. Name, email, phone, what they wanted and which page they were on is plenty for most businesses. Every extra box on the form costs you a few people.
+Who gets it. A lead with no owner is just the info@ inbox again, in a nicer app.
+What happens when it fails. Connections do break. A password changes, a service goes down for ten minutes. I'd always keep a copy of the enquiry somewhere else, even if it's only the old email, and have somebody told when a send fails.
+One more, for whoever builds it: the HubSpot access key stays on the server. If it's sitting in the page's code, anyone who knows where to look can copy it.
+
+#### Is Zapier enough?
+Often, yes. If one form needs to create one contact, a connector like Zapier or Make will do it, and you can set it up yourself this afternoon.
+I'd write something custom when there are rules involved, when the same person keeps coming back with new requests, or when the monthly bill grows with every lead. I've gone into that more in my guide to connecting two platforms.
+
+#### What it costs
+I don't have one price for this, because "connect it to HubSpot" can mean a missing tracking code or three systems and a page of rules. For clients in India, small fixes are ₹800 an hour. For a full connection, or if you're abroad, I look at your setup and give you a fixed quote before I start. The quote is free.
+Your HubSpot plan, and any connector you use, are separate. You pay those companies directly.
+
+#### What to send me
+Your website address, and what it's built on if you know.
+The form, calculator or booking tool that should be sending leads.
+What you want to see in HubSpot when one comes in.
+What happens now. "Rahul copies them over on Mondays" is a perfectly good answer.
+Please don't send passwords in the first message. Tell me what's getting lost and I'll say whether it's a setting you can change yourself or a job for me. I usually reply within a few hours.
+
+#### Frequently asked questions
+
+##### Can I connect my existing website form to HubSpot?
+Usually, yes. HubSpot can collect entries from many ordinary forms once its tracking code is on your site and the setting is on. Forms inside an iframe, or ones sent by a custom script, normally need a proper connection.
+
+##### Why are my form submissions not showing in HubSpot?
+Check that the tracking code loads, that form collection is switched on, and that the form isn't inside an iframe. Then send a test from a private window with an email address HubSpot hasn't seen before.
+
+##### Does HubSpot create duplicate contacts?
+It uses the email address to match people, so the same email normally updates the same contact. If somebody uses a second email address, you can end up with two. On a shared device the opposite can happen, and two people get mixed into one.
+
+##### Can Shopify send leads to HubSpot?
+Yes. For ordinary customer and order details, look at a ready-made app first. For something unusual, like a saved product design, it can be done with a webhook. That's how saved bike builds reach HubSpot for Fonz Moto.
+
+##### Do I need a developer to connect HubSpot to my website?
+Not for a simple contact form. Use HubSpot's own form or a connector. A developer makes sense when the lead comes from a calculator, configurator or booking tool, or when details keep going missing.
+
+###### Tags:
+HubSpot Integrations Shopify
+
+###### Harman Sharma
+Previous
+
+###### How Much Does a Property Listing Website Cost in India?
+
+##### Categories
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -1273,7 +1370,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -1324,7 +1421,7 @@ Next
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -1424,7 +1521,7 @@ Next
 ###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -1496,7 +1593,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -1607,7 +1704,7 @@ Next
 ###### Business Emails Going to Spam? Here's Why and How I Fix It
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -1705,7 +1802,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -1757,7 +1854,7 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -1844,7 +1941,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -1921,7 +2018,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -2041,7 +2138,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -2146,7 +2243,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -2286,7 +2383,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -2307,6 +2404,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 25, 2026
+6 min read
+
+##### Website Enquiries Not Reaching HubSpot? How I Connect the Two
+Website enquiries stuck in an inbox while your sales team works in HubSpot? See how I connect the two, what can go wrong, and what to send me for a quote.
+Read More
 Guide
 Dec 24, 2026
 5 min read
@@ -2752,7 +2856,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -2800,7 +2904,7 @@ Next
 ###### Can a Web App Replace the Excel Sheet Your Business Runs On?
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -2864,7 +2968,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -2974,7 +3078,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -3083,7 +3187,7 @@ Next
 ###### Why Your Shopify Store Is Slow (and What Actually Fixes It)
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -3180,7 +3284,7 @@ Next
 ###### Your Web Developer Disappeared. How Do You Get Your Website Back?
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -3266,7 +3370,7 @@ Next
 ###### Locked Out of Your WordPress Admin? How I Get You Back In
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -3388,7 +3492,7 @@ Next
 ###### How Much Does a Property Listing Website Cost in India?
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -3478,7 +3582,7 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -3574,9 +3678,12 @@ WordPress Property Pricing
 Previous
 
 ###### How Much Does It Cost to Build a Website That Sells Your Courses?
+Next
+
+###### Website Enquiries Not Reaching HubSpot? How I Connect the Two
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -3625,7 +3732,7 @@ Next
 ###### How I Built a Shopify Wishlist Without a Paid App
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -3685,7 +3792,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -3776,7 +3883,7 @@ Next
 ###### Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -3826,7 +3933,7 @@ Next
 ###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -3931,7 +4038,7 @@ Next
 ###### How Much Does It Cost to Build a Website That Sells Your Courses?
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -3976,7 +4083,7 @@ Next
 ###### WordPress Site Hacked? What I Check in the First Hour
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -4051,7 +4158,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -4135,7 +4242,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -4235,7 +4342,7 @@ Next
 ###### WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -4304,7 +4411,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -4384,7 +4491,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -4459,7 +4566,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -4602,7 +4709,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -4742,7 +4849,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -4851,7 +4958,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -4905,7 +5012,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -4978,7 +5085,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -5027,7 +5134,7 @@ Next
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -5110,7 +5217,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -5174,7 +5281,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -5241,7 +5348,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -5340,7 +5447,7 @@ Next
 ###### Your Domain Expired and the Website Is Down. Can You Get It Back?
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -5436,7 +5543,7 @@ Next
 ###### Traffic Dropped After Your New Website Launched? Here's Why
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -5533,7 +5640,7 @@ Next
 ###### Moving Your Store to Shopify? What Carries Over and What Breaks
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -5616,7 +5723,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles
@@ -5695,7 +5802,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide46
+Guide47
 Case Study8
 
 ##### Latest articles

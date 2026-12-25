@@ -49,6 +49,10 @@
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://harmansharma.in/blog/connect-website-to-hubspot/</loc>
+        <lastmod>2026-12-25</lastmod>
+    </url>
+    <url>
         <loc>https://harmansharma.in/blog/property-listing-website-cost-india/</loc>
         <lastmod>2026-12-24</lastmod>
     </url>
@@ -330,7 +334,7 @@
     </url>
     <url>
         <loc>https://harmansharma.in/blog/</loc>
-        <lastmod>2026-12-24</lastmod>
+        <lastmod>2026-12-25</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
