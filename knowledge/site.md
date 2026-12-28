@@ -660,15 +660,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
+Guide Website Stuck Half Finished? How I Take It Over and Get It Live Dec 26, 2026 · 4 min read
 Guide Website Enquiries Not Reaching HubSpot? How I Connect the Two Dec 25, 2026 · 6 min read
 Guide How Much Does a Property Listing Website Cost in India? Dec 24, 2026 · 5 min read
 Guide How Much Does It Cost to Build a Website That Sells Your Courses? Dec 23, 2026 · 6 min read
 Guide Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers Dec 22, 2026 · 6 min read
-Guide Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means Dec 21, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -821,7 +821,7 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -901,7 +901,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -993,7 +993,7 @@ Next
 ###### Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -1098,11 +1098,10 @@ Next
 ###### Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
-Guide Why Your Shopify Store Is Slow (and What Actually Fixes It) Dec 20, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -1189,7 +1188,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -1284,12 +1283,16 @@ HubSpot Integrations Shopify
 Previous
 
 ###### How Much Does a Property Listing Website Cost in India?
+Next
+
+###### Website Stuck Half Finished? How I Take It Over and Get It Live
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
+Guide Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means Dec 21, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -1370,7 +1373,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -1421,7 +1424,7 @@ Next
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -1521,7 +1524,7 @@ Next
 ###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -1593,7 +1596,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -1704,7 +1707,97 @@ Next
 ###### Business Emails Going to Spam? Here's Why and How I Fix It
 
 ##### Categories
-Guide47
+Guide48
+Case Study8
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Website Stuck Half Finished? How I Take It Over and Get It Live (https://harmansharma.in/blog/finish-half-built-website/)
+
+### Website Stuck Half Finished? How I Take It Over and Get It Live
+Home Blog
+Guide By Harman Sharma Dec 26, 2026 4 min read
+You paid the advance in August. The first screenshot of the homepage looked great, and you showed it to everyone. Since then it's been "almost done" every other Friday, and the contact page still says Lorem ipsum.
+Now you've stopped asking. You can't launch it, and you don't want to pay for the whole thing twice.
+The short answer: you probably don't have to. A half-built site often has parts worth keeping. But get someone to look at it before you agree to finish it, because sometimes starting again is cheaper.
+
+#### Give your developer one last fair chance
+Finishing with the person who started is nearly always the cheapest way out. So before you message me, message them.
+Don't write "any update?" Send a short list of what's left and a date. "Contact form, mobile menu, payment page, live by the 15th. Can you do it?" A clear yes or a clear no both help you.
+If you get neither, move on. And if they've vanished with your logins, sort that out first. I've written about getting your website back from a missing developer.
+
+#### What to get hold of
+Try to have these before anyone new starts:
+The domain, in an account that's yours.
+The hosting login, or a full copy of the files and database.
+The admin login for the website itself.
+Whatever was agreed in writing. A WhatsApp chat counts.
+Missing one or two isn't the end of it. Missing all four usually means we're building from scratch, whatever the old screenshots look like.
+
+#### What I look at first
+I make a copy and work on that, so nothing gets worse. Then I open it on a phone. That's where unfinished sites give themselves away.
+After that I press everything. Does the form send? Does the payment go through? Does the menu open? A page can look finished and do nothing at all.
+Last, I look underneath. A paid theme with no licence, or a pile of plugins doing one job between them, will cost you later even if the site looks fine today.
+
+#### Finish it, or start again?
+What I find
+What I'd usually do
+Good design, a few things not working
+Finish it
+Looks fine on a laptop, falls apart on a phone
+Depends how it was built. Often fixable
+Copied theme, no licence, nobody can update it
+Start again, keep your text and photos
+Only a design or screenshots, no working site
+It's a new build, but the design saves time
+Starting again doesn't mean you lost everything. Your content, your photos and the decisions you've already made all carry over. That's often the slow part.
+
+#### It's usually the boring bits
+When a site gets stuck near the end, look at the dull jobs. Nobody wrote the About page. The payment gateway wants a refund policy. The form was never connected to a real inbox. The old site's links need pointing to the new pages.
+Some of that is on you, honestly. If your developer has been waiting three weeks for photos, send the photos. My pre-launch checklist shows what's left between "looks done" and "is done".
+
+#### What it costs
+For clients in India, a short list of fixes is ₹800 an hour. If there's more to it, I look at what you have and give you a fixed quote before I start. The quote is free.
+If it needs a fresh start, a small website begins at ₹12,000 and a business website at ₹25,000. I'll tell you which way I'd go and why. It's 30% to begin, so you're not handing over the full amount up front a second time.
+
+#### What to send me
+The link, even if it's a test link that looks awful.
+What was supposed to be built.
+What you have access to: domain, hosting, admin login, files.
+When you need it live.
+Don't send passwords in the first message. Tell me where it got stuck and I'll say whether it's worth finishing. I usually reply within a few hours.
+
+#### Frequently asked questions
+
+##### Can another developer finish my half-built website?
+Usually, yes, if you can get the files, the database and the logins. A new developer should check what's there before promising a price or a date.
+
+##### How much does it cost to finish an incomplete website?
+It depends on what's left. With me, small fixes are ₹800 an hour for clients in India. For anything bigger I check the site first and give you a free, fixed quote.
+
+##### Is it better to finish the old site or start again?
+Finish it if the base is sound and a few things don't work. Start again if it falls apart on phones, uses an unlicensed theme or can't be updated. Your text and photos can move across either way.
+
+##### Can I get my advance back from the old developer?
+That depends on what you agreed, so check your messages and invoices. I can't advise on the legal side. I can tell you what was actually built, which may help that conversation.
+
+###### Tags:
+WordPress Website Rescue Pricing
+
+###### Harman Sharma
+Previous
+
+###### Website Enquiries Not Reaching HubSpot? How I Connect the Two
+
+##### Categories
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -1802,7 +1895,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -1854,7 +1947,7 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -1941,7 +2034,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -2018,7 +2111,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -2138,7 +2231,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -2243,7 +2336,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -2383,7 +2476,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -2404,6 +2497,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 26, 2026
+4 min read
+
+##### Website Stuck Half Finished? How I Take It Over and Get It Live
+Paid for a website that never got finished? How I check what's usable, what needs redoing, and what it takes to get your site live.
+Read More
 Guide
 Dec 25, 2026
 6 min read
@@ -2856,7 +2956,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -2904,7 +3004,7 @@ Next
 ###### Can a Web App Replace the Excel Sheet Your Business Runs On?
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -2968,7 +3068,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -3078,7 +3178,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -3187,7 +3287,7 @@ Next
 ###### Why Your Shopify Store Is Slow (and What Actually Fixes It)
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -3284,7 +3384,7 @@ Next
 ###### Your Web Developer Disappeared. How Do You Get Your Website Back?
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -3370,7 +3470,7 @@ Next
 ###### Locked Out of Your WordPress Admin? How I Get You Back In
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -3492,7 +3592,7 @@ Next
 ###### How Much Does a Property Listing Website Cost in India?
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -3582,7 +3682,7 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -3683,7 +3783,7 @@ Next
 ###### Website Enquiries Not Reaching HubSpot? How I Connect the Two
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -3732,7 +3832,7 @@ Next
 ###### How I Built a Shopify Wishlist Without a Paid App
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -3792,7 +3892,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -3883,7 +3983,7 @@ Next
 ###### Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -3933,7 +4033,7 @@ Next
 ###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -4038,7 +4138,7 @@ Next
 ###### How Much Does It Cost to Build a Website That Sells Your Courses?
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -4083,7 +4183,7 @@ Next
 ###### WordPress Site Hacked? What I Check in the First Hour
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -4158,7 +4258,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -4242,7 +4342,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -4342,7 +4442,7 @@ Next
 ###### WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -4411,7 +4511,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -4491,7 +4591,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -4566,7 +4666,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -4709,7 +4809,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -4849,7 +4949,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -4958,7 +5058,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -5012,7 +5112,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -5085,7 +5185,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -5134,7 +5234,7 @@ Next
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -5217,7 +5317,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -5281,7 +5381,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -5348,7 +5448,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -5447,7 +5547,7 @@ Next
 ###### Your Domain Expired and the Website Is Down. Can You Get It Back?
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -5543,7 +5643,7 @@ Next
 ###### Traffic Dropped After Your New Website Launched? Here's Why
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -5640,7 +5740,7 @@ Next
 ###### Moving Your Store to Shopify? What Carries Over and What Breaks
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -5723,7 +5823,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles
@@ -5802,7 +5902,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide47
+Guide48
 Case Study8
 
 ##### Latest articles

@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>Website Stuck Half Finished? How I Take It Over and Get It Live</title>
+      <link>https://harmansharma.in/blog/finish-half-built-website/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/finish-half-built-website/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Paid for a website that never got finished? How I check what's usable, what needs redoing, and what it takes to get your site live.</description>
+    </item>
     <item>
       <title>Website Enquiries Not Reaching HubSpot? How I Connect the Two</title>
       <link>https://harmansharma.in/blog/connect-website-to-hubspot/</link>
