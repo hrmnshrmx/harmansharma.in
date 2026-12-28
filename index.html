@@ -136,7 +136,8 @@ html:root{--hs-ff-body:"Sora","Sora Fallback",sans-serif;--hs-ff-heading:"Sora",
 .hs-lazy #content>section:nth-of-type(n+3),.hs-lazy [data-page="home"] #content>section:nth-of-type(n+2),.hs-lazy #content>.hsrv-section,.hs-lazy #content~.hs-footer-area,.hs-lazy .hs-sv>section:nth-of-type(n+3),.hs-lazy .hs-faq-list>section:nth-of-type(n+3){content-visibility:auto;contain-intrinsic-size:auto 700px}
 .hs-lazy .blog-grid>div:nth-child(n+7),.hs-lazy .apps-grid>div:nth-child(n+7),.hs-lazy .labs-grid>div:nth-child(n+5){content-visibility:auto;contain-intrinsic-size:auto 500px}
 .hs-lazy .hs-blog-sidebar>div:nth-child(n+3){content-visibility:auto;contain-intrinsic-size:auto 300px}
-.hs-lazy .hs-post__content>:nth-child(n+8),.hs-lazy .legal-content>:nth-child(n+12){content-visibility:auto;contain-intrinsic-size:auto 100px}
+@media (max-width:991px){.hs-lazy .hs-blog-sidebar>div{content-visibility:auto;contain-intrinsic-size:auto 300px}}
+.hs-lazy .hs-post__content>:nth-child(n+4),.hs-lazy .single-post_tag_share,.hs-lazy .post-author,.hs-lazy .legal-content>:nth-child(n+12){content-visibility:auto;contain-intrinsic-size:auto 100px}
 </style>
 <script>
 /* Turns the skipping above on, and off again as soon as the page has loaded: a few blocks at
@@ -150,7 +151,7 @@ html:root{--hs-ff-body:"Sora","Sora Fallback",sans-serif;--hs-ff-heading:"Sora",
 	var EV = ['pointerdown', 'touchstart', 'wheel', 'keydown', 'scroll', 'beforeprint'], opt = { capture: true, passive: true }, queue = null, done = false;
 	function show(el) { el.style.contentVisibility = 'visible'; }
 	function blocks() {
-		return [].filter.call(document.querySelectorAll('#content section, #content ~ .hs-footer-area, #content .blog-grid > div, #content .apps-grid > div, #content .labs-grid > div, #content .hs-blog-sidebar > div, #content .hs-post__content > *, #content .legal-content > *'), function (el) {
+		return [].filter.call(document.querySelectorAll('#content section, #content ~ .hs-footer-area, #content .blog-grid > div, #content .apps-grid > div, #content .labs-grid > div, #content .hs-blog-sidebar > div, #content .hs-post__content > *, #content .single-post_tag_share, #content .post-author, #content .legal-content > *'), function (el) {
 			return getComputedStyle(el).contentVisibility === 'auto';
 		});
 	}
