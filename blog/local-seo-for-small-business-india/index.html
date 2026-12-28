@@ -100,6 +100,60 @@
 /* latin-ext */ @font-face {font-family:'Sora';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/google/sora-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
 /* latin */ @font-face {font-family:'Sora';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/google/sora-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 	</style>
+<!-- HEAD:START (generated from includes/head.html) -->
+<style id="hs-load-css">
+/* Until Sora has loaded, text is drawn in Arial stretched to Sora's width, so lines don't
+   re-wrap (and push the page around) when the real font arrives. */
+@font-face{font-family:"Sora Fallback";font-weight:100 500;src:local("Arial"),local("Liberation Sans");size-adjust:112%;ascent-override:86.6%;descent-override:25.9%;line-gap-override:0%;unicode-range:U+0020-007E}
+@font-face{font-family:"Sora Fallback";font-weight:600 900;src:local("Arial Bold"),local("Liberation Sans Bold");size-adjust:107%;ascent-override:90.7%;descent-override:27.1%;line-gap-override:0%;unicode-range:U+0020-007E}
+html:root{--hs-ff-body:"Sora","Sora Fallback",sans-serif;--hs-ff-heading:"Sora","Sora Fallback",sans-serif}
+/* While the page loads, the browser skips laying out what is far below the first screen. */
+.hs-lazy #content>section:nth-of-type(n+3),.hs-lazy [data-page="home"] #content>section:nth-of-type(n+2),.hs-lazy #content>.hsrv-section,.hs-lazy #content~.hs-footer-area,.hs-lazy .hs-sv>section:nth-of-type(n+3),.hs-lazy .hs-faq-list>section:nth-of-type(n+3){content-visibility:auto;contain-intrinsic-size:auto 700px}
+.hs-lazy .blog-grid>div:nth-child(n+7),.hs-lazy .apps-grid>div:nth-child(n+7),.hs-lazy .labs-grid>div:nth-child(n+5){content-visibility:auto;contain-intrinsic-size:auto 500px}
+.hs-lazy .hs-blog-sidebar>div:nth-child(n+3){content-visibility:auto;contain-intrinsic-size:auto 300px}
+.hs-lazy .hs-post__content>:nth-child(n+8),.hs-lazy .legal-content>:nth-child(n+12){content-visibility:auto;contain-intrinsic-size:auto 100px}
+</style>
+<script>
+/* Turns the skipping above on, and off again as soon as the page has loaded: a few blocks at
+   a time while the browser is idle, or all at once the moment the visitor scrolls, taps or
+   types. After that the page is laid out exactly as if none of this existed. Not used when
+   the browser has to restore a scroll position or jump to an #anchor. */
+(function () {
+	var d = document.documentElement, nav = window.performance && performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+	if (!nav || nav.type !== 'navigate' || location.hash || !('requestIdleCallback' in window) || !window.CSS || !CSS.supports('content-visibility', 'auto')) return;
+	d.classList.add('hs-lazy');
+	var EV = ['pointerdown', 'touchstart', 'wheel', 'keydown', 'scroll', 'beforeprint'], opt = { capture: true, passive: true }, queue = null, done = false;
+	function show(el) { el.style.contentVisibility = 'visible'; }
+	function blocks() {
+		return [].filter.call(document.querySelectorAll('#content section, #content ~ .hs-footer-area, #content .blog-grid > div, #content .apps-grid > div, #content .labs-grid > div, #content .hs-blog-sidebar > div, #content .hs-post__content > *, #content .legal-content > *'), function (el) {
+			return getComputedStyle(el).contentVisibility === 'auto';
+		});
+	}
+	function finish() {
+		if (done) return;
+		done = true;
+		// (The class on <html> stays: removing it would restyle the whole page in one go.)
+		(queue || blocks()).forEach(show);
+		EV.forEach(function (e) { window.removeEventListener(e, finish, opt); });
+	}
+	EV.forEach(function (e) { window.addEventListener(e, finish, opt); });
+	function begin() {
+		if (done || queue) return;
+		queue = blocks();
+		var i = 0;
+		(function next() {
+			if (done) return;
+			if (i >= queue.length) return finish();
+			var n = queue[i].tagName === 'SECTION' ? 1 : 4;
+			while (n-- && i < queue.length) show(queue[i++]);
+			requestIdleCallback(next, { timeout: 300 });
+		})();
+	}
+	window.addEventListener('load', function () { requestIdleCallback(begin, { timeout: 1000 }); });
+	document.addEventListener('DOMContentLoaded', function () { setTimeout(begin, 4000); });
+})();
+</script>
+<!-- HEAD:END -->
 <style id="critical-css">@charset "UTF-8";
 /*!
 Animate.css - http://daneden.me/animate
@@ -510,7 +564,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
                                            <!-- post tags & social share -->
                       <div class="single-post_tag_share">
                          <div class="hs_tag">
-                            <h4 class="tag__title">Tags:</h4>
+                            <h4 class="tag__title" aria-level="2">Tags:</h4>
                             <div class="tagcloud">
                                <a href="/blog/" rel="tag">Local SEO</a>
                                <a href="/blog/" rel="tag">Google Business Profile</a>
@@ -530,7 +584,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
                      <div class="post-author">
                         <img src="/images/harman-author192.webp" width="192" height="209" loading="lazy" decoding="async" alt="Harman Sharma">
                         <div>
-                           <h5 class="post-author__name"><a href="/about/" rel="author" style="color:inherit">Harman Sharma</a></h5>
+                           <h5 class="post-author__name" aria-level="3"><a href="/about/" rel="author" style="color:inherit">Harman Sharma</a></h5>
                            <p class="post-author__bio">Web developer working across WordPress, WooCommerce, and Cloudflare's ecosystem. Writes about performance, hosting, and the practical side of freelance dev work.</p>
                         </div>
                      </div>
@@ -546,7 +600,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
                                <div class="hs-content">
                                   <div class="post_pagination_nav"><i class="fa-regular fa-angle-double-left"></i> Previous</div>
                                   <div class="post_pagination_title">
-                                     <h5 class="title"><a href="/blog/how-to-hire-web-developer-india/">How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch</a></h5>
+                                     <h5 class="title" aria-level="3"><a href="/blog/how-to-hire-web-developer-india/">How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch</a></h5>
                                   </div>
                                </div>
                             </div>
@@ -557,7 +611,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
                                <div class="hs-content">
                                   <div class="post_pagination_nav">Next <i class="fa-regular fa-angle-double-right"></i></div>
                                   <div class="post_pagination_title">
-                                     <h5 class="title"><a href="/blog/what-you-get-in-12000-website/">What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)</a></h5>
+                                     <h5 class="title" aria-level="3"><a href="/blog/what-you-get-in-12000-website/">What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)</a></h5>
                                   </div>
                                </div>
                                <div class="navigation-post_img">
@@ -952,13 +1006,13 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 	}
 	</style>
 <!-- STYLESHEETS:END -->
-   <script src="/js/jquery.min.js" defer></script>
+   <script src="/js/jquery.min.js?v=2c872dbe" defer></script>
    <script src="/js/backToTop.min.js?v=03b8b6b7" defer></script>
    <script src="/js/wow.min.js" defer></script>
    <script src="/js/lenis.min.js" defer></script>
    <script src="/js/meanmenu.min.js?v=fcaffe7f" defer></script>
-   <script src="/js/main.min.js?v=e3b5252a" defer></script>
-   <script src="/js/app.min.js?v=61536c10" defer></script>
+   <script src="/js/main.min.js?v=c99935c0" defer></script>
+   <script src="/js/app.min.js?v=35d46984" defer></script>
 
 <script>
 function scrollToContact() {

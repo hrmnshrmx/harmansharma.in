@@ -119,7 +119,8 @@ function initTheme() {
     // Default theme
     let theme = localStorage.getItem("theme") || "dark";
 
-    $("body")
+    // Only when it differs from the HTML: touching body's class restyles the whole page.
+    if (!$("body").hasClass(theme + "-mode")) $("body")
         .removeClass("light-mode dark-mode")
         .addClass(theme + "-mode");
 
@@ -340,11 +341,15 @@ function initHireButton() {
 		}
 	}
 	function kick() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
-	kick(); // first measure on the next frame, not mid-load (avoids a forced layout)
 	// Only follow the scroll while the row is on (or near) the screen.
-	var near = !("IntersectionObserver" in window);
-	if (!near) new IntersectionObserver(function (entries) {
-		near = entries[entries.length - 1].isIntersecting;
+	var near = !("IntersectionObserver" in window), seen = false;
+	if (near) kick();
+	else new IntersectionObserver(function (entries) {
+		var e = entries[entries.length - 1];
+		near = e.isIntersecting && e.boundingClientRect.height > 0; // (no height = not laid out yet)
+		// Still far below the screen: the starting state in the CSS is already right.
+		if (!near && !seen && (e.boundingClientRect.top > 0 || !e.boundingClientRect.height)) return;
+		seen = true;
 		kick(); // catch up (also settles the row as it leaves)
 	}, { rootMargin: "50% 0px" }).observe(row);
 	window.addEventListener("scroll", function () { if (near) kick(); }, { passive: true });
@@ -423,12 +428,15 @@ function initHireButton() {
 		});
 	}
 	function kick() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
-	kick(); // first measure on the next frame, not mid-load (avoids a forced layout)
 	// Only follow the scroll while a timeline is on (or near) the screen.
-	var watchAll = !("IntersectionObserver" in window), near = new Set();
-	if (!watchAll) {
+	var watchAll = !("IntersectionObserver" in window), near = new Set(), seen = false;
+	if (watchAll) kick();
+	else {
 		var io = new IntersectionObserver(function (entries) {
-			entries.forEach(function (e) { if (e.isIntersecting) near.add(e.target); else near.delete(e.target); });
+			entries.forEach(function (e) { if (e.isIntersecting && e.boundingClientRect.height > 0) near.add(e.target); else near.delete(e.target); });
+			// All still far below the screen: nothing is lit or filled yet, as in the CSS.
+			if (!seen && !near.size && entries.every(function (e) { return e.boundingClientRect.top > 0 || !e.boundingClientRect.height; })) return;
+			seen = true;
 			kick(); // catch up with where the page is now (also settles a list that just left)
 		}, { rootMargin: "50% 0px" });
 		Array.prototype.forEach.call(lists, function (list) { io.observe(list); });

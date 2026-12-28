@@ -41,10 +41,13 @@
 		})(performance.now());
 	}
 
-	var windowSize = $(window).width();
+	var windowSize = null;
 
 	$(window).on("load resize", function () {
-		if (windowSize > 991 && window.gsap && window.ScrollTrigger) {
+		if (!window.gsap || !window.ScrollTrigger) return;
+		// Measured here, not while the page is still being read (that forced an early full layout).
+		if (windowSize === null) windowSize = $(window).width();
+		if (windowSize > 991) {
 			// Stacking Cards Js (needs gsap.min.js + ScrollTrigger.min.js on the page)
 			const cards = document.querySelectorAll(".stack-item");
 			const stickySpace = document.querySelector(".stack-offset");
@@ -384,6 +387,24 @@
 		// Reveal the hero (kept hidden under the loading screen until now; see home-refine.css)
 		document.documentElement.classList.add("hs-intro");
 		// WoW Js
+		if (window.WOW) {
+			// Same check as WOW's own, but a section that is entirely below the screen is
+			// ruled out by its own position, without measuring everything inside it.
+			const isVisible = WOW.prototype.isVisible;
+			WOW.prototype.isVisible = function (box) {
+				const section = box.closest("#content > section, .hs-sv > section");
+				if (section && section !== box && section.getBoundingClientRect().top > window.innerHeight + 300) return false;
+				return isVisible.call(this, box);
+			};
+			// WOW asks the browser for each box's animation name and then writes its style, one
+			// box after the other, so the page was restyled once per box. In animate.css the
+			// name is the class itself (.fadeInUp runs "fadeInUp"), so take it from there.
+			const animationName = WOW.prototype.animationName;
+			WOW.prototype.animationName = function (box) {
+				const known = String(box.className).match(/(?:^|\s)(fadeIn(?:Up|Left|Right))(?=\s|$)/);
+				return known ? known[1] : animationName.call(this, box);
+			};
+		}
 		if (window.WOW) new WOW({
 			boxClass: "wow", // default
 			animateClass: "animated", // default
@@ -449,6 +470,16 @@
 	$(window).on("load", function () {
 		startIntro();
 		
+		// Placing the highlight behind the active item means measuring its section. If that is
+		// still below the screen, do it when the browser is idle instead of during the load.
+		function whenNear(selector, run) {
+			const el = document.querySelector(selector);
+			if (!el) return;
+			const section = el.closest("#content > section") || el;
+			if ("requestIdleCallback" in window && section.getBoundingClientRect().top > window.innerHeight) requestIdleCallback(run, { timeout: 1500 });
+			else run();
+		}
+
 		// Services Hover Js
 		function service_animation() {
 			var active_bg = $(".services-widget .active-bg");
@@ -464,7 +495,7 @@
 			});
 			activeService(active_bg, element);
 		}
-		service_animation();
+		whenNear(".services-widget", service_animation);
 
 		function activeService(active_bg, e) {
 			if (!e.length) {
@@ -497,7 +528,7 @@
 			});
 			activeFilterBtn(active_bg, element);
 		}
-		filter_animation();
+		whenNear(".portfolio-filter", filter_animation);
 
 		function activeFilterBtn(active_bg, e) {
 			if (!e.length) {

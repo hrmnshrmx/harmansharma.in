@@ -86,6 +86,60 @@
 /* latin-ext */ @font-face {font-family:'Sora';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/google/sora-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
 /* latin */ @font-face {font-family:'Sora';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/google/sora-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 	</style>
+<!-- HEAD:START (generated from includes/head.html) -->
+<style id="hs-load-css">
+/* Until Sora has loaded, text is drawn in Arial stretched to Sora's width, so lines don't
+   re-wrap (and push the page around) when the real font arrives. */
+@font-face{font-family:"Sora Fallback";font-weight:100 500;src:local("Arial"),local("Liberation Sans");size-adjust:112%;ascent-override:86.6%;descent-override:25.9%;line-gap-override:0%;unicode-range:U+0020-007E}
+@font-face{font-family:"Sora Fallback";font-weight:600 900;src:local("Arial Bold"),local("Liberation Sans Bold");size-adjust:107%;ascent-override:90.7%;descent-override:27.1%;line-gap-override:0%;unicode-range:U+0020-007E}
+html:root{--hs-ff-body:"Sora","Sora Fallback",sans-serif;--hs-ff-heading:"Sora","Sora Fallback",sans-serif}
+/* While the page loads, the browser skips laying out what is far below the first screen. */
+.hs-lazy #content>section:nth-of-type(n+3),.hs-lazy [data-page="home"] #content>section:nth-of-type(n+2),.hs-lazy #content>.hsrv-section,.hs-lazy #content~.hs-footer-area,.hs-lazy .hs-sv>section:nth-of-type(n+3),.hs-lazy .hs-faq-list>section:nth-of-type(n+3){content-visibility:auto;contain-intrinsic-size:auto 700px}
+.hs-lazy .blog-grid>div:nth-child(n+7),.hs-lazy .apps-grid>div:nth-child(n+7),.hs-lazy .labs-grid>div:nth-child(n+5){content-visibility:auto;contain-intrinsic-size:auto 500px}
+.hs-lazy .hs-blog-sidebar>div:nth-child(n+3){content-visibility:auto;contain-intrinsic-size:auto 300px}
+.hs-lazy .hs-post__content>:nth-child(n+8),.hs-lazy .legal-content>:nth-child(n+12){content-visibility:auto;contain-intrinsic-size:auto 100px}
+</style>
+<script>
+/* Turns the skipping above on, and off again as soon as the page has loaded: a few blocks at
+   a time while the browser is idle, or all at once the moment the visitor scrolls, taps or
+   types. After that the page is laid out exactly as if none of this existed. Not used when
+   the browser has to restore a scroll position or jump to an #anchor. */
+(function () {
+	var d = document.documentElement, nav = window.performance && performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+	if (!nav || nav.type !== 'navigate' || location.hash || !('requestIdleCallback' in window) || !window.CSS || !CSS.supports('content-visibility', 'auto')) return;
+	d.classList.add('hs-lazy');
+	var EV = ['pointerdown', 'touchstart', 'wheel', 'keydown', 'scroll', 'beforeprint'], opt = { capture: true, passive: true }, queue = null, done = false;
+	function show(el) { el.style.contentVisibility = 'visible'; }
+	function blocks() {
+		return [].filter.call(document.querySelectorAll('#content section, #content ~ .hs-footer-area, #content .blog-grid > div, #content .apps-grid > div, #content .labs-grid > div, #content .hs-blog-sidebar > div, #content .hs-post__content > *, #content .legal-content > *'), function (el) {
+			return getComputedStyle(el).contentVisibility === 'auto';
+		});
+	}
+	function finish() {
+		if (done) return;
+		done = true;
+		// (The class on <html> stays: removing it would restyle the whole page in one go.)
+		(queue || blocks()).forEach(show);
+		EV.forEach(function (e) { window.removeEventListener(e, finish, opt); });
+	}
+	EV.forEach(function (e) { window.addEventListener(e, finish, opt); });
+	function begin() {
+		if (done || queue) return;
+		queue = blocks();
+		var i = 0;
+		(function next() {
+			if (done) return;
+			if (i >= queue.length) return finish();
+			var n = queue[i].tagName === 'SECTION' ? 1 : 4;
+			while (n-- && i < queue.length) show(queue[i++]);
+			requestIdleCallback(next, { timeout: 300 });
+		})();
+	}
+	window.addEventListener('load', function () { requestIdleCallback(begin, { timeout: 1000 }); });
+	document.addEventListener('DOMContentLoaded', function () { setTimeout(begin, 4000); });
+})();
+</script>
+<!-- HEAD:END -->
 <style id="critical-css">@charset "UTF-8";
 /*!
 Animate.css - http://daneden.me/animate
@@ -764,11 +818,11 @@ body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--h
 <noscript><link rel="stylesheet" href="/css/font-awesome-pro.subset.min.css"></noscript>
 <link rel="stylesheet" href="/css/bundles/e6521b1341.css" data-sources="/css/animate.purged.min.css?v=8143173a /css/bootstrap.purged.min.css /css/hs-icons.css?v=edc1e9ad /css/nice-select.css /css/backToTop.css?v=f928d258 /css/owl.carousel.min.css /css/odometer-theme-default.css /css/magnific-popup.css /css/main.purged.min.css?v=cbabb33d /css/light-mode.css?v=6a6cd442 /css/enhancements.css?v=5994a8a3 /css/meanmenu.css /css/responsive.purged.min.css?v=274598f7 /css/legal.css?v=4f694155 /css/spacing.css?ver=1.0.0">
 <!-- STYLESHEETS:END -->
-   <script src="/js/jquery.min.js" defer></script>
+   <script src="/js/jquery.min.js?v=2c872dbe" defer></script>
    <script src="/js/backToTop.min.js?v=03b8b6b7" defer></script>
    <script src="/js/wow.min.js" defer></script>
    <script src="/js/lenis.min.js" defer></script>
    <script src="/js/meanmenu.min.js?v=fcaffe7f" defer></script>
-   <script src="/js/main.min.js?v=e3b5252a" defer></script>
-   <script src="/js/app.min.js?v=61536c10" defer></script>
+   <script src="/js/main.min.js?v=c99935c0" defer></script>
+   <script src="/js/app.min.js?v=35d46984" defer></script>
 </body></html>
