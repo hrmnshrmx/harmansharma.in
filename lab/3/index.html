@@ -972,6 +972,25 @@ body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--h
 		var w = vp.clientWidth;
 		frame.style.transform = 'scale(' + (w / 1400) + ')';
 	}
+	// Start the previews once this page has finished loading, or on the
+	// visitor's first scroll, tap or key press if that comes sooner.
+	function afterLoad(start) {
+		var events = ['scroll', 'wheel', 'touchstart', 'pointerdown', 'keydown'];
+		var started = false;
+		function go() {
+			if (started) return;
+			started = true;
+			events.forEach(function (n) { window.removeEventListener(n, go); });
+			start();
+		}
+		function idle() {
+			if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 2000 });
+			else setTimeout(go, 200);
+		}
+		events.forEach(function (n) { window.addEventListener(n, go, { passive: true }); });
+		if (document.readyState === 'complete') idle();
+		else window.addEventListener('load', idle);
+	}
 	function init() {
 		var viewports = document.querySelectorAll('.lab-viewport');
 		viewports.forEach(function (vp) {
@@ -981,6 +1000,7 @@ body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--h
 			if (frame) {
 				frame.addEventListener('load', function () {
 					if (!frame.getAttribute('src')) return;
+					frame.style.left = '';
 					frame.classList.add('is-loaded');
 					if (poster) poster.classList.add('is-hidden');
 				});
@@ -994,12 +1014,18 @@ body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--h
 					if (!e.isIntersecting) return;
 					var frame = e.target.querySelector('iframe');
 					if (frame && !frame.getAttribute('src')) {
+						// Keep it out of the card until it has loaded, so its
+						// half-styled page is never drawn behind the poster.
+						frame.loading = 'eager';
+						frame.style.left = '100%';
 						frame.setAttribute('src', frame.getAttribute('data-src'));
 					}
 					obs.unobserve(e.target);
 				});
 			}, { rootMargin: '300px 0px' });
-			viewports.forEach(function (vp) { io.observe(vp); });
+			afterLoad(function () {
+				viewports.forEach(function (vp) { io.observe(vp); });
+			});
 		} else {
 			viewports.forEach(function (vp) {
 				var frame = vp.querySelector('iframe');
