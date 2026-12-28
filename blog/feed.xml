@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>Too Many COD Orders Coming Back? What to Change in Your WooCommerce Store</title>
+      <link>https://harmansharma.in/blog/reduce-cod-returns-woocommerce/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/reduce-cod-returns-woocommerce/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>COD parcels coming back unopened? How to confirm orders on WhatsApp, limit risky COD and stop paying courier charges both ways.</description>
+    </item>
     <item>
       <title>How Much Does It Cost to Build a Community Website?</title>
       <link>https://harmansharma.in/blog/community-website-cost/</link>

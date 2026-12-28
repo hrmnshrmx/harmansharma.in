@@ -660,15 +660,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
+Guide Too Many COD Orders Coming Back? What to Change in Your WooCommerce Store Dec 28, 2026 · 4 min read
 Guide How Much Does It Cost to Build a Community Website? Dec 27, 2026 · 4 min read
 Guide Website Stuck Half Finished? How I Take It Over and Get It Live Dec 26, 2026 · 4 min read
 Guide Website Enquiries Not Reaching HubSpot? How I Connect the Two Dec 25, 2026 · 6 min read
 Guide How Much Does a Property Listing Website Cost in India? Dec 24, 2026 · 5 min read
-Guide How Much Does It Cost to Build a Website That Sells Your Courses? Dec 23, 2026 · 6 min read
 View all articles
 
 ##### Topics
@@ -821,7 +821,7 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -901,7 +901,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -993,7 +993,7 @@ Next
 ###### Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -1098,7 +1098,7 @@ Next
 ###### Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -1188,7 +1188,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -1279,13 +1279,16 @@ WordPress Community Pricing
 Previous
 
 ###### Website Stuck Half Finished? How I Take It Over and Get It Live
+Next
+
+###### Too Many COD Orders Coming Back? What to Change in Your WooCommerce Store
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
-Guide Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers Dec 22, 2026 · 6 min read
+Guide How Much Does It Cost to Build a Website That Sells Your Courses? Dec 23, 2026 · 6 min read
 View all articles
 
 ##### Topics
@@ -1382,7 +1385,7 @@ Next
 ###### Website Stuck Half Finished? How I Take It Over and Get It Live
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -1466,7 +1469,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -1517,7 +1520,7 @@ Next
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -1617,7 +1620,7 @@ Next
 ###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -1689,7 +1692,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -1800,7 +1803,7 @@ Next
 ###### Business Emails Going to Spam? Here's Why and How I Fix It
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -1893,7 +1896,7 @@ Next
 ###### How Much Does It Cost to Build a Community Website?
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -1991,7 +1994,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -2043,7 +2046,7 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -2130,7 +2133,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -2207,7 +2210,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -2327,7 +2330,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -2432,7 +2435,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -2572,7 +2575,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -2593,6 +2596,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 28, 2026
+4 min read
+
+##### Too Many COD Orders Coming Back? What to Change in Your WooCommerce Store
+COD parcels coming back unopened? How to confirm orders on WhatsApp, limit risky COD and stop paying courier charges both ways.
+Read More
 Guide
 Dec 27, 2026
 4 min read
@@ -3059,7 +3069,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -3107,7 +3117,7 @@ Next
 ###### Can a Web App Replace the Excel Sheet Your Business Runs On?
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -3171,7 +3181,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -3281,7 +3291,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -3390,7 +3400,7 @@ Next
 ###### Why Your Shopify Store Is Slow (and What Actually Fixes It)
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -3487,7 +3497,7 @@ Next
 ###### Your Web Developer Disappeared. How Do You Get Your Website Back?
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -3573,7 +3583,7 @@ Next
 ###### Locked Out of Your WordPress Admin? How I Get You Back In
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -3695,7 +3705,7 @@ Next
 ###### How Much Does a Property Listing Website Cost in India?
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -3785,7 +3795,7 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -3886,7 +3896,95 @@ Next
 ###### Website Enquiries Not Reaching HubSpot? How I Connect the Two
 
 ##### Categories
-Guide49
+Guide50
+Case Study8
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Too Many COD Orders Coming Back? What to Change in Your WooCommerce Store (https://harmansharma.in/blog/reduce-cod-returns-woocommerce/)
+
+### Too Many COD Orders Coming Back? What to Change in Your WooCommerce Store
+Home Blog
+Guide By Harman Sharma Dec 28, 2026 4 min read
+The courier drops off three parcels, and for a second you think it's new stock. Then you see your own tape on them. Customer refused. Customer not available. Customer says they never ordered.
+You paid to send each one out. Then you pay again to get it back.
+The short answer: stop shipping COD orders the minute they come in. Confirm them first. If that isn't enough, ask for a small amount upfront, or stop offering COD where it keeps going wrong.
+
+#### Work out what one return costs you
+Take five returned orders and add it up: courier out, courier back, packing, and anything you can't sell again. Then count how many normal orders you need to earn that back.
+Do this before you change anything. If two parcels a month come back, leave it alone. You'll annoy good customers to fix a small problem.
+
+#### What 2,000 returned products taught me
+Lovecraftbyse sells personalised photo frames, and I built the store. At one point the client had more than 2,000 products in the warehouse that had come back as returns.
+Most of what they sell is personalised. A frame with somebody else's family in it can't go back on the shelf.
+COD orders there didn't go straight to the courier. The customer confirmed first. Then the owner opened the order and clicked a button I'd added, and only then did it go to Shiprocket. Prepaid orders still went through on their own.
+COD customers also had to pay 5% upfront, and later the store switched COD off. I've written up how that setup worked if you want the details.
+What I took from it: act at 20 returns. Don't wait for 2,000.
+
+#### Start by asking "do you still want this?"
+Hold every COD order until the customer says yes. A WhatsApp message works well in India because people actually read it. Something like "You ordered a blue kurta, ₹899, to Ludhiana. Shall we send it?"
+You'll catch wrong addresses, double orders and people who were only trying the button. If nobody replies, ring once. Still nothing? Don't ship it.
+At ten orders a day, you can do this from your own phone. It costs nothing, so try it for two weeks before you pay anyone. When it gets too much, the messages can go out on their own.
+
+#### Then ask for a little money first
+A small payment sorts out who's serious. Someone who has paid ₹50 is much more likely to open the door.
+You will lose some orders. That's partly the point, but watch the numbers for a few weeks and check you're losing the right ones. Be clear at checkout about what they pay now, what they pay at the door, and what happens to the advance if they cancel.
+
+#### Take COD away where it hurts
+COD doesn't have to be all or nothing. These are the limits I'd look at:
+Limit
+When it helps
+Hide COD above a certain amount
+One refused expensive order wipes out a week
+Hide COD for some pincodes
+The same areas keep sending parcels back
+No COD on made-to-order items
+You can't resell them
+A small discount for paying online
+Customers could pay now, they just need a nudge
+There are WooCommerce plugins for rules like these. Try one on a test copy first, because payment rules can clash with shipping rules. If COD disappears for everyone, here's how I trace checkout problems.
+
+#### What it costs to set up
+If a plugin covers it, you may only pay for the plugin. For small changes, I charge ₹800 an hour for clients in India. A full flow with WhatsApp confirmation and your courier connected gets a free, fixed quote, because it depends on what you already use.
+
+#### What to send me
+Your store link.
+Roughly how many COD orders you get in a month, and how many come back.
+Which courier or shipping service you use.
+What you do now between the order and the pickup.
+Send me those and I'll tell you which change I'd make first, even if it's one you can do yourself. I usually reply within a few hours.
+
+#### Frequently asked questions
+
+##### How do I reduce COD returns in WooCommerce?
+Confirm each COD order before you ship it. If parcels still come back, ask for a small amount upfront, then limit COD by order value, pincode or product.
+
+##### Can WooCommerce send a COD confirmation on WhatsApp?
+Yes, through a plugin or Meta's WhatsApp API. Messages that start a conversation need a template Meta has approved, so write the wording first.
+
+##### What is partial COD?
+The customer pays a small part online when they order and the rest in cash at the door. On Lovecraftbyse, the upfront part was 5%.
+
+##### Should I switch COD off completely?
+Only if the returns cost more than COD earns you. Made-to-order products are the clearest case, because you can't sell a returned one to somebody else.
+
+###### Tags:
+WooCommerce Shiprocket WhatsApp
+
+###### Harman Sharma
+Previous
+
+###### How Much Does It Cost to Build a Community Website?
+
+##### Categories
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -3935,7 +4033,7 @@ Next
 ###### How I Built a Shopify Wishlist Without a Paid App
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -3995,7 +4093,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -4086,7 +4184,7 @@ Next
 ###### Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -4136,7 +4234,7 @@ Next
 ###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -4241,7 +4339,7 @@ Next
 ###### How Much Does It Cost to Build a Website That Sells Your Courses?
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -4286,7 +4384,7 @@ Next
 ###### WordPress Site Hacked? What I Check in the First Hour
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -4361,7 +4459,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -4445,7 +4543,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -4545,7 +4643,7 @@ Next
 ###### WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -4614,7 +4712,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -4694,7 +4792,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -4769,7 +4867,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -4912,7 +5010,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -5052,7 +5150,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -5161,7 +5259,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -5215,7 +5313,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -5288,7 +5386,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -5337,7 +5435,7 @@ Next
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -5420,7 +5518,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -5484,7 +5582,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -5551,7 +5649,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -5650,7 +5748,7 @@ Next
 ###### Your Domain Expired and the Website Is Down. Can You Get It Back?
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -5746,7 +5844,7 @@ Next
 ###### Traffic Dropped After Your New Website Launched? Here's Why
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -5843,7 +5941,7 @@ Next
 ###### Moving Your Store to Shopify? What Carries Over and What Breaks
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -5926,7 +6024,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
@@ -6005,7 +6103,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide49
+Guide50
 Case Study8
 
 ##### Latest articles
