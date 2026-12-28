@@ -660,15 +660,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
+Guide How Much Does It Cost to Build a Community Website? Dec 27, 2026 · 4 min read
 Guide Website Stuck Half Finished? How I Take It Over and Get It Live Dec 26, 2026 · 4 min read
 Guide Website Enquiries Not Reaching HubSpot? How I Connect the Two Dec 25, 2026 · 6 min read
 Guide How Much Does a Property Listing Website Cost in India? Dec 24, 2026 · 5 min read
 Guide How Much Does It Cost to Build a Website That Sells Your Courses? Dec 23, 2026 · 6 min read
-Guide Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers Dec 22, 2026 · 6 min read
 View all articles
 
 ##### Topics
@@ -821,7 +821,7 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -901,7 +901,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -993,7 +993,7 @@ Next
 ###### Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -1098,7 +1098,7 @@ Next
 ###### Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -1188,10 +1188,104 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: How Much Does It Cost to Build a Community Website? (https://harmansharma.in/blog/community-website-cost/)
+
+### How Much Does It Cost to Build a Community Website?
+Home Blog
+Guide By Harman Sharma Dec 27, 2026 4 min read
+Your WhatsApp group has 400 people in it. Someone asks a good question at 9, and by 10 it's buried under forty good mornings and a forwarded video. New members ask the same thing again on Thursday.
+So you start thinking about a proper home for it. Profiles, groups, maybe a paid tier. Then you ask for a price, and nobody gives you a straight answer.
+The short answer: I quote community sites per project, because "community" can mean a members' page or a small social network. As a guide, a business website starts at ₹25,000 with me ($799 abroad), and a community site costs more than that. A fully custom platform starts at ₹60,000 or $1,999.
+
+#### Is a free group enough?
+If people mostly chat, stay on WhatsApp or Facebook. They're already there, it costs nothing, and moving people to a new website is hard work. Most of them won't come just because it's nicer.
+A site of your own makes sense when you need something a group can't do. Finding a member by city or skill. Old answers that stay findable. Charging for access. Showing who's been checked and who hasn't.
+
+#### What pushes the price up
+What you ask for
+Effect on the quote
+Needed on day one?
+Sign-up, profiles, groups, activity feed
+The base of the job
+Yes
+Paid membership
+More work, and lots of testing
+Only if you'll charge from the start
+Checking members before they get a badge
+Medium. The form is easy, the process takes thought
+If trust is the whole point
+Points, badges and activity tracking
+Medium to large
+Usually not
+Your own mobile app
+A separate project and a separate bill
+If paid lessons are the main thing and the chat is a bonus, you want a course site instead. I've covered what those cost.
+
+#### WordPress or custom?
+For most communities I'd start with WordPress and BuddyBoss. Profiles, groups, messages and feeds already exist there, so you pay for shaping them and not for inventing them.
+Custom makes sense when your idea doesn't fit that mould, like matching people by rules only you have. Then it's a web app, and the price works differently.
+
+#### How I built one: Bloomr
+Bloomr is a UK community for health, wellness and fitness. I built the whole WordPress site in September 2026, using BuddyBoss, Elementor and GamiPress.
+Members can log over 100 activities and milestones, from daily steps to mindful minutes. Entries stay private unless they choose to share them. For anything to do with health, I think that's the right default.
+The part I'd point you to is the badge. A coach can't just tick a box and call themselves verified. They apply, upload proof of identity and qualifications, and agree to a code of conduct. Then the Bloomr team reviews it, and only after that does the badge show up.
+That checking is done by people, so somebody has to have time for it. Plan for that before you promise a badge. You can see the project on my Creations page.
+
+#### The costs after launch
+Software for this kind of site is often a yearly licence, and the renewal can be higher than the first year. Check both prices. Hosting costs more too, because logged-in members work a server harder than people reading a blog.
+Then there's your time. Somebody has to remove spam, answer reports and get conversations going. An empty community looks worse than no community. If you'd rather not handle updates and backups as well, my Care plan is ₹2,500 a month, and here's what maintenance involves.
+
+#### What I'd build first
+Profiles, a few groups, one feed and a clear reason to come back each week. Invite thirty people you know and watch what they do.
+Leave the app, the points and the private messaging rules for later. Three busy groups beat fifteen quiet ones.
+
+#### What to send me
+Who the community is for, and where they talk now.
+Roughly how many people you'd invite in the first month.
+Free, paid or both.
+Whether anyone needs checking before they join.
+Send me the idea, rough is fine. You'll get a free, fixed quote, or an honest "stay on WhatsApp for now". I usually reply within a few hours.
+
+#### Frequently asked questions
+
+##### How much does a community website cost in India?
+I quote these per project. A business website starts at ₹25,000 with me, and profiles, groups, paid membership and member checks are added on top. A fully custom platform starts at ₹60,000.
+
+##### Can I build a community website on WordPress?
+Yes. WordPress with BuddyBoss gives you profiles, groups and an activity feed to start from. I used it to build Bloomr, a UK health and fitness community.
+
+##### Do I need a mobile app for my community?
+Not at the start. A site that works well on phones is enough to find out if people come back. An app is a separate project with its own running costs.
+
+##### Can members be verified before they get a badge?
+Yes. They can apply and upload documents, and your team approves them before the badge shows. Decide who does the checking before you build it.
+
+###### Tags:
+WordPress Community Pricing
+
+###### Harman Sharma
+Previous
+
+###### Website Stuck Half Finished? How I Take It Over and Get It Live
+
+##### Categories
+Guide49
+Case Study8
+
+##### Latest articles
+Guide Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers Dec 22, 2026 · 6 min read
 View all articles
 
 ##### Topics
@@ -1288,11 +1382,10 @@ Next
 ###### Website Stuck Half Finished? How I Take It Over and Get It Live
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
-Guide Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means Dec 21, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -1373,7 +1466,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -1424,7 +1517,7 @@ Next
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -1524,7 +1617,7 @@ Next
 ###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -1596,7 +1689,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -1707,7 +1800,7 @@ Next
 ###### Business Emails Going to Spam? Here's Why and How I Fix It
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -1795,9 +1888,12 @@ WordPress Website Rescue Pricing
 Previous
 
 ###### Website Enquiries Not Reaching HubSpot? How I Connect the Two
+Next
+
+###### How Much Does It Cost to Build a Community Website?
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -1895,7 +1991,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -1947,7 +2043,7 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -2034,7 +2130,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -2111,7 +2207,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -2231,7 +2327,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -2336,7 +2432,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -2476,7 +2572,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -2497,6 +2593,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 27, 2026
+4 min read
+
+##### How Much Does It Cost to Build a Community Website?
+Planning a community website with profiles, groups and verified members? What drives the cost, what to build first, and when a free group is enough.
+Read More
 Guide
 Dec 26, 2026
 4 min read
@@ -2956,7 +3059,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -3004,7 +3107,7 @@ Next
 ###### Can a Web App Replace the Excel Sheet Your Business Runs On?
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -3068,7 +3171,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -3178,7 +3281,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -3287,7 +3390,7 @@ Next
 ###### Why Your Shopify Store Is Slow (and What Actually Fixes It)
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -3384,7 +3487,7 @@ Next
 ###### Your Web Developer Disappeared. How Do You Get Your Website Back?
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -3470,7 +3573,7 @@ Next
 ###### Locked Out of Your WordPress Admin? How I Get You Back In
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -3592,7 +3695,7 @@ Next
 ###### How Much Does a Property Listing Website Cost in India?
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -3682,7 +3785,7 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -3783,7 +3886,7 @@ Next
 ###### Website Enquiries Not Reaching HubSpot? How I Connect the Two
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -3832,7 +3935,7 @@ Next
 ###### How I Built a Shopify Wishlist Without a Paid App
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -3892,7 +3995,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -3983,7 +4086,7 @@ Next
 ###### Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -4033,7 +4136,7 @@ Next
 ###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -4138,7 +4241,7 @@ Next
 ###### How Much Does It Cost to Build a Website That Sells Your Courses?
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -4183,7 +4286,7 @@ Next
 ###### WordPress Site Hacked? What I Check in the First Hour
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -4258,7 +4361,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -4342,7 +4445,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -4442,7 +4545,7 @@ Next
 ###### WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -4511,7 +4614,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -4591,7 +4694,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -4666,7 +4769,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -4809,7 +4912,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -4949,7 +5052,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -5058,7 +5161,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -5112,7 +5215,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -5185,7 +5288,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -5234,7 +5337,7 @@ Next
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -5317,7 +5420,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -5381,7 +5484,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -5448,7 +5551,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -5547,7 +5650,7 @@ Next
 ###### Your Domain Expired and the Website Is Down. Can You Get It Back?
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -5643,7 +5746,7 @@ Next
 ###### Traffic Dropped After Your New Website Launched? Here's Why
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -5740,7 +5843,7 @@ Next
 ###### Moving Your Store to Shopify? What Carries Over and What Breaks
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -5823,7 +5926,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles
@@ -5902,7 +6005,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide48
+Guide49
 Case Study8
 
 ##### Latest articles

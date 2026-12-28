@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>How Much Does It Cost to Build a Community Website?</title>
+      <link>https://harmansharma.in/blog/community-website-cost/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/community-website-cost/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>Planning a community website with profiles, groups and verified members? What drives the cost, what to build first, and when a free group is enough.</description>
+    </item>
     <item>
       <title>Website Stuck Half Finished? How I Take It Over and Get It Live</title>
       <link>https://harmansharma.in/blog/finish-half-built-website/</link>
