@@ -11,7 +11,7 @@ Download CV
 Years of Experience
 80+
 Projects Completed
-654+
+1105+
 Code Commits
 11+
 Technologies Explored
@@ -446,7 +446,7 @@ AI Development
 Years of Experience
 80+
 Projects Completed
-654+
+1105+
 Code Commits
 11+
 Technologies Explored
@@ -660,15 +660,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
+Guide Built Your App With AI and Now It's Broken? What I'd Keep, Fix or Rebuild Dec 29, 2026 · 6 min read
 Guide Too Many COD Orders Coming Back? What to Change in Your WooCommerce Store Dec 28, 2026 · 4 min read
 Guide How Much Does It Cost to Build a Community Website? Dec 27, 2026 · 4 min read
 Guide Website Stuck Half Finished? How I Take It Over and Get It Live Dec 26, 2026 · 4 min read
 Guide Website Enquiries Not Reaching HubSpot? How I Connect the Two Dec 25, 2026 · 6 min read
-Guide How Much Does a Property Listing Website Cost in India? Dec 24, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -821,7 +821,7 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -901,7 +901,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -993,7 +993,7 @@ Next
 ###### Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -1098,7 +1098,7 @@ Next
 ###### Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -1188,7 +1188,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -1284,11 +1284,11 @@ Next
 ###### Too Many COD Orders Coming Back? What to Change in Your WooCommerce Store
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
-Guide How Much Does It Cost to Build a Website That Sells Your Courses? Dec 23, 2026 · 6 min read
+Guide How Much Does a Property Listing Website Cost in India? Dec 24, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -1385,7 +1385,7 @@ Next
 ###### Website Stuck Half Finished? How I Take It Over and Get It Live
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -1469,7 +1469,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -1520,7 +1520,7 @@ Next
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -1620,7 +1620,7 @@ Next
 ###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -1692,7 +1692,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -1803,7 +1803,7 @@ Next
 ###### Business Emails Going to Spam? Here's Why and How I Fix It
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -1896,7 +1896,95 @@ Next
 ###### How Much Does It Cost to Build a Community Website?
 
 ##### Categories
-Guide50
+Guide51
+Case Study8
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Built Your App With AI and Now It's Broken? What I'd Keep, Fix or Rebuild (https://harmansharma.in/blog/fix-ai-built-app/)
+
+### Built Your App With AI and Now It's Broken? What I'd Keep, Fix or Rebuild
+Home Blog
+Guide By Harman Sharma Dec 29, 2026 6 min read
+You built it over a few weekends. You typed what you wanted, the screens appeared, and on your laptop it worked. You showed your family. You may even have shown an investor.
+Then a real customer tried to pay. The page froze, and the order never showed up. You asked the AI to fix it, and it did. Now nobody can log in.
+The short answer: stop prompting for a day and save a copy. There's a good chance the design and some of the screens are worth keeping. Logins, payments and customer data need a proper check before anyone else uses it.
+
+#### Why it worked for you and not for them
+You test your own app politely. You fill in every box, press the button once and wait.
+Customers don't. They press Pay twice. They lose signal in a lift. They open it on a four-year-old phone and type their number with a space in the middle. If you never told the AI about any of that, it probably didn't plan for it.
+The other trouble is that each fix can touch code you didn't ask about. You get the login back and lose the payment page. I use AI in my own work every day, and I still read what it changed before it goes live. If you can't read code, you're taking its word for it.
+
+#### What it's costing you
+Count the evenings first. Then the credits you've bought to fix the last fix. Then the people who tried to order, saw an error and didn't write to tell you.
+That last group is the expensive one, because you won't hear from most of them. If you're running ads to a broken app, pause them today.
+
+#### What you can do yourself tonight
+None of this needs a developer:
+Save a copy. Download the code or connect it to your own GitHub account, and export the database if your tool lets you. Do it before you type another prompt.
+Go back a version. Many AI builders keep a history. If Tuesday's version worked, Tuesday's version may be all you need. Check what happens to newer orders and sign-ups before you restore it.
+Make two test accounts. Log in as the first and add something. Now log in as the second. If you can see the first person's details, take the app offline until it's fixed.
+Use it on your phone, on mobile data, with the wifi off. Sign up, pay, log out, come back.
+Write down exactly where it breaks. "Payment goes through but the order isn't saved" will get you a much better answer than "it's not working", from a developer or from the AI.
+If it's a tool only you use, and it mostly works, you can probably stop there. Don't pay me to polish it.
+
+#### The part I'd worry about most
+A broken button is annoying. Customer details that anyone can open are a much bigger problem, and the app can look perfect while it's happening.
+Here's one example. Plenty of AI-built apps keep their data in Supabase. It has a setting called Row Level Security, which decides who can see which rows. Supabase's own guide warns that a table without it can be read and changed by any role that has been given access, and that can include visitors who never logged in.
+The other one is secret keys. The key for your payment account or your AI account belongs on the server. If it's sitting in the page's code, a stranger can copy it and use it. Hiding it afterwards isn't enough. You have to cancel that key and make a new one.
+You can ask the AI "is my app secure?" It'll give you a confident answer either way. A person needs to check this part.
+
+#### Keep, fix or rebuild?
+This is roughly how I'd sort it:
+What you have
+What I'd do
+Screens people like and understand
+Keep them
+One or two things failing, the rest is steady
+Fix those and leave the rest alone
+Logins or permissions that leak
+Take it offline, then fix or replace that part
+Every fix breaks something else
+Rebuild the back end, reuse the design
+No customers yet and you're still changing the idea
+Stay on the AI tool for now
+A rebuild isn't back to zero. You've already worked out what the app should do, which screens it needs and what people ignore. I can click through that, which beats reading a long document about it.
+
+#### How I'd go about it
+I'd work on a copy, so your live app doesn't get worse while I look. First I'd follow one order from sign-up to payment to your inbox. Then I'd check who can see what, where the keys are, and whether there's a backup that really restores.
+After that you'd get a list in plain words: keep this, fix this, replace this. The dangerous things go first. New features wait, even the exciting ones.
+It can still go wrong. Old records may be messy, or a fix may show up another problem underneath. That's why I'd rather do it in small steps, with you testing each one, than vanish for a month.
+
+#### What it costs
+For clients in India, small fixes are ₹800 an hour. If it needs rebuilding as a proper web app, that starts at ₹60,000, or $1,999 abroad. The quote is free and fixed, and it's 30% to start.
+What moves the price is how many kinds of user you have, whether money goes through it, how much real data has to be moved, and whether I can get at the code at all. I've explained what makes a web app cost more separately.
+Keep something aside for running it too: hosting, the database, and someone to do updates. If the app itself uses AI, you'll usually pay for that by use, so set a spending limit before you launch.
+And if it was a person who left you with half a site, not an AI, this one is closer to your problem.
+
+#### What to send me
+The link, and which AI tool you built it with.
+What it's meant to do, in two or three lines.
+Where it breaks. A screen recording is perfect.
+Whether real customers are using it, and whether it takes payments.
+Leave passwords and keys out of the first message. Send me the rest and I'll tell you if it looks like a fix or a rebuild. If it isn't something I should take on, I'll say that too. I usually reply within a few hours.
+
+###### Tags:
+AI Web App Security
+
+###### Harman Sharma
+Previous
+
+###### Too Many COD Orders Coming Back? What to Change in Your WooCommerce Store
+
+##### Categories
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -1994,7 +2082,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -2046,7 +2134,7 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -2133,7 +2221,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -2210,7 +2298,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -2330,7 +2418,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -2435,7 +2523,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -2575,7 +2663,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -2596,6 +2684,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 29, 2026
+6 min read
+
+##### Built Your App With AI and Now It's Broken? What I'd Keep, Fix or Rebuild
+Built an app or website with AI and now it's broken, unsafe or stuck? What to check first, what's worth keeping, and what drives the repair cost.
+Read More
 Guide
 Dec 28, 2026
 4 min read
@@ -3069,7 +3164,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -3117,7 +3212,7 @@ Next
 ###### Can a Web App Replace the Excel Sheet Your Business Runs On?
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -3181,7 +3276,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -3291,7 +3386,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -3400,7 +3495,7 @@ Next
 ###### Why Your Shopify Store Is Slow (and What Actually Fixes It)
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -3497,7 +3592,7 @@ Next
 ###### Your Web Developer Disappeared. How Do You Get Your Website Back?
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -3583,7 +3678,7 @@ Next
 ###### Locked Out of Your WordPress Admin? How I Get You Back In
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -3705,7 +3800,7 @@ Next
 ###### How Much Does a Property Listing Website Cost in India?
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -3795,7 +3890,7 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -3896,7 +3991,7 @@ Next
 ###### Website Enquiries Not Reaching HubSpot? How I Connect the Two
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -3982,9 +4077,12 @@ WooCommerce Shiprocket WhatsApp
 Previous
 
 ###### How Much Does It Cost to Build a Community Website?
+Next
+
+###### Built Your App With AI and Now It's Broken? What I'd Keep, Fix or Rebuild
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -4033,7 +4131,7 @@ Next
 ###### How I Built a Shopify Wishlist Without a Paid App
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -4093,7 +4191,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -4184,7 +4282,7 @@ Next
 ###### Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -4234,7 +4332,7 @@ Next
 ###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -4339,7 +4437,7 @@ Next
 ###### How Much Does It Cost to Build a Website That Sells Your Courses?
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -4384,7 +4482,7 @@ Next
 ###### WordPress Site Hacked? What I Check in the First Hour
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -4459,7 +4557,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -4543,7 +4641,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -4643,7 +4741,7 @@ Next
 ###### WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -4712,7 +4810,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -4792,7 +4890,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -4867,7 +4965,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -5010,7 +5108,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -5150,7 +5248,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -5259,7 +5357,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -5313,7 +5411,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -5386,7 +5484,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -5435,7 +5533,7 @@ Next
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -5518,7 +5616,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -5582,7 +5680,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -5649,7 +5747,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -5748,7 +5846,7 @@ Next
 ###### Your Domain Expired and the Website Is Down. Can You Get It Back?
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -5844,7 +5942,7 @@ Next
 ###### Traffic Dropped After Your New Website Launched? Here's Why
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -5941,7 +6039,7 @@ Next
 ###### Moving Your Store to Shopify? What Carries Over and What Breaks
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -6024,7 +6122,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
@@ -6103,7 +6201,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide50
+Guide51
 Case Study8
 
 ##### Latest articles
