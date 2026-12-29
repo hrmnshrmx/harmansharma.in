@@ -7219,7 +7219,7 @@ Look at live websites they have built (not only screenshots), read their Google 
 30% to start and the remaining 70% on completion, or milestones for bigger projects. UPI and bank transfer are accepted, and international clients can pay through PayPal or Wise.
 
 ##### Which Harman Sharma is this?
-This website belongs to Harman Sharma, the full stack web developer and website designer from Mohali, Punjab, India, known as hrmnshrmx on GitHub, X and Instagram. He is currently Senior Web Developer & Team Lead at Perfect Web Services and takes freelance projects through harmansharma.in.
+This website belongs to Harman Sharma, the full stack web developer and website designer from Mohali, Punjab, India, known as hrmnshrmx on GitHub and X, and harmansharma.in on Instagram. He is currently Senior Web Developer & Team Lead at Perfect Web Services and takes freelance projects through harmansharma.in.
 
 #### Start your project
 Tell me what your business does, which city you’re in and what the website needs to do. I’ll reply with honest advice and a fixed quote, and I’ll tell you if you don’t need me. Not sure where to start? Try the free website check on your current site first.
