@@ -660,15 +660,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
+Guide How Much Does a Booking Website Cost in India? Dec 30, 2026 · 4 min read
 Guide Built Your App With AI and Now It's Broken? What I'd Keep, Fix or Rebuild Dec 29, 2026 · 6 min read
 Guide Too Many COD Orders Coming Back? What to Change in Your WooCommerce Store Dec 28, 2026 · 4 min read
 Guide How Much Does It Cost to Build a Community Website? Dec 27, 2026 · 4 min read
 Guide Website Stuck Half Finished? How I Take It Over and Get It Live Dec 26, 2026 · 4 min read
-Guide Website Enquiries Not Reaching HubSpot? How I Connect the Two Dec 25, 2026 · 6 min read
 View all articles
 
 ##### Topics
@@ -821,7 +821,7 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -901,10 +901,89 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: How Much Does a Booking Website Cost in India? (https://harmansharma.in/blog/booking-website-cost-india/)
+
+### How Much Does a Booking Website Cost in India?
+Home Blog
+Guide By Harman Sharma Dec 30, 2026 4 min read
+You've got a client in the chair and the phone is ringing on the counter. You can't pick up. By the time you call back, they've booked somewhere else.
+Later you scroll through WhatsApp to check who said yes to Saturday at 4. Two people did.
+The short answer: with me, a small website starts at ₹12,000, and WhatsApp chat or booking integration adds ₹2,500. A business website starts at ₹25,000, with a full booking system quoted on top. If you need staff logins and your own rules, it's a custom web app, and those start at ₹60,000.
+
+#### You might not need one yet
+If you get a few bookings a day and answer most of them, stay on WhatsApp and keep a shared calendar. It's free and your customers already use it.
+There are ready-made booking tools too, and some have a free plan. You set your hours, get a link, and put it in your Instagram bio. Try that for a month before you pay anyone, me included.
+While you're at it, keep a note of missed calls, double bookings and people who don't turn up. If it's two a week, leave it. If it's two a day, you're already paying for a booking system. You just don't have one.
+
+#### Which of these sounds like you?
+How booking works
+Who it suits
+Where my price starts
+They message, you confirm by hand
+One person, a few bookings a day
+₹12,000 website + ₹2,500
+They pick a free slot themselves
+A salon, clinic, coach or studio
+₹25,000 website, booking quoted on top
+Staff logins, branches, rules only you have
+A bigger team, or a booking business
+₹60,000 custom web app
+Outside India, business websites start at $799 and custom web apps at $1,999. If you're in the first row, here's what the ₹12,000 website includes.
+
+#### Why one quote is double the other
+Showing a calendar is the easy bit. The work is in the exceptions.
+A haircut takes 30 minutes and colour takes two hours. One of your staff is off on Tuesdays. You close for lunch, except on Saturdays. Two people tap the same slot at the same moment, and only one of them can have it.
+So before you compare quotes, check that both of them cover the same things:
+How many staff have their own hours.
+Whether people pay online, and who handles refunds.
+Reminders by WhatsApp, SMS or email.
+Whether customers can move or cancel a booking themselves.
+Any calendar or software it has to stay in step with.
+If a ready-made booking plugin does what you need, I'd use it. You shouldn't pay me to write a calendar that already exists. When your rules don't fit one, it turns into a web app, and that's priced differently.
+
+#### Should people pay when they book?
+If empty slots hurt, ask for a small deposit. People who've paid something tend to show up, or at least tell you they're not coming.
+It does put some customers off, though. If most of yours are regulars, try a reminder the day before and see if that sorts it out. And decide what happens to the deposit when someone cancels, then say so before they pay. You don't want to settle that on the phone with an angry customer.
+
+#### What I'd build first
+Your services with the time and price of each, the free slots, a name and phone number, and a clear confirmation. That's enough to open with.
+Then try to break it. Book the same slot from two phones. Cancel one. Try to book on a day you're closed. Better you find the problem than a customer standing outside a locked door.
+Packages, loyalty points and an app can wait until people are using it.
+Keep some money aside for running it too. Domain and hosting are separate and stay in your name. Some booking tools charge every month, payment gateways take a fee, and automatic WhatsApp messages can cost money as well. Updates and backups are covered in what website maintenance costs.
+
+#### What to send me
+What people book with you, and how long each one takes.
+How many staff take bookings.
+Roughly how many bookings you get in a week, and how they reach you now.
+Whether you want money upfront.
+Send me that, even as a messy list. You'll get a free, fixed quote, or I'll tell you a free tool is enough for now. I usually reply within a few hours.
+
+###### Tags:
+Booking Cost Website
+
+###### Harman Sharma
+Previous
+
+###### Built Your App With AI and Now It's Broken? What I'd Keep, Fix or Rebuild
+
+##### Categories
+Guide52
+Case Study8
+
+##### Latest articles
+Guide Website Enquiries Not Reaching HubSpot? How I Connect the Two Dec 25, 2026 · 6 min read
 View all articles
 
 ##### Topics
@@ -993,7 +1072,7 @@ Next
 ###### Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -1098,7 +1177,7 @@ Next
 ###### Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -1188,7 +1267,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -1284,11 +1363,10 @@ Next
 ###### Too Many COD Orders Coming Back? What to Change in Your WooCommerce Store
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
-Guide How Much Does a Property Listing Website Cost in India? Dec 24, 2026 · 5 min read
 View all articles
 
 ##### Topics
@@ -1385,7 +1463,7 @@ Next
 ###### Website Stuck Half Finished? How I Take It Over and Get It Live
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -1469,7 +1547,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -1520,7 +1598,7 @@ Next
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -1620,7 +1698,7 @@ Next
 ###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -1692,7 +1770,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -1803,7 +1881,7 @@ Next
 ###### Business Emails Going to Spam? Here's Why and How I Fix It
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -1896,7 +1974,7 @@ Next
 ###### How Much Does It Cost to Build a Community Website?
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -1982,9 +2060,12 @@ AI Web App Security
 Previous
 
 ###### Too Many COD Orders Coming Back? What to Change in Your WooCommerce Store
+Next
+
+###### How Much Does a Booking Website Cost in India?
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -2082,7 +2163,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -2134,7 +2215,7 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -2221,7 +2302,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -2298,7 +2379,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -2418,7 +2499,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -2523,7 +2604,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -2663,7 +2744,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -2684,6 +2765,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 30, 2026
+4 min read
+
+##### How Much Does a Booking Website Cost in India?
+What a booking website costs in India, from a simple WhatsApp button to online payments and staff calendars, and when a free booking tool is enough.
+Read More
 Guide
 Dec 29, 2026
 6 min read
@@ -3164,7 +3252,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -3212,7 +3300,7 @@ Next
 ###### Can a Web App Replace the Excel Sheet Your Business Runs On?
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -3276,7 +3364,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -3386,7 +3474,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -3495,7 +3583,7 @@ Next
 ###### Why Your Shopify Store Is Slow (and What Actually Fixes It)
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -3592,7 +3680,7 @@ Next
 ###### Your Web Developer Disappeared. How Do You Get Your Website Back?
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -3678,7 +3766,7 @@ Next
 ###### Locked Out of Your WordPress Admin? How I Get You Back In
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -3800,7 +3888,7 @@ Next
 ###### How Much Does a Property Listing Website Cost in India?
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -3890,7 +3978,7 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -3991,7 +4079,7 @@ Next
 ###### Website Enquiries Not Reaching HubSpot? How I Connect the Two
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -4082,7 +4170,7 @@ Next
 ###### Built Your App With AI and Now It's Broken? What I'd Keep, Fix or Rebuild
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -4131,7 +4219,7 @@ Next
 ###### How I Built a Shopify Wishlist Without a Paid App
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -4191,7 +4279,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -4282,7 +4370,7 @@ Next
 ###### Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -4332,7 +4420,7 @@ Next
 ###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -4437,7 +4525,7 @@ Next
 ###### How Much Does It Cost to Build a Website That Sells Your Courses?
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -4482,7 +4570,7 @@ Next
 ###### WordPress Site Hacked? What I Check in the First Hour
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -4557,7 +4645,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -4641,7 +4729,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -4741,7 +4829,7 @@ Next
 ###### WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -4810,7 +4898,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -4890,7 +4978,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -4965,7 +5053,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -5108,7 +5196,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -5248,7 +5336,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -5357,7 +5445,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -5411,7 +5499,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -5484,7 +5572,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -5533,7 +5621,7 @@ Next
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -5616,7 +5704,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -5680,7 +5768,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -5747,7 +5835,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -5846,7 +5934,7 @@ Next
 ###### Your Domain Expired and the Website Is Down. Can You Get It Back?
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -5942,7 +6030,7 @@ Next
 ###### Traffic Dropped After Your New Website Launched? Here's Why
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -6039,7 +6127,7 @@ Next
 ###### Moving Your Store to Shopify? What Carries Over and What Breaks
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -6122,7 +6210,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles
@@ -6201,7 +6289,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide51
+Guide52
 Case Study8
 
 ##### Latest articles

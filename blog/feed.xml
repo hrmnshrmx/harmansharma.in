@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>How Much Does a Booking Website Cost in India?</title>
+      <link>https://harmansharma.in/blog/booking-website-cost-india/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/booking-website-cost-india/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>What a booking website costs in India, from a simple WhatsApp button to online payments and staff calendars, and when a free booking tool is enough.</description>
+    </item>
     <item>
       <title>Built Your App With AI and Now It's Broken? What I'd Keep, Fix or Rebuild</title>
       <link>https://harmansharma.in/blog/fix-ai-built-app/</link>
