@@ -67,12 +67,16 @@
 	}
 	.hs-header-area .logo-box {
 		margin-right: 15px;
+		max-width: 140px;
+	}
+	.mode-btn {
+		margin-left: 18px;
 	}
 	.hs-header-area .header-button {
 		margin-left: 20px;
 	}
 	.hs-header-area .header-menu ul {
-		gap: 20px;
+		gap: 14px;
 	}
 	.hs-header-area .header-menu ul li a {
 		padding: 25px 0px;

@@ -895,13 +895,17 @@ body.light-mode .mode-btn .mode-btn__sun {
 body.light-mode .mode-btn .mode-btn__moon {
 	display: block;
 }
-body.light-mode .mode-btn {
+/* Inner pages keep a dark banner behind the top header in light mode, so only the
+   homepage and the sticky header use dark lines there. */
+body.light-mode[data-page="home"] .mode-btn,
+body.light-mode .header-sticky .mode-btn {
 	border-color: rgba(42, 20, 84, 0.22);
 	color: var(--hs-theme-accent-2);
 }
 @media (hover: hover) {
 	.mode-btn:hover,
-	body.light-mode .mode-btn:hover {
+	body.light-mode[data-page="home"] .mode-btn:hover,
+	body.light-mode .header-sticky .mode-btn:hover {
 		border-color: var(--hs-theme-primary);
 		background-color: rgba(135, 80, 247, 0.12);
 	}
