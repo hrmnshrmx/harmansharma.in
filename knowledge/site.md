@@ -542,7 +542,7 @@ Home Blog
 Guide By Harman Sharma Nov 23, 2026 7 min read
 Everyone wants AI on their website now. I get the pitch: add a chatbot, get more leads, look modern. Then I see the same thing happen. A business spends ₹15,000 on a bot that says “Hi, how can I help?” and then sends everyone to a contact page they were already on.
 Here's the short version. AI features that bring enquiries do one of three jobs: answer a real question, capture a qualified lead, or stop a repetitive task from eating your day. Everything else is decoration. I've built my own chat assistant with model fallbacks, added Groq-powered WhatsApp replies to a WooCommerce store, and wired order updates through Shiprocket. The useful bits were boring. They answered something, then handed the visitor to a human.
-If I had 60 seconds: Pay for AI when it qualifies a visitor, follows up on WhatsApp or email, updates an order, routes a form, or helps your team answer from your own prices and notes. Skip generic chat, AI-written filler, heavy plugins, fake personalisation, and anything with no human handover. In India, my AI Chatbot & AI Features start from ₹14,999 ($499). Small fixes start from ₹999 ($35) an hour. A Starter website is ₹14,999 ($499) and a Business site is ₹24,999 ($799). Model and API usage is billed separately.
+If I had 60 seconds: Pay for AI when it qualifies a visitor, follows up on WhatsApp or email, updates an order, routes a form, or helps your team answer from your own prices and notes. Skip generic chat, AI-written filler, heavy plugins, fake personalisation, and anything with no human handover. In India, my AI Chatbot & AI Features start from ₹14,999 ($499). Small fixes start from ₹999 ($15) an hour. A Starter website is ₹14,999 ($499) and a Business site is ₹24,999 ($799). Model and API usage is billed separately.
 
 #### The 60-second answer: what pays and what doesn't
 I use this table before anyone opens a quote. It isn't clever, but it saves a lot of money.
@@ -613,7 +613,7 @@ Speed & SEO fix-up
 From ₹11,999 / $399
 Make the site fast before adding a heavy feature
 Small changes / bug fixes
-From ₹999 / $35 per hour
+From ₹999 / $15 per hour
 Form edits, small routing changes, patches
 Model calls are usually billed separately. Cloudflare Workers AI is pay-for-what-you-use. Google's Gemini paid tier lists prices per 1 million tokens - for example, Gemini 3.5 Flash-Lite was listed at $0.30 input and $2.50 output when I checked (Gemini API pricing). Prices change. Ask for a monthly cap and who owns the account. Full details are on my services page.
 
@@ -640,7 +640,7 @@ It can hurt speed if it's a heavy third-party widget loading on every page. Load
 Maybe not. If you can answer ten messages personally in ten minutes, keep doing that. Spend the money on clearer words, a faster site and a visible phone number first. AI starts to pay when the questions repeat, the hours add up, or replies go out after office hours.
 
 ##### How much does an AI chatbot cost in India?
-My AI Chatbot & AI Features start from ₹14,999 ($499) for a scoped build with handover. A small change to an existing setup starts from ₹999 ($35) an hour. Model usage is separate and should have a cap. Anyone quoting a mysterious low number without saying what happens after the bot fails is quoting half a project.
+My AI Chatbot & AI Features start from ₹14,999 ($499) for a scoped build with handover. A small change to an existing setup starts from ₹999 ($15) an hour. Model usage is separate and should have a cap. Anyone quoting a mysterious low number without saying what happens after the bot fails is quoting half a project.
 
 #### The honest verdict
 The AI features that bring enquiries are boring on purpose. They answer a real question, capture a lead with context, follow up, or hand over cleanly. If a feature doesn't do one of those, I wouldn't put it on your site. And if your site is slow or your offer is unclear, fix that before you add anything clever.
