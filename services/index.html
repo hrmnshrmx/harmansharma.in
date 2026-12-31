@@ -471,7 +471,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
           "itemOffered": {
             "@type": "Service",
             "name": "Bug Fixes & Small Changes",
-            "description": "Quick fixes and updates on PHP, WordPress, Laravel or Shopify sites, billed hourly.",
+            "description": "Small fixes of up to 3 hours on PHP, WordPress, Laravel or Shopify sites, billed hourly. Bigger jobs get a fixed quote.",
             "provider": {
               "@id": "https://harmansharma.in/#person"
             }
@@ -500,6 +500,26 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
         },
         {
           "@type": "Offer",
+          "name": "Basic Care",
+          "category": "Maintenance plan",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": 4999,
+            "priceCurrency": "INR",
+            "unitCode": "MON"
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Basic Care",
+            "description": "Updates, backups and monitoring for small websites.",
+            "provider": {
+              "@id": "https://harmansharma.in/#person"
+            }
+          },
+          "url": "https://harmansharma.in/services/"
+        },
+        {
+          "@type": "Offer",
           "name": "Care Plan",
           "category": "Maintenance plan",
           "priceSpecification": {
@@ -511,7 +531,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
           "itemOffered": {
             "@type": "Service",
             "name": "Care Plan",
-            "description": "Keep your website safe, updated and running.",
+            "description": "Regular changes, with updates and backups handled.",
             "provider": {
               "@id": "https://harmansharma.in/#person"
             }
@@ -581,7 +601,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
           "name": "What happens after launch?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You get at least 30 days of free support for bug fixes and small adjustments (2 months with the Business Website and Portfolio Premium packages). After that you can choose a Care or Growth plan, or simply contact me when you need something."
+            "text": "You get at least 30 days of free support for bug fixes and small adjustments (2 months with the Business Website and Portfolio Premium packages). After that you can choose a Basic Care, Care or Growth plan, or simply contact me when you need something."
           }
         },
         {
@@ -949,7 +969,7 @@ body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--h
                   <a class="hs-svc wow fadeInUp" data-wow-delay=".4s" href="/contact/?plan=bug-fixes">
                      <span class="hs-svc__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6.5a4 4 0 0 0-5.3 5.3L4 17l3 3 5.2-5.2a4 4 0 0 0 5.3-5.3l-2.4 2.4-2.6-.4-.4-2.6 2.4-2.4Z"/></svg></span>
                      <h3>Bug Fixes &amp; Small Changes</h3>
-                     <p>Quick fixes and updates on PHP, WordPress, Laravel or Shopify sites, billed hourly.</p>
+                     <p>Small fixes of up to 3 hours on PHP, WordPress, Laravel or Shopify sites, billed hourly. Bigger jobs get a fixed quote.</p>
                      <span class="hs-svc__foot"><span class="hs-svc__price"><span class="hs-svc__from">From</span><strong class="hs-sv-price" data-inr="₹999" data-usd="$15">₹999</strong><small>/hr</small></span><span class="hs-svc__cta">Get a quote →</span></span>
                   </a>
                   <a class="hs-svc wow fadeInUp" data-wow-delay=".5s" href="/contact/?plan=hacked-site-cleanup">
@@ -978,11 +998,20 @@ body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--h
                <h2 class="section-title wow fadeInUp" data-wow-delay=".2s">Maintenance Plans</h2>
                <p class="wow fadeInUp" data-wow-delay=".3s">Ongoing care after launch, so your site stays fast, secure and up to date.</p>
             </div>
-               <div class="hs-plans hs-plans--two">
+               <div class="hs-plans">
                   <article class="hs-plan wow fadeInUp" data-wow-delay=".2s">
                      
+                     <h3 class="hs-plan__name">Basic Care</h3>
+                     <p class="hs-plan__desc">Updates, backups and monitoring for small websites.</p>
+                     <div class="hs-plan__price"><span class="hs-plan__from">Starting from</span><strong class="hs-sv-price" data-inr="₹4,999" data-usd="$99">₹4,999</strong><small>/month</small></div>
+                     <ul class="hs-plan__list"><li>Core, theme &amp; plugin updates</li><li>Weekly backups</li><li>Security &amp; uptime monitoring</li><li>1 hour of small changes every month</li></ul>
+                     
+                     <a href="/contact/?plan=basic-care" class="btn hs-btn-secondary">Get a quote</a>
+                  </article>
+                  <article class="hs-plan wow fadeInUp" data-wow-delay=".3s">
+                     
                      <h3 class="hs-plan__name">Care Plan</h3>
-                     <p class="hs-plan__desc">Keep your website safe, updated and running.</p>
+                     <p class="hs-plan__desc">Regular changes, with updates and backups handled.</p>
                      <div class="hs-plan__price"><span class="hs-plan__from">Starting from</span><strong class="hs-sv-price" data-inr="₹9,499" data-usd="$199">₹9,499</strong><small>/month</small></div>
                      <ul class="hs-plan__list"><li>Core, theme &amp; plugin updates</li><li>Weekly backups</li><li>Security &amp; uptime monitoring</li><li>8 hours of small changes every month</li></ul>
                      
@@ -1017,7 +1046,7 @@ body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--h
                <h2 class="section-title wow fadeInUp" data-wow-delay=".2s">Pricing FAQ</h2>
                <p class="wow fadeInUp" data-wow-delay=".3s">Quick answers about quotes, payments and support.</p>
             </div>
-               <div class="hs-sv-faq"><details class="wow fadeInUp" data-wow-delay=".2s"><summary>Are these final prices?</summary><p>They are starting prices. Share what you need and I will send a free, fixed quote within 24 hours, so you know the full cost before we begin. No hidden charges.</p></details><details class="wow fadeInUp" data-wow-delay=".2s"><summary>How do payments work?</summary><p>A 30% advance starts the project. The remaining 70% is paid at completion, or split into milestones for bigger projects. I accept UPI and bank transfer, and PayPal or Wise for international clients.</p></details><details class="wow fadeInUp" data-wow-delay=".2s"><summary>Are domain and hosting included?</summary><p>Domain and hosting are paid separately to the provider, so they always stay in your name. I will help you choose affordable options and can set everything up for you as an optional add-on (from ₹1,999 in India, $59 abroad). Many simple sites can even be hosted for free on Cloudflare Pages.</p></details><details class="wow fadeInUp" data-wow-delay=".2s"><summary>How many revisions do I get?</summary><p>Three rounds of revisions are included within the agreed scope. Extra rounds are available if you need them.</p></details><details class="wow fadeInUp" data-wow-delay=".2s"><summary>What happens after launch?</summary><p>You get at least 30 days of free support for bug fixes and small adjustments (2 months with the Business Website and Portfolio Premium packages). After that you can choose a Care or Growth plan, or simply contact me when you need something.</p></details><details class="wow fadeInUp" data-wow-delay=".2s"><summary>Do you work with clients outside India?</summary><p>Yes. Switch the prices above to USD to see my international pricing, which applies to clients outside India. I work remotely with clients worldwide, accept PayPal or Wise, and stay reachable across time zones.</p></details></div>
+               <div class="hs-sv-faq"><details class="wow fadeInUp" data-wow-delay=".2s"><summary>Are these final prices?</summary><p>They are starting prices. Share what you need and I will send a free, fixed quote within 24 hours, so you know the full cost before we begin. No hidden charges.</p></details><details class="wow fadeInUp" data-wow-delay=".2s"><summary>How do payments work?</summary><p>A 30% advance starts the project. The remaining 70% is paid at completion, or split into milestones for bigger projects. I accept UPI and bank transfer, and PayPal or Wise for international clients.</p></details><details class="wow fadeInUp" data-wow-delay=".2s"><summary>Are domain and hosting included?</summary><p>Domain and hosting are paid separately to the provider, so they always stay in your name. I will help you choose affordable options and can set everything up for you as an optional add-on (from ₹1,999 in India, $59 abroad). Many simple sites can even be hosted for free on Cloudflare Pages.</p></details><details class="wow fadeInUp" data-wow-delay=".2s"><summary>How many revisions do I get?</summary><p>Three rounds of revisions are included within the agreed scope. Extra rounds are available if you need them.</p></details><details class="wow fadeInUp" data-wow-delay=".2s"><summary>What happens after launch?</summary><p>You get at least 30 days of free support for bug fixes and small adjustments (2 months with the Business Website and Portfolio Premium packages). After that you can choose a Basic Care, Care or Growth plan, or simply contact me when you need something.</p></details><details class="wow fadeInUp" data-wow-delay=".2s"><summary>Do you work with clients outside India?</summary><p>Yes. Switch the prices above to USD to see my international pricing, which applies to clients outside India. I work remotely with clients worldwide, accept PayPal or Wise, and stay reachable across time zones.</p></details></div>
                <p class="hs-sv-more"><a href="/faq/">See all FAQs <span aria-hidden="true">→</span></a></p>
          </div>
       </section>

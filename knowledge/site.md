@@ -1327,7 +1327,7 @@ That checking is done by people, so somebody has to have time for it. Plan for t
 
 #### The costs after launch
 Software for this kind of site is often a yearly licence, and the renewal can be higher than the first year. Check both prices. Hosting costs more too, because logged-in members work a server harder than people reading a blog.
-Then there's your time. Somebody has to remove spam, answer reports and get conversations going. An empty community looks worse than no community. If you'd rather not handle updates and backups as well, my Care plan is ₹9,499 a month, and here's what maintenance involves.
+Then there's your time. Somebody has to remove spam, answer reports and get conversations going. An empty community looks worse than no community. If you'd rather not handle updates and backups as well, my Basic Care plan is ₹4,999 a month, and here's what maintenance involves.
 
 #### What I'd build first
 Profiles, a few groups, one feed and a clear reason to come back each week. Invite thirty people you know and watch what they do.
@@ -1838,7 +1838,7 @@ Make sure renewal emails go to an address you actually read, not an old staff em
 Renew the domain for a few years at once. It's one less date to worry about.
 Keep the domain and hosting in your own name, on your own account.
 Put both expiry dates in your phone's calendar, with a reminder a month before.
-If you'd rather have someone keep an eye on the site for you, my maintenance plans start at ₹9,499 a month.
+If you'd rather have someone keep an eye on the site for you, my maintenance plans start at ₹4,999 a month.
 
 #### Can you fix it yourself?
 Often, yes. If the domain is still in its grace period and you can log in to the registrar, renewing takes a few minutes. Same for the hosting. You don't need a developer to click Renew, and I'd rather tell you that than charge you for it.
@@ -3850,7 +3850,7 @@ Domain and hosting. Logged-in students put more load on a server than casual vis
 Plugin licences. LearnDash and WooCommerce Subscriptions are paid plugins that renew every year. Check the current prices on their own sites.
 Video. This grows as more students watch.
 Payment gateway fees on each sale.
-Updates and backups. You can do these yourself. My Care plan is ₹9,499 a month if you'd rather not, and I've broken down what maintenance costs in India separately.
+Updates and backups. You can do these yourself. My Basic Care plan is ₹4,999 a month if you'd rather not, and I've broken down what maintenance costs in India separately.
 Get the hosting, licences and video account in your own name. If you and your developer part ways, you shouldn't have to ask them for your own course.
 
 #### What I'd build first
@@ -4155,7 +4155,7 @@ Skip the loan calculator, the 3D tour and the app. And spend a little on photos.
 
 #### What you'll pay, and what comes after
 You get a free, fixed quote before I start. It's 30% to begin, and the rest at the end or split over milestones, with at least 30 days of support after launch.
-Domain and hosting are separate and stay in your name. Photos pile up fast on a property site, so don't pick a hosting plan with tiny storage. If you'd like someone to handle updates and backups, my Care plan is ₹9,499 a month, or you can see what maintenance involves and do it yourself.
+Domain and hosting are separate and stay in your name. Photos pile up fast on a property site, so don't pick a hosting plan with tiny storage. If you'd like someone to handle updates and backups, my Basic Care plan is ₹4,999 a month, or you can see what maintenance involves and do it yourself.
 
 #### What to send me
 What you deal in: flats, plots, shops, offices, or a mix.
@@ -5058,14 +5058,15 @@ Nobody notices maintenance until it stops happening.
 1. Do it yourself. Totally fine for a simple site, if you'll actually do it. Once a month: log in, run the updates, check that the contact form still reaches you, and open the site on your phone. Once a year: check the domain and hosting renewal dates and that the card on file still works. That's it.
 2. Call someone when it breaks. It's the cheapest option until the day it isn't. An emergency fix usually costs more than regular care would have, and your site is down while you look for someone to fix it. If the developer who built it isn't around anymore, a new one has to understand the site first.
 3. A monthly plan. You pay a fixed amount and someone else remembers all of the above. Mine look like this:
-Care Plan, from ₹9,499 a month: core, theme and plugin updates, weekly backups, security and uptime monitoring, and 8 hours of small changes every month.
+Basic Care, from ₹4,999 a month: core, theme and plugin updates, weekly backups, security and uptime monitoring, and 1 hour of small changes every month.
+Care Plan, from ₹9,499 a month: everything in Basic Care, with 8 hours of small changes every month instead of 1.
 Growth Plan, from ₹14,999 a month: everything in Care, plus 4 extra hours of changes every month (12 in total), a monthly speed and SEO report, and priority support.
 Every site I build also comes with free support after launch (30 days on smaller sites, 2 months on bigger ones), so nobody has to decide on day one. After that, you can pick a plan or just message me when you need something.
 
 #### Which one do you actually need?
 A simple portfolio or static site: almost nothing. Renew the domain and you're done.
-A small business site on WordPress: do it yourself or the Care Plan. Don't skip updates either way.
-An online store: at least the Care Plan. A broken checkout costs you sales every hour it's down, and you won't always notice straight away.
+A small business site on WordPress: do it yourself or Basic Care. Don't skip updates either way.
+An online store: at least Basic Care, or the Care Plan if you change things often. A broken checkout costs you sales every hour it's down, and you won't always notice straight away.
 A business that changes its site every month: the Growth Plan. You get 12 hours of changes, plus updates, backups, monitoring and priority support in one monthly price.
 
 #### Ask these before you sign anything
@@ -5537,7 +5538,7 @@ No. A store needs product pages, payments, shipping rules, tax settings and test
 You know your business better than I do, so yes, the words should come from you. I'll guide you on what each page needs and fix weak copy where I can. If you want full copywriting, that's a separate add-on with its own quote.
 
 ##### What happens after the 30 days of support end?
-Nothing dramatic. The site keeps running. You can pay as needed, or move to a Care Plan from ₹9,499 a month if you want updates, backups and small changes handled. Details are in the maintenance cost post.
+Nothing dramatic. The site keeps running. You can pay as needed, or move to a Basic Care plan from ₹4,999 a month if you want updates, backups and small changes handled. Details are in the maintenance cost post.
 
 ##### Why not just use an AI website builder?
 For a placeholder or a quick test, a builder is fine. For a business that needs to own its site, load fast and add real features later, custom code wins. I compared the two properly in AI website builders vs a developer. Builders rent you a template. I build you an asset.
@@ -6009,7 +6010,7 @@ It's worth getting help when you don't know where your DNS is managed, when seve
 Whoever fixes it, test the form once a month, and every time you change host, email provider or form plugin. It takes two minutes. Testing every form is also on my pre-launch checklist for new sites.
 
 #### What it costs
-I bill this at ₹999 an hour, with an estimate before I start. Once I can see the form settings, the hosting and the domain's DNS, I can tell you what's wrong and roughly how long it'll take. If you'd rather have someone keep an eye on the whole site after that, my maintenance plans start at ₹9,499 a month.
+I bill this at ₹999 an hour, with an estimate before I start. Once I can see the form settings, the hosting and the domain's DNS, I can tell you what's wrong and roughly how long it'll take. If you'd rather have someone keep an eye on the whole site after that, my maintenance plans start at ₹4,999 a month.
 
 #### What to send me
 Your website address.
@@ -6833,7 +6834,7 @@ Custom web applications start from ₹59,999. See every package on the Services 
 30%70%
 30% advance to start the project70% at completion - or split into milestones
 A 30% advance starts the project. The remaining 70% can be paid at completion, or split into milestones as the work progresses - whichever suits your project.
-Most work is priced per project. For ongoing or open-ended work, hourly billing is also available.
+Most work is priced per project. Small fixes of up to 3 hours are billed hourly, and anything bigger gets a fixed quote.
 
 #### Process
 6 questions
@@ -7256,7 +7257,7 @@ Faster load times, better Core Web Vitals and on-page SEO fixes for an existing 
 From₹11,999Get a quote →
 
 ##### Bug Fixes & Small Changes
-Quick fixes and updates on PHP, WordPress, Laravel or Shopify sites, billed hourly.
+Small fixes of up to 3 hours on PHP, WordPress, Laravel or Shopify sites, billed hourly. Bigger jobs get a fixed quote.
 From₹999/hrGet a quote →
 
 ##### Hacked Site Cleanup
@@ -7275,8 +7276,17 @@ You own everythingFull access to your site, code and accounts.
 #### Maintenance Plans
 Ongoing care after launch, so your site stays fast, secure and up to date.
 
+##### Basic Care
+Updates, backups and monitoring for small websites.
+Starting from₹4,999/month
+Core, theme & plugin updates
+Weekly backups
+Security & uptime monitoring
+1 hour of small changes every month
+Get a quote
+
 ##### Care Plan
-Keep your website safe, updated and running.
+Regular changes, with updates and backups handled.
 Starting from₹9,499/month
 Core, theme & plugin updates
 Weekly backups
@@ -7313,7 +7323,7 @@ Domain and hosting are paid separately to the provider, so they always stay in y
 How many revisions do I get?
 Three rounds of revisions are included within the agreed scope. Extra rounds are available if you need them.
 What happens after launch?
-You get at least 30 days of free support for bug fixes and small adjustments (2 months with the Business Website and Portfolio Premium packages). After that you can choose a Care or Growth plan, or simply contact me when you need something.
+You get at least 30 days of free support for bug fixes and small adjustments (2 months with the Business Website and Portfolio Premium packages). After that you can choose a Basic Care, Care or Growth plan, or simply contact me when you need something.
 Do you work with clients outside India?
 Yes. Switch the prices above to USD to see my international pricing, which applies to clients outside India. I work remotely with clients worldwide, accept PayPal or Wise, and stay reachable across time zones.
 See all FAQs
@@ -7409,7 +7419,7 @@ Design first, then build: you see and approve the design direction before develo
 Tested on real phones: forms, checkout, menus and WhatsApp buttons are checked on a phone before launch.
 Three revision rounds within the agreed scope.
 You own everything: the domain, hosting, logins and code stay in your name.
-Support after launch: at least 30 days of free support, then an optional Care Plan (₹9,499 per month) or Growth Plan (₹14,999 per month).
+Support after launch: at least 30 days of free support, then an optional Basic Care (₹4,999 per month), Care Plan (₹9,499 per month) or Growth Plan (₹14,999 per month).
 
 #### How to choose the best web developer in India
 There are thousands of web developers and website designers in India, and price alone tells you very little. Before you hire anyone, including me, check these:
