@@ -49,8 +49,12 @@
         <priority>0.7</priority>
     </url>
     <url>
+        <loc>https://harmansharma.in/blog/product-customiser-cost/</loc>
+        <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
         <loc>https://harmansharma.in/blog/booking-website-cost-india/</loc>
-        <lastmod>2026-12-30</lastmod>
+        <lastmod>2026-12-31</lastmod>
     </url>
     <url>
         <loc>https://harmansharma.in/blog/fix-ai-built-app/</loc>
@@ -354,7 +358,7 @@
     </url>
     <url>
         <loc>https://harmansharma.in/blog/</loc>
-        <lastmod>2026-12-30</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>

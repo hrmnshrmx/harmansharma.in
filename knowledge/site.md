@@ -660,15 +660,15 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
+Guide Selling Personalised Products? What a Live Preview Costs Dec 31, 2026 · 6 min read
 Guide How Much Does a Booking Website Cost in India? Dec 30, 2026 · 4 min read
 Guide Built Your App With AI and Now It's Broken? What I'd Keep, Fix or Rebuild Dec 29, 2026 · 6 min read
 Guide Too Many COD Orders Coming Back? What to Change in Your WooCommerce Store Dec 28, 2026 · 4 min read
 Guide How Much Does It Cost to Build a Community Website? Dec 27, 2026 · 4 min read
-Guide Website Stuck Half Finished? How I Take It Over and Get It Live Dec 26, 2026 · 4 min read
 View all articles
 
 ##### Topics
@@ -821,7 +821,7 @@ Next
 ###### Freelance Web Developer vs Agency in India: Which Should You Hire?
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -901,7 +901,7 @@ Next
 ###### Need a Custom Shopify Feature? When to Hire a Shopify Developer
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -977,13 +977,16 @@ Booking Cost Website
 Previous
 
 ###### Built Your App With AI and Now It's Broken? What I'd Keep, Fix or Rebuild
+Next
+
+###### Selling Personalised Products? What a Live Preview Costs
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
-Guide Website Enquiries Not Reaching HubSpot? How I Connect the Two Dec 25, 2026 · 6 min read
+Guide Website Stuck Half Finished? How I Take It Over and Get It Live Dec 26, 2026 · 4 min read
 View all articles
 
 ##### Topics
@@ -1072,7 +1075,7 @@ Next
 ###### Moving Your WordPress Site to a New Host? How I Do It Without Losing Anything
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -1177,7 +1180,7 @@ Next
 ###### Need Wholesale Prices on Shopify? How to Show Them Only to Trade Customers
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -1267,7 +1270,7 @@ Next
 ###### WooCommerce Customization: Features Your Online Store Might Be Missing
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -1363,7 +1366,7 @@ Next
 ###### Too Many COD Orders Coming Back? What to Change in Your WooCommerce Store
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -1463,7 +1466,7 @@ Next
 ###### Website Stuck Half Finished? How I Take It Over and Get It Live
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -1547,7 +1550,7 @@ Next
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -1598,7 +1601,7 @@ Next
 ###### WooCommerce Checkout Failing? What I Check When Payments, COD or Shipping Stop Working
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -1698,7 +1701,7 @@ Next
 ###### Host Upgraded PHP and Your WordPress Site Broke? Here's What I Do
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -1770,7 +1773,7 @@ Next
 ###### How Much Does It Cost to Fix a Slow WooCommerce Store?
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -1881,7 +1884,7 @@ Next
 ###### Business Emails Going to Spam? Here's Why and How I Fix It
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -1974,7 +1977,7 @@ Next
 ###### How Much Does It Cost to Build a Community Website?
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -2065,7 +2068,7 @@ Next
 ###### How Much Does a Booking Website Cost in India?
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -2163,7 +2166,7 @@ Next
 ###### How to Get More Google Reviews for a Small Business in India (Without Buying Them)
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -2215,7 +2218,7 @@ Next
 ###### How I Built a Shopify Subscription Store Where the Product Changes Every Month.
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -2302,7 +2305,7 @@ Next
 ###### WordPress Website Redesign: 7 Signs Your Business Needs One
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -2379,7 +2382,7 @@ Next
 ###### How Much Does a Website Cost in India in 2026?
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -2499,7 +2502,7 @@ Next
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -2604,7 +2607,7 @@ Next
 ###### Local SEO for Small Businesses in India: What Google Needs From Your Website
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -2744,7 +2747,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -2765,6 +2768,13 @@ Home Blog
 #### Recent Blogs
 Explore my latest blog posts, featuring insights and tips on web development and design.
 All Guides Case Studies
+Guide
+Dec 31, 2026
+6 min read
+
+##### Selling Personalised Products? What a Live Preview Costs
+What a live product preview costs on WooCommerce or Shopify, when a ready-made app is enough, and how to stop chasing customers for photos on WhatsApp.
+Read More
 Guide
 Dec 30, 2026
 4 min read
@@ -3252,7 +3262,7 @@ Next
 ###### 5 Mistakes That Make Your Business Website Lose Customers
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -3300,7 +3310,7 @@ Next
 ###### Can a Web App Replace the Excel Sheet Your Business Runs On?
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -3364,7 +3374,7 @@ Next
 ###### How I Connected WooCommerce to Shiprocket (Without a Plugin)
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -3474,7 +3484,7 @@ Next
 ###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -3583,7 +3593,7 @@ Next
 ###### Why Your Shopify Store Is Slow (and What Actually Fixes It)
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -3680,7 +3690,7 @@ Next
 ###### Your Web Developer Disappeared. How Do You Get Your Website Back?
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -3766,7 +3776,7 @@ Next
 ###### Locked Out of Your WordPress Admin? How I Get You Back In
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -3888,7 +3898,7 @@ Next
 ###### How Much Does a Property Listing Website Cost in India?
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -3978,7 +3988,111 @@ Next
 ###### How to Hire a Senior Web Developer in India: When a Freelancer Isn’t Enough
 
 ##### Categories
-Guide52
+Guide53
+Case Study8
+
+##### Latest articles
+View all articles
+
+##### Topics
+Available for projects
+
+##### Need a website or online store?
+Let's talk
+
+## Page: Selling Personalised Products? What a Live Preview Costs (https://harmansharma.in/blog/product-customiser-cost/)
+
+### Selling Personalised Products? What a Live Preview Costs
+Home Blog
+Guide By Harman Sharma Dec 31, 2026 6 min read
+It's eleven at night and somebody wants a photo frame for their parents' anniversary. They've sent six photos on WhatsApp. You think it's the second one. Is the name Riya or Reeya? You ask, and they've gone to sleep.
+The order's paid, so sorting this out is now your job. A few of those a day and you're running a chat desk, with a shop on the side.
+The short answer: if you only need a name or a photo with the order, a text box or a ready-made app may be all you need. If customers have to see it on the product before they pay and no app does it properly, that's custom work, and I quote it per store. A new online store with me starts at ₹40,000, custom Shopify work starts at ₹30,000, and small changes are ₹800 an hour.
+
+#### When a text box is enough
+Say you engrave one line on a keyring, always in the same font. People can picture that. Give them a box to type in, set a character limit, and write "we'll print it exactly as you type it" underneath.
+Run it like that for a month. Keep count of the orders where you still had to message someone before you could start. If it's two out of fifty, stop there and spend the money on better product photos.
+
+#### When they need to see it first
+Photo gifts are different. I built Lovecraftbyse, a WooCommerce store for personalised frames, and nobody there is really buying a frame. They're buying their own photo in one.
+So they upload the photo, add their text and see the finished thing on the product page. That same picture goes with them into the cart and checkout, and it's saved on the order. Whoever makes the frame is looking at what the customer saw. If you want the technical side, I've written up how I built that preview.
+That saved picture is the bit I'd insist on. A preview that never reaches the order looks nice, and you're still on WhatsApp asking which photo.
+
+#### App or custom work?
+What you sell
+What I'd try first
+How you pay
+One line of text, one font
+A text box on the product page
+Little or nothing, or ₹800 an hour if you want me to add it
+A photo or name on a few simple designs
+A ready-made customiser app or plugin
+Usually a monthly or yearly fee to the app
+Your own layouts, or rules no app can handle
+A custom preview built for your store
+A fixed quote, paid once, plus normal upkeep
+I'd try an app first if one looks close. Put it on a test copy of your store and check a few things before you pay for a year:
+Does it work on a phone without pinching and zooming?
+Can you open an order and see exactly what to make?
+What does it cost each month at the number of orders you get now, and at double that?
+If you cancel, what happens to the designs you've set up?
+If you're happy with all four, use the app. You don't need me for that.
+
+#### What pushes the quote up
+Mostly it's the number of different layouts. Twenty frames that share one layout is a small job. Twenty frames that each put the photo somewhere else is twenty lots of measuring and testing.
+These add work too:
+Letting people move, zoom or crop the photo themselves.
+A price that changes with the size, the number of photos or the length of the text.
+Names in Punjabi or Hindi. Plenty of nice fonts don't have those letters, so each font has to be checked.
+An older store where the theme and five plugins already argue with each other.
+A print-ready file. The picture on the screen is usually too small to print from, so if your printer needs a proper file, say so at the start. It's a separate piece of work.
+When two quotes are far apart, ask both people about that last one. One of them may have left it out.
+For clients outside India, online stores start at $1,299 and custom Shopify work at $999. The preview is quoted on top of the store price. You get one fixed number before I start, with 30% to begin.
+
+#### It'll work on the laptop. Then someone uses a phone.
+This one caught me out on Lovecraftbyse. Everything ran nicely on my laptop. Then I tried it on a phone, and not a fancy one. The photo was huge, the upload crawled, and the page looked frozen.
+Now the photo gets shrunk on the phone before it's sent. You can't overdo it, though, because a photo that's too small looks soft in the frame.
+Whoever you hire, ask to see it working on a cheap Android phone using mobile data. A video call will do. If they'll only show you on a laptop, I'd worry.
+
+#### What I'd launch with
+One product. Pick your best seller, get the preview right on that, and take real orders through it. You'll find out quickly what customers get stuck on, and it's cheaper to fix on one product than on forty.
+Before you open it up, place an order yourself. Use a long name, an emoji and a sideways photo. Then hand the order to whoever makes the product and don't explain anything. If they come back with a question, something's missing.
+And think about cash on delivery. A refused frame with somebody's family in it can't go back on the shelf. I've covered what to change if COD orders keep coming back.
+
+#### What to send me
+Your store link, or your Instagram if there's no store yet.
+Two or three products, and what people can change on each.
+One order you had to chase, with the customer's name and number removed. What did they send, and what did you need?
+What your printer or workshop asks for: a photo, a PDF, a certain size.
+Send me those and you'll get a free, fixed quote. If an app will do the job, I'll tell you that instead. I usually reply within a few hours.
+
+#### Frequently asked questions
+
+##### How much does a product customiser cost?
+A text box or a ready-made app is the cheapest way, and apps usually charge monthly. Custom previews are quoted per store, because the price depends on your layouts, what customers can change and whether you need a print file.
+
+##### Can I add a live preview to my existing WooCommerce or Shopify store?
+Usually, yes. I'd test it on a copy first, because the theme and other plugins or apps can get in the way. You shouldn't need a new store just for this.
+
+##### Will the preview give me a file I can print?
+Only if that's part of the job. The preview is made for a screen. A print file needs the right size, resolution and format, so ask your printer what they need first.
+
+##### Do customers need to create an account to personalise a product?
+No. They can upload a photo, type a name and check out as a guest, as long as your store allows guest checkout.
+
+##### Can customers type names in Punjabi or Hindi?
+Yes, if the fonts you offer include those letters. Test real names in every font before you launch.
+
+###### Tags:
+WooCommerce Shopify Cost
+
+###### Harman Sharma
+Previous
+
+###### How Much Does a Booking Website Cost in India?
+
+##### Categories
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -4079,7 +4193,7 @@ Next
 ###### Website Enquiries Not Reaching HubSpot? How I Connect the Two
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -4170,7 +4284,7 @@ Next
 ###### Built Your App With AI and Now It's Broken? What I'd Keep, Fix or Rebuild
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -4219,7 +4333,7 @@ Next
 ###### How I Built a Shopify Wishlist Without a Paid App
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -4279,7 +4393,7 @@ Next
 ###### WordPress vs Shopify vs Custom Code: Which Should Your Business Pick?
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -4370,7 +4484,7 @@ Next
 ###### Website Showing a Cloudflare Error 521, 522 or 525? Here's What It Means
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -4420,7 +4534,7 @@ Next
 ###### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -4525,7 +4639,7 @@ Next
 ###### How Much Does It Cost to Build a Website That Sells Your Courses?
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -4570,7 +4684,7 @@ Next
 ###### WordPress Site Hacked? What I Check in the First Hour
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -4645,7 +4759,7 @@ Previous
 ###### When Should You Hire a Developer Instead of Installing Another WordPress Plugin?
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -4729,7 +4843,7 @@ Next
 ###### Instagram or a Website? What Your Small Business Actually Needs
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -4829,7 +4943,7 @@ Next
 ###### WordPress Contact Form Says "Sent" but No Emails Arrive? Here's the Fix
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -4898,7 +5012,7 @@ Next
 ###### How I Built a Live Photo Frame Preview for a WooCommerce Store
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -4978,7 +5092,7 @@ Next
 ###### Why Your WordPress Website Is Slow (and How I Make It Fast Without Paid Plugins)
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -5053,7 +5167,7 @@ Next
 ###### Website Maintenance Cost in India (2026): What Happens After Launch?
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -5196,7 +5310,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -5336,7 +5450,7 @@ Next
 ###### How I Built a Crochet Store for Ready-Made Gifts and Custom Orders
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -5445,7 +5559,7 @@ Next
 ###### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -5499,7 +5613,7 @@ Next
 ###### How I Built My Contact Form Without a Backend
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -5572,7 +5686,7 @@ Next
 ###### AI Website Builders vs Professional Web Developers: Which Is Better in 2026?
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -5621,7 +5735,7 @@ Next
 ###### Your Laravel Developer Left. How Do You Get Your App Back on Track?
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -5704,7 +5818,7 @@ Next
 ###### Need to Connect Two Platforms? A Guide to Custom API Integrations
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -5768,7 +5882,7 @@ Next
 ###### How I Send WooCommerce Order Updates on WhatsApp (No Plugin)
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -5835,7 +5949,7 @@ Next
 ###### Why I Replaced Botpress with My Own AI Chatbot (Groq + OpenRouter)
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -5934,7 +6048,7 @@ Next
 ###### Your Domain Expired and the Website Is Down. Can You Get It Back?
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -6030,7 +6144,7 @@ Next
 ###### Traffic Dropped After Your New Website Launched? Here's Why
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -6127,7 +6241,7 @@ Next
 ###### Moving Your Store to Shopify? What Carries Over and What Breaks
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -6210,7 +6324,7 @@ Next
 ###### How to Start an Online Store in India in 2026 (Step by Step)
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles
@@ -6289,7 +6403,7 @@ Next
 ###### Website Not Working Properly? Common WordPress Problems I Can Fix
 
 ##### Categories
-Guide52
+Guide53
 Case Study8
 
 ##### Latest articles

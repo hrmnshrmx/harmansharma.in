@@ -6,7 +6,15 @@
     <atom:link href="https://harmansharma.in/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Real project write-ups by Harman Sharma, full stack web developer in Mohali, India.</description>
     <language>en-in</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0530</lastBuildDate>
+    <item>
+      <title>Selling Personalised Products? What a Live Preview Costs</title>
+      <link>https://harmansharma.in/blog/product-customiser-cost/</link>
+      <guid isPermaLink="true">https://harmansharma.in/blog/product-customiser-cost/</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0530</pubDate>
+      <dc:creator>Harman Sharma</dc:creator>
+      <description>What a live product preview costs on WooCommerce or Shopify, when a ready-made app is enough, and how to stop chasing customers for photos on WhatsApp.</description>
+    </item>
     <item>
       <title>How Much Does a Booking Website Cost in India?</title>
       <link>https://harmansharma.in/blog/booking-website-cost-india/</link>
