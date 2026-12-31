@@ -1059,14 +1059,41 @@
 
 
 
-@media only screen and (max-width: 380px){
-    .hs-header-area .header-button {
-        margin-left: 2px;
-        margin-right: 0px;
-    }
+/* Tablet and phone header: logo on the left, then switch, button and menu in one row */
+@media only screen and (max-width: 991px){
     .mode-btn {
-        margin-left: 0px !important;
-        min-width: 20px;
+        margin-left: auto;
+    }
+    .hs-header-area .header-button {
+        margin-left: 16px;
+    }
+}
+@media only screen and (max-width: 767px){
+    .mode-btn {
+        width: 38px;
+        height: 38px;
+    }
+    .hs-header-area .header-button {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+}
+@media only screen and (max-width: 359px){
+    .hs-header-area .logo-box {
+        margin-right: 8px;
+    }
+    .hs-header-area .header-button {
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+}
+@media only screen and (max-width: 339px){
+    .hs-header-area .logo-box {
+        max-width: 95px !important;
+    }
+    .hs-header-area .header-button a {
+        padding: 12px 12px !important;
+        font-size: 13px;
     }
 }
 

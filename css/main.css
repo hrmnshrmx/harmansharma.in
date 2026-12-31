@@ -121,9 +121,6 @@
 ::-webkit-scrollbar-corner {
 	background: transparent;
 }
-.mode-btn{
-    cursor:pointer;
-}
 .g-recaptcha {
     opacity: 0.9;
 }
@@ -872,11 +869,42 @@ body.loaded {
 .hs-header-area .header-menu ul > li {
 	position: relative;
 }
-.mode-btn{
-    min-width: 40px;
+/* Dark/light switch: a small bordered box. Shows the mode a tap switches to. */
+.mode-btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex: 0 0 auto;
+	width: 40px;
+	height: 40px;
+	margin-left: 24px;
+	border: 1px solid rgba(255, 255, 255, 0.22);
+	border-radius: 10px;
+	color: var(--hs-white);
+	cursor: pointer;
+	transition: border-color 0.3s, background-color 0.3s;
 }
-body.light-mode .mode-btn i.fa-sun{
-    color: #f6dc50;
+.mode-btn svg {
+	width: 18px;
+	height: 18px;
+}
+.mode-btn .mode-btn__moon,
+body.light-mode .mode-btn .mode-btn__sun {
+	display: none;
+}
+body.light-mode .mode-btn .mode-btn__moon {
+	display: block;
+}
+body.light-mode .mode-btn {
+	border-color: rgba(42, 20, 84, 0.22);
+	color: var(--hs-theme-accent-2);
+}
+@media (hover: hover) {
+	.mode-btn:hover,
+	body.light-mode .mode-btn:hover {
+		border-color: var(--hs-theme-primary);
+		background-color: rgba(135, 80, 247, 0.12);
+	}
 }
 .hs-header-area .header-menu ul > li > a {
 	display: flex;
