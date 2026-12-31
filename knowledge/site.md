@@ -6495,6 +6495,9 @@ WordPress community for health professionals and members
 ##### Divs
 Shopify store for an Indian fermented drinks brand
 
+##### Evisas
+Laravel visa application website for Indian travellers, covering 7 destinations
+
 #### LovecraftBYSE
 live preview
 Category
@@ -6732,6 +6735,24 @@ Every product page keeps the important facts close: flavour choices as buttons, 
 ###### BUILDING TRUST IN A NEW KIND OF DRINK
 Kombucha and kefir are still new to many shoppers in India, so the store does a lot of explaining. Illustrated cards cover what the drinks do and leave out, customer reviews and press mentions sit on the homepage, and a "Not a Kombucha Person?" section points people to honey, ginger beer and coconut water instead.
 Selling food or drinks online in India? Tell me about your store.
+
+#### Evisas
+Evisas is a visa application website for Indian travellers, built for a visa consultancy. It replaced their older website.
+Live preview
+Category
+Web Development And Designing
+Project Date
+December 30, 2026
+Framework
+Laravel
+
+#### Project Description
+The goal of Evisas is to help Indian travellers apply for a visa online, one simple question at a time. It covers the USA, UK, Canada, Australia, Schengen, Dubai (UAE) and Singapore. Customers see the price with fees and GST before they apply. They can add several travellers, upload documents from a phone, and leave and continue later. After logging in with an email code or Google, they can follow their applications in an account.
+
+###### HOW IT WAS BUILT
+I built Evisas with Laravel 12, React, Inertia.js, TypeScript, Tailwind CSS and MySQL. The admin panel uses Filament. The team can manage countries, prices, documents and blog posts there, review applications, and change the application steps in a visual flow builder without a developer. I used Microsoft Azure to read passports, so details can be filled in from the passport.
+I store appointment logins encrypted, and Cloudflare Turnstile protects the forms from spam. More than 270 automated tests run before every release, and the site deploys automatically from GitHub to Hostinger. I also moved it to the client's domain and added redirects for the old page links, to help keep its Google rankings.
+Need a web app like this for your business? Tell me what it should do.
 
 #### My Apps
 Explore the mobile and web apps I’ve developed to enhance user experience and functionality.
