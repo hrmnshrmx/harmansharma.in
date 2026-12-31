@@ -5066,7 +5066,7 @@ Every site I build also comes with free support after launch (30 days on smaller
 A simple portfolio or static site: almost nothing. Renew the domain and you're done.
 A small business site on WordPress: do it yourself or the Care Plan. Don't skip updates either way.
 An online store: at least the Care Plan. A broken checkout costs you sales every hour it's down, and you won't always notice straight away.
-A business that changes its site every month: the Growth Plan. It's usually cheaper than paying for each change separately.
+A business that changes its site every month: the Growth Plan. You get 12 hours of changes, plus updates, backups, monitoring and priority support in one monthly price.
 
 #### Ask these before you sign anything
 Whether it's me or anyone else, get clear answers to these:
