@@ -48,11 +48,12 @@ Pricing for clients in India (starting prices; free, no-obligation quotes; inter
 - Laravel web application: from ₹59,999
 - React front end: from ₹19,999
 - AI chatbot / AI features: from ₹14,999
-- Website redesign: from ₹17,999; speed & SEO fix-up: from ₹11,999
+- Website redesign (up to 5 pages): from ₹17,999; speed & SEO fix-up: from ₹11,999
+- Hacked WordPress site cleanup: from ₹14,999
 - Bug fixes and small changes: ₹999/hour
 - Maintenance: Care plan ₹9,499/month (8 hours of small changes a month), Growth plan ₹14,999/month (12 hours in total)
 
-Working terms: 30% advance to start; the remaining 70% at completion or split into milestones. Typical website timeline 2-4 weeks. 3 revision rounds included. Help with hosting and domain setup. 30 days of free support after launch, then optional maintenance packages. Usually replies within a few hours.
+Working terms: 30% advance to start; the remaining 70% at completion or split into milestones. Typical website timeline 2-4 weeks. 3 revision rounds included. Help choosing hosting and a domain; setup is an optional add-on from ₹1,999. At least 30 days of free support after launch (2 months with Business Website and Portfolio Premium), then optional maintenance packages. Usually replies within a few hours.
 
 ## Services and pricing
 
