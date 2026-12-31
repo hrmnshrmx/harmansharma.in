@@ -542,7 +542,7 @@ Home Blog
 Guide By Harman Sharma Nov 23, 2026 7 min read
 Everyone wants AI on their website now. I get the pitch: add a chatbot, get more leads, look modern. Then I see the same thing happen. A business spends ₹15,000 on a bot that says “Hi, how can I help?” and then sends everyone to a contact page they were already on.
 Here's the short version. AI features that bring enquiries do one of three jobs: answer a real question, capture a qualified lead, or stop a repetitive task from eating your day. Everything else is decoration. I've built my own chat assistant with model fallbacks, added Groq-powered WhatsApp replies to a WooCommerce store, and wired order updates through Shiprocket. The useful bits were boring. They answered something, then handed the visitor to a human.
-If I had 60 seconds: Pay for AI when it qualifies a visitor, follows up on WhatsApp or email, updates an order, routes a form, or helps your team answer from your own prices and notes. Skip generic chat, AI-written filler, heavy plugins, fake personalisation, and anything with no human handover. In India, my AI Chatbot & AI Features start from ₹14,999 ($499). Small fixes start from ₹799 ($35) an hour. A Starter website is ₹14,999 ($499) and a Business site is ₹24,999 ($799). Model and API usage is billed separately.
+If I had 60 seconds: Pay for AI when it qualifies a visitor, follows up on WhatsApp or email, updates an order, routes a form, or helps your team answer from your own prices and notes. Skip generic chat, AI-written filler, heavy plugins, fake personalisation, and anything with no human handover. In India, my AI Chatbot & AI Features start from ₹14,999 ($499). Small fixes start from ₹999 ($35) an hour. A Starter website is ₹14,999 ($499) and a Business site is ₹24,999 ($799). Model and API usage is billed separately.
 
 #### The 60-second answer: what pays and what doesn't
 I use this table before anyone opens a quote. It isn't clever, but it saves a lot of money.
@@ -613,7 +613,7 @@ Speed & SEO fix-up
 From ₹11,999 / $399
 Make the site fast before adding a heavy feature
 Small changes / bug fixes
-From ₹799 / $35 per hour
+From ₹999 / $35 per hour
 Form edits, small routing changes, patches
 Model calls are usually billed separately. Cloudflare Workers AI is pay-for-what-you-use. Google's Gemini paid tier lists prices per 1 million tokens - for example, Gemini 3.5 Flash-Lite was listed at $0.30 input and $2.50 output when I checked (Gemini API pricing). Prices change. Ask for a monthly cap and who owns the account. Full details are on my services page.
 
@@ -640,7 +640,7 @@ It can hurt speed if it's a heavy third-party widget loading on every page. Load
 Maybe not. If you can answer ten messages personally in ten minutes, keep doing that. Spend the money on clearer words, a faster site and a visible phone number first. AI starts to pay when the questions repeat, the hours add up, or replies go out after office hours.
 
 ##### How much does an AI chatbot cost in India?
-My AI Chatbot & AI Features start from ₹14,999 ($499) for a scoped build with handover. A small change to an existing setup starts from ₹799 ($35) an hour. Model usage is separate and should have a cap. Anyone quoting a mysterious low number without saying what happens after the bot fails is quoting half a project.
+My AI Chatbot & AI Features start from ₹14,999 ($499) for a scoped build with handover. A small change to an existing setup starts from ₹999 ($35) an hour. Model usage is separate and should have a cap. Anyone quoting a mysterious low number without saying what happens after the bot fails is quoting half a project.
 
 #### The honest verdict
 The AI features that bring enquiries are boring on purpose. They answer a real question, capture a lead with context, follow up, or hand over cleanly. If a feature doesn't do one of those, I wouldn't put it on your site. And if your site is slow or your offer is unclear, fix that before you add anything clever.
@@ -1036,7 +1036,7 @@ Yes, if you can log in to your Google Workspace admin and your DNS. Google's own
 It's worth getting help when you don't know where your DNS lives, when there's a mix of Google, hosting and a website all sending email, when the records look right but checks still fail, or when the reseller isn't answering. Sorting that out is usually quick for someone who does it often. If your domain itself has lapsed, that's a different problem, and my guide to an expired domain taking your site and email down is the place to start.
 
 #### What it costs
-I bill this at ₹799 an hour, with an estimate before I start. Your email subscription stays with Google or your reseller, in your name. I just set up the records and check every sender passes.
+I bill this at ₹999 an hour, with an estimate before I start. Your email subscription stays with Google or your reseller, in your name. I just set up the records and check every sender passes.
 
 #### What to send me
 Your domain and the email address that's landing in spam.
@@ -1142,7 +1142,7 @@ Often, yes. If the A record has the wrong IP, fixing it takes a minute. If the h
 Get help when the host says everything's fine but the site's still down, when you see 525 or 526 and don't know where the certificate lives, when a 524 keeps coming back on certain pages, or when you don't have the Cloudflare or hosting login. If you've just changed hosts, my notes on moving WordPress to a new host cover what usually gets missed.
 
 #### What it costs
-I charge ₹799 an hour, with an estimate before I start, and a site that's down gets treated as urgent. Cloudflare's free plan covers most business sites, so you shouldn't need to buy anything to fix these errors.
+I charge ₹999 an hour, with an estimate before I start, and a site that's down gets treated as urgent. Cloudflare's free plan covers most business sites, so you shouldn't need to buy anything to fix these errors.
 
 #### What to send me
 Your website address.
@@ -1253,7 +1253,7 @@ I tell you in plain words what was wrong and what I changed.
 I test the things that make you money afterwards: forms, checkout, WhatsApp button.
 
 #### What it costs
-Fixes and small changes are billed by the hour, from ₹799 an hour, and most common problems take one to three hours. You'll know the estimate before I start. If the site keeps breaking because it's old and unsupported, I'll tell you honestly whether it's worth fixing or whether a redesign makes more sense. And if you'd rather not deal with this again, a maintenance plan keeps updates and backups handled every month.
+Fixes and small changes are billed by the hour, from ₹999 an hour, and most common problems take one to three hours. You'll know the estimate before I start. If the site keeps breaking because it's old and unsupported, I'll tell you honestly whether it's worth fixing or whether a redesign makes more sense. And if you'd rather not deal with this again, a maintenance plan keeps updates and backups handled every month.
 
 #### Site broken right now?
 Send me your website link and a screenshot of what's wrong through the contact page. I'll tell you what's likely going on and how long it should take to fix. Prices for everything are on the services page.
@@ -1427,7 +1427,7 @@ Often, yes. If one form needs to create one contact, a connector like Zapier or 
 I'd write something custom when there are rules involved, when the same person keeps coming back with new requests, or when the monthly bill grows with every lead. I've gone into that more in my guide to connecting two platforms.
 
 #### What it costs
-I don't have one price for this, because "connect it to HubSpot" can mean a missing tracking code or three systems and a page of rules. For clients in India, small fixes are ₹799 an hour. For a full connection, or if you're abroad, I look at your setup and give you a fixed quote before I start. The quote is free.
+I don't have one price for this, because "connect it to HubSpot" can mean a missing tracking code or three systems and a page of rules. For clients in India, small fixes are ₹999 an hour. For a full connection, or if you're abroad, I look at your setup and give you a fixed quote before I start. The quote is free.
 Your HubSpot plan, and any connector you use, are separate. You pay those companies directly.
 
 #### What to send me
@@ -1533,7 +1533,7 @@ Whether you have access to the API keys or developer settings for each tool (I c
 Roughly how many orders, leads or bookings a day it'll handle.
 
 #### What it costs
-It depends on how many systems are involved and how many rules there are. A single, simple connection is a small job. Something with several systems and lots of rules is a project. Either way you'll get a fixed quote before anything starts. Small changes and fixes to existing integrations are billed from ₹799 an hour. Everything else is on the services page.
+It depends on how many systems are involved and how many rules there are. A single, simple connection is a small job. Something with several systems and lots of rules is a project. Either way you'll get a fixed quote before anything starts. Small changes and fixes to existing integrations are billed from ₹999 an hour. Everything else is on the services page.
 
 #### Got two tools that should be talking?
 Tell me which tools you use and what you're currently doing by hand on the contact page. I'll tell you whether it can be connected, whether an off-the-shelf tool would do, and what a custom integration would cost.
@@ -1661,7 +1661,7 @@ Often, yes. If the domain is already in your name and you can still log in to Wo
 It's worth getting help when the domain is close to expiry, the site has a store or bookings that can't go down, there's custom code involved, or you're not sure what's connected to what. If it's a Laravel or custom app rather than a WordPress site, my guide on taking over an app from a developer who left covers that side.
 
 #### What it costs
-I bill this kind of rescue work at ₹799 an hour, and I give you an estimate before I start, once I've seen what you can and can't access. Moving a site you can still log in to is usually quick. Getting a domain back through a registrar's support takes longer, mostly in waiting for replies.
+I bill this kind of rescue work at ₹999 an hour, and I give you an estimate before I start, once I've seen what you can and can't access. Moving a site you can still log in to is usually quick. Getting a domain back through a registrar's support takes longer, mostly in waiting for replies.
 If there's no copy of the site to recover, it becomes a rebuild instead, and I'll give you a fixed quote for that. Once everything is back in your name, you can look after it yourself or have someone handle updates and backups. My guide to website maintenance costs explains what that usually involves.
 
 #### What to send me
@@ -1756,7 +1756,7 @@ Tested on a copy of your site first, with the things that make you money (forms,
 If your site has a long plugin list, a plugin audit is often the best value for money. I go through every plugin and sort them into: keep, update, replace with a lighter one, replace with a few lines of code, or remove. Most sites come out faster, safer and easier to update, without losing a single feature.
 
 #### What it costs
-Small custom changes and plugin clean-ups are billed by the hour, from ₹799 an hour, and you'll get an estimate first. Bigger custom features get a fixed quote. If you'd like someone to handle updates every month so nothing gets abandoned again, there are maintenance plans too. Everything is on the services page.
+Small custom changes and plugin clean-ups are billed by the hour, from ₹999 an hour, and you'll get an estimate first. Bigger custom features get a fixed quote. If you'd like someone to handle updates every month so nothing gets abandoned again, there are maintenance plans too. Everything is on the services page.
 
 #### About to install another plugin?
 Tell me what you're trying to do on the contact page, before you install it. I'll tell you honestly whether the plugin is fine, or whether it's a small job to do properly. Sometimes the best plugin is the one you don't install.
@@ -1845,7 +1845,7 @@ Often, yes. If the domain is still in its grace period and you can log in to the
 It's worth getting help when you can't log in or the account isn't in your name, when the domain has gone into redemption and you're not sure what you're paying for, when it's renewed but the site still won't load, when email or the padlock didn't come back, or when the host has already deleted your files.
 
 #### What it costs
-I bill this at ₹799 an hour, with an estimate before I start. The renewal fees you pay directly to your registrar and host, in your own name, so the domain stays yours. If your site is down, I treat it as urgent.
+I bill this at ₹999 an hour, with an estimate before I start. The renewal fees you pay directly to your registrar and host, in your own name, so the domain stays yours. If your site is down, I treat it as urgent.
 
 #### What to send me
 Your website address.
@@ -1941,7 +1941,7 @@ When a site gets stuck near the end, look at the dull jobs. Nobody wrote the Abo
 Some of that is on you, honestly. If your developer has been waiting three weeks for photos, send the photos. My pre-launch checklist shows what's left between "looks done" and "is done".
 
 #### What it costs
-For clients in India, a short list of fixes is ₹799 an hour. If there's more to it, I look at what you have and give you a fixed quote before I start. The quote is free.
+For clients in India, a short list of fixes is ₹999 an hour. If there's more to it, I look at what you have and give you a fixed quote before I start. The quote is free.
 If it needs a fresh start, a small website begins at ₹14,999 and a business website at ₹24,999. I'll tell you which way I'd go and why. It's 30% to begin, so you're not handing over the full amount up front a second time.
 
 #### What to send me
@@ -1957,7 +1957,7 @@ Don't send passwords in the first message. Tell me where it got stuck and I'll s
 Usually, yes, if you can get the files, the database and the logins. A new developer should check what's there before promising a price or a date.
 
 ##### How much does it cost to finish an incomplete website?
-It depends on what's left. With me, small fixes are ₹799 an hour for clients in India. For anything bigger I check the site first and give you a free, fixed quote.
+It depends on what's left. With me, small fixes are ₹999 an hour for clients in India. For anything bigger I check the site first and give you a free, fixed quote.
 
 ##### Is it better to finish the old site or start again?
 Finish it if the base is sound and a few things don't work. Start again if it falls apart on phones, uses an unlicensed theme or can't be updated. Your text and photos can move across either way.
@@ -2044,7 +2044,7 @@ After that you'd get a list in plain words: keep this, fix this, replace this. T
 It can still go wrong. Old records may be messy, or a fix may show up another problem underneath. That's why I'd rather do it in small steps, with you testing each one, than vanish for a month.
 
 #### What it costs
-For clients in India, small fixes are ₹799 an hour. If it needs rebuilding as a proper web app, that starts at ₹59,999, or $1,999 abroad. The quote is free and fixed, and it's 30% to start.
+For clients in India, small fixes are ₹999 an hour. If it needs rebuilding as a proper web app, that starts at ₹59,999, or $1,999 abroad. The quote is free and fixed, and it's 30% to start.
 What moves the price is how many kinds of user you have, whether money goes through it, how much real data has to be moved, and whether I can get at the code at all. I've explained what makes a web app cost more separately.
 Keep something aside for running it too: hosting, the database, and someone to do updates. If the app itself uses AI, you'll usually pay for that by use, so set a spending limit before you launch.
 And if it was a person who left you with half a site, not an AI, this one is closer to your problem.
@@ -2276,7 +2276,7 @@ Knows Shopify's limits. Some parts of Shopify, especially checkout, can only be 
 Tests on a phone. Most of your customers shop on mobile. If it hasn't been tested on a real phone, it hasn't been tested.
 
 #### What it costs
-Small changes and fixes: from ₹799 an hour. A tweak to a section, fixing something that broke, a small layout change.
+Small changes and fixes: from ₹999 an hour. A tweak to a section, fixing something that broke, a small layout change.
 Custom Shopify features: from ₹29,999. Custom sections, theme work and custom apps for features your store needs.
 A new Shopify store: from ₹39,999, ready to take orders and payments.
 Before deciding, add up what your apps cost you in a year. If you're replacing two or three of them with one custom feature, it often pays for itself. More on choosing between platforms in WordPress vs Shopify vs custom code.
@@ -2679,7 +2679,7 @@ A normal pattern for a small project is an advance to book the work, a payment a
 Good answer: "30% to start, 70% on delivery, with the scope in writing." Red flag: "Pay all of it now, I'll give you a discount."
 
 ##### 11. What happens after launch, and what costs extra?
-Sites need updates, backups and small changes. Ask what's covered for the first month and what happens after that. My smaller sites get 30 days of free support, and there are optional care plans after. Fixes are billed from ₹799/hour with an estimate first. There's no shame in paying for support; the surprise is the problem.
+Sites need updates, backups and small changes. Ask what's covered for the first month and what happens after that. My smaller sites get 30 days of free support, and there are optional care plans after. Fixes are billed from ₹999/hour with an estimate first. There's no shame in paying for support; the surprise is the problem.
 Good answer: a clear support window and a clear hourly or monthly rate. Red flag: "Call me if anything happens" with no promise of a response time.
 
 ##### 12. When should I use a plugin, and when should you write code?
@@ -3555,7 +3555,7 @@ Often, yes. If you have your hosting login, the host's password tool or the fold
 Get help when you don't have the hosting login either, when phpMyAdmin makes you nervous (fair enough), when you can't break a redirect loop, or when anything points to a hack. If the hosting is in an old developer's name, start with this guide.
 
 #### What it costs
-I charge ₹799 an hour, with an estimate before I start. A plain lockout is a small job. If I find signs of a hack while I'm in there, I'll tell you what I found and what the cleanup involves before doing any more work.
+I charge ₹999 an hour, with an estimate before I start. A plain lockout is a small job. If I find signs of a hack while I'm in there, I'll tell you what I found and what the cleanup involves before doing any more work.
 
 #### What to send me
 Your website address.
@@ -3740,7 +3740,7 @@ Often, yes. A lot of hosts offer free migration, and a migration plugin handles 
 Get help when it's a WooCommerce store taking orders, when your email lives on the old hosting, when the site is too big for a free plugin, or when you don't have the logins for your hosting or domain. If an old developer has those, start with this guide.
 
 #### What it costs
-I bill moves at ₹799 an hour, with an estimate before I start. The new hosting goes in your name, on your card, so you own it from day one.
+I bill moves at ₹999 an hour, with an estimate before I start. The new hosting goes in your name, on your card, so you own it from day one.
 
 #### What to send me
 Your website address.
@@ -4007,7 +4007,7 @@ Home Blog
 Guide By Harman Sharma Dec 31, 2026 6 min read
 It's eleven at night and somebody wants a photo frame for their parents' anniversary. They've sent six photos on WhatsApp. You think it's the second one. Is the name Riya or Reeya? You ask, and they've gone to sleep.
 The order's paid, so sorting this out is now your job. A few of those a day and you're running a chat desk, with a shop on the side.
-The short answer: if you only need a name or a photo with the order, a text box or a ready-made app may be all you need. If customers have to see it on the product before they pay and no app does it properly, that's custom work, and I quote it per store. A new online store with me starts at ₹39,999, custom Shopify work starts at ₹29,999, and small changes are ₹799 an hour.
+The short answer: if you only need a name or a photo with the order, a text box or a ready-made app may be all you need. If customers have to see it on the product before they pay and no app does it properly, that's custom work, and I quote it per store. A new online store with me starts at ₹39,999, custom Shopify work starts at ₹29,999, and small changes are ₹999 an hour.
 
 #### When a text box is enough
 Say you engrave one line on a keyring, always in the same font. People can picture that. Give them a box to type in, set a character limit, and write "we'll print it exactly as you type it" underneath.
@@ -4024,7 +4024,7 @@ What I'd try first
 How you pay
 One line of text, one font
 A text box on the product page
-Little or nothing, or ₹799 an hour if you want me to add it
+Little or nothing, or ₹999 an hour if you want me to add it
 A photo or name on a few simple designs
 A ready-made customiser app or plugin
 Usually a monthly or yearly fee to the app
@@ -4249,7 +4249,7 @@ Customers could pay now, they just need a nudge
 There are WooCommerce plugins for rules like these. Try one on a test copy first, because payment rules can clash with shipping rules. If COD disappears for everyone, here's how I trace checkout problems.
 
 #### What it costs to set up
-If a plugin covers it, you may only pay for the plugin. For small changes, I charge ₹799 an hour for clients in India. A full flow with WhatsApp confirmation and your courier connected gets a free, fixed quote, because it depends on what you already use.
+If a plugin covers it, you may only pay for the plugin. For small changes, I charge ₹999 an hour for clients in India. A full flow with WhatsApp confirmation and your courier connected gets a free, fixed quote, because it depends on what you already use.
 
 #### What to send me
 Your store link.
@@ -4445,7 +4445,7 @@ A fair bit of it, yes. Remove apps you don't use, switch off app embeds you don'
 Get help when the slowness is in the theme code, when you suspect leftover app code, or when you're not sure which app is safe to remove. Whoever does it, work on a duplicate of the theme, never the live one. Shopify lets you copy a theme in one click.
 
 #### What it costs
-My Speed & SEO fix-up starts at ₹11,999, with a fixed quote once I've looked at the store. Small changes are ₹799 an hour. If the store really needs a theme rebuild or custom features, custom Shopify development starts at ₹29,999, and I'll explain why before you spend that.
+My Speed & SEO fix-up starts at ₹11,999, with a fixed quote once I've looked at the store. Small changes are ₹999 an hour. If the store really needs a theme rebuild or custom features, custom Shopify development starts at ₹29,999, and I'll explain why before you spend that.
 I work on a copy of your theme, test it on real phones, and show you the before and after before anything goes live. If you're weighing up bigger custom work too, here's when it makes sense to hire a Shopify developer.
 
 #### What to send me
@@ -5184,7 +5184,7 @@ Let's talk
 ### Website Redesign vs Fix: When a Redesign Is a Waste of Money
 Home Blog
 Guide By Harman Sharma Nov 22, 2026 6 min read
-If your website looks tired, the first thought is usually "we need a new one." Sometimes that's right. I have also watched people spend ₹18,000 on a shiny new site when an ₹800 fix would have done the job. If you are a small business owner in India staring at a redesign quote, this one is for you.
+If your website looks tired, the first thought is usually "we need a new one." Sometimes that's right. I have also watched people spend ₹18,000 on a shiny new site when a ₹999 fix would have done the job. If you are a small business owner in India staring at a redesign quote, this one is for you.
 Here is the short version. A website redesign vs fix call comes down to one question: is the problem structural, or is it just one or two broken things? If your pages, rankings and content are healthy, fix what is broken. If the foundation is holding the business back, rebuild it.
 If I had 60 seconds with you: Fix first when you can point to one or two things that are actually broken - a form, a slow homepage, a phone layout - and your content and rankings are fine. Redesign when three or more structural problems are stacked up: an unsupported theme, abandoned plugins, mobile navigation that doesn't work, pages you can't edit, or a business that has outgrown its own site. Still unsure? Fix what you can measure, then measure again.
 
@@ -5247,7 +5247,7 @@ Option
 Starting cost
 Best for
 Small, defined fix
-From ₹799/hour
+From ₹999/hour
 One form, one bug, one set of edits
 Speed fix-up
 From ₹11,999
@@ -5282,7 +5282,7 @@ Your live site. Build on a staging copy and switch over once everything's tested
 #### Frequently asked questions
 
 ##### Is it cheaper to fix or redesign a website?
-Fixing is cheaper when the problem is isolated. Small changes start from ₹799/hour; a speed fix-up starts from ₹11,999. A redesign starts from ₹17,999 and earns its price when three or more structural problems are connected. Ask for both quotes against the same brief, then decide.
+Fixing is cheaper when the problem is isolated. Small changes start from ₹999/hour; a speed fix-up starts from ₹11,999. A redesign starts from ₹17,999 and earns its price when three or more structural problems are connected. Ask for both quotes against the same brief, then decide.
 
 ##### How do I know if my website needs a redesign?
 Look for three or more structural signs: a broken mobile layout, unsupported software, pages you can't edit, a business description that's years out of date, or something the site simply can't do. One or two cosmetic complaints? That's a refresh. The seven-point test above turns that gut feel into a score.
@@ -5801,7 +5801,7 @@ Loads only where it's needed. A product page feature doesn't slow down your home
 Settings you can change yourself, like messages, limits and prices, without calling me.
 
 #### What it costs
-Small changes start from ₹799 an hour. A new WooCommerce store starts from ₹39,999. Custom features depend on what they need to do, so I'll send a fixed quote after understanding it. Most of the features above are a few days of work, not months. Prices are on the services page.
+Small changes start from ₹999 an hour. A new WooCommerce store starts from ₹39,999. Custom features depend on what they need to do, so I'll send a fixed quote after understanding it. Most of the features above are a few days of work, not months. Prices are on the services page.
 
 #### Missing something in your store?
 Tell me what your customers keep asking, or what your team keeps doing by hand, on the contact page. I'll tell you whether a plugin will do, or whether it's worth building, and send a fixed quote. If you're just getting started, read how to start an online store in India first.
@@ -6009,7 +6009,7 @@ It's worth getting help when you don't know where your DNS is managed, when seve
 Whoever fixes it, test the form once a month, and every time you change host, email provider or form plugin. It takes two minutes. Testing every form is also on my pre-launch checklist for new sites.
 
 #### What it costs
-I bill this at ₹799 an hour, with an estimate before I start. Once I can see the form settings, the hosting and the domain's DNS, I can tell you what's wrong and roughly how long it'll take. If you'd rather have someone keep an eye on the whole site after that, my maintenance plans start at ₹9,499 a month.
+I bill this at ₹999 an hour, with an estimate before I start. Once I can see the form settings, the hosting and the domain's DNS, I can tell you what's wrong and roughly how long it'll take. If you'd rather have someone keep an eye on the whole site after that, my maintenance plans start at ₹9,499 a month.
 
 #### What to send me
 Your website address.
@@ -6106,7 +6106,7 @@ Sometimes, yes. If the error names one plugin and there's an update for it, back
 It's worth getting help when the error points at your theme or custom code, when you run a store and can't risk checkout breaking, or when fixing one error just reveals the next one. For other common breakages, see my list of WordPress problems I fix.
 
 #### What it costs
-I bill PHP compatibility fixes at ₹799 an hour, with an estimate before I start. Once I've seen the error log and the list of plugins, I can usually tell you whether it's a small job or a bigger one, and whether a rebuild makes more sense than patching. If your site is down, I treat it as urgent.
+I bill PHP compatibility fixes at ₹999 an hour, with an estimate before I start. Once I've seen the error log and the list of plugins, I can usually tell you whether it's a small job or a bigger one, and whether a rebuild makes more sense than patching. If your site is down, I treat it as urgent.
 
 #### What to send me
 Your website address.
@@ -6371,7 +6371,7 @@ Your website is often the first time someone meets your business. Make sure it's
 
 #### Redesign, rebuild or just fix it?
 Not every old site needs to be redone from scratch. Roughly:
-One or two problems (it's slow, or one page is broken): fix those. A speed fix-up starts from ₹11,999, and small changes are billed hourly from ₹799.
+One or two problems (it's slow, or one page is broken): fix those. A speed fix-up starts from ₹11,999, and small changes are billed hourly from ₹999.
 Three or more of the signs above: a redesign usually costs less than fixing everything one by one, and you get a site that'll last.
 The site needs to do new things (bookings, an online store, customer logins): that's a bigger rebuild, and it's worth planning properly.
 I'll tell you honestly which one you're in. I'd rather do a ₹11,999 fix you're happy with than sell you a redesign you didn't need.
@@ -7257,7 +7257,7 @@ From₹11,999Get a quote →
 
 ##### Bug Fixes & Small Changes
 Quick fixes and updates on PHP, WordPress, Laravel or Shopify sites, billed hourly.
-From₹799/hrGet a quote →
+From₹999/hrGet a quote →
 
 #### Included in Every Project
 No matter the package, you always get these.
@@ -7390,7 +7390,7 @@ Website design (UI/UX): page layouts, colours, typography and mobile-first desig
 E-commerce stores on WooCommerce or Shopify with Razorpay or other Indian payment gateways, Shiprocket shipping and WhatsApp order updates. Online stores from ₹39,999 (how to start an online store in India).
 Custom Shopify development when apps and theme settings are not enough. From ₹29,999 (when you need a Shopify developer).
 Laravel and PHP web applications: booking systems, dashboards, portals, CRMs and APIs. From ₹59,999.
-Fixes, speed work and redesigns for existing WordPress, WooCommerce, PHP, Laravel and Shopify sites: small fixes from ₹799 per hour, a speed and SEO fix-up from ₹11,999 and redesigns from ₹17,999.
+Fixes, speed work and redesigns for existing WordPress, WooCommerce, PHP, Laravel and Shopify sites: small fixes from ₹999 per hour, a speed and SEO fix-up from ₹11,999 and redesigns from ₹17,999.
 AI features and API integrations: chat assistants, WhatsApp messages, courier, payment and CRM integrations. From ₹14,999 (AI features that bring enquiries).
 Full packages, maintenance plans and add-ons are on the services and pricing page.
 
@@ -7478,7 +7478,7 @@ Business websites for shops, clinics, studios, coaching centres and service comp
 WordPress and WooCommerce sites with custom themes and plugins, and store features such as live product previews, courier sync and WhatsApp order updates (examples of WooCommerce features I build).
 Shopify stores and custom Shopify features when apps and theme settings are not enough. Custom Shopify work from ₹29,999 (when you need a Shopify developer).
 Laravel and custom PHP web applications: booking systems, dashboards, portals and APIs. From ₹59,999.
-Fixes, speed work and redesigns for existing sites: small fixes from ₹799 per hour, a speed and SEO fix-up from ₹11,999 and redesigns from ₹17,999 (redesign or fix?).
+Fixes, speed work and redesigns for existing sites: small fixes from ₹999 per hour, a speed and SEO fix-up from ₹11,999 and redesigns from ₹17,999 (redesign or fix?).
 AI features and API integrations: chat assistants that hand over to a human, WhatsApp messages, courier and payment integrations. From ₹14,999 (how custom integrations work).
 
 #### Where I work
@@ -7514,7 +7514,7 @@ My starting prices are the same across India: a starter website from ₹14,999 (
 A starter website usually takes 7–10 days. Most business websites take 2–4 weeks, and stores or custom web applications take longer depending on the features. You get a written timeline with the quote.
 
 ##### Can you fix or speed up my existing website instead of building a new one?
-Yes. I regularly fix, speed up and extend existing WordPress, WooCommerce, PHP, Laravel and Shopify sites. Small fixes are billed from ₹799 per hour with an estimate first, and a speed and SEO fix-up starts from ₹11,999. If a fix is enough, I will say so rather than sell you a redesign.
+Yes. I regularly fix, speed up and extend existing WordPress, WooCommerce, PHP, Laravel and Shopify sites. Small fixes are billed from ₹999 per hour with an estimate first, and a speed and SEO fix-up starts from ₹11,999. If a fix is enough, I will say so rather than sell you a redesign.
 
 ##### Will my website help my business show up on Google locally?
 Every site I build includes the SEO basics: a clear structure, page titles and descriptions, a sitemap, fast loading on phones and text that says what you do and where. Nobody can honestly guarantee a ranking, and your Google Business Profile and reviews matter as much as the website, so I also explain what to set up there.
