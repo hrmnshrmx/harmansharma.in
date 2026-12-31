@@ -5058,8 +5058,8 @@ Nobody notices maintenance until it stops happening.
 1. Do it yourself. Totally fine for a simple site, if you'll actually do it. Once a month: log in, run the updates, check that the contact form still reaches you, and open the site on your phone. Once a year: check the domain and hosting renewal dates and that the card on file still works. That's it.
 2. Call someone when it breaks. It's the cheapest option until the day it isn't. An emergency fix usually costs more than regular care would have, and your site is down while you look for someone to fix it. If the developer who built it isn't around anymore, a new one has to understand the site first.
 3. A monthly plan. You pay a fixed amount and someone else remembers all of the above. Mine look like this:
-Care Plan, from ₹9,499 a month: core, theme and plugin updates, weekly backups, security and uptime monitoring, and 1 hour of small changes every month.
-Growth Plan, from ₹14,999 a month: everything in Care, plus 4 hours of changes every month, a monthly speed and SEO report, and priority support.
+Care Plan, from ₹9,499 a month: core, theme and plugin updates, weekly backups, security and uptime monitoring, and 8 hours of small changes every month.
+Growth Plan, from ₹14,999 a month: everything in Care, plus 4 extra hours of changes every month (12 in total), a monthly speed and SEO report, and priority support.
 Every site I build also comes with free support after launch (30 days on smaller sites, 2 months on bigger ones), so nobody has to decide on day one. After that, you can pick a plan or just message me when you need something.
 
 #### Which one do you actually need?
@@ -7277,14 +7277,14 @@ Starting from₹9,499/month
 Core, theme & plugin updates
 Weekly backups
 Security & uptime monitoring
-1 hour of small changes every month
+8 hours of small changes every month
 Get a quote Most popular
 
 ##### Growth Plan
 Ongoing improvements for a site that keeps growing.
 Starting from₹14,999/month
 Everything in Care
-4 hours of changes every month
+4 extra hours of changes every month (12 in total)
 Monthly speed & SEO report
 Priority support
 Get a quote
