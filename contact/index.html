@@ -598,14 +598,14 @@ body:not([data-page="home"]) .hsrv-badge{--hsrv-border:rgba(255,255,255,.09);--h
 				   Runs before the deferred scripts, so the custom select picks up the chosen option. */
 				(function () {
 					var plans = {
-						'starter-website': 'Starter Website (from ₹12,000)', 'business-website': 'Business Website (from ₹25,000)',
-						'ecommerce-store': 'E-commerce Store (from ₹40,000)', 'portfolio-basic': 'Portfolio Basic (from ₹5,000)',
-						'portfolio-pro': 'Portfolio Pro (from ₹9,999)', 'portfolio-premium': 'Portfolio Premium (from ₹14,999)',
-						'shopify-development': 'Custom Shopify Development (from ₹30,000)', 'laravel-web-app': 'Laravel Web Application (from ₹60,000)',
-						'react-frontend': 'React Front End (from ₹20,000)', 'ai-integration': 'AI Chatbot & AI Features (from ₹15,000)',
-						'website-redesign': 'Website Redesign (from ₹18,000)', 'speed-seo-fix': 'Speed & SEO Fix-up (from ₹8,000)',
-						'bug-fixes': 'Bug Fixes & Small Changes (₹800/hour)', 'care-plan': 'Care Plan (₹2,500/month)',
-						'growth-plan': 'Growth Plan (₹6,000/month)', 'custom': ''
+						'starter-website': 'Starter Website (from ₹14,999)', 'business-website': 'Business Website (from ₹24,999)',
+						'ecommerce-store': 'E-commerce Store (from ₹39,999)', 'portfolio-basic': 'Portfolio Basic (from ₹9,999)',
+						'portfolio-pro': 'Portfolio Pro (from ₹13,999)', 'portfolio-premium': 'Portfolio Premium (from ₹19,999)',
+						'shopify-development': 'Custom Shopify Development (from ₹29,999)', 'laravel-web-app': 'Laravel Web Application (from ₹59,999)',
+						'react-frontend': 'React Front End (from ₹19,999)', 'ai-integration': 'AI Chatbot & AI Features (from ₹14,999)',
+						'website-redesign': 'Website Redesign (from ₹17,999)', 'speed-seo-fix': 'Speed & SEO Fix-up (from ₹11,999)',
+						'bug-fixes': 'Bug Fixes & Small Changes (₹799/hour)', 'care-plan': 'Care Plan (₹9,499/month)',
+						'growth-plan': 'Growth Plan (₹14,999/month)', 'custom': ''
 					};
 					var slug = (new URLSearchParams(location.search).get('plan') || '').toLowerCase();
 					if (!(slug in plans)) return;

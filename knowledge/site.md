@@ -352,7 +352,7 @@ I build custom websites and web apps with PHP, WordPress, Laravel, Shopify and R
 How long does a project take?
 It depends on scope. A typical website takes 2–4 weeks, while larger applications take longer. I always share a clear timeline before we begin.
 How much do you charge?
-Portfolio websites start from ₹5,000, business websites from ₹12,000, e-commerce stores from ₹40,000 and custom web apps from ₹60,000. See all packages on the Services & Pricing page, or tell me about your project and I'll send a free, no-obligation quote.
+Portfolio websites start from ₹9,999, business websites from ₹14,999, e-commerce stores from ₹39,999 and custom web apps from ₹59,999. See all packages on the Services & Pricing page, or tell me about your project and I'll send a free, no-obligation quote.
 Do you provide ongoing support?
 Yes. Every project includes 30 days of free support after launch, and after that I offer maintenance and support packages to keep your site secure, updated and running smoothly.
 Can you work on an existing website?
@@ -542,7 +542,7 @@ Home Blog
 Guide By Harman Sharma Nov 23, 2026 7 min read
 Everyone wants AI on their website now. I get the pitch: add a chatbot, get more leads, look modern. Then I see the same thing happen. A business spends ₹15,000 on a bot that says “Hi, how can I help?” and then sends everyone to a contact page they were already on.
 Here's the short version. AI features that bring enquiries do one of three jobs: answer a real question, capture a qualified lead, or stop a repetitive task from eating your day. Everything else is decoration. I've built my own chat assistant with model fallbacks, added Groq-powered WhatsApp replies to a WooCommerce store, and wired order updates through Shiprocket. The useful bits were boring. They answered something, then handed the visitor to a human.
-If I had 60 seconds: Pay for AI when it qualifies a visitor, follows up on WhatsApp or email, updates an order, routes a form, or helps your team answer from your own prices and notes. Skip generic chat, AI-written filler, heavy plugins, fake personalisation, and anything with no human handover. In India, my AI Chatbot & AI Features start from ₹15,000 ($499). Small fixes start from ₹800 ($35) an hour. A Starter website is ₹12,000 ($399) and a Business site is ₹25,000 ($799). Model and API usage is billed separately.
+If I had 60 seconds: Pay for AI when it qualifies a visitor, follows up on WhatsApp or email, updates an order, routes a form, or helps your team answer from your own prices and notes. Skip generic chat, AI-written filler, heavy plugins, fake personalisation, and anything with no human handover. In India, my AI Chatbot & AI Features start from ₹14,999 ($499). Small fixes start from ₹799 ($35) an hour. A Starter website is ₹14,999 ($499) and a Business site is ₹24,999 ($799). Model and API usage is billed separately.
 
 #### The 60-second answer: what pays and what doesn't
 I use this table before anyone opens a quote. It isn't clever, but it saves a lot of money.
@@ -601,19 +601,19 @@ Work
 Starting cost
 What it covers
 AI Chatbot & AI Features
-From ₹15,000 / $499
+From ₹14,999 / $499
 A scoped assistant, handover, routing and testing
 Starter website
-From ₹12,000 / $399
+From ₹14,999 / $499
 A simple site with one clear enquiry path
 Business website
-From ₹25,000 / $799
+From ₹24,999 / $799
 More pages, bookings, integrations, proper content
 Speed & SEO fix-up
-From ₹8,000 / $299
+From ₹11,999 / $399
 Make the site fast before adding a heavy feature
 Small changes / bug fixes
-From ₹800 / $35 per hour
+From ₹799 / $35 per hour
 Form edits, small routing changes, patches
 Model calls are usually billed separately. Cloudflare Workers AI is pay-for-what-you-use. Google's Gemini paid tier lists prices per 1 million tokens - for example, Gemini 3.5 Flash-Lite was listed at $0.30 input and $2.50 output when I checked (Gemini API pricing). Prices change. Ask for a monthly cap and who owns the account. Full details are on my services page.
 
@@ -640,7 +640,7 @@ It can hurt speed if it's a heavy third-party widget loading on every page. Load
 Maybe not. If you can answer ten messages personally in ten minutes, keep doing that. Spend the money on clearer words, a faster site and a visible phone number first. AI starts to pay when the questions repeat, the hours add up, or replies go out after office hours.
 
 ##### How much does an AI chatbot cost in India?
-My AI Chatbot & AI Features start from ₹15,000 ($499) for a scoped build with handover. A small change to an existing setup starts from ₹800 ($35) an hour. Model usage is separate and should have a cap. Anyone quoting a mysterious low number without saying what happens after the bot fails is quoting half a project.
+My AI Chatbot & AI Features start from ₹14,999 ($499) for a scoped build with handover. A small change to an existing setup starts from ₹799 ($35) an hour. Model usage is separate and should have a cap. Anyone quoting a mysterious low number without saying what happens after the bot fails is quoting half a project.
 
 #### The honest verdict
 The AI features that bring enquiries are boring on purpose. They answer a real question, capture a lead with context, follow up, or hand over cleanly. If a feature doesn't do one of those, I wouldn't put it on your site. And if your site is slow or your offer is unclear, fix that before you add anything clever.
@@ -872,7 +872,7 @@ But a tool is only as good as the person using it. AI happily writes code that w
 
 #### What about the cost?
 An AI builder looks cheaper because it's monthly. But it's monthly forever, and the apps you add on top are monthly too. Over two or three years, it often costs more than having a site built once.
-With me, a starter business website is from ₹12,000, one time. You pay for your own domain and hosting, both in your name, and the site is yours, code and all. If you stop working with me tomorrow, you keep everything. There's a full breakdown in how much a website costs in India, and what it costs to run afterwards in website maintenance costs.
+With me, a starter business website is from ₹14,999, one time. You pay for your own domain and hosting, both in your name, and the site is yours, code and all. If you stop working with me tomorrow, you keep everything. There's a full breakdown in how much a website costs in India, and what it costs to run afterwards in website maintenance costs.
 
 #### So which one should you pick?
 Use an AI builder if:
@@ -920,7 +920,7 @@ Home Blog
 Guide By Harman Sharma Dec 30, 2026 4 min read
 You've got a client in the chair and the phone is ringing on the counter. You can't pick up. By the time you call back, they've booked somewhere else.
 Later you scroll through WhatsApp to check who said yes to Saturday at 4. Two people did.
-The short answer: with me, a small website starts at ₹12,000, and WhatsApp chat or booking integration adds ₹2,500. A business website starts at ₹25,000, with a full booking system quoted on top. If you need staff logins and your own rules, it's a custom web app, and those start at ₹60,000.
+The short answer: with me, a small website starts at ₹14,999, and WhatsApp chat or booking integration adds ₹2,499. A business website starts at ₹24,999, with a full booking system quoted on top. If you need staff logins and your own rules, it's a custom web app, and those start at ₹59,999.
 
 #### You might not need one yet
 If you get a few bookings a day and answer most of them, stay on WhatsApp and keep a shared calendar. It's free and your customers already use it.
@@ -933,14 +933,14 @@ Who it suits
 Where my price starts
 They message, you confirm by hand
 One person, a few bookings a day
-₹12,000 website + ₹2,500
+₹14,999 website + ₹2,499
 They pick a free slot themselves
 A salon, clinic, coach or studio
-₹25,000 website, booking quoted on top
+₹24,999 website, booking quoted on top
 Staff logins, branches, rules only you have
 A bigger team, or a booking business
-₹60,000 custom web app
-Outside India, business websites start at $799 and custom web apps at $1,999. If you're in the first row, here's what the ₹12,000 website includes.
+₹59,999 custom web app
+Outside India, business websites start at $799 and custom web apps at $1,999. If you're in the first row, here's what the ₹14,999 website includes.
 
 #### Why one quote is double the other
 Showing a calendar is the easy bit. The work is in the exceptions.
@@ -1036,7 +1036,7 @@ Yes, if you can log in to your Google Workspace admin and your DNS. Google's own
 It's worth getting help when you don't know where your DNS lives, when there's a mix of Google, hosting and a website all sending email, when the records look right but checks still fail, or when the reseller isn't answering. Sorting that out is usually quick for someone who does it often. If your domain itself has lapsed, that's a different problem, and my guide to an expired domain taking your site and email down is the place to start.
 
 #### What it costs
-I bill this at ₹800 an hour, with an estimate before I start. Your email subscription stays with Google or your reseller, in your name. I just set up the records and check every sender passes.
+I bill this at ₹799 an hour, with an estimate before I start. Your email subscription stays with Google or your reseller, in your name. I just set up the records and check every sender passes.
 
 #### What to send me
 Your domain and the email address that's landing in spam.
@@ -1142,7 +1142,7 @@ Often, yes. If the A record has the wrong IP, fixing it takes a minute. If the h
 Get help when the host says everything's fine but the site's still down, when you see 525 or 526 and don't know where the certificate lives, when a 524 keeps coming back on certain pages, or when you don't have the Cloudflare or hosting login. If you've just changed hosts, my notes on moving WordPress to a new host cover what usually gets missed.
 
 #### What it costs
-I charge ₹800 an hour, with an estimate before I start, and a site that's down gets treated as urgent. Cloudflare's free plan covers most business sites, so you shouldn't need to buy anything to fix these errors.
+I charge ₹799 an hour, with an estimate before I start, and a site that's down gets treated as urgent. Cloudflare's free plan covers most business sites, so you shouldn't need to buy anything to fix these errors.
 
 #### What to send me
 Your website address.
@@ -1253,7 +1253,7 @@ I tell you in plain words what was wrong and what I changed.
 I test the things that make you money afterwards: forms, checkout, WhatsApp button.
 
 #### What it costs
-Fixes and small changes are billed by the hour, from ₹800 an hour, and most common problems take one to three hours. You'll know the estimate before I start. If the site keeps breaking because it's old and unsupported, I'll tell you honestly whether it's worth fixing or whether a redesign makes more sense. And if you'd rather not deal with this again, a maintenance plan keeps updates and backups handled every month.
+Fixes and small changes are billed by the hour, from ₹799 an hour, and most common problems take one to three hours. You'll know the estimate before I start. If the site keeps breaking because it's old and unsupported, I'll tell you honestly whether it's worth fixing or whether a redesign makes more sense. And if you'd rather not deal with this again, a maintenance plan keeps updates and backups handled every month.
 
 #### Site broken right now?
 Send me your website link and a screenshot of what's wrong through the contact page. I'll tell you what's likely going on and how long it should take to fix. Prices for everything are on the services page.
@@ -1289,7 +1289,7 @@ Home Blog
 Guide By Harman Sharma Dec 27, 2026 4 min read
 Your WhatsApp group has 400 people in it. Someone asks a good question at 9, and by 10 it's buried under forty good mornings and a forwarded video. New members ask the same thing again on Thursday.
 So you start thinking about a proper home for it. Profiles, groups, maybe a paid tier. Then you ask for a price, and nobody gives you a straight answer.
-The short answer: I quote community sites per project, because "community" can mean a members' page or a small social network. As a guide, a business website starts at ₹25,000 with me ($799 abroad), and a community site costs more than that. A fully custom platform starts at ₹60,000 or $1,999.
+The short answer: I quote community sites per project, because "community" can mean a members' page or a small social network. As a guide, a business website starts at ₹24,999 with me ($799 abroad), and a community site costs more than that. A fully custom platform starts at ₹59,999 or $1,999.
 
 #### Is a free group enough?
 If people mostly chat, stay on WhatsApp or Facebook. They're already there, it costs nothing, and moving people to a new website is hard work. Most of them won't come just because it's nicer.
@@ -1327,7 +1327,7 @@ That checking is done by people, so somebody has to have time for it. Plan for t
 
 #### The costs after launch
 Software for this kind of site is often a yearly licence, and the renewal can be higher than the first year. Check both prices. Hosting costs more too, because logged-in members work a server harder than people reading a blog.
-Then there's your time. Somebody has to remove spam, answer reports and get conversations going. An empty community looks worse than no community. If you'd rather not handle updates and backups as well, my Care plan is ₹2,500 a month, and here's what maintenance involves.
+Then there's your time. Somebody has to remove spam, answer reports and get conversations going. An empty community looks worse than no community. If you'd rather not handle updates and backups as well, my Care plan is ₹9,499 a month, and here's what maintenance involves.
 
 #### What I'd build first
 Profiles, a few groups, one feed and a clear reason to come back each week. Invite thirty people you know and watch what they do.
@@ -1343,7 +1343,7 @@ Send me the idea, rough is fine. You'll get a free, fixed quote, or an honest "s
 #### Frequently asked questions
 
 ##### How much does a community website cost in India?
-I quote these per project. A business website starts at ₹25,000 with me, and profiles, groups, paid membership and member checks are added on top. A fully custom platform starts at ₹60,000.
+I quote these per project. A business website starts at ₹24,999 with me, and profiles, groups, paid membership and member checks are added on top. A fully custom platform starts at ₹59,999.
 
 ##### Can I build a community website on WordPress?
 Yes. WordPress with BuddyBoss gives you profiles, groups and an activity feed to start from. I used it to build Bloomr, a UK health and fitness community.
@@ -1427,7 +1427,7 @@ Often, yes. If one form needs to create one contact, a connector like Zapier or 
 I'd write something custom when there are rules involved, when the same person keeps coming back with new requests, or when the monthly bill grows with every lead. I've gone into that more in my guide to connecting two platforms.
 
 #### What it costs
-I don't have one price for this, because "connect it to HubSpot" can mean a missing tracking code or three systems and a page of rules. For clients in India, small fixes are ₹800 an hour. For a full connection, or if you're abroad, I look at your setup and give you a fixed quote before I start. The quote is free.
+I don't have one price for this, because "connect it to HubSpot" can mean a missing tracking code or three systems and a page of rules. For clients in India, small fixes are ₹799 an hour. For a full connection, or if you're abroad, I look at your setup and give you a fixed quote before I start. The quote is free.
 Your HubSpot plan, and any connector you use, are separate. You pay those companies directly.
 
 #### What to send me
@@ -1533,7 +1533,7 @@ Whether you have access to the API keys or developer settings for each tool (I c
 Roughly how many orders, leads or bookings a day it'll handle.
 
 #### What it costs
-It depends on how many systems are involved and how many rules there are. A single, simple connection is a small job. Something with several systems and lots of rules is a project. Either way you'll get a fixed quote before anything starts. Small changes and fixes to existing integrations are billed from ₹800 an hour. Everything else is on the services page.
+It depends on how many systems are involved and how many rules there are. A single, simple connection is a small job. Something with several systems and lots of rules is a project. Either way you'll get a fixed quote before anything starts. Small changes and fixes to existing integrations are billed from ₹799 an hour. Everything else is on the services page.
 
 #### Got two tools that should be talking?
 Tell me which tools you use and what you're currently doing by hand on the contact page. I'll tell you whether it can be connected, whether an off-the-shelf tool would do, and what a custom integration would cost.
@@ -1567,7 +1567,7 @@ Let's talk
 ### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
 Home Blog
 Guide By Harman Sharma Dec 05, 2026 3 min read
-My custom Laravel web apps start at ₹60,000 in India. If you've asked a few developers for a quote for “a login, a dashboard and payments”, you've probably got some very different numbers back.
+My custom Laravel web apps start at ₹59,999 in India. If you've asked a few developers for a quote for “a login, a dashboard and payments”, you've probably got some very different numbers back.
 Here's one question that can change my quote quite a bit. Who needs the login?
 
 #### Would your students ever log in a second time?
@@ -1661,7 +1661,7 @@ Often, yes. If the domain is already in your name and you can still log in to Wo
 It's worth getting help when the domain is close to expiry, the site has a store or bookings that can't go down, there's custom code involved, or you're not sure what's connected to what. If it's a Laravel or custom app rather than a WordPress site, my guide on taking over an app from a developer who left covers that side.
 
 #### What it costs
-I bill this kind of rescue work at ₹800 an hour, and I give you an estimate before I start, once I've seen what you can and can't access. Moving a site you can still log in to is usually quick. Getting a domain back through a registrar's support takes longer, mostly in waiting for replies.
+I bill this kind of rescue work at ₹799 an hour, and I give you an estimate before I start, once I've seen what you can and can't access. Moving a site you can still log in to is usually quick. Getting a domain back through a registrar's support takes longer, mostly in waiting for replies.
 If there's no copy of the site to recover, it becomes a rebuild instead, and I'll give you a fixed quote for that. Once everything is back in your name, you can look after it yourself or have someone handle updates and backups. My guide to website maintenance costs explains what that usually involves.
 
 #### What to send me
@@ -1756,7 +1756,7 @@ Tested on a copy of your site first, with the things that make you money (forms,
 If your site has a long plugin list, a plugin audit is often the best value for money. I go through every plugin and sort them into: keep, update, replace with a lighter one, replace with a few lines of code, or remove. Most sites come out faster, safer and easier to update, without losing a single feature.
 
 #### What it costs
-Small custom changes and plugin clean-ups are billed by the hour, from ₹800 an hour, and you'll get an estimate first. Bigger custom features get a fixed quote. If you'd like someone to handle updates every month so nothing gets abandoned again, there are maintenance plans too. Everything is on the services page.
+Small custom changes and plugin clean-ups are billed by the hour, from ₹799 an hour, and you'll get an estimate first. Bigger custom features get a fixed quote. If you'd like someone to handle updates every month so nothing gets abandoned again, there are maintenance plans too. Everything is on the services page.
 
 #### About to install another plugin?
 Tell me what you're trying to do on the contact page, before you install it. I'll tell you honestly whether the plugin is fine, or whether it's a small job to do properly. Sometimes the best plugin is the one you don't install.
@@ -1838,14 +1838,14 @@ Make sure renewal emails go to an address you actually read, not an old staff em
 Renew the domain for a few years at once. It's one less date to worry about.
 Keep the domain and hosting in your own name, on your own account.
 Put both expiry dates in your phone's calendar, with a reminder a month before.
-If you'd rather have someone keep an eye on the site for you, my maintenance plans start at ₹2,500 a month.
+If you'd rather have someone keep an eye on the site for you, my maintenance plans start at ₹9,499 a month.
 
 #### Can you fix it yourself?
 Often, yes. If the domain is still in its grace period and you can log in to the registrar, renewing takes a few minutes. Same for the hosting. You don't need a developer to click Renew, and I'd rather tell you that than charge you for it.
 It's worth getting help when you can't log in or the account isn't in your name, when the domain has gone into redemption and you're not sure what you're paying for, when it's renewed but the site still won't load, when email or the padlock didn't come back, or when the host has already deleted your files.
 
 #### What it costs
-I bill this at ₹800 an hour, with an estimate before I start. The renewal fees you pay directly to your registrar and host, in your own name, so the domain stays yours. If your site is down, I treat it as urgent.
+I bill this at ₹799 an hour, with an estimate before I start. The renewal fees you pay directly to your registrar and host, in your own name, so the domain stays yours. If your site is down, I treat it as urgent.
 
 #### What to send me
 Your website address.
@@ -1941,8 +1941,8 @@ When a site gets stuck near the end, look at the dull jobs. Nobody wrote the Abo
 Some of that is on you, honestly. If your developer has been waiting three weeks for photos, send the photos. My pre-launch checklist shows what's left between "looks done" and "is done".
 
 #### What it costs
-For clients in India, a short list of fixes is ₹800 an hour. If there's more to it, I look at what you have and give you a fixed quote before I start. The quote is free.
-If it needs a fresh start, a small website begins at ₹12,000 and a business website at ₹25,000. I'll tell you which way I'd go and why. It's 30% to begin, so you're not handing over the full amount up front a second time.
+For clients in India, a short list of fixes is ₹799 an hour. If there's more to it, I look at what you have and give you a fixed quote before I start. The quote is free.
+If it needs a fresh start, a small website begins at ₹14,999 and a business website at ₹24,999. I'll tell you which way I'd go and why. It's 30% to begin, so you're not handing over the full amount up front a second time.
 
 #### What to send me
 The link, even if it's a test link that looks awful.
@@ -1957,7 +1957,7 @@ Don't send passwords in the first message. Tell me where it got stuck and I'll s
 Usually, yes, if you can get the files, the database and the logins. A new developer should check what's there before promising a price or a date.
 
 ##### How much does it cost to finish an incomplete website?
-It depends on what's left. With me, small fixes are ₹800 an hour for clients in India. For anything bigger I check the site first and give you a free, fixed quote.
+It depends on what's left. With me, small fixes are ₹799 an hour for clients in India. For anything bigger I check the site first and give you a free, fixed quote.
 
 ##### Is it better to finish the old site or start again?
 Finish it if the base is sound and a few things don't work. Start again if it falls apart on phones, uses an unlicensed theme or can't be updated. Your text and photos can move across either way.
@@ -2044,7 +2044,7 @@ After that you'd get a list in plain words: keep this, fix this, replace this. T
 It can still go wrong. Old records may be messy, or a fix may show up another problem underneath. That's why I'd rather do it in small steps, with you testing each one, than vanish for a month.
 
 #### What it costs
-For clients in India, small fixes are ₹800 an hour. If it needs rebuilding as a proper web app, that starts at ₹60,000, or $1,999 abroad. The quote is free and fixed, and it's 30% to start.
+For clients in India, small fixes are ₹799 an hour. If it needs rebuilding as a proper web app, that starts at ₹59,999, or $1,999 abroad. The quote is free and fixed, and it's 30% to start.
 What moves the price is how many kinds of user you have, whether money goes through it, how much real data has to be moved, and whether I can get at the code at all. I've explained what makes a web app cost more separately.
 Keep something aside for running it too: hosting, the database, and someone to do updates. If the app itself uses AI, you'll usually pay for that by use, so set a spending limit before you launch.
 And if it was a person who left you with half a site, not an AI, this one is closer to your problem.
@@ -2276,9 +2276,9 @@ Knows Shopify's limits. Some parts of Shopify, especially checkout, can only be 
 Tests on a phone. Most of your customers shop on mobile. If it hasn't been tested on a real phone, it hasn't been tested.
 
 #### What it costs
-Small changes and fixes: from ₹800 an hour. A tweak to a section, fixing something that broke, a small layout change.
-Custom Shopify features: from ₹30,000. Custom sections, theme work and custom apps for features your store needs.
-A new Shopify store: from ₹40,000, ready to take orders and payments.
+Small changes and fixes: from ₹799 an hour. A tweak to a section, fixing something that broke, a small layout change.
+Custom Shopify features: from ₹29,999. Custom sections, theme work and custom apps for features your store needs.
+A new Shopify store: from ₹39,999, ready to take orders and payments.
 Before deciding, add up what your apps cost you in a year. If you're replacing two or three of them with one custom feature, it often pays for itself. More on choosing between platforms in WordPress vs Shopify vs custom code.
 Moving to Shopify from Squarespace, WooCommerce or Wix? Read what carries over and what breaks in a move to Shopify before you start, especially the part about redirects.
 
@@ -2641,7 +2641,7 @@ Someone may sell the project and hand it to a junior, a freelancer in another ci
 Good answer: a clear name and a direct way to reach them. Red flag: "I'll handle it" followed by slow, vague replies from a different person every time.
 
 ##### 3. What exactly is in this quote?
-"Website: ₹15,000" is not a scope. Ask how many pages, whether the text and photos are written by you or them, whether the contact form and WhatsApp button are included, what basic SEO means, how many revision rounds you get, and what support you get after launch. I wrote down exactly what my own ₹12,000 website includes for this reason.
+"Website: ₹15,000" is not a scope. Ask how many pages, whether the text and photos are written by you or them, whether the contact form and WhatsApp button are included, what basic SEO means, how many revision rounds you get, and what support you get after launch. I wrote down exactly what my own ₹14,999 website includes for this reason.
 Good answer: a short written list with prices and exclusions. Red flag: "everything is included" - nothing is everything.
 
 ##### 4. Can I see the scope and timeline before I pay?
@@ -2679,7 +2679,7 @@ A normal pattern for a small project is an advance to book the work, a payment a
 Good answer: "30% to start, 70% on delivery, with the scope in writing." Red flag: "Pay all of it now, I'll give you a discount."
 
 ##### 11. What happens after launch, and what costs extra?
-Sites need updates, backups and small changes. Ask what's covered for the first month and what happens after that. My smaller sites get 30 days of free support, and there are optional care plans after. Fixes are billed from ₹800/hour with an estimate first. There's no shame in paying for support; the surprise is the problem.
+Sites need updates, backups and small changes. Ask what's covered for the first month and what happens after that. My smaller sites get 30 days of free support, and there are optional care plans after. Fixes are billed from ₹799/hour with an estimate first. There's no shame in paying for support; the surprise is the problem.
 Good answer: a clear support window and a clear hourly or monthly rate. Red flag: "Call me if anything happens" with no promise of a response time.
 
 ##### 12. When should I use a plugin, and when should you write code?
@@ -2713,7 +2713,7 @@ Support window and clear rates
 #### Frequently asked questions
 
 ##### How much should I pay for a website in India?
-For a small business site, ₹12,000 is a reasonable starting point for up to five pages with a form and basic SEO. A larger custom-designed site starts around ₹25,000, a store around ₹40,000, and a custom web app around ₹60,000. Domain and hosting are billed separately and stay in your name. The full breakdown is in my website cost post, and every package is listed on my services and pricing page.
+For a small business site, ₹14,999 is a reasonable starting point for up to five pages with a form and basic SEO. A larger custom-designed site starts around ₹24,999, a store around ₹39,999, and a custom web app around ₹59,999. Domain and hosting are billed separately and stay in your name. The full breakdown is in my website cost post, and every package is listed on my services and pricing page.
 
 ##### Should I pay the full amount upfront?
 No. For a small project, an advance to book the work and the balance on delivery is normal. Ask for the scope in writing before the first payment. If someone offers a discount for full payment now, that's pressure, not generosity.
@@ -2955,7 +2955,7 @@ Dec 05, 2026
 3 min read
 
 ##### How Much Does It Cost to Build a Web App With Logins, a Dashboard and Payments?
-Custom Laravel web apps start at ₹60,000. See how logins, dashboards, payments and integrations affect the cost of a web app in India.
+Custom Laravel web apps start at ₹59,999. See how logins, dashboards, payments and integrations affect the cost of a web app in India.
 Read More
 Case Study
 Dec 04, 2026
@@ -3031,8 +3031,8 @@ Guide
 Nov 24, 2026
 7 min read
 
-##### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
-A plain-English breakdown of my ₹12,000 Starter Website: what's included, what costs extra, the timeline, and how to get a fixed quote.
+##### What You Actually Get in a ₹14,999 Website (and What I Charge Extra For)
+A plain-English breakdown of my ₹14,999 Starter Website: what's included, what costs extra, the timeline, and how to get a fixed quote.
 Read More
 Guide
 Nov 23, 2026
@@ -3207,7 +3207,7 @@ My answer surprises people: sometimes Instagram is enough. I build websites for 
 
 #### What Instagram is genuinely good at
 Let's be fair to Instagram first. It's free, you can start today, and people discover you just by scrolling. A good reel can bring in more attention in a day than a website gets in a month. DMs feel personal too. Customers like talking to a real person.
-If you're still testing an idea, keep it on Instagram. Seriously. Don't spend ₹40,000 on a store for a product nobody has bought yet. Sell twenty of them through DMs first.
+If you're still testing an idea, keep it on Instagram. Seriously. Don't spend ₹39,999 on a store for a product nobody has bought yet. Sell twenty of them through DMs first.
 
 #### Where it starts letting you down
 1. Google can't really find you. When someone searches "cake shop in Mohali" or "physiotherapist near me", Instagram posts mostly don't show up. Websites and Google Maps listings do. That person searching has their wallet out and is looking for exactly what you do, and you're not there. Someone else is.
@@ -3241,8 +3241,8 @@ On Lovecraftbyse, a personalised photo frame store I built, customers upload the
 
 #### What it actually costs
 Less than most people assume. For most of the businesses asking me this question, a simple site is enough:
-Starter business website, up to 5 pages, with a contact form and WhatsApp button: from ₹12,000, ready in 7 to 10 days
-Online store with payments and shipping: from ₹40,000
+Starter business website, up to 5 pages, with a contact form and WhatsApp button: from ₹14,999, ready in 7 to 10 days
+Online store with payments and shipping: from ₹39,999
 Domain: usually under ₹1,500 a year
 Hosting: a small yearly cost, depending on the site
 It doesn't need to be fancy. It needs to load fast on a phone and answer the questions you're tired of answering in DMs: what you do, what it costs, where you are, what other customers say, and how to reach you. If you're selling products, read how to start an online store in India first. For the full price breakdown, see how much a website costs in India.
@@ -3481,7 +3481,7 @@ Previous
 ###### How to Hire a Web Developer in India: 12 Questions and the Red Flags to Watch
 Next
 
-###### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
+###### What You Actually Get in a ₹14,999 Website (and What I Charge Extra For)
 
 ##### Categories
 Guide53
@@ -3555,7 +3555,7 @@ Often, yes. If you have your hosting login, the host's password tool or the fold
 Get help when you don't have the hosting login either, when phpMyAdmin makes you nervous (fair enough), when you can't break a redirect loop, or when anything points to a hack. If the hosting is in an old developer's name, start with this guide.
 
 #### What it costs
-I charge ₹800 an hour, with an estimate before I start. A plain lockout is a small job. If I find signs of a hack while I'm in there, I'll tell you what I found and what the cleanup involves before doing any more work.
+I charge ₹799 an hour, with an estimate before I start. A plain lockout is a small job. If I find signs of a hack while I'm in there, I'll tell you what I found and what the cleanup involves before doing any more work.
 
 #### What to send me
 Your website address.
@@ -3740,7 +3740,7 @@ Often, yes. A lot of hosts offer free migration, and a migration plugin handles 
 Get help when it's a WooCommerce store taking orders, when your email lives on the old hosting, when the site is too big for a free plugin, or when you don't have the logins for your hosting or domain. If an old developer has those, start with this guide.
 
 #### What it costs
-I bill moves at ₹800 an hour, with an estimate before I start. The new hosting goes in your name, on your card, so you own it from day one.
+I bill moves at ₹799 an hour, with an estimate before I start. The new hosting goes in your name, on your card, so you own it from day one.
 
 #### What to send me
 Your website address.
@@ -3795,7 +3795,7 @@ Home Blog
 Guide By Harman Sharma Dec 23, 2026 6 min read
 Your course lives in a WhatsApp group. Someone pays by UPI and sends a screenshot, you check it, add them to the group, then paste the lesson links one by one. At ten students that's fine. At sixty you're answering "sir, link not opening" at 11 at night, and you're fairly sure two people in there never paid.
 So you ask three developers what a proper course website costs. You get three numbers that look like they're for three different projects. They probably are. "Course website" can mean five pages and a payment button, or student accounts, quizzes, monthly billing and private video. Here's what sits behind the number, and what you can leave out for now.
-The short answer: I don't have one flat price for a course website. A site that takes payments starts at ₹40,000 with me ($1,299 for clients abroad), and the course side is quoted on top once I know what your students need to do. You'll also have running costs for hosting, plugin licences and video.
+The short answer: I don't have one flat price for a course website. A site that takes payments starts at ₹39,999 with me ($1,299 for clients abroad), and the course side is quoted on top once I know what your students need to do. You'll also have running costs for hosting, plugin licences and video.
 
 #### Do you need your own site yet?
 Maybe not. If you haven't sold the course to anyone, don't build a website for it. Run one batch over Zoom, collect payment with a link, and see if people finish it. You'll change half the lessons after that first batch anyway.
@@ -3850,7 +3850,7 @@ Domain and hosting. Logged-in students put more load on a server than casual vis
 Plugin licences. LearnDash and WooCommerce Subscriptions are paid plugins that renew every year. Check the current prices on their own sites.
 Video. This grows as more students watch.
 Payment gateway fees on each sale.
-Updates and backups. You can do these yourself. My Care plan is ₹2,500 a month if you'd rather not, and I've broken down what maintenance costs in India separately.
+Updates and backups. You can do these yourself. My Care plan is ₹9,499 a month if you'd rather not, and I've broken down what maintenance costs in India separately.
 Get the hosting, licences and video account in your own name. If you and your developer part ways, you shouldn't have to ask them for your own course.
 
 #### What I'd build first
@@ -3858,7 +3858,7 @@ One course, one price, one payment method. A page that explains who it's for, a 
 Leave out the app, the points and badges, the community forum and the discount engine. Let real students use the plain version for a month. They'll tell you what's missing, and it won't be what you guessed.
 
 #### What I charge
-For clients in India, an online store with payments starts at ₹40,000. Abroad, it's $1,299. I use that as the starting point for a course site, then add the course area, video and membership based on what you need. If you want something built from the ground up in Laravel, that starts at ₹60,000.
+For clients in India, an online store with payments starts at ₹39,999. Abroad, it's $1,299. I use that as the starting point for a course site, then add the course area, video and membership based on what you need. If you want something built from the ground up in Laravel, that starts at ₹59,999.
 The quote is free and fixed. You pay 30% to start, and the rest at the end or split over milestones. You also get 30 days of support after launch, which is when students find the things nobody tested.
 
 #### What to send me
@@ -3872,7 +3872,7 @@ Send me the details and I'll tell you what it would cost, or if a hosted platfor
 #### Frequently asked questions
 
 ##### How much does an online course website cost in India?
-It depends on what students need to do. With me, a website that takes payments starts at ₹40,000, and the course area, private video and memberships are quoted on top. Hosting, plugin licences and video are separate running costs.
+It depends on what students need to do. With me, a website that takes payments starts at ₹39,999, and the course area, private video and memberships are quoted on top. Hosting, plugin licences and video are separate running costs.
 
 ##### Can I sell courses on WordPress?
 Yes. A common setup is LearnDash for the lessons and quizzes, WooCommerce for payments, and a separate video service for the lessons. That's how I built the Leveraged Breakdowns site.
@@ -4007,7 +4007,7 @@ Home Blog
 Guide By Harman Sharma Dec 31, 2026 6 min read
 It's eleven at night and somebody wants a photo frame for their parents' anniversary. They've sent six photos on WhatsApp. You think it's the second one. Is the name Riya or Reeya? You ask, and they've gone to sleep.
 The order's paid, so sorting this out is now your job. A few of those a day and you're running a chat desk, with a shop on the side.
-The short answer: if you only need a name or a photo with the order, a text box or a ready-made app may be all you need. If customers have to see it on the product before they pay and no app does it properly, that's custom work, and I quote it per store. A new online store with me starts at ₹40,000, custom Shopify work starts at ₹30,000, and small changes are ₹800 an hour.
+The short answer: if you only need a name or a photo with the order, a text box or a ready-made app may be all you need. If customers have to see it on the product before they pay and no app does it properly, that's custom work, and I quote it per store. A new online store with me starts at ₹39,999, custom Shopify work starts at ₹29,999, and small changes are ₹799 an hour.
 
 #### When a text box is enough
 Say you engrave one line on a keyring, always in the same font. People can picture that. Give them a box to type in, set a character limit, and write "we'll print it exactly as you type it" underneath.
@@ -4024,7 +4024,7 @@ What I'd try first
 How you pay
 One line of text, one font
 A text box on the product page
-Little or nothing, or ₹800 an hour if you want me to add it
+Little or nothing, or ₹799 an hour if you want me to add it
 A photo or name on a few simple designs
 A ready-made customiser app or plugin
 Usually a monthly or yearly fee to the app
@@ -4111,7 +4111,7 @@ Home Blog
 Guide By Harman Sharma Dec 24, 2026 5 min read
 A buyer calls about the flat you posted last week. It's gone, you tell them. They ask what else you have, so you scroll through your gallery, pick out eleven photos, and send them on WhatsApp with the price typed underneath. Then the next person calls about the same flat.
 A website can take a good part of that off you. But ask what one costs and you'll hear anything from the price of a phone to the price of a car. Here's why, and which parts you can leave for later.
-The short answer: a business website starts at ₹25,000 with me ($799 for clients abroad), and that's where a simple property site begins. Listings, search and maps are quoted on top. If you want a portal where other people log in and post properties, that's a web app, from ₹60,000 or $1,999.
+The short answer: a business website starts at ₹24,999 with me ($799 for clients abroad), and that's where a simple property site begins. Listings, search and maps are quoted on top. If you want a portal where other people log in and post properties, that's a web app, from ₹59,999 or $1,999.
 
 #### Do you need one, or are the portals enough?
 If you handle five or six properties at a time and the portals keep your phone ringing, stay there. I mean it. A website won't bring you a crowd in its first month.
@@ -4155,7 +4155,7 @@ Skip the loan calculator, the 3D tour and the app. And spend a little on photos.
 
 #### What you'll pay, and what comes after
 You get a free, fixed quote before I start. It's 30% to begin, and the rest at the end or split over milestones, with 30 days of support after launch.
-Domain and hosting are separate and stay in your name. Photos pile up fast on a property site, so don't pick a hosting plan with tiny storage. If you'd like someone to handle updates and backups, my Care plan is ₹2,500 a month, or you can see what maintenance involves and do it yourself.
+Domain and hosting are separate and stay in your name. Photos pile up fast on a property site, so don't pick a hosting plan with tiny storage. If you'd like someone to handle updates and backups, my Care plan is ₹9,499 a month, or you can see what maintenance involves and do it yourself.
 
 #### What to send me
 What you deal in: flats, plots, shops, offices, or a mix.
@@ -4167,7 +4167,7 @@ Send me the details and I'll tell you what it would cost, or if you're better of
 #### Frequently asked questions
 
 ##### How much does a real estate website cost in India?
-With me, a business website starts at ₹25,000 and that's where a simple property site begins. Listings, filters, a map or a sync with other software are quoted on top. A portal where other people post properties starts from ₹60,000.
+With me, a business website starts at ₹24,999 and that's where a simple property site begins. Listings, filters, a map or a sync with other software are quoted on top. A portal where other people post properties starts from ₹59,999.
 
 ##### Can I build a property listing website on WordPress?
 Yes. WordPress suits an agency or builder showing its own properties. I built the Roger Hannah site on it, with filters, a map view and listings that update from their property tool.
@@ -4249,7 +4249,7 @@ Customers could pay now, they just need a nudge
 There are WooCommerce plugins for rules like these. Try one on a test copy first, because payment rules can clash with shipping rules. If COD disappears for everyone, here's how I trace checkout problems.
 
 #### What it costs to set up
-If a plugin covers it, you may only pay for the plugin. For small changes, I charge ₹800 an hour for clients in India. A full flow with WhatsApp confirmation and your courier connected gets a free, fixed quote, because it depends on what you already use.
+If a plugin covers it, you may only pay for the plugin. For small changes, I charge ₹799 an hour for clients in India. A full flow with WhatsApp confirmation and your courier connected gets a free, fixed quote, because it depends on what you already use.
 
 #### What to send me
 Your store link.
@@ -4445,7 +4445,7 @@ A fair bit of it, yes. Remove apps you don't use, switch off app embeds you don'
 Get help when the slowness is in the theme code, when you suspect leftover app code, or when you're not sure which app is safe to remove. Whoever does it, work on a duplicate of the theme, never the live one. Shopify lets you copy a theme in one click.
 
 #### What it costs
-My Speed & SEO fix-up starts at ₹8,000, with a fixed quote once I've looked at the store. Small changes are ₹800 an hour. If the store really needs a theme rebuild or custom features, custom Shopify development starts at ₹30,000, and I'll explain why before you spend that.
+My Speed & SEO fix-up starts at ₹11,999, with a fixed quote once I've looked at the store. Small changes are ₹799 an hour. If the store really needs a theme rebuild or custom features, custom Shopify development starts at ₹29,999, and I'll explain why before you spend that.
 I work on a copy of your theme, test it on real phones, and show you the before and after before anything goes live. If you're weighing up bigger custom work too, here's when it makes sense to hire a Shopify developer.
 
 #### What to send me
@@ -4598,8 +4598,8 @@ And if you have four trade buyers who order twice a year, honestly, the PDF is f
 It's worth paying a developer when the app and your theme don't get along, when prices live in another system and have to stay in sync, or when your pricing rules need a paragraph to explain. I've written more about when to hire a Shopify developer, and about connecting two systems if yours is that sort of job.
 
 #### What it costs
-My custom Shopify work starts at ₹30,000 for clients in India and $999 for clients abroad. Please read that as the floor, not the usual bill for a wholesale setup. It's a number for one clearly defined piece of work on a healthy theme.
-Customer-specific prices, a sync with your accounting or stock software, minimum order rules and a heavily edited theme all push it up, because each one has to be built and then tested with every type of customer. A brand new store is a separate job, from ₹40,000 or $1,299, with the wholesale side quoted on top.
+My custom Shopify work starts at ₹29,999 for clients in India and $999 for clients abroad. Please read that as the floor, not the usual bill for a wholesale setup. It's a number for one clearly defined piece of work on a healthy theme.
+Customer-specific prices, a sync with your accounting or stock software, minimum order rules and a heavily edited theme all push it up, because each one has to be built and then tested with every type of customer. A brand new store is a separate job, from ₹39,999 or $1,299, with the wholesale side quoted on top.
 You get a fixed quote before I start. Your Shopify plan and any app subscription are separate, and you pay those companies directly.
 I won't be the cheapest quote you get. But this is the part of your store that decides what your best customers are charged, and I'd be careful about who you let near it.
 
@@ -4622,7 +4622,7 @@ Not always. Since April 2026 the Basic, Grow and Advanced plans include B2B feat
 Yes, as long as the trade price is only sent to signed-in trade buyers. Hiding it with CSS isn't enough, because it can still be read in the page's code.
 
 ##### How much does it cost to add B2B pricing to a Shopify store?
-My custom Shopify work starts at ₹30,000 in India and $999 abroad. Treat that as the floor. Customer-specific prices, syncing with other software and a heavily edited theme cost more, and you get a fixed quote before I start.
+My custom Shopify work starts at ₹29,999 in India and $999 abroad. Treat that as the floor. Customer-specific prices, syncing with other software and a heavily edited theme cost more, and you get a fixed quote before I start.
 
 ##### Can I sell retail and wholesale from the same Shopify store?
 Yes. If you sell the same products to both, one store is usually easier to run. You keep one set of products and one stock count, and the login decides the price.
@@ -4707,9 +4707,9 @@ I work on WordPress and WooCommerce sites, so I've seen both ends of this. Here'
 
 #### The short answer
 For most small to mid-size WooCommerce stores in India, a proper speed fix usually falls somewhere in these ranges:
-₹5,000 - ₹12,000: Basic cleanup. Good when the site is generally okay but has obvious problems like heavy images, too many plugins, or no caching.
-₹12,000 - ₹25,000: Proper WooCommerce performance work. This is where most stores land. It includes frontend fixes, plugin audit, database cleanup, caching setup, and checkout checks.
-₹25,000 - ₹50,000+: Bigger jobs. Usually stores with lots of products, a heavy theme/page builder, bad hosting, custom code issues, or third-party scripts slowing everything down.
+₹11,999 - ₹14,999: Basic cleanup. Good when the site is generally okay but has obvious problems like heavy images, too many plugins, or no caching.
+₹14,999 - ₹24,999: Proper WooCommerce performance work. This is where most stores land. It includes frontend fixes, plugin audit, database cleanup, caching setup, and checkout checks.
+₹24,999 - ₹49,999+: Bigger jobs. Usually stores with lots of products, a heavy theme/page builder, bad hosting, custom code issues, or third-party scripts slowing everything down.
 Those are rough ranges, not a price list. Two stores can both be "slow" for completely different reasons.
 
 #### What actually makes a WooCommerce store slow
@@ -4820,7 +4820,7 @@ Your customers in India are on WhatsApp, not in their inbox. Order emails get ig
 You can do this by hand when you're starting out. Once orders pick up, it can be automated. On Lovecraftbyse every order status goes out on WhatsApp on its own, including a review request after delivery.
 
 #### What it roughly costs
-Store build with me: from ₹40,000 (up to 50 products, payments, shipping, order emails)
+Store build with me: from ₹39,999 (up to 50 products, payments, shipping, order emails)
 Domain: usually under ₹1,500 a year
 Hosting for WooCommerce, or Shopify's monthly plan
 Payment gateway: around 2% per payment
@@ -4904,7 +4904,7 @@ Some of it, yes. Unticking the WordPress "discourage search engines" box takes s
 It's worth getting help when there are dozens or hundreds of old addresses, the site moved to a new platform, or you've fixed the obvious things and traffic still hasn't come back. If you're about to launch a new site rather than fix one, my pre-launch checklist covers how to avoid all of this.
 
 #### What it costs
-This comes under my Speed & SEO fix-up, which starts at ₹8,000. The final price depends on how many old addresses need redirects and whether any pages need rebuilding. I'll give you a fixed quote once I've looked at your Search Console data and the old site's pages.
+This comes under my Speed & SEO fix-up, which starts at ₹11,999. The final price depends on how many old addresses need redirects and whether any pages need rebuilding. I'll give you a fixed quote once I've looked at your Search Console data and the old site's pages.
 
 #### What to send me
 Your website address, and the old one if it changed.
@@ -4964,17 +4964,17 @@ Guide By Harman Sharma Nov 03, 2026 4 min read
 These are my prices as a freelance web developer in Mohali, for clients across India. If you are comparing quotes for a small site, see what my starter website includes so you can compare the scope. Some developers will charge more, some a lot less. But at least you'll know what goes into the number.
 
 #### The short answer
-For most freelancers and small businesses in India, a proper website lands somewhere between ₹5,000 and ₹40,000. A one-page portfolio sits at the bottom of that. An online store with payments sits at the top. Anything with custom features - logins, dashboards, bookings - goes past it.
+For most freelancers and small businesses in India, a proper website lands somewhere between ₹9,999 and ₹39,999. A one-page portfolio sits at the bottom of that. An online store with payments sits at the top. Anything with custom features - logins, dashboards, bookings - goes past it.
 
 #### What I charge right now
 These are starting prices. The final number depends on the project, and you get a fixed quote before anything starts, so there's no surprise bill at the end.
-One-page portfolio: from ₹5,000
-Animated portfolio with a project gallery and dark/light mode: from ₹9,999
-Multi-page portfolio you can update yourself: from ₹14,999
-Starter business website, up to 5 pages: from ₹12,000
-Business website, up to 10 pages with a custom design and blog: from ₹25,000
-Online store on WooCommerce or Shopify: from ₹40,000
-Custom web app in Laravel: from ₹60,000
+One-page portfolio: from ₹9,999
+Animated portfolio with a project gallery and dark/light mode: from ₹13,999
+Multi-page portfolio you can update yourself: from ₹19,999
+Starter business website, up to 5 pages: from ₹14,999
+Business website, up to 10 pages with a custom design and blog: from ₹24,999
+Online store on WooCommerce or Shopify: from ₹39,999
+Custom web app in Laravel: from ₹59,999
 The full list, with maintenance plans and add-ons, is on my services page. Planning a store? Here is how to start an online store in India, step by step.
 
 #### What actually pushes the price up
@@ -4988,10 +4988,10 @@ This one comes up all the time. Website builders put "free domain" on their plan
 Honestly, that's how you want it anyway. The domain gets registered in your name, on your own account. If you ever stop working with me, it's still yours. Your business name shouldn't be sitting in somebody else's account.
 Hosting works the same way - paid to the provider, in your name. But if your site is a simple static portfolio, you might not need to pay for hosting at all. Static sites can run on Cloudflare Pages for free (this website does), and I'll guide you through setting it up.
 
-#### What if your budget is ₹5-10k?
+#### What if your budget is around ₹10,000?
 If customers need accounts, an admin dashboard or a custom payment workflow, see what goes into pricing a web app in India. Selling lessons? Here is what an online course website costs.
 Then just tell me, it's fine. With that budget, a clean single-page portfolio is what I can build properly. Your intro, your work, your services and a contact form. For a freelancer, a designer or someone just starting out, that's usually all you need anyway.
-What you won't get for ₹5,000 is an online store, a booking system, or anything with logins. If someone does promise you all of that at that price, it's worth asking what's being left out - support after launch, who owns the site, what happens when something breaks.
+What you won't get for ₹9,999 is an online store, a booking system, or anything with logins. If someone does promise you all of that at that price, it's worth asking what's being left out - support after launch, who owns the site, what happens when something breaks.
 
 #### What you get either way
 Cheap project or big one, the basics are the same: works properly on phones, basic SEO, 3 rounds of revisions, 30 days of free support after launch, and you own everything - the code, the accounts, the access. Payment is 30% upfront to start and the rest at the end, or split into milestones on bigger projects.
@@ -5058,8 +5058,8 @@ Nobody notices maintenance until it stops happening.
 1. Do it yourself. Totally fine for a simple site, if you'll actually do it. Once a month: log in, run the updates, check that the contact form still reaches you, and open the site on your phone. Once a year: check the domain and hosting renewal dates and that the card on file still works. That's it.
 2. Call someone when it breaks. It's the cheapest option until the day it isn't. An emergency fix usually costs more than regular care would have, and your site is down while you look for someone to fix it. If the developer who built it isn't around anymore, a new one has to understand the site first.
 3. A monthly plan. You pay a fixed amount and someone else remembers all of the above. Mine look like this:
-Care Plan, from ₹2,500 a month: core, theme and plugin updates, weekly backups, security and uptime monitoring, and 1 hour of small changes every month.
-Growth Plan, from ₹6,000 a month: everything in Care, plus 4 hours of changes every month, a monthly speed and SEO report, and priority support.
+Care Plan, from ₹9,499 a month: core, theme and plugin updates, weekly backups, security and uptime monitoring, and 1 hour of small changes every month.
+Growth Plan, from ₹14,999 a month: everything in Care, plus 4 hours of changes every month, a monthly speed and SEO report, and priority support.
 Every site I build also comes with free support after launch (30 days on smaller sites, 2 months on bigger ones), so nobody has to decide on day one. After that, you can pick a plan or just message me when you need something.
 
 #### Which one do you actually need?
@@ -5247,16 +5247,16 @@ Option
 Starting cost
 Best for
 Small, defined fix
-From ₹800/hour
+From ₹799/hour
 One form, one bug, one set of edits
 Speed fix-up
-From ₹8,000
+From ₹11,999
 Images, scripts, caching and a before/after report
 Redesign
-From ₹18,000
+From ₹17,999
 A modern version of the same site, with content and rankings kept
 New online store
-From ₹40,000
+From ₹39,999
 WooCommerce or Shopify, payments, shipping and testing
 The trouble with a cheap redesign is all the work that quietly isn't included: moving content across, mapping old URLs to new ones, checking forms and analytics, testing on real phones. Ask what's actually in the quote. If those jobs are missing, it isn't cheaper - it's unfinished. More detail on the services page.
 
@@ -5282,7 +5282,7 @@ Your live site. Build on a staging copy and switch over once everything's tested
 #### Frequently asked questions
 
 ##### Is it cheaper to fix or redesign a website?
-Fixing is cheaper when the problem is isolated. Small changes start from ₹800/hour; a speed fix-up starts from ₹8,000. A redesign starts from ₹18,000 and earns its price when three or more structural problems are connected. Ask for both quotes against the same brief, then decide.
+Fixing is cheaper when the problem is isolated. Small changes start from ₹799/hour; a speed fix-up starts from ₹11,999. A redesign starts from ₹17,999 and earns its price when three or more structural problems are connected. Ask for both quotes against the same brief, then decide.
 
 ##### How do I know if my website needs a redesign?
 Look for three or more structural signs: a broken mobile layout, unsupported software, pages you can't edit, a business description that's years out of date, or something the site simply can't do. One or two cosmetic complaints? That's a refresh. The seven-point test above turns that gut feel into a score.
@@ -5462,16 +5462,16 @@ Available for projects
 ##### Need a website or online store?
 Let's talk
 
-## Page: What You Actually Get in a ₹12,000 Website (and What I Charge Extra For) (https://harmansharma.in/blog/what-you-get-in-12000-website/)
+## Page: What You Actually Get in a ₹14,999 Website (and What I Charge Extra For) (https://harmansharma.in/blog/what-you-get-in-12000-website/)
 
-### What You Actually Get in a ₹12,000 Website (and What I Charge Extra For)
+### What You Actually Get in a ₹14,999 Website (and What I Charge Extra For)
 Home Blog
 Guide By Harman Sharma Nov 24, 2026 7 min read
-If you are comparing a website package in India, here's my honest answer up front. My ₹12,000 Starter Website gives you up to 5 pages, a mobile-friendly design, a contact form with a WhatsApp button, basic SEO setup, 30 days of free support, and delivery in 7–10 days. Domain and hosting are billed separately to the provider and stay in your name. A logo, extra pages, booking systems, a store, custom copy and paid plugins aren't part of that price.
-I'm putting this in writing because website cost in India quotes are all over the place. Someone quotes ₹5,000 and vanishes. Someone else quotes ₹1,00,000 for a five-page brochure site. Neither helps you. I'd rather tell you exactly what my ₹12,000 website includes before you message me. Then when you ask for a website quote in India, you know what you're actually comparing.
-If I had 60 seconds: ₹12,000 gets you a clean 5-page site that works on phones, a form and WhatsApp button for enquiries, basic SEO setup, 3 revision rounds, 30 days of support, and delivery in 7–10 days. It doesn't include domain, hosting, logo, extra pages, booking, payments, a store, custom copy or paid plugins. Those are listed separately below so there are no surprises later.
+If you are comparing a website package in India, here's my honest answer up front. My ₹14,999 Starter Website gives you up to 5 pages, a mobile-friendly design, a contact form with a WhatsApp button, basic SEO setup, 30 days of free support, and delivery in 7–10 days. Domain and hosting are billed separately to the provider and stay in your name. A logo, extra pages, booking systems, a store, custom copy and paid plugins aren't part of that price.
+I'm putting this in writing because website cost in India quotes are all over the place. Someone quotes ₹5,000 and vanishes. Someone else quotes ₹1,00,000 for a five-page brochure site. Neither helps you. I'd rather tell you exactly what my ₹14,999 website includes before you message me. Then when you ask for a website quote in India, you know what you're actually comparing.
+If I had 60 seconds: ₹14,999 gets you a clean 5-page site that works on phones, a form and WhatsApp button for enquiries, basic SEO setup, 3 revision rounds, 30 days of support, and delivery in 7–10 days. It doesn't include domain, hosting, logo, extra pages, booking, payments, a store, custom copy or paid plugins. Those are listed separately below so there are no surprises later.
 
-#### What is included in a website: the full ₹12,000 list
+#### What is included in a website: the full ₹14,999 list
 Here's what you get when we agree on the Starter Website package. No fine print.
 Up to 5 pages. Usually Home, About, Services, Portfolio or Work, and Contact. If you already have the words and photos, this is a smooth job.
 Mobile-friendly design. I build so the site works on a phone first, then check it on a laptop. Most enquiries in India come from phones, so that part isn't optional.
@@ -5485,16 +5485,16 @@ That's the whole package. If someone offers the same thing for ₹3,000, ask wha
 
 #### What costs extra (and why)
 This is the part people wish they'd read before paying. These are my starting add-on prices in India, not scare numbers.
-Extra page: from ₹1,500. A new service page, a proper About page, a location page - anything beyond the first five.
-Logo: from ₹3,000. If you need a fresh identity, that's a separate design job. You can also send me your existing logo.
-Hindi or Punjabi version: from ₹5,000. A real translation pass, not a machine jammed into the layout.
-Domain and hosting setup: from ₹2,000. The domain and hosting fees go to the provider, not me. I help set it up and keep it in your name.
-WhatsApp chat or booking: from ₹2,500. Useful if you take appointments or get repeat questions. I've built this kind of thing on live stores; the WhatsApp order update case study shows how it works.
-Extra revision round: from ₹1,000. Four rounds after you've already approved the third means the scope changed.
-Speed & SEO fix-up: from ₹8,000. For an existing site that's slow or broken. I measure first, then fix the cause.
-Redesign: from ₹18,000. When three or more things are structurally wrong, a patch is false economy. I wrote about that in website redesign vs fix.
-New store: from ₹40,000. WooCommerce or Shopify with products, payments, shipping and testing. A brochure site with a Buy button isn't a store.
-None of this is a trick to inflate the ₹12,000 number. It's just the honest boundary of the package. The full list lives on my services page too.
+Extra page: from ₹1,499. A new service page, a proper About page, a location page - anything beyond the first five.
+Logo: from ₹2,999. If you need a fresh identity, that's a separate design job. You can also send me your existing logo.
+Hindi or Punjabi version: from ₹4,999. A real translation pass, not a machine jammed into the layout.
+Domain and hosting setup: from ₹1,999. The domain and hosting fees go to the provider, not me. I help set it up and keep it in your name.
+WhatsApp chat or booking: from ₹2,499. Useful if you take appointments or get repeat questions. I've built this kind of thing on live stores; the WhatsApp order update case study shows how it works.
+Extra revision round: from ₹999. Four rounds after you've already approved the third means the scope changed.
+Speed & SEO fix-up: from ₹11,999. For an existing site that's slow or broken. I measure first, then fix the cause.
+Redesign: from ₹17,999. When three or more things are structurally wrong, a patch is false economy. I wrote about that in website redesign vs fix.
+New store: from ₹39,999. WooCommerce or Shopify with products, payments, shipping and testing. A brochure site with a Buy button isn't a store.
+None of this is a trick to inflate the ₹14,999 number. It's just the honest boundary of the package. The full list lives on my services page too.
 
 #### The 7–10 day timeline, in plain words
 People ask how long a "simple" website takes. Here's what usually happens on a Starter build:
@@ -5510,7 +5510,7 @@ There's no mystery here. A 30% advance starts the project. The remaining 70% is 
 Domain and hosting are paid separately to the provider. That's deliberate - I've seen too many business owners locked out of their own domain by a developer who "managed" it for them. Your domain, hosting and files stay in your name. Always.
 
 #### What "basic SEO setup" really means
-This phrase gets abused, so let me be precise. Basic SEO on the ₹12,000 site means the pages are structured properly, each page has a clear title and description, headings follow a sensible order, images have alt text, a sitemap exists, and the site loads fast on a phone. Google's own guidance on title links and snippets explains why those basics matter.
+This phrase gets abused, so let me be precise. Basic SEO on the ₹14,999 site means the pages are structured properly, each page has a clear title and description, headings follow a sensible order, images have alt text, a sitemap exists, and the site loads fast on a phone. Google's own guidance on title links and snippets explains why those basics matter.
 It doesn't mean keyword stuffing, buying links, or writing fifty thin pages. If the site is already established and slow, I'd rather spend the budget on a proper speed fix than on an SEO plugin. Speed and clarity usually beat clever tricks. Core Web Vitals thresholds are published by web.dev, and I measure mobile before and after.
 Hosting matters too. Simple static sites can even be hosted free on Cloudflare Pages. I'll tell you which option fits instead of pushing you into a plan you don't need.
 
@@ -5527,23 +5527,23 @@ If the answer to question 7 is no, walk away. You aren't buying a website. You'r
 
 #### Frequently asked questions
 
-##### Is ₹12,000 a real price or just a starting teaser?
-It's a real starting price for the scope listed above. If your project needs 5 pages, a form, a WhatsApp button and basic SEO, ₹12,000 is the number. It stops being ₹12,000 when you add a store, booking, custom design work or a lot of copy. I'll tell you that in the quote, not after you've paid.
+##### Is ₹14,999 a real price or just a starting teaser?
+It's a real starting price for the scope listed above. If your project needs 5 pages, a form, a WhatsApp button and basic SEO, ₹14,999 is the number. It stops being ₹14,999 when you add a store, booking, custom design work or a lot of copy. I'll tell you that in the quote, not after you've paid.
 
-##### Can you build a store or booking system for ₹12,000?
-No. A store needs product pages, payments, shipping rules, tax settings and testing with real orders. Booking needs calendars, reminders and conflict handling. That's a different package. My online store guide explains what goes into a store and why it starts around ₹40,000.
+##### Can you build a store or booking system for ₹14,999?
+No. A store needs product pages, payments, shipping rules, tax settings and testing with real orders. Booking needs calendars, reminders and conflict handling. That's a different package. My online store guide explains what goes into a store and why it starts around ₹39,999.
 
 ##### Do I need to write all the content myself?
 You know your business better than I do, so yes, the words should come from you. I'll guide you on what each page needs and fix weak copy where I can. If you want full copywriting, that's a separate add-on with its own quote.
 
 ##### What happens after the 30 days of support end?
-Nothing dramatic. The site keeps running. You can pay as needed, or move to a Care Plan from ₹2,500 a month if you want updates, backups and small changes handled. Details are in the maintenance cost post.
+Nothing dramatic. The site keeps running. You can pay as needed, or move to a Care Plan from ₹9,499 a month if you want updates, backups and small changes handled. Details are in the maintenance cost post.
 
 ##### Why not just use an AI website builder?
 For a placeholder or a quick test, a builder is fine. For a business that needs to own its site, load fast and add real features later, custom code wins. I compared the two properly in AI website builders vs a developer. Builders rent you a template. I build you an asset.
 
 #### The honest verdict
-A ₹12,000 website is a good fit if you need a clean, fast, five-page site that turns visitors into enquiries. It's the wrong fit if you need a store, bookings, heavy custom features or a full content rewrite. I'd rather say that now than take your money and disappoint you later.
+A ₹14,999 website is a good fit if you need a clean, fast, five-page site that turns visitors into enquiries. It's the wrong fit if you need a store, bookings, heavy custom features or a full content rewrite. I'd rather say that now than take your money and disappoint you later.
 Not sure which bucket you're in? Run your site through my free website check. I'll tell you what you already have, what's worth fixing first, and whether the Starter package is enough. If it isn't, I'll say so. You can also send me your requirements and I'll reply with a fixed quote.
 Sources: Google Search Central, "Title links and snippets in Search results"; web.dev, "The research behind the Core Web Vitals thresholds"; Cloudflare, "Cloudflare Pages" (all accessed 24 Nov 2026).
 
@@ -5672,7 +5672,7 @@ Don't panic about getting a perfect 100. Real customers don't see the score. The
 
 #### Want me to look at it?
 Run your site through my free website check. You'll see your mobile speed score and what's slowing it down in about 30 seconds. Leave your details at the end and I'll tell you, in plain words, what fixing it would involve. That first look is free.
-If you want me to fix it, my Speed & SEO Fix-up starts from ₹8,000, with a fixed quote before I start and a before-and-after report at the end. Details are on the services page. And if speed is only one of the problems, these five common website mistakes are worth a read too.
+If you want me to fix it, my Speed & SEO Fix-up starts from ₹11,999, with a fixed quote before I start and a before-and-after report at the end. Details are on the services page. And if speed is only one of the problems, these five common website mistakes are worth a read too.
 
 ###### Tags:
 WordPress Performance Small Business SEO
@@ -5801,7 +5801,7 @@ Loads only where it's needed. A product page feature doesn't slow down your home
 Settings you can change yourself, like messages, limits and prices, without calling me.
 
 #### What it costs
-Small changes start from ₹800 an hour. A new WooCommerce store starts from ₹40,000. Custom features depend on what they need to do, so I'll send a fixed quote after understanding it. Most of the features above are a few days of work, not months. Prices are on the services page.
+Small changes start from ₹799 an hour. A new WooCommerce store starts from ₹39,999. Custom features depend on what they need to do, so I'll send a fixed quote after understanding it. Most of the features above are a few days of work, not months. Prices are on the services page.
 
 #### Missing something in your store?
 Tell me what your customers keep asking, or what your team keeps doing by hand, on the contact page. I'll tell you whether a plugin will do, or whether it's worth building, and send a fixed quote. If you're just getting started, read how to start an online store in India first.
@@ -6009,7 +6009,7 @@ It's worth getting help when you don't know where your DNS is managed, when seve
 Whoever fixes it, test the form once a month, and every time you change host, email provider or form plugin. It takes two minutes. Testing every form is also on my pre-launch checklist for new sites.
 
 #### What it costs
-I bill this at ₹800 an hour, with an estimate before I start. Once I can see the form settings, the hosting and the domain's DNS, I can tell you what's wrong and roughly how long it'll take. If you'd rather have someone keep an eye on the whole site after that, my maintenance plans start at ₹2,500 a month.
+I bill this at ₹799 an hour, with an estimate before I start. Once I can see the form settings, the hosting and the domain's DNS, I can tell you what's wrong and roughly how long it'll take. If you'd rather have someone keep an eye on the whole site after that, my maintenance plans start at ₹9,499 a month.
 
 #### What to send me
 Your website address.
@@ -6106,7 +6106,7 @@ Sometimes, yes. If the error names one plugin and there's an update for it, back
 It's worth getting help when the error points at your theme or custom code, when you run a store and can't risk checkout breaking, or when fixing one error just reveals the next one. For other common breakages, see my list of WordPress problems I fix.
 
 #### What it costs
-I bill PHP compatibility fixes at ₹800 an hour, with an estimate before I start. Once I've seen the error log and the list of plugins, I can usually tell you whether it's a small job or a bigger one, and whether a rebuild makes more sense than patching. If your site is down, I treat it as urgent.
+I bill PHP compatibility fixes at ₹799 an hour, with an estimate before I start. Once I've seen the error log and the list of plugins, I can usually tell you whether it's a small job or a bigger one, and whether a rebuild makes more sense than patching. If your site is down, I treat it as urgent.
 
 #### What to send me
 Your website address.
@@ -6198,7 +6198,7 @@ Once the site is clean, request a review from the Security issues report in Sear
 If the hack created spam pages, such as product pages in Japanese or pharmacy links, those pages should return a “not found” or “gone” response once they're deleted. Google then drops them from search over the following weeks. Your real pages usually recover once the warning is gone.
 
 #### What a hacked site cleanup costs
-I treat a hacked site as urgent work. A quick cleanup is ₹15,000 (around $150 for clients outside India). I usually start within a few hours of getting access. That covers finding and removing the malware on one WordPress site, closing the way in, updating what needs updating, resetting access, requesting the Google review if there's a warning, and a short note telling you what I found.
+I treat a hacked site as urgent work. A quick cleanup is ₹14,999 (around $499 for clients outside India). I usually start within a few hours of getting access. That covers finding and removing the malware on one WordPress site, closing the way in, updating what needs updating, resetting access, requesting the Google review if there's a warning, and a short note telling you what I found.
 If the site needs more than that, like several infected sites on one account, a rebuild, or someone keeping an eye on updates and backups afterwards, we can talk about it once the urgent part is done. My website maintenance cost guide explains what ongoing care usually includes.
 
 #### Can you fix it yourself?
@@ -6297,10 +6297,10 @@ For this kind of project I build in Laravel. TippedYou is one example: a platfor
 It costs more upfront, and that's fair, because it is more work. What it isn't is "more premium" for a normal business website. If your site doesn't need logins or custom logic, paying for custom code just gets you a brochure website that's harder to edit.
 
 #### What each one costs with me
-WordPress business website: from ₹12,000 (starter, up to 5 pages) or ₹25,000 (up to 10 pages, custom design, blog)
-Online store on Shopify or WooCommerce: from ₹40,000
-Custom Shopify features: from ₹30,000
-Custom web app in Laravel: from ₹60,000
+WordPress business website: from ₹14,999 (starter, up to 5 pages) or ₹24,999 (up to 10 pages, custom design, blog)
+Online store on Shopify or WooCommerce: from ₹39,999
+Custom Shopify features: from ₹29,999
+Custom web app in Laravel: from ₹59,999
 On top of that: your domain and hosting on WordPress or Laravel, or Shopify's monthly plan on Shopify. The full breakdown is in my website cost in India post, and every package is on the services page.
 
 #### Quick cheat sheet
@@ -6371,10 +6371,10 @@ Your website is often the first time someone meets your business. Make sure it's
 
 #### Redesign, rebuild or just fix it?
 Not every old site needs to be redone from scratch. Roughly:
-One or two problems (it's slow, or one page is broken): fix those. A speed fix-up starts from ₹8,000, and small changes are billed hourly from ₹800.
+One or two problems (it's slow, or one page is broken): fix those. A speed fix-up starts from ₹11,999, and small changes are billed hourly from ₹799.
 Three or more of the signs above: a redesign usually costs less than fixing everything one by one, and you get a site that'll last.
 The site needs to do new things (bookings, an online store, customer logins): that's a bigger rebuild, and it's worth planning properly.
-I'll tell you honestly which one you're in. I'd rather do a ₹8,000 fix you're happy with than sell you a redesign you didn't need.
+I'll tell you honestly which one you're in. I'd rather do a ₹11,999 fix you're happy with than sell you a redesign you didn't need.
 
 #### What a good redesign keeps (the developer side)
 The biggest risk in a redesign isn't the design. It's losing what the old site had already earned. This is what I'm careful about:
@@ -6386,7 +6386,7 @@ Your live site, while I work. The new design is built on a copy. Your current si
 And the new site is built so you can edit your own text, prices and photos without calling anyone.
 
 #### What it costs
-A WordPress redesign with me starts from ₹18,000: a modern, faster version of your current site without losing your content. The exact price depends on how many pages you have and what needs to change. You get a fixed quote before anything starts. All packages are on the services page, and there's more on pricing in how much a website costs in India.
+A WordPress redesign with me starts from ₹17,999: a modern, faster version of your current site without losing your content. The exact price depends on how many pages you have and what needs to change. You get a fixed quote before anything starts. All packages are on the services page, and there's more on pricing in how much a website costs in India.
 
 #### Not sure if yours needs one?
 Run it through my free website check and leave your details at the end. I'll go through it against these seven signs and tell you whether it needs a redesign, a few fixes, or nothing at all right now.
@@ -6826,10 +6826,10 @@ I’ve built and published several Android apps - you can see them on my Apps pa
 
 #### Pricing & Payment
 3 questions
-Portfolio websitefrom₹5,000India pricing
-Business websitefrom₹12,000India pricing
-E-commerce store WooCommerce / Shopifyfrom₹40,000India pricing
-Custom web applications start from ₹60,000. See every package on the Services & Pricing page. The final price depends on your requirements - tell me about your project and I’ll send a free, no-obligation quote.
+Portfolio websitefrom₹9,999India pricing
+Business websitefrom₹14,999India pricing
+E-commerce store WooCommerce / Shopifyfrom₹39,999India pricing
+Custom web applications start from ₹59,999. See every package on the Services & Pricing page. The final price depends on your requirements - tell me about your project and I’ll send a free, no-obligation quote.
 30%70%
 30% advance to start the project70% at completion - or split into milestones
 A 30% advance starts the project. The remaining 70% can be paid at completion, or split into milestones as the work progresses - whichever suits your project.
@@ -6908,7 +6908,7 @@ Secure HTTPS connection, mobile-friendly setup and best practices that stop brow
 
 ##### What to fix first
 The biggest things slowing your page down, with how much time each one could save.
-Why is it free? Because some people who run the check will want help fixing what it finds. If you'd rather fix it yourself, that's completely fine too. If you do want help, my Speed & SEO Fix-up starts from ₹8,000, and you can read why WordPress sites get slow first.
+Why is it free? Because some people who run the check will want help fixing what it finds. If you'd rather fix it yourself, that's completely fine too. If you do want help, my Speed & SEO Fix-up starts from ₹11,999, and you can read why WordPress sites get slow first.
 
 #### Questions people ask
 Is the website check really free?
@@ -6920,7 +6920,7 @@ The phone test uses a slower processor and a slower connection, like many real v
 What is a good PageSpeed score?
 90 or above is fast, 50 to 89 needs work, and under 50 is slow. Don't chase a perfect 100: what matters most is that the main content shows up in under about 2.5 seconds on a phone.
 What happens after I ask for the 3 fixes?
-I look at your website myself and send you the three changes that would make the biggest difference, by email or WhatsApp, usually within 24 hours. If you want help making them, my Speed & SEO Fix-up starts from ₹8,000.
+I look at your website myself and send you the three changes that would make the biggest difference, by email or WhatsApp, usually within 24 hours. If you want help making them, my Speed & SEO Fix-up starts from ₹11,999.
 Do you save my website address?
 Not when you only run the check. If you ask for suggestions, I save your name, contact details, website address and the results so I can reply to you. The privacy policy has the details.
 
@@ -7160,7 +7160,7 @@ For businesses that want a professional website that brings in customers.
 
 ##### Starter Website
 A clean, professional site to get your business online fast.
-Starting from₹12,000
+Starting from₹14,999
 Up to 5 pages
 Mobile-friendly design
 Contact form + WhatsApp button
@@ -7171,7 +7171,7 @@ Get a quote Most popular
 
 ##### Business Website
 A custom website built to bring in enquiries and grow your brand.
-Starting from₹25,000
+Starting from₹24,999
 Up to 10 pages, custom design
 Blog or news section
 Speed optimisation
@@ -7182,7 +7182,7 @@ Get a quote
 
 ##### E-commerce Store
 A WooCommerce or Shopify store ready to take orders and payments.
-Starting from₹40,000
+Starting from₹39,999
 Store setup with up to 50 products
 Razorpay / Stripe payments
 Shipping, taxes & order emails
@@ -7196,7 +7196,7 @@ For designers, photographers, freelancers, coaches and creators who want to stan
 
 ##### Portfolio Basic
 A sharp one-page portfolio for freelancers and creators.
-Starting from₹5,000
+Starting from₹9,999
 Single-page site
 Hero, about, services & work sections
 Up to 8 work samples
@@ -7207,7 +7207,7 @@ Get a quote Most popular
 
 ##### Portfolio Pro
 A premium, animated portfolio that makes people want to hire you.
-Starting from₹9,999
+Starting from₹13,999
 Custom design + dark/light mode
 Smooth animations
 Project gallery with pop-ups
@@ -7219,7 +7219,7 @@ Get a quote
 
 ##### Portfolio Premium
 A multi-page personal brand site you can update yourself.
-Starting from₹14,999
+Starting from₹19,999
 Everything in Portfolio Pro
 Multiple pages (blog, case studies, services)
 Easy editing for your work & posts
@@ -7233,31 +7233,31 @@ Custom development for stores, web apps and AI features.
 
 ##### Custom Shopify Development
 Custom Shopify themes, sections and private apps for features your store needs.
-From₹30,000Get a quote →
+From₹29,999Get a quote →
 
 ##### Laravel Web Application
 Dashboards, portals, booking systems and custom backends built to scale.
-From₹60,000Get a quote →
+From₹59,999Get a quote →
 
 ##### React Front End
 Fast, interactive React interfaces and landing pages connected to your APIs.
-From₹20,000Get a quote →
+From₹19,999Get a quote →
 
 ##### AI Chatbot & AI Features
 AI chat assistants, smart search and content tools added to your website.
-From₹15,000Get a quote →
+From₹14,999Get a quote →
 
 ##### Website Redesign
 A modern, faster version of your existing website without losing your content.
-From₹18,000Get a quote →
+From₹17,999Get a quote →
 
 ##### Speed & SEO Fix-up
 Faster load times, better Core Web Vitals and on-page SEO fixes for an existing site.
-From₹8,000Get a quote →
+From₹11,999Get a quote →
 
 ##### Bug Fixes & Small Changes
 Quick fixes and updates on PHP, WordPress, Laravel or Shopify sites, billed hourly.
-From₹800/hrGet a quote →
+From₹799/hrGet a quote →
 
 #### Included in Every Project
 No matter the package, you always get these.
@@ -7273,7 +7273,7 @@ Ongoing care after launch, so your site stays fast, secure and up to date.
 
 ##### Care Plan
 Keep your website safe, updated and running.
-Starting from₹2,500/month
+Starting from₹9,499/month
 Core, theme & plugin updates
 Weekly backups
 Security & uptime monitoring
@@ -7282,7 +7282,7 @@ Get a quote Most popular
 
 ##### Growth Plan
 Ongoing improvements for a site that keeps growing.
-Starting from₹6,000/month
+Starting from₹14,999/month
 Everything in Care
 4 hours of changes every month
 Monthly speed & SEO report
@@ -7291,12 +7291,12 @@ Get a quote
 
 #### Add-ons
 Optional extras you can add to any project.
-Extra page₹1,500
-Logo design₹3,000
-Hindi / Punjabi language version₹5,000
-Domain & hosting setup₹2,000
-WhatsApp chat or booking integration₹2,500
-Extra revision round₹1,000
+Extra page₹1,499
+Logo design₹2,999
+Hindi / Punjabi language version₹4,999
+Domain & hosting setup₹1,999
+WhatsApp chat or booking integration₹2,499
+Extra revision round₹999
 
 #### Pricing FAQ
 Quick answers about quotes, payments and support.
@@ -7385,13 +7385,13 @@ Based in Mohali, Punjab · Working with businesses across India
 I’m Harman Sharma, a freelance full stack web developer and website designer from Mohali, Punjab, India. I design and build websites, online stores and web applications for businesses across India, from local shops and clinics to growing e-commerce brands and startups. I’ve been building websites professionally since 2022, mainly with PHP, WordPress, WooCommerce, Laravel, Shopify and React. You work with me directly: the person who quotes your project is the person who designs and codes it.
 
 #### Web development and website design services in India
-Business websites that load fast on Indian mobile networks, explain what you do in plain words and turn visitors into calls, WhatsApp messages and enquiries. Starter websites from ₹12,000, business websites from ₹25,000.
+Business websites that load fast on Indian mobile networks, explain what you do in plain words and turn visitors into calls, WhatsApp messages and enquiries. Starter websites from ₹14,999, business websites from ₹24,999.
 Website design (UI/UX): page layouts, colours, typography and mobile-first design, built by the same person who writes the code, so the finished site looks like the design.
-E-commerce stores on WooCommerce or Shopify with Razorpay or other Indian payment gateways, Shiprocket shipping and WhatsApp order updates. Online stores from ₹40,000 (how to start an online store in India).
-Custom Shopify development when apps and theme settings are not enough. From ₹30,000 (when you need a Shopify developer).
-Laravel and PHP web applications: booking systems, dashboards, portals, CRMs and APIs. From ₹60,000.
-Fixes, speed work and redesigns for existing WordPress, WooCommerce, PHP, Laravel and Shopify sites: small fixes from ₹800 per hour, a speed and SEO fix-up from ₹8,000 and redesigns from ₹18,000.
-AI features and API integrations: chat assistants, WhatsApp messages, courier, payment and CRM integrations. From ₹15,000 (AI features that bring enquiries).
+E-commerce stores on WooCommerce or Shopify with Razorpay or other Indian payment gateways, Shiprocket shipping and WhatsApp order updates. Online stores from ₹39,999 (how to start an online store in India).
+Custom Shopify development when apps and theme settings are not enough. From ₹29,999 (when you need a Shopify developer).
+Laravel and PHP web applications: booking systems, dashboards, portals, CRMs and APIs. From ₹59,999.
+Fixes, speed work and redesigns for existing WordPress, WooCommerce, PHP, Laravel and Shopify sites: small fixes from ₹799 per hour, a speed and SEO fix-up from ₹11,999 and redesigns from ₹17,999.
+AI features and API integrations: chat assistants, WhatsApp messages, courier, payment and CRM integrations. From ₹14,999 (AI features that bring enquiries).
 Full packages, maintenance plans and add-ons are on the services and pricing page.
 
 #### Working with businesses anywhere in India
@@ -7405,14 +7405,14 @@ Design first, then build: you see and approve the design direction before develo
 Tested on real phones: forms, checkout, menus and WhatsApp buttons are checked on a phone before launch.
 Three revision rounds within the agreed scope.
 You own everything: the domain, hosting, logins and code stay in your name.
-Support after launch: 30 days of free support, then an optional Care Plan (₹2,500 per month) or Growth Plan (₹6,000 per month).
+Support after launch: 30 days of free support, then an optional Care Plan (₹9,499 per month) or Growth Plan (₹14,999 per month).
 
 #### How to choose the best web developer in India
 There are thousands of web developers and website designers in India, and price alone tells you very little. Before you hire anyone, including me, check these:
 Live work: open websites they have built on your own phone. Are they fast? Do the forms work?
 Real reviews: Google reviews from named clients say more than testimonials on their own site. I have a 5.0 rating on Google.
 Who writes the code: a freelancer or a small team you can talk to directly, or an agency that passes the work on (freelancer vs agency in India).
-A fixed quote and written scope, so you know what is included and what costs extra (what you get in a ₹12,000 website).
+A fixed quote and written scope, so you know what is included and what costs extra (what you get in a ₹14,999 website).
 Ownership: the domain, hosting and code should be in your name, not the developer’s.
 Support after launch: who fixes things when something breaks, and how much it costs (website maintenance cost in India).
 For bigger builds, read how to hire a senior web developer in India.
@@ -7433,7 +7433,7 @@ Yes. I’m based in Mohali, Punjab, and most of my projects run fully online, so
 Both. I design the pages (layout, colours, typography and how they work on phones) and then build them myself with WordPress, Shopify, Laravel or custom code. You don’t need a separate designer and developer, and nothing gets lost between the two.
 
 ##### How much does a website cost in India?
-My starting prices for clients in India: a portfolio website from ₹5,000, a starter business website from ₹12,000, a business website from ₹25,000, an online store from ₹40,000 and a custom Laravel web application from ₹60,000. Domain and hosting are paid separately and stay in your name. Every project gets a free, fixed quote first. I explain the numbers in detail in how much a website costs in India.
+My starting prices for clients in India: a portfolio website from ₹9,999, a starter business website from ₹14,999, a business website from ₹24,999, an online store from ₹39,999 and a custom Laravel web application from ₹59,999. Domain and hosting are paid separately and stay in your name. Every project gets a free, fixed quote first. I explain the numbers in detail in how much a website costs in India.
 
 ##### How do I choose the best web developer in India for my business?
 Look at live websites they have built (not only screenshots), read their Google reviews, ask who will actually write the code, get a fixed quote with a written scope, and make sure the domain, hosting and code will be in your name. The best developer for you is the one whose past work, communication and price fit your project. My full checklist is in how to hire a web developer in India.
@@ -7474,12 +7474,12 @@ Based in Mohali, Punjab · Working with the Tricity and clients across India
 I’m Harman Sharma, a full stack web developer based in Mohali, Punjab. I build and fix websites, online stores and web applications for businesses in Mohali, Chandigarh, Panchkula, Zirakpur, Kharar and the rest of the Tricity, and for clients across India and abroad. I’ve been building websites professionally since 2022, mainly with PHP, WordPress, WooCommerce, Laravel and Shopify. You deal with me directly, from the first call to the launch.
 
 #### What I build for Tricity businesses
-Business websites for shops, clinics, studios, coaching centres and service companies: clear pages, a working enquiry form, a WhatsApp button and fast loading on phones. Starter websites from ₹12,000, business websites from ₹25,000.
+Business websites for shops, clinics, studios, coaching centres and service companies: clear pages, a working enquiry form, a WhatsApp button and fast loading on phones. Starter websites from ₹14,999, business websites from ₹24,999.
 WordPress and WooCommerce sites with custom themes and plugins, and store features such as live product previews, courier sync and WhatsApp order updates (examples of WooCommerce features I build).
-Shopify stores and custom Shopify features when apps and theme settings are not enough. Custom Shopify work from ₹30,000 (when you need a Shopify developer).
-Laravel and custom PHP web applications: booking systems, dashboards, portals and APIs. From ₹60,000.
-Fixes, speed work and redesigns for existing sites: small fixes from ₹800 per hour, a speed and SEO fix-up from ₹8,000 and redesigns from ₹18,000 (redesign or fix?).
-AI features and API integrations: chat assistants that hand over to a human, WhatsApp messages, courier and payment integrations. From ₹15,000 (how custom integrations work).
+Shopify stores and custom Shopify features when apps and theme settings are not enough. Custom Shopify work from ₹29,999 (when you need a Shopify developer).
+Laravel and custom PHP web applications: booking systems, dashboards, portals and APIs. From ₹59,999.
+Fixes, speed work and redesigns for existing sites: small fixes from ₹799 per hour, a speed and SEO fix-up from ₹11,999 and redesigns from ₹17,999 (redesign or fix?).
+AI features and API integrations: chat assistants that hand over to a human, WhatsApp messages, courier and payment integrations. From ₹14,999 (how custom integrations work).
 
 #### Where I work
 Mohali is my home base, so if your business is here we share the same working hours, the same local customers in mind and quick replies on WhatsApp or a call. Businesses in Chandigarh, Panchkula, Zirakpur and Kharar get exactly the same process and prices, because almost all of the work happens over calls, WhatsApp and email anyway. If you would rather meet in person to talk a project through, that can be arranged in Mohali and nearby.
@@ -7508,13 +7508,13 @@ Yes. I am based in Mohali and work with businesses across the Tricity, including
 Only if you want to. If you are in Mohali or nearby and would rather sit down and talk it through, we can meet. Most projects run perfectly well over calls, WhatsApp, email and screen sharing, which keeps things quick and gives you a written record of every decision.
 
 ##### How much does a website cost in Mohali?
-My starting prices are the same across India: a starter website from ₹12,000 (up to 5 pages, 7–10 days), a business website from ₹25,000, an online store from ₹40,000 and a custom Laravel web application from ₹60,000. Domain and hosting are paid separately and stay in your name. You get a free, fixed quote before any work starts.
+My starting prices are the same across India: a starter website from ₹14,999 (up to 5 pages, 7–10 days), a business website from ₹24,999, an online store from ₹39,999 and a custom Laravel web application from ₹59,999. Domain and hosting are paid separately and stay in your name. You get a free, fixed quote before any work starts.
 
 ##### How long does a website take?
 A starter website usually takes 7–10 days. Most business websites take 2–4 weeks, and stores or custom web applications take longer depending on the features. You get a written timeline with the quote.
 
 ##### Can you fix or speed up my existing website instead of building a new one?
-Yes. I regularly fix, speed up and extend existing WordPress, WooCommerce, PHP, Laravel and Shopify sites. Small fixes are billed from ₹800 per hour with an estimate first, and a speed and SEO fix-up starts from ₹8,000. If a fix is enough, I will say so rather than sell you a redesign.
+Yes. I regularly fix, speed up and extend existing WordPress, WooCommerce, PHP, Laravel and Shopify sites. Small fixes are billed from ₹799 per hour with an estimate first, and a speed and SEO fix-up starts from ₹11,999. If a fix is enough, I will say so rather than sell you a redesign.
 
 ##### Will my website help my business show up on Google locally?
 Every site I build includes the SEO basics: a clear structure, page titles and descriptions, a sitemap, fast loading on phones and text that says what you do and where. Nobody can honestly guarantee a ranking, and your Google Business Profile and reviews matter as much as the website, so I also explain what to set up there.
@@ -7549,11 +7549,11 @@ Based in Mohali, Punjab · Working with businesses across Punjab and India
 I’m Harman Sharma, a full stack web developer and website designer from Mohali, Punjab. I design and build websites, online stores and web applications for businesses across Punjab, in Ludhiana, Amritsar, Jalandhar, Patiala, Bathinda, Mohali and beyond. I’ve been building websites professionally since 2022, mainly with PHP, WordPress, WooCommerce, Laravel and Shopify, and you deal with me directly from the first call to the launch.
 
 #### What I build for Punjab businesses
-Business websites for shops, showrooms, clinics, coaching and IELTS centres, immigration consultants, hotels, restaurants and service companies: clear pages, an enquiry form, a WhatsApp button and fast loading on phones. Starter websites from ₹12,000, business websites from ₹25,000.
+Business websites for shops, showrooms, clinics, coaching and IELTS centres, immigration consultants, hotels, restaurants and service companies: clear pages, an enquiry form, a WhatsApp button and fast loading on phones. Starter websites from ₹14,999, business websites from ₹24,999.
 Website design that fits your brand and your customers, designed and built by the same person.
-Online stores on WooCommerce or Shopify for manufacturers, wholesalers and local brands that want to sell across India, with Razorpay payments, Shiprocket shipping and WhatsApp order updates. From ₹40,000.
-Laravel and custom PHP web applications: booking systems, dealer and distributor portals, dashboards and APIs. From ₹60,000.
-Punjabi and Hindi versions of your website, so customers can read it in the language they’re most comfortable with. From ₹5,000.
+Online stores on WooCommerce or Shopify for manufacturers, wholesalers and local brands that want to sell across India, with Razorpay payments, Shiprocket shipping and WhatsApp order updates. From ₹39,999.
+Laravel and custom PHP web applications: booking systems, dealer and distributor portals, dashboards and APIs. From ₹59,999.
+Punjabi and Hindi versions of your website, so customers can read it in the language they’re most comfortable with. From ₹4,999.
 
 #### Cities I work with in Punjab
 Mohali is my home base, so businesses in Mohali, Chandigarh and the Tricity (Zirakpur, Kharar, Panchkula) can meet me in person if they prefer. Across the rest of Punjab I work with businesses in Ludhiana, Amritsar, Jalandhar, Patiala, Bathinda, Hoshiarpur, Pathankot, Moga, Firozpur, Kapurthala, Phagwara, Rajpura, Khanna, Sangrur, Barnala, Ropar and Fatehgarh Sahib, with the whole project running over calls, WhatsApp and email. Same process, same prices, same support.
@@ -7572,7 +7572,7 @@ When someone in Ludhiana or Amritsar searches for a business like yours, Google 
 Yes. I’m based in Mohali and work with businesses all over Punjab, including Ludhiana, Amritsar, Jalandhar, Patiala, Bathinda, Hoshiarpur and Pathankot. The whole project can run over calls, WhatsApp and email, and the process and starting prices are the same in every city.
 
 ##### Can my website be in Punjabi or Hindi?
-Yes. Alongside English, I can add a Punjabi or Hindi version of your website, properly translated rather than machine-translated into the layout. A Hindi or Punjabi version starts from ₹5,000.
+Yes. Alongside English, I can add a Punjabi or Hindi version of your website, properly translated rather than machine-translated into the layout. A Hindi or Punjabi version starts from ₹4,999.
 
 ##### Do we need to meet in person?
 Only if you want to. In Mohali, Chandigarh and the Tricity we can meet to talk a project through. For the rest of Punjab, most projects run perfectly well over calls, WhatsApp and screen sharing, which also gives you a written record of every decision.
